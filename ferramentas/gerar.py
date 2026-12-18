@@ -783,9 +783,9 @@ def questao_gratis(i, n, q, dominios):
     if t in ("unica", "multipla"):
         certas = [j for j, o in enumerate(q["ops"]) if o[1]]
         como = como.format({2: "duas", 3: "três"}.get(len(certas)))
-        corpo = '<ul class="sq-ops">' + li(f'<button type="button" class="sq-op" data-i="{j}"{"" if t == "unica" else ' aria-pressed="false"'}><i>{"ABCDE"[j]}</i><span>{e(o[0])}</span></button>' for j, o in enumerate(q["ops"])) + "</ul>"
-        resp = " e ".join(filter(None, [", ".join("ABCDE"[j] for j in certas[:-1]), "ABCDE"[certas[-1]]]))
-        expl = _paras(q['expl'], f"<b>Resposta: {resp}.</b> ") + "<ul>" + li(f'<b>{"ABCDE"[j]}.</b> {e(o[2])}' for j, o in enumerate(q["ops"]) if o[2]) + "</ul>"
+        corpo = '<ul class="sq-ops">' + li(f'<button type="button" class="sq-op" data-i="{j}"{"" if t == "unica" else ' aria-pressed="false"'}><i>{"ABCDEFGHIJ"[j]}</i><span>{e(o[0])}</span></button>' for j, o in enumerate(q["ops"])) + "</ul>"
+        resp = " e ".join(filter(None, [", ".join("ABCDEFGHIJ"[j] for j in certas[:-1]), "ABCDEFGHIJ"[certas[-1]]]))
+        expl = _paras(q['expl'], f"<b>Resposta: {resp}.</b> ") + "<ul>" + li(f'<b>{"ABCDEFGHIJ"[j]}.</b> {e(o[2])}' for j, o in enumerate(q["ops"]) if o[2]) + "</ul>"
     elif t == "simnao":
         certas = [0 if v else 1 for _, v, _ in q["itens"]]
         corpo = '<div class="sq-partes">' + "".join(f'<fieldset class="sq-parte"><legend>{e(f)}</legend><div class="sq-sn">' + "".join(f'<label><input type="radio" name="q{i}p{j}" value="{v}"><span>{r}</span></label>' for v, r in enumerate(("Sim", "Não"))) + "</div></fieldset>" for j, (f, _, _) in enumerate(q["itens"])) + "</div>"

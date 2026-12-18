@@ -216,7 +216,7 @@
       x.setAttribute("aria-disabled", "true");
       if (+x.dataset.i === certa) x.classList.add("ok"); else if (x === b) x.classList.add("erro");
     });
-    fechar(q, escolha === certa, escolha === certa ? "✓ Você acertou." : `✗ Não foi dessa vez. A certa é a ${"ABCDE"[certa]}.`);
+    fechar(q, escolha === certa, escolha === certa ? "✓ Você acertou." : `✗ Não foi dessa vez. A certa é a ${"ABCDEFGHIJ"[certa]}.`);
   });
   pintarPlacar();
 })();
