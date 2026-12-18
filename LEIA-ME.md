@@ -39,6 +39,28 @@ Todos mantêm os `utm_` para a medição. O guia também aceita filtro pela URL:
   A página `/certificacoes/az-104/` passa a mostrar o simulado sozinha e o selo aparece no catálogo.
   Antes de lançar, veja no Supabase quem pediu aquele código ("Alerta de cupons" abaixo) e avise.
 
+## Novo simulado grátis (20 questões do banco)
+1. Salve o bloco em `materiais/banco-questoes/` (ex.: `az104-bloco01.js`), no mesmo formato do bloco da AI-103:
+   `export const questoes = [ ... ]`, com `tipo`, `texto`, as opções e respostas, `explicacao`, `link`,
+   `dominio` e `simulado` (ex.: `"az-104-2026-bloco01"`, de onde sai o código da prova).
+   Essa pasta não vai para o GitHub: guarde uma cópia do bloco no seu computador.
+2. No campo `dominio`, use um dos domínios oficiais da prova (estão no Roteiro dos simulados grátis e
+   em `ferramentas/conteudo_pt.py`). Pode copiar com o peso entre parênteses.
+3. Confira o bloco sem gravar nada:
+   ```
+   python ferramentas/importa_bloco.py materiais/banco-questoes/az104-bloco01.js --conferir
+   ```
+   Ele aponta erros (resposta fora das opções, domínio que não é da prova, peça que não existe) e mostra
+   quantas questões há por domínio, comparando com o peso de cada um na prova.
+4. Importe. O mesmo comando, sem `--conferir`, grava `ferramentas/simulados_banco/<codigo>.py` e roda o
+   `gerar.py`, que cria `/simulado-<codigo>/`, o botão no guia, o link na página Sobre e a entrada no sitemap.
+5. Teste no computador (veja "Testar no computador") e publique com commit e push.
+
+Tipos aceitos: `unica`, `multipla`, `simnao`, `combobox`, `comboboxs` e `dragdrop`. Estudo de caso,
+listas com "• " e trechos de código no `texto` viram contexto e quadro de código na página.
+Se um bloco antigo usar outros nomes de domínio, crie `<arquivo>.areas.json` ao lado dele com o número da
+questão e o domínio oficial (`{"1": "...", "2": "..."}`), como em `ai103-bloco01.js.areas.json`.
+
 ## Atualizar as certificações (quando a Microsoft mudar algo)
 Os textos ficam em `ferramentas/conteudo_pt.py` e os dados oficiais (pesos, duração, idioma) em
 `ferramentas/base_learn.json`. Depois de editar, gere as páginas de novo:

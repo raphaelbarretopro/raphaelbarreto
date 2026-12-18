@@ -35,15 +35,20 @@ from simulados_formatos import FORMATOS
 from simulado_pl900 import PL900
 from simulado_ab900 import AB900
 from simulado_dp900 import DP900
-from simulado_ai103 import AI103
 for _c, _qs in SIMULADOS_GRATIS.items():
     SIMULADOS_GRATIS[_c] = [FORMATOS.get(_c, {}).get(_i, _q) for _i, _q in enumerate(_qs)]
 SIMULADOS_GRATIS["PL-900"] = PL900
 SIMULADOS_GRATIS["AB-900"] = AB900
 SIMULADOS_GRATIS["DP-900"] = DP900
-SIMULADOS_GRATIS["AI-103"] = AI103
 # Simulados grátis montados com questões do banco de questões do autor (os outros são inéditos, escritos para o site)
-DO_BANCO = {"PL-900", "AI-103"}
+DO_BANCO = {"PL-900"}
+# Blocos importados por ferramentas/importa_bloco.py: cada arquivo de ferramentas/simulados_banco/ vira um simulado grátis
+import importlib.util, glob as _glob
+for _arq in sorted(_glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "simulados_banco", "*.py"))):
+    _spec = importlib.util.spec_from_file_location("banco_" + os.path.basename(_arq)[:-3], _arq)
+    _mod = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_mod)
+    SIMULADOS_GRATIS[_mod.CODIGO] = _mod.QUESTOES
+    DO_BANCO.add(_mod.CODIGO)
 from artigos import ARTIGOS
 
 BASE = json.load(open(os.path.join(RAIZ, "ferramentas", "base_learn.json"), encoding="utf-8"))

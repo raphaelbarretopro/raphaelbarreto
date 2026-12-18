@@ -1,5 +1,7 @@
-# Simulado grátis da AI-103, gerado por importa_ai103.py a partir do banco de questões de Raphael Barreto
-AI103 = [{'assunto': 'Planejar e gerenciar uma solução de IA no Azure',
+# Simulado grátis da AI-103, gerado por ferramentas/importa_bloco.py a partir de ai103-bloco01.js
+# Não edite à mão: corrija o bloco e importe de novo.
+CODIGO = 'AI-103'
+QUESTOES = [{'assunto': 'Planejar e gerenciar uma solução de IA no Azure',
   'pergunta': 'Você precisa configurar a implantação de modelo para o Agent1 a fim de atender aos requisitos técnicos. O que você deve configurar? Para responder, selecione as '
               'opções apropriadas na área de resposta.',
   'antes': [('titulo', 'Estudo de Caso — Contoso, Ltd.'),
