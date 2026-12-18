@@ -43,6 +43,7 @@ def ler_bloco(caminho):
     s = re.sub(r"^\s*//.*$", "", s, flags=re.M)
     s = s[s.index("["): s.rindex("]") + 1]
     s = re.sub(r",(\s*[\]}])", r"\1", s)          # vírgula sobrando no fim de lista ou objeto
+    s = re.sub(r":\s*undefined\b", ": null", s)   # valor undefined do JS
     return json.loads(s)
 
 def sem_acento(s):
