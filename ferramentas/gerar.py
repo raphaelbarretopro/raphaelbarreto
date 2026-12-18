@@ -35,11 +35,15 @@ from simulados_formatos import FORMATOS
 from simulado_pl900 import PL900
 from simulado_ab900 import AB900
 from simulado_dp900 import DP900
+from simulado_ai103 import AI103
 for _c, _qs in SIMULADOS_GRATIS.items():
     SIMULADOS_GRATIS[_c] = [FORMATOS.get(_c, {}).get(_i, _q) for _i, _q in enumerate(_qs)]
 SIMULADOS_GRATIS["PL-900"] = PL900
 SIMULADOS_GRATIS["AB-900"] = AB900
 SIMULADOS_GRATIS["DP-900"] = DP900
+SIMULADOS_GRATIS["AI-103"] = AI103
+# Simulados grátis montados com questões do banco de questões do autor (os outros são inéditos, escritos para o site)
+DO_BANCO = {"PL-900", "AI-103"}
 from artigos import ARTIGOS
 
 BASE = json.load(open(os.path.join(RAIZ, "ferramentas", "base_learn.json"), encoding="utf-8"))
@@ -737,7 +741,7 @@ FORMATOS_NOMES = {
     "simnao": ("Sim ou não", "Marque Sim ou Não em cada frase.", "Você julga cada frase separadamente."),
     "lista": ("Lista suspensa", "Abra a lista e complete a frase.", "Você completa a frase com uma opção da lista."),
     "listas": ("Várias listas", "Escolha uma opção em cada lista.", "Há uma lista para cada pedido."),
-    "arrastar": ("Arrastar e soltar", "Arraste cada peça para o lugar certo. Ou toque na peça e depois no lugar. Pode sobrar uma peça.", "Você leva cada peça até o lugar certo."),
+    "arrastar": ("Arrastar e soltar", "Arraste cada peça para o lugar certo. Ou toque na peça e depois no lugar. Nem todas as peças são usadas.", "Você leva cada peça até o lugar certo."),
 }
 def _select(ops, rotulo):
     return f'<select class="sq-sel" aria-label="{e(rotulo)}"><option value="">Escolha…</option>' + "".join(f'<option value="{j}">{e(o)}</option>' for j, o in enumerate(ops)) + "</select>"
@@ -745,6 +749,22 @@ def _select(ops, rotulo):
 # Área oficial da prova (posição em c["dominios"]) de cada assunto; o que não está aqui é a última da AI-901
 AREA_DE = {"Conceitos de nuvem": 0, "Arquitetura e serviços": 1, "Gerenciamento e governança": 2, "Conceitos de segurança, conformidade e identidade": 0,
            "Microsoft Entra": 1, "Soluções de segurança": 2, "Soluções de conformidade": 3, "Conceitos de IA": 0}
+
+def _paras(txt, prefixo=""):
+    """Texto com parágrafos separados por linha em branco vira <p>; o prefixo entra no primeiro."""
+    ps = [p for p in txt.split("\n\n") if p.strip()] or [""]
+    return "".join(f"<p>{prefixo if j == 0 else ''}{e(p)}</p>" for j, p in enumerate(ps))
+
+def _contexto(blocos):
+    """Estudo de caso, requisitos e código que acompanham a pergunta (questões importadas do banco)."""
+    if not blocos: return ""
+    html = ""
+    for k, v in blocos:
+        if k == "titulo": html += f'<p class="sq-ctx-t">{e(v)}</p>'
+        elif k == "lista": html += "<ul>" + "".join(f"<li>{e(x)}</li>" for x in v) + "</ul>"
+        elif k == "codigo": html += f'<pre class="sq-code" tabindex="0"><code>{e(v)}</code></pre>'
+        else: html += f"<p>{e(v)}</p>"
+    return f'<div class="sq-ctx">{html}</div>'
 
 def questao_gratis(i, n, q, dominios):
     """HTML de uma questão. data-certa guarda os índices certos, separados por vírgula."""
@@ -760,7 +780,7 @@ def questao_gratis(i, n, q, dominios):
         como = como.format({2: "duas", 3: "três"}.get(len(certas)))
         corpo = '<ul class="sq-ops">' + li(f'<button type="button" class="sq-op" data-i="{j}"{"" if t == "unica" else ' aria-pressed="false"'}><i>{"ABCDE"[j]}</i><span>{e(o[0])}</span></button>' for j, o in enumerate(q["ops"])) + "</ul>"
         resp = " e ".join(filter(None, [", ".join("ABCDE"[j] for j in certas[:-1]), "ABCDE"[certas[-1]]]))
-        expl = f"<p><b>Resposta: {resp}.</b> {e(q['expl'])}</p><ul>" + li(f'<b>{"ABCDE"[j]}.</b> {e(o[2])}' for j, o in enumerate(q["ops"]) if o[2]) + "</ul>"
+        expl = _paras(q['expl'], f"<b>Resposta: {resp}.</b> ") + "<ul>" + li(f'<b>{"ABCDE"[j]}.</b> {e(o[2])}' for j, o in enumerate(q["ops"]) if o[2]) + "</ul>"
     elif t == "simnao":
         certas = [0 if v else 1 for _, v, _ in q["itens"]]
         corpo = '<div class="sq-partes">' + "".join(f'<fieldset class="sq-parte"><legend>{e(f)}</legend><div class="sq-sn">' + "".join(f'<label><input type="radio" name="q{i}p{j}" value="{v}"><span>{r}</span></label>' for v, r in enumerate(("Sim", "Não"))) + "</div></fieldset>" for j, (f, _, _) in enumerate(q["itens"])) + "</div>"
@@ -777,12 +797,12 @@ def questao_gratis(i, n, q, dominios):
         certas = [q["pecas"].index(p) for _, p, _ in q["alvos"]]
         corpo = '<div class="sq-pecas" role="group" aria-label="Peças">' + "".join(f'<button type="button" class="sq-peca" data-i="{j}" aria-pressed="false">{e(p)}</button>' for j, p in enumerate(q["pecas"])) + '</div><div class="sq-partes">' + "".join(f'<div class="sq-parte sq-alvo"><span>{e(d)}</span><button type="button" class="sq-vaga" data-nome="{e(d)}">Solte aqui</button></div>' for d, _, _ in q["alvos"]) + "</div>"
         expl = "<ul>" + li(f"{e(d)}: <b>{e(p)}</b>{", pois " + e(m) if m else ""}" for d, p, m in q["alvos"]) + "</ul>"
-    if t in ("simnao", "listas", "arrastar") and q.get("expl"): expl = f"<p>{e(q['expl'])}</p>" + expl
+    if t in ("simnao", "listas", "arrastar") and q.get("expl"): expl = _paras(q["expl"]) + expl
     expl = expl.replace("<ul></ul>", "") + "".join(f'<p><a href="{e(u)}" target="_blank" rel="noopener">Saiba mais na Microsoft ↗</a></p>' for u in q.get("fonte", [])[:1])
     return f"""
       <article class="sq" id="q{i}" data-tipo="{t}" data-area="{ar}" data-nome="{e(dominios[ar]["nome"])}" data-peso="{e(dominios[ar]["peso"])}" data-certa="{",".join(map(str, certas))}" data-assunto="{e(q["assunto"])}">
         <small>Questão {i} de {n} · {e(q["assunto"])}</small>
-        <h2>{e(q["pergunta"])}</h2>
+        {_contexto(q.get("antes"))}<h2>{e(q["pergunta"])}</h2>{_contexto(q.get("depois"))}
         <p class="sq-como"><b>{nome}</b> {como}</p>
         {corpo}
         <p class="sq-aviso" role="status"></p>
@@ -794,7 +814,13 @@ def pagina_simulado(cod):
     n, cid = len(qs), c["id"]
     url = f"{DOMINIO}/simulado-{cid}/"
     titulo = f"Simulado {cod} grátis em português: {n} questões"
-    desc = f"Faça o simulado {cod} grátis e online: {n} questões em português, em 6 formatos: única, múltipla, sim ou não, listas e arrastar. Resposta explicada e sem cadastro."
+    usados = [k for k in FORMATOS_NOMES if any((x["tipo"] if isinstance(x, dict) else "unica") == k for x in qs)]
+    nf = len(usados)
+    if nf == len(FORMATOS_NOMES):
+        desc = f"Faça o simulado {cod} grátis e online: {n} questões em português, em 6 formatos: única, múltipla, sim ou não, listas e arrastar. Resposta explicada e sem cadastro."
+    else:
+        nomes_f = [FORMATOS_NOMES[k][0].lower() for k in usados]
+        desc = f"Faça o simulado {cod} grátis e online: {n} questões em português, em {nf} formatos: {', '.join(nomes_f[:-1])} e {nomes_f[-1]}. Resposta explicada e sem cadastro."
     ld = {"@type": ["WebPage", "LearningResource"], "@id": url + "#simulado", "url": url, "name": titulo, "description": desc, "inLanguage": "pt-BR",
           "learningResourceType": "Simulado", "isAccessibleForFree": True, "author": {"@id": f"{DOMINIO}/#raphael"}, "isPartOf": {"@id": f"{DOMINIO}/#site"},
           "dateModified": date.today().isoformat()}
@@ -809,7 +835,7 @@ def pagina_simulado(cod):
     <section class="hero hero-guide">
       <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a><span>/</span><a href="/certificacoes/{cid}/">{cod}</a><span>/</span><b>Simulado grátis</b></nav>
       <h1>Simulado {cod} <span class="grad">grátis</span></h1>
-      <p class="lead">{n} questões em português sobre {e(c["nomePt"])}. São 6 formatos de questão, como arrastar e soltar, e a explicação aparece na hora. Sem cadastro.</p>
+      <p class="lead">{n} questões em português sobre {e(c["nomePt"])}. São {nf} formatos de questão, como arrastar e soltar, e a explicação aparece na hora. Sem cadastro.</p>
       <div class="cta-row"><a class="btn btn-primary" href="#q1">Começar →</a><a class="btn btn-ghost" href="/certificacoes/{cid}/">Ler o guia da {cod}</a></div>
     </section>
     <div class="sq-wrap">
@@ -817,13 +843,13 @@ def pagina_simulado(cod):
       {blocos}
       <section class="sq-res" id="sqResultado" tabindex="-1" hidden></section>
       <section class="block">
-        <h2>Os 6 formatos deste simulado</h2>
-        <ul>{"".join(f"<li><b>{x[0]}:</b> {x[2]}</li>" for x in FORMATOS_NOMES.values())}</ul>
+        <h2>Os {nf} formatos deste simulado</h2>
+        <ul>{"".join(f"<li><b>{FORMATOS_NOMES[k][0]}:</b> {FORMATOS_NOMES[k][2]}</li>" for k in usados)}</ul>
         <p>As provas da Microsoft podem trazer vários formatos, e a mistura muda de prova para prova. Nas questões com várias partes, aqui só conta acerto quando todas estão certas.</p>
       </section>
       <section class="block">
         <h2>Sobre este simulado</h2>
-        <p>{f'As {n} questões são do banco de questões de Raphael Barreto e seguem os assuntos do <a href="/certificacoes/{cid}/">guia da {cod}</a>. Este site é independente e não é da Microsoft.' if cod == "PL-900" else f'As {n} questões são inéditas e foram escritas para este site. Elas seguem os assuntos do guia oficial da <a href="/certificacoes/{cid}/">{cod}</a>, mas não são questões da prova da Microsoft.'}</p>
+        <p>{f'As {n} questões são do banco de questões de Raphael Barreto e seguem os assuntos do <a href="/certificacoes/{cid}/">guia da {cod}</a>. Este site é independente e não é da Microsoft.' if cod in DO_BANCO else f'As {n} questões são inéditas e foram escritas para este site. Elas seguem os assuntos do guia oficial da <a href="/certificacoes/{cid}/">{cod}</a>, mas não são questões da prova da Microsoft.'}</p>
         {f'<p>Quer treinar mais? O simulado completo na Udemy tem mais questões, também com explicação. <a href="/#{cid}">Veja o cupom atual</a>.</p>' if cod in COM_SIMULADO else ''}
       </section>
     </div>

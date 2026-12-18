@@ -89,3 +89,14 @@ fieldset.sq-parte legend{float:none;width:100%;display:contents}
 .sq-barra{height:18px;margin-bottom:4px;border-radius:4px;overflow:hidden;background:linear-gradient(90deg,transparent calc(50% - 1px),rgba(255,255,255,.35) calc(50% - 1px),rgba(255,255,255,.35) calc(50% + 1px),transparent calc(50% + 1px)),rgba(255,255,255,.12)}
 .sq-barra i{display:block;height:100%;background:#4f8cff}
 .sq-escala{display:flex;justify-content:space-between;margin:10px 0 0;color:var(--ink3);font-size:13px}
+/* Contexto das questões com estudo de caso e código (AI-103) */
+.sq-ctx{margin:8px 0 14px;color:var(--ink2);font-size:15px;line-height:1.6}
+.sq-ctx p{margin:0 0 10px}
+.sq-ctx ul{margin:0 0 12px;padding-left:20px}
+.sq-ctx li{margin:0 0 6px}
+.sq-ctx-t{color:var(--ink);font-weight:600;font-size:14px;letter-spacing:.01em;margin:14px 0 6px!important}
+.sq-ctx-t:first-child{margin-top:0!important}
+.sq-ctx+h2{margin-top:4px}
+.sq h2+.sq-ctx{margin-top:0}
+.sq-code{margin:0 0 12px;padding:14px 16px;overflow-x:auto;border-radius:12px;background:rgba(0,0,0,.38);border:1px solid var(--line);color:#dbe4ff;font:13.5px/1.55 ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;white-space:pre;tab-size:4}
+.sq-code:focus-visible{outline:2px solid var(--ms);outline-offset:2px}
