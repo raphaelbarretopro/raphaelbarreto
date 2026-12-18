@@ -56,6 +56,8 @@ Todos mantêm os `utm_` para a medição. O guia também aceita filtro pela URL:
    `gerar.py`, que cria `/simulado-<codigo>/`, o botão no guia, o link na página Sobre e a entrada no sitemap.
 5. Teste no computador (veja "Testar no computador") e publique com commit e push.
 
+Para usar só parte de um bloco maior, acrescente `--questoes 1-9,31,34` (números das questões no bloco).
+
 Tipos aceitos: `unica`, `multipla`, `simnao`, `combobox`, `comboboxs` e `dragdrop`. Estudo de caso,
 listas com "• " e trechos de código no `texto` viram contexto e quadro de código na página.
 Se um bloco antigo usar outros nomes de domínio, crie `<arquivo>.areas.json` ao lado dele com o número da

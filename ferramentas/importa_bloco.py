@@ -7,6 +7,7 @@ Uso:
   python ferramentas/importa_bloco.py <arquivo> --cod AZ-104   (se o código não estiver no campo "simulado")
   python ferramentas/importa_bloco.py <arquivo> --conferir     (só confere o bloco, não grava nada)
   python ferramentas/importa_bloco.py <arquivo> --sem-gerar    (grava as questões, mas não gera o site)
+  python ferramentas/importa_bloco.py <arquivo> --questoes 1-9,31,34   (usa só essas questões do bloco)
 
 O bloco é o arquivo do banco (export const questoes = [...] ou só a lista em JSON), com os campos:
   tipo        unica | multipla | simnao | combobox | comboboxs | dragdrop
@@ -145,6 +146,18 @@ def converte(n, x, erro):
         return erro(n, f"falta o campo {ex} para o tipo {tp}.")
     return b
 
+def faixas(txt, total):
+    """'1-9,31,34' -> [1..9, 31, 34], na ordem do bloco."""
+    nums = set()
+    for parte in txt.replace(" ", "").split(","):
+        if not parte: continue
+        a, _, b = parte.partition("-")
+        if not a.isdigit() or (b and not b.isdigit()): sys.exit(f"--questoes: não entendi “{parte}”. Use algo como 1-9,31,34.")
+        a, b = int(a), int(b or a)
+        if not 1 <= a <= b <= total: sys.exit(f"--questoes: “{parte}” fora do bloco, que tem {total} questões.")
+        nums.update(range(a, b + 1))
+    return sorted(nums)
+
 def codigo_do_bloco(qs, caminho):
     for x in qs:
         m = re.match(r"([a-z]{2})-?(\d{3})", str(x.get("simulado", "")).lower())
@@ -157,6 +170,7 @@ def main():
     ap = argparse.ArgumentParser(description="Importa um bloco do banco de questões para o simulado grátis.")
     ap.add_argument("arquivo"); ap.add_argument("--cod")
     ap.add_argument("--conferir", action="store_true"); ap.add_argument("--sem-gerar", action="store_true")
+    ap.add_argument("--questoes", help="quais questões do bloco usar, por exemplo 1-9,31,34 (padrão: todas)")
     a = ap.parse_args()
 
     qs = ler_bloco(a.arquivo)
@@ -167,8 +181,10 @@ def main():
     lado = a.arquivo + ".areas.json"
     if os.path.exists(lado): mapa = {int(k): v for k, v in json.load(open(lado, encoding="utf-8")).items()}
 
+    usar = faixas(a.questoes, len(qs)) if a.questoes else list(range(1, len(qs) + 1))
     erro, avisos, saida = Erros(), [], []
-    for n, x in enumerate(qs, 1):
+    for n in usar:
+        x = qs[n - 1]
         b = converte(n, x, erro)
         nome = mapa.get(n) or x.get("dominio") or ""
         dom, aviso = acha_dominio(nome, oficiais)
@@ -176,8 +192,8 @@ def main():
         elif aviso: avisos.append(f"Questão {n}: {aviso}.")
         if b and dom: saida.append(dict(assunto=dom, **b))
 
-    print(f"{cod}: {len(qs)} questões no bloco")
-    if len(qs) != 20: avisos.append(f"o bloco tem {len(qs)} questões; os simulados grátis têm 20.")
+    print(f"{cod}: {len(qs)} questões no bloco" + (f", {len(usar)} escolhidas (--questoes {a.questoes})" if a.questoes else ""))
+    if len(usar) != 20: avisos.append(f"{'foram escolhidas' if a.questoes else 'o bloco tem'} {len(usar)} questões; os simulados grátis têm 20.")
     if erro:
         print("\nO bloco tem problemas. Nada foi gravado:")
         print("\n".join("  • " + x for x in erro))
@@ -198,7 +214,8 @@ def main():
     os.makedirs(SAIDA, exist_ok=True)
     destino = os.path.join(SAIDA, cod.lower().replace("-", "_") + ".py")
     open(destino, "w", encoding="utf-8").write(
-        f"# Simulado grátis da {cod}, gerado por ferramentas/importa_bloco.py a partir de {os.path.basename(a.arquivo)}\n"
+        f"# Simulado grátis da {cod}, gerado por ferramentas/importa_bloco.py a partir de {os.path.basename(a.arquivo)}"
+        + (f" (questões {a.questoes})" if a.questoes else "") + "\n"
         f"# Não edite à mão: corrija o bloco e importe de novo.\n"
         f"CODIGO = {cod!r}\nQUESTOES = " + pprint.pformat(saida, width=180, sort_dicts=False) + "\n")
     print(f"\nGravado: {os.path.relpath(destino, RAIZ)}")
