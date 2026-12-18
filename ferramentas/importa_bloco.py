@@ -121,14 +121,18 @@ def converte(n, x, erro):
             if len(x["afirmacoes"]) != len(x["respostas"]): return erro(n, "o número de afirmações e de respostas não bate.")
             b.update(tipo="simnao", itens=[(a, bool(r), "") for a, r in zip(x["afirmacoes"], x["respostas"])])
         elif tp == "combobox":
-            if not 0 <= x["resposta"] < len(x["opcoes"]): return erro(n, "resposta fora das opções.")
-            m = re.search(r"Selecione a resposta que completa corretamente a frase:\s*", b["pergunta"])
+            ops, certa = list(x["opcoes"]), x["resposta"]
+            if not 0 <= certa < len(ops): return erro(n, "resposta fora das opções.")
+            if ops and re.match(r"(?i)escolha( uma)? op", ops[0].strip()):   # "Escolha uma opção" é só o texto inicial da lista
+                if certa == 0: return erro(n, "a resposta aponta para “Escolha uma opção”.")
+                ops, certa = ops[1:], certa - 1
+            m = re.search(r"Selecione a resposta que completa (?:corretamente a frase|a frase corretamente)\s*[:.]?\s*", b["pergunta"])
             if m and "<combobox>" in b["pergunta"]:
-                b.update(pergunta=b["pergunta"][:m.start()].strip(), frase=b["pergunta"][m.end():].replace("<combobox>", "___"))
+                b.update(pergunta=b["pergunta"][:m.start()].strip() or "Complete a frase corretamente.", frase=b["pergunta"][m.end():].replace("<combobox>", "___"))
             elif "<combobox>" in b["pergunta"]:
                 b.update(frase=b["pergunta"].replace("<combobox>", "___"), pergunta="Complete a frase.")
             else: return erro(n, "combobox sem o marcador <combobox> na frase.")
-            b.update(tipo="lista", ops=x["opcoes"], certa=x["resposta"], porques=[""] * len(x["opcoes"]))
+            b.update(tipo="lista", ops=ops, certa=certa, porques=[""] * len(ops))
         elif tp == "comboboxs":
             for q in x["pares"]:
                 if not 0 <= q["resposta"] < len(q["opcoes"]): return erro(n, f"resposta fora das opções em “{q['requisito']}”.")
