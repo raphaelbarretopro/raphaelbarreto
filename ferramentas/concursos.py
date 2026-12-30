@@ -69,9 +69,9 @@ ESTILO = """<style>
 @media(max-width:860px){.cc-2,.cc-etapas,.cc-links,.cc-links.cc-4{grid-template-columns:1fr}}
 </style>"""
 
-# Links antigos (/#sc-900, /#cupons, /#quiz) continuam valendo: seguem para /simulados/
+# Links antigos (/#sc-900, /#cupons, /#quiz) continuam valendo: seguem para /certificacoes/
 ANTIGOS = """<script>(function(){var h=location.hash.slice(1).toLowerCase(),v=(new URLSearchParams(location.search).get("ver")||"").toLowerCase();
-if(/^([a-z]{2,3}-[a-z]?\\d{2,3}|cupons|quiz|microsoft|aws|guia50|depoimentos|obrigado)$/.test(h||v))location.replace("/simulados/"+location.search+location.hash)})()</script>"""
+if(/^([a-z]{2,3}-[a-z]?\\d{2,3}|cupons|quiz|microsoft|aws|guia50|depoimentos|obrigado)$/.test(h||v))location.replace("/certificacoes/"+location.search+location.hash)})()</script>"""
 
 CORPO = f"""
   <main id="topo">
@@ -172,7 +172,7 @@ CORPO = f"""
           <h2>Veio pelas certificações Microsoft?</h2>
           <p class="cc-cert">Os guias, os simulados grátis e os cupons continuam aqui, em uma área própria.</p>
           <div class="cc-links">
-            <a class="olink" href="/simulados/"><b>Simulados Microsoft e cupons</b><span>Cursos na Udemy e quiz →</span></a>
+            <a class="olink" href="/certificacoes/#microsoft"><b>Simulados Microsoft e cupons</b><span>Cursos na Udemy e quiz →</span></a>
             <a class="olink" href="/certificacoes/"><b>Guia das certificações Microsoft</b><span>49 provas explicadas em português →</span></a>
             <!--gratis-->
             <a class="olink" href="/artigos/"><b>Artigos</b><span>Dicas de prova e carreira →</span></a>
@@ -187,7 +187,7 @@ RODAPE = """
   <footer class="footer">
     <div class="social" id="social"></div>
     <p>Site independente, sem vínculo com órgãos públicos ou bancas. O edital oficial sempre vale mais que o resumo desta página.</p>
-    <p><a href="/questoes/">Questões</a> · <a href="/certificacoes/">Certificações</a> · <a href="/simulados/">Simulados</a> · <a href="/sobre/">Sobre</a> · <a href="/privacidade/">Privacidade</a></p>
+    <p><a href="/questoes/">Questões</a> · <a href="/certificacoes/">Certificações</a> · <a href="/certificacoes/#microsoft">Simulados</a> · <a href="/sobre/">Sobre</a> · <a href="/privacidade/">Privacidade</a></p>
     <p>© <span id="ano"></span> Raphael Barreto</p>
   </footer>
   <div class="dock" id="dock"><a class="btn btn-primary btn-block" href="#alerta">Receber o Radar de concursos</a></div>

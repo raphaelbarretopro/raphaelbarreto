@@ -27,3 +27,9 @@ jobs:
       - run: sleep 20
       - id: deployment
         uses: actions/deploy-pages@v5
+      # avisa o Bing e outros buscadores do IndexNow que as páginas mudaram (o Google usa o sitemap)
+      - name: Avisar buscadores (IndexNow)
+        continue-on-error: true
+        run: |
+          grep -o '<loc>[^<]*' site/sitemap.xml | sed 's/<loc>//' | jq -R . | jq -s '{host:"raphaelbarreto.com.br",key:"569565fc7e568a7362ee5e1ef11916ce",keyLocation:"https://raphaelbarreto.com.br/569565fc7e568a7362ee5e1ef11916ce.txt",urlList:.}' > /tmp/lista.json
+          curl -sS -m 60 -o /dev/null -w 'IndexNow: %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' --data @/tmp/lista.json https://api.indexnow.org/indexnow

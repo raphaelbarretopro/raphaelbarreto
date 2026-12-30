@@ -6,12 +6,11 @@ Site estático (HTML + CSS + JS). A pasta `site/` é o que vai para o ar.
 | Página | Endereço | O que é |
 |---|---|---|
 | Início (link da bio) | `/` | Concursos de TI: Radar, trilhas, Método do Zero e cadastro. Textos em `ferramentas/concursos.py` |
-| Simulados e cupons | `/simulados/` | Oferta da semana, simulados Microsoft e AWS, quiz, alerta de cupom, depoimentos |
-| Guia de certificações | `/certificacoes/` | As 50 certificações Microsoft ativas (nov/2026) com filtros, busca, quiz, rotas, níveis e checklist |
+| Certificações Microsoft | `/certificacoes/` | A página inicial antiga, inteira (cupons, simulados, quiz, depoimentos, alerta), com o guia das 49 certificações dentro dela. Texto fixo em `ferramentas/certificacoes_base.html` |
 | Página de cada certificação | `/certificacoes/az-104/` etc. | O que é, resumo do exame, para quem é, o que cai na prova (pesos oficiais), como se preparar, rota, links oficiais e caixa do simulado/cupom |
 
 Atalhos curtos para stories: `/az-104`, `/sc-200`, `/pl-300`… (todas as 50) levam à página da certificação.
-`/clf-c02`, `/aif-c01`, `/saa-c03`, `/cupons`, `/quiz` levam a `/simulados/`. `/microsoft` leva ao guia.
+`/clf-c02`, `/aif-c01`, `/saa-c03`, `/cupons`, `/quiz` levam a `/certificacoes/`. `/microsoft` leva ao guia.
 Todos mantêm os `utm_` para a medição. O guia também aceita filtro pela URL: `/certificacoes/?trilha=seguranca` ou `?nivel=Expert`.
 
 ## Antes de publicar
@@ -194,3 +193,8 @@ Quando alguém compartilha uma página, aparece a imagem de `site/assets/og/<có
 - O convite aparece a cada 15 respostas (`CADA`, em `site/assets/questoes.js`) e ao concluir um bloco. Nunca bloqueia questões.
 - Lista para enviar avisos: no SQL Editor, `select * from lista_radar;`. Se alguém pedir para sair, marque `descadastrado`.
 - Conferir quem segue: `conferir_seguidores.py`, na pasta privada. Rode, por exemplo, uma vez por mês.
+
+## Buscadores
+- `sitemap.xml` é gerado sozinho. O Google o lê pelo Search Console.
+- A cada publicação, o GitHub avisa o Bing pelo IndexNow. A chave fica em um arquivo `.txt` na raiz do site e é pública por natureza.
+- `msvalidate.01`, na página inicial, comprova o site no Bing Webmaster Tools. Não apague.

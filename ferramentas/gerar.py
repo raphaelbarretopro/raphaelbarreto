@@ -167,7 +167,7 @@ def head(titulo, desc, url, extra="", imagem="/assets/og/certificacoes.jpg"):
     <nav class="topnav" aria-label="Seções">
       <a href="/">Concursos</a>
       <a href="/questoes/">Questões</a>
-      <a href="/simulados/">Simulados</a>
+      <a href="/certificacoes/#microsoft">Simulados</a>
       <a href="/certificacoes/" class="nav-hot">Certificações <span class="nav-badge">{len(CERTS)}</span></a>
       <a href="/artigos/">Artigos</a>
     </nav>
@@ -287,7 +287,7 @@ ESCOLHA = [
 ]
 
 # ---------------------------------------------------------------- página guia
-def pagina_guia():
+def secoes_guia():
     total = len(CERTS)
     pt = sum(1 for c in CERTS if c["ptbr"])
     grupos = ""
@@ -328,49 +328,11 @@ def pagina_guia():
     bc = {"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Início", "item": DOMINIO + "/"},
         {"@type": "ListItem", "position": 2, "name": "Certificações", "item": DOMINIO + "/certificacoes/"}]}
-    html = head(f"Certificações Microsoft {ANO}: as {total} explicadas em português",
-                f"As {total} certificações Microsoft explicadas em português: o que cai, pesos da prova, rotas por área e um quiz para escolher a sua.",
-                "/certificacoes/", ld_script(PESSOA, SITE_LD, ld, bc))
-    html += f"""
-  <main id="topo">
-    <section class="hero hero-guide">
-      <nav class="crumbs reveal" aria-label="Você está em"><a href="/">Início</a><span>/</span><b>Certificações</b></nav>
-      <span class="eyebrow reveal">Atualizado em {ATUALIZADO}</span>
-      <h1 class="reveal">Todas as certificações <span class="grad">Microsoft</span></h1>
-      <p class="lead reveal">As {total} certificações ativas no Microsoft Learn, organizadas por trilha e nível. Clique em qualquer uma para ver o que cai na prova, para quem é e por onde começar.</p>
-      <div class="cta-row reveal">
-        <a class="btn btn-primary magnetic" href="#quiz">Descobrir a certificação certa para mim →</a>
-        <a class="btn btn-ghost" href="#catalogo">Ver todas</a>
-      </div>
-      <dl class="stats reveal">
-        <div><dt>{total}</dt><dd>certificações</dd></div>
-        <div><dt>{len(TRILHAS)}</dt><dd>trilhas</dd></div>
-        <div><dt>{pt}</dt><dd>prova em PT-BR</dd></div>
-        <div><dt><span id="nSim">0</span></dt><dd>com simulado</dd></div>
-      </dl>
-    </section>
-
-    <section class="section" id="avisos">
-      <div class="notice glass reveal">
-        <div><span class="eyebrow">Fique de olho</span><h2>Mudanças no calendário</h2></div>
-        <ul>{alertas}<li>A <b>AI-900</b> foi substituída pela <a href="/certificacoes/ai-901/"><b>AI-901</b></a>, e o exame do Power Platform Developer agora é a <a href="/certificacoes/ab-400/"><b>AB-400</b></a>.</li></ul>
-      </div>
-    </section>
-
-    <section class="section" id="vitrine">
-      <div class="guide-feature solo reveal">
-        <div class="gf-vitrine">
-          <header class="section-head"><span class="eyebrow ms">Vitrine</span><h2>Escolha pela trilha</h2><p>Toque em um selo para ver o resumo da certificação.</p></header>
-          <div data-vitrine></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="catalogo">
+    secoes = f"""    <section class="section" id="catalogo">
       <header class="section-head reveal">
         <span class="eyebrow ms">Catálogo</span>
-        <h2>Encontre sua certificação</h2>
-        <p>Filtre por trilha, nível ou idioma, ou busque pelo código ou nome.</p>
+        <h2>Todas as certificações <span class="grad">Microsoft</span></h2>
+        <p>As {total} certificações ativas no Microsoft Learn, em {len(TRILHAS)} trilhas: {pt} têm prova em português e <span id="nSim">0</span> já têm simulado. Filtre ou busque, e abra uma para ver o que cai, para quem é e por onde começar.</p>
       </header>
       <div class="filters glass reveal">
         <label class="search"><span aria-hidden="true">🔎</span><input id="busca" type="search" placeholder="Busque: AZ-104, Power BI, segurança, Copilot…" autocomplete="off"></label>
@@ -388,15 +350,10 @@ def pagina_guia():
       <p class="empty" id="vazio" hidden>Nenhuma certificação com esses filtros. <button type="button" class="link-btn" data-limpar>Limpar filtros</button></p>
     </section>
 
-    <section class="section" id="quiz">
-      <div class="quiz glass reveal">
-        <div class="quiz-head">
-          <span class="eyebrow">Menos de 1 minuto</span>
-          <h2>Qual certificação escolher?</h2>
-          <p class="muted">Responda 3 perguntas e receba a recomendação e a rota completa entre as {total} certificações Microsoft.</p>
-          <div class="progress" aria-hidden="true"><i id="quizBar"></i></div>
-        </div>
-        <div id="quizBody" aria-live="polite"></div>
+    <section class="section" id="avisos">
+      <div class="notice glass reveal">
+        <div><span class="eyebrow">Fique de olho</span><h2>Mudanças no calendário</h2></div>
+        <ul>{alertas}<li>A <b>AI-900</b> foi substituída pela <a href="/certificacoes/ai-901/"><b>AI-901</b></a>, e o exame do Power Platform Developer agora é a <a href="/certificacoes/ab-400/"><b>AB-400</b></a>.</li></ul>
       </div>
     </section>
 
@@ -432,11 +389,9 @@ def pagina_guia():
           <li><b>Treino</b> Faça simulados até passar com folga dos 700 pontos.</li>
         </ul>
       </div>
-    </section>
-{lead_form('Quer um simulado de outra certificação? <span class="grad">Me conta.</span>', 'Os próximos simulados serão lançados de acordo com a procura. Escolha a certificação e receba o cupom de estreia quando ela chegar à Udemy.', opcoes=True)}
-  </main>"""
-    html += rodape(["vitrine.js", "quiz.js", "guia.js", "grafo.js", "social.js"])
-    return html
+    </section>"""
+    ld_guia = ",\n    " + json.dumps(ld, ensure_ascii=False, separators=(",", ":")) + ",\n    " + json.dumps(bc, ensure_ascii=False, separators=(",", ":"))
+    return secoes, ld_guia
 
 # ---------------------------------------------------------------- página de cada certificação
 def preparo(c):
@@ -858,7 +813,7 @@ def pagina_simulado(cod):
       <section class="block">
         <h2>Sobre este simulado</h2>
         <p>{f'As {n} questões são do banco de questões de Raphael Barreto e seguem os assuntos do <a href="/certificacoes/{cid}/">guia da {cod}</a>. Este site é independente e não é da Microsoft.' if cod in DO_BANCO else f'As {n} questões são inéditas e foram escritas para este site. Elas seguem os assuntos do guia oficial da <a href="/certificacoes/{cid}/">{cod}</a>, mas não são questões da prova da Microsoft.'}</p>
-        {f'<p>Quer treinar mais? O simulado completo na Udemy tem mais questões, também com explicação. <a href="/simulados/#{cid}">Veja o cupom atual</a>.</p>' if cod in COM_SIMULADO else ''}
+        {f'<p>Quer treinar mais? O simulado completo na Udemy tem mais questões, também com explicação. <a href="/certificacoes/#{cid}">Veja o cupom atual</a>.</p>' if cod in COM_SIMULADO else ''}
       </section>
     </div>
 {lead_form(f'Receba os cupons da <span class="grad">{cod}</span>.', 'Entre na lista para receber cupons e avisos de novos simulados.', codigo=cod)}
@@ -1003,7 +958,7 @@ def pagina_privacidade():
         ("Mudanças nesta página", "<p>Se algo mudar no site, atualizo este texto e a data no topo.</p>"),
     ]
     corpo = "".join(f'<section class="block"><h2>{t}</h2>{h}</section>' for t, h in secoes)
-    return head(tit, desc, "/privacidade/", '<link rel="stylesheet" href="/assets/artigos.css">\n  ' + ld_script(PESSOA, SITE_LD, ld, bc)).replace('property="og:type" content="article"', 'property="og:type" content="website"').replace('href="#alerta"', 'href="/simulados/#alerta"') + f"""
+    return head(tit, desc, "/privacidade/", '<link rel="stylesheet" href="/assets/artigos.css">\n  ' + ld_script(PESSOA, SITE_LD, ld, bc)).replace('property="og:type" content="article"', 'property="og:type" content="website"').replace('href="#alerta"', 'href="/certificacoes/#alerta"') + f"""
   <main id="topo" class="artigo">
     <section class="hero hero-guide">
       <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a><span>/</span><b>Privacidade</b></nav>
@@ -1142,9 +1097,9 @@ def dados_site():
 
 def mil(n): return f"{n:,}".replace(",", ".")
 
-def pagina_inicial():
-    """Escreve simulados, depoimentos e números dentro de simulados/index.html (entre os marcadores gerar:).
-    O app.js redesenha tudo no navegador; cupom e preço ficam só lá, porque vencem."""
+def pagina_certificacoes():
+    """/certificacoes/: a página inicial antiga, inteira, com o catálogo do guia dentro dela.
+    O texto fixo fica em ferramentas/certificacoes_base.html. O app.js redesenha simulados e cupons no navegador."""
     d = dados_site()
     ms = [x for x in d["l"] if x["trilha"] == "microsoft"]
     questoes = sum(c.get("questoes", 0) for x in ms if x["status"] == "disponivel" for c in x["cursos"])
@@ -1163,7 +1118,7 @@ def pagina_inicial():
                   f'<a class="guide-link" href="/certificacoes/{x["id"]}/">Ver o guia da {x["codigo"]} →</a>{livre}{vols}</article>')
     reviews = "".join(f'<article class="review"><blockquote>“{e(r["texto"])}”</blockquote><footer>{e(r["nome"])} · {e(r["exame"])}</footer></article>'
                       for r in d["d"] if r.get("trilha") != "aws")
-    p = os.path.join(SITE, "simulados", "index.html")
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "certificacoes_base.html")
     h = open(p, encoding="utf-8", newline="").read()
     nl = "\r\n" if "\r\n" in h else "\n"
     def troca(nome, txt):
@@ -1179,8 +1134,13 @@ def pagina_inicial():
     h = re.sub(r"(nav-badge\">)\d+", rf"\g<1>{total}", h)
     h = re.sub(r"\b(as|das) \d+ certificações", rf"\1 {total} certificações", h)
     h = re.sub(r"ativas em [a-zç]+ de \d{4}", f"ativas em {ATUALIZADO}", h)
-    h = acelera(h, "home")
-    open(p, "w", encoding="utf-8", newline="").write(h)
+    secoes, ld_guia = secoes_guia()
+    for marca, txt in (("    <!--guia:secoes-->", secoes), ("\n    <!--guia:ld-->", ld_guia), ("<!--guia:opcoes-->", "".join(f'<option value="{c["codigo"]}">{c["codigo"]} · {e(c["nomePt"])}</option>' for c in CERTS)),
+                       ("{ANO}", str(ANO)), ("{N}", str(total))):
+        assert marca in h, f"marca {marca} não encontrada"
+        h = h.replace(marca, txt)
+    destino = os.path.join(SITE, "certificacoes", "index.html")
+    open(destino, "w", encoding="utf-8", newline="").write(acelera(h, "home"))
     q = os.path.join(SITE, "assets", "dados.js")
     s = open(q, encoding="utf-8", newline="").read()
     open(q, "w", encoding="utf-8", newline="").write(re.sub(r"(certificacoes: )\d+( \})", rf"\g<1>{total}\2", s))
@@ -1189,7 +1149,6 @@ if __name__ == "__main__":
     dados = dict(atualizado=ATUALIZADO, trilhas={k: dict(nome=v[0], icone=v[1]) for k, v in TRILHAS.items()},
                  certificacoes=[{k: c[k] for k in ("codigo", "id", "nomePt", "nome", "trilha", "nivel", "status", "aposenta", "resumo", "minutos", "ptbr", "antes", "depois", "selo")} for c in CERTS])
     grava("assets/certificacoes.json", json.dumps(dados, ensure_ascii=False, separators=(",", ":")))
-    grava("certificacoes/index.html", pagina_guia())
     for c in TODAS:
         grava(f"certificacoes/{c['id']}/index.html", pagina_cert(c))
         grava(f"{c['id']}/index.html", atalho(f"/certificacoes/{c['id']}/"))
@@ -1203,7 +1162,7 @@ if __name__ == "__main__":
     for a in ARTIGOS:
         grava(f"artigos/{a['slug']}/index.html", pagina_artigo(a))
     hoje = date.today().isoformat()
-    urls = ["/", "/questoes/"] + ["/simulados/", "/certificacoes/", "/artigos/", "/sobre/", "/privacidade/"] + [f"/artigos/{a['slug']}/" for a in ARTIGOS] + [f"/simulado-{cod.lower()}/" for cod in SIMULADOS_GRATIS] + [f"/certificacoes/{c['id']}/" for c in TODAS]
+    urls = ["/", "/questoes/"] + ["/certificacoes/", "/artigos/", "/sobre/", "/privacidade/"] + [f"/artigos/{a['slug']}/" for a in ARTIGOS] + [f"/simulado-{cod.lower()}/" for cod in SIMULADOS_GRATIS] + [f"/certificacoes/{c['id']}/" for c in TODAS]
     grava("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
           "".join(f"  <url><loc>{DOMINIO}{u}</loc><lastmod>{hoje}</lastmod></url>\n" for u in urls) + "</urlset>\n")
     grava("robots.txt", "# raphaelbarreto.com.br\nUser-agent: *\nAllow: /\n\n# Parâmetros que só mudam a visão da mesma página\n"
@@ -1215,9 +1174,10 @@ if __name__ == "__main__":
   <main id="topo"><section class="hero hero-guide">
     <h1>Página não encontrada</h1>
     <p class="lead">O endereço mudou ou não existe mais. Escolha por onde continuar:</p>
-    <div class="cta-row"><a class="btn btn-primary" href="/">Concursos de TI</a><a class="btn btn-ghost" href="/simulados/">Simulados Microsoft</a><a class="btn btn-ghost" href="/certificacoes/">Ver as certificações</a></div>
+    <div class="cta-row"><a class="btn btn-primary" href="/">Concursos de TI</a><a class="btn btn-ghost" href="/certificacoes/">Simulados e certificações</a></div>
   </section></main>"""
-    grava("404.html", erro.replace('href="#alerta"', 'href="/simulados/#alerta"') + rodape([]))
+    grava("404.html", erro.replace('href="#alerta"', 'href="/certificacoes/#alerta"') + rodape([]))
     grava("index.html", pagina_concursos())
-    pagina_inicial()
+    pagina_certificacoes()
+    grava("simulados/index.html", atalho("/certificacoes/"))
     print(f"OK: {len(CERTS)} páginas de certificação + guia + sitemap geradas em site/")
