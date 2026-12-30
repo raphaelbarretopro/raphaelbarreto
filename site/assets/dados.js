@@ -226,6 +226,8 @@ window.STORIES = [
    comentários ficam escondidos.
    ===================================================================== */
 window.SOCIAL = {
+  /* Login com Google em /questoes/ e /minha-conta/. Vazio = botão escondido. É o "Client ID" (público), nunca o "Client secret". */
+  googleClientId: "",
   supabaseUrl: "https://ynwheaphajmcibfajtuc.supabase.co",
   chavePublica: "sb_publishable_G9vqDlUuZP0r9vvQldtrUA_X8_CPwUI"   // chave pública (pode ficar no site)
 };

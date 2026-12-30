@@ -50,6 +50,7 @@ for _arq in sorted(_glob.glob(os.path.join(os.path.dirname(os.path.abspath(__fil
     SIMULADOS_GRATIS[_mod.CODIGO] = _mod.QUESTOES
     DO_BANCO.add(_mod.CODIGO)
 from artigos import ARTIGOS
+import concursos
 
 BASE = json.load(open(os.path.join(RAIZ, "ferramentas", "base_learn.json"), encoding="utf-8"))
 DOMINIO = "https://raphaelbarreto.com.br"
@@ -104,7 +105,7 @@ PESSOA = {"@type": "Person", "@id": f"{DOMINIO}/#raphael", "name": "Raphael Barr
           "image": f"{DOMINIO}/assets/raphael.webp", "jobTitle": "Microsoft Certified Educator",
           "description": "Profissional de TI há 21 anos, instrutor no SENAI-RJ (FIRJAN), Microsoft Certified Educator e AWS Academy Educator."}
 if PERFIS: PESSOA["sameAs"] = PERFIS
-SITE_LD = {"@type": "WebSite", "@id": f"{DOMINIO}/#site", "name": "Raphael Barreto · Simulados Microsoft", "url": f"{DOMINIO}/",
+SITE_LD = {"@type": "WebSite", "@id": f"{DOMINIO}/#site", "name": "Raphael Barreto", "url": f"{DOMINIO}/",
            "inLanguage": "pt-BR", "publisher": {"@id": f"{DOMINIO}/#raphael"}}
 
 def ld_script(*nos):
@@ -142,7 +143,7 @@ def head(titulo, desc, url, extra="", imagem="/assets/og/certificacoes.jpg"):
   <meta property="og:image:secure_url" content="{DOMINIO}{imagem}">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:alt" content="{e(titulo)}">
-  <meta property="og:site_name" content="Raphael Barreto · Simulados Microsoft">
+  <meta property="og:site_name" content="Raphael Barreto">
   <meta name="twitter:image" content="{DOMINIO}{imagem}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -164,9 +165,10 @@ def head(titulo, desc, url, extra="", imagem="/assets/og/certificacoes.jpg"):
   <header class="topbar">
     <a class="brand" href="/" aria-label="Início"><span class="brand-mark">RB</span><span class="brand-name">Raphael Barreto</span></a>
     <nav class="topnav" aria-label="Seções">
-      <a href="/">Simulados</a>
+      <a href="/">Concursos</a>
+      <a href="/questoes/">Questões</a>
+      <a href="/simulados/">Simulados</a>
       <a href="/certificacoes/" class="nav-hot">Certificações <span class="nav-badge">{len(CERTS)}</span></a>
-      <a href="/certificacoes/#quiz">Qual fazer?</a>
       <a href="/artigos/">Artigos</a>
     </nav>
     <a class="btn btn-sm btn-glow" href="#alerta">Receber cupons</a>
@@ -781,11 +783,12 @@ def questao_gratis(i, n, q, dominios):
     nomes = [d["nome"] for d in dominios]
     ar = nomes.index(q["assunto"]) if q["assunto"] in nomes else AREA_DE.get(q["assunto"], 1)
     if t in ("unica", "multipla"):
+        L = q.get("letras", "ABCDEFGHIJ")
         certas = [j for j, o in enumerate(q["ops"]) if o[1]]
         como = como.format({2: "duas", 3: "três"}.get(len(certas)))
-        corpo = '<ul class="sq-ops">' + li(f'<button type="button" class="sq-op" data-i="{j}"{"" if t == "unica" else ' aria-pressed="false"'}><i>{"ABCDEFGHIJ"[j]}</i><span>{e(o[0])}</span></button>' for j, o in enumerate(q["ops"])) + "</ul>"
-        resp = " e ".join(filter(None, [", ".join("ABCDEFGHIJ"[j] for j in certas[:-1]), "ABCDEFGHIJ"[certas[-1]]]))
-        expl = _paras(q['expl'], f"<b>Resposta: {resp}.</b> ") + "<ul>" + li(f'<b>{"ABCDEFGHIJ"[j]}.</b> {e(o[2])}' for j, o in enumerate(q["ops"]) if o[2]) + "</ul>"
+        corpo = '<ul class="sq-ops">' + li(f'<button type="button" class="sq-op" data-i="{j}"{"" if t == "unica" else ' aria-pressed="false"'}><i>{L[j]}</i><span>{e(o[0])}</span></button>' for j, o in enumerate(q["ops"])) + "</ul>"
+        resp = " e ".join(filter(None, [", ".join(L[j] for j in certas[:-1]), L[certas[-1]]]))
+        expl = _paras(q['expl'], f"<b>Resposta: {resp}.</b> ") + "<ul>" + li(f'<b>{L[j]}.</b> {e(o[2])}' for j, o in enumerate(q["ops"]) if o[2]) + "</ul>"
     elif t == "simnao":
         certas = [0 if v else 1 for _, v, _ in q["itens"]]
         corpo = '<div class="sq-partes">' + "".join(f'<fieldset class="sq-parte"><legend>{e(f)}</legend><div class="sq-sn">' + "".join(f'<label><input type="radio" name="q{i}p{j}" value="{v}"><span>{r}</span></label>' for v, r in enumerate(("Sim", "Não"))) + "</div></fieldset>" for j, (f, _, _) in enumerate(q["itens"])) + "</div>"
@@ -855,7 +858,7 @@ def pagina_simulado(cod):
       <section class="block">
         <h2>Sobre este simulado</h2>
         <p>{f'As {n} questões são do banco de questões de Raphael Barreto e seguem os assuntos do <a href="/certificacoes/{cid}/">guia da {cod}</a>. Este site é independente e não é da Microsoft.' if cod in DO_BANCO else f'As {n} questões são inéditas e foram escritas para este site. Elas seguem os assuntos do guia oficial da <a href="/certificacoes/{cid}/">{cod}</a>, mas não são questões da prova da Microsoft.'}</p>
-        {f'<p>Quer treinar mais? O simulado completo na Udemy tem mais questões, também com explicação. <a href="/#{cid}">Veja o cupom atual</a>.</p>' if cod in COM_SIMULADO else ''}
+        {f'<p>Quer treinar mais? O simulado completo na Udemy tem mais questões, também com explicação. <a href="/simulados/#{cid}">Veja o cupom atual</a>.</p>' if cod in COM_SIMULADO else ''}
       </section>
     </div>
 {lead_form(f'Receba os cupons da <span class="grad">{cod}</span>.', 'Entre na lista para receber cupons e avisos de novos simulados.', codigo=cod)}
@@ -975,7 +978,7 @@ def pagina_sobre():
   </main>""" + rodape([])
 
 # ---------------------------------------------------------------- privacidade
-PRIVACIDADE_DATA = "2026-12-03"   # troque quando mudar o texto abaixo
+PRIVACIDADE_DATA = "2026-12-30"   # troque quando mudar o texto abaixo
 def pagina_privacidade():
     url = f"{DOMINIO}/privacidade/"
     tit, desc = "Política de privacidade · Raphael Barreto", "Veja quais dados este site guarda, para que servem, quem ajuda a guardá-los e como pedir para ver, corrigir ou apagar os seus."
@@ -983,23 +986,24 @@ def pagina_privacidade():
     bc = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": DOMINIO + "/"}, {"@type": "ListItem", "position": 2, "name": "Privacidade", "item": url}]}
     canais = " ou ".join(f'<a href="{u}" target="_blank" rel="noopener">{n}</a>' for k, n in (("instagram", "Instagram"), ("linkedin", "LinkedIn")) for u in PERFIS if k in u)
     secoes = [
-        ("Em resumo", "<ul><li>Você pode usar o site sem se cadastrar.</li><li>Seu contato só é guardado se você entrar na lista de cupons.</li><li>O Google Analytics só liga se você aceitar.</li><li>Eu não vendo seus dados.</li></ul>"),
+        ("Em resumo", "<ul><li>Você pode usar o site sem se cadastrar.</li><li>Seu contato só é guardado se você entrar na lista de cupons, do Radar ou dos avisos de concursos.</li><li>O Google Analytics só liga se você aceitar.</li><li>Eu não vendo seus dados.</li></ul>"),
         ("Quem cuida dos dados", f"<p>Raphael Barreto, autor deste site. Para falar sobre privacidade, mande uma mensagem pelo {canais}.</p>"),
         ("Quais dados são guardados", """<div class="table-wrap"><table class="tbl"><thead><tr><th>Quando você…</th><th>O site guarda</th><th>Para quê</th></tr></thead><tbody>
-<tr><th>Entra na lista de cupons</th><td>Nome, WhatsApp ou e-mail, provas de interesse, página usada, de onde você veio, data e código do aparelho</td><td>Enviar cupons e novidades</td></tr>
+<tr><th>Preenche o convite nas questões</th><td>Só o que você informar: @ do Instagram, WhatsApp e e-mail, com data e texto do aceite</td><td>Enviar avisos de concursos e novidades. O @ também é comparado com a lista de seguidores de @raphaelbarretopro, só para saber se o convite deve aparecer de novo. Nada é bloqueado para quem não segue</td></tr>
+<tr><th>Entra na lista de cupons ou do Radar</th><td>Nome, WhatsApp ou e-mail, provas de interesse, página usada, de onde você veio, data e código do aparelho</td><td>Enviar cupons, avisos de concursos e novidades, conforme a lista escolhida</td></tr>
 <tr><th>Comenta</th><td>Nome, comentário, data e código do aparelho</td><td>Mostrar o comentário depois de aprovado e evitar abuso</td></tr>
 <tr><th>Curte, salva ou compartilha</th><td>A certificação, a ação, a rede escolhida, a data e o código do aparelho</td><td>Contar as ações e evitar abuso</td></tr>
 <tr><th>Aceita a medição</th><td>Páginas vistas, cliques e dados do navegador, no Google Analytics</td><td>Saber quais páginas ajudam mais</td></tr>
-</tbody></table></div><p>O código do aparelho é um número sorteado pelo site. Ele não mostra seu nome, mas pode ligar ações feitas no mesmo navegador. Se você entrar na lista ou comentar, ele fica junto do nome que você informou.</p><p>O simulado grátis não pede cadastro.</p>"""),
-        ("Por que o site pode usar esses dados", "<p><b>Lista de cupons e medição:</b> porque você autorizou. Você pode voltar atrás quando quiser.</p><p><b>Comentários, curtidas e proteção contra abuso:</b> para fazer funcionar o que você pediu e manter o site seguro.</p>"),
-        ("O que fica no seu navegador", "<p>O site guarda no seu navegador: sua escolha sobre a medição, o código do aparelho, curtidas, certificações salvas, seu nome e seus comentários, e os stories que você já viu.</p><p>Os cookies do Google Analytics só são criados se você aceitar. Para mudar sua escolha, use <b>Preferências de cookies</b>, no fim da página.</p><p>Você também pode apagar tudo isso nas configurações do seu navegador.</p>"),
+</tbody></table></div><p>O código do aparelho é um número sorteado pelo site. Ele não mostra seu nome, mas pode ligar ações feitas no mesmo navegador. Se você entrar na lista ou comentar, ele fica junto do nome que você informou.</p><p>O simulado grátis não pede cadastro.</p><p>Nas questões de concurso, o site envia a alternativa escolhida para conferir a resposta, sem ligar a você. Para evitar cópia em massa, ele conta os acessos com um código embaralhado da sua conta ou do seu endereço de internet, apagado depois de alguns dias.</p><p><b>Conta com Google (opcional):</b> se você entrar, o Google envia ao site seu nome, e-mail, foto de perfil e um identificador. O site nunca recebe sua senha. Guardamos esses dados e as suas respostas, com data e resultado, para mostrar seu desempenho. Eles ficam no Supabase, e só você e Raphael Barreto têm acesso. Em <a href="/minha-conta/">Meu desempenho</a> você baixa seus dados, apaga o histórico ou exclui a conta na hora.</p>"""),
+        ("Por que o site pode usar esses dados", "<p><b>Listas e medição:</b> porque você autorizou. Você pode voltar atrás quando quiser.</p><p><b>Comentários, curtidas e proteção contra abuso:</b> para fazer funcionar o que você pediu e manter o site seguro.</p>"),
+        ("O que fica no seu navegador", "<p>O site guarda no seu navegador: sua escolha sobre a medição, o código do aparelho, curtidas, certificações salvas, seus acertos e erros nas questões de concurso, a sessão da sua conta, se você entrar, sua resposta ao convite do Instagram e o código do seu cadastro de avisos, seu nome e seus comentários, e os stories que você já viu.</p><p>Os cookies do Google Analytics só são criados se você aceitar. Para mudar sua escolha, use <b>Preferências de cookies</b>, no fim da página.</p><p>Você também pode apagar tudo isso nas configurações do seu navegador.</p>"),
         ("Quem ajuda a manter o site", """<ul><li><b>GitHub:</b> hospeda as páginas.</li><li><b>Supabase:</b> guarda a lista, os comentários e as contagens.</li><li><b>Google Fonts:</b> envia as letras usadas no site.</li><li><b>Google Analytics:</b> mede as visitas, só com sua permissão.</li></ul><p>Esses serviços podem receber dados técnicos, como o endereço IP, e guardar dados fora do Brasil. Cada um segue a própria política de privacidade.</p><p>Os links da Udemy, da Microsoft e das redes sociais abrem outros sites, com regras próprias.</p>"""),
-        ("Por quanto tempo", "<p><b>Lista de cupons:</b> até você pedir para sair e apagar seus dados.</p><p><b>Comentários, curtidas e outras ações:</b> enquanto forem úteis para o site ou até você pedir para apagar.</p>"),
+        ("Por quanto tempo", "<p><b>Listas:</b> até você pedir para sair e apagar seus dados.</p><p><b>Comentários, curtidas e outras ações:</b> enquanto forem úteis para o site ou até você pedir para apagar.</p>"),
         ("Seus direitos", f"<p>Pela Lei Geral de Proteção de Dados (LGPD), você pode pedir para:</p><ul><li>saber se seus dados estão aqui e ver quais são;</li><li>corrigir dados errados;</li><li>apagar seus dados;</li><li>receber seus dados para levar a outro serviço;</li><li>sair da lista e retirar sua autorização;</li><li>saber com quem os dados foram compartilhados.</li></ul><p>Mande uma mensagem pelo {canais}. Para achar seus dados, vou precisar do contato que você cadastrou. Você também pode reclamar na <a href=\"https://www.gov.br/anpd/pt-br\" target=\"_blank\" rel=\"noopener\">ANPD</a>, o órgão que cuida da proteção de dados no Brasil.</p>"),
         ("Mudanças nesta página", "<p>Se algo mudar no site, atualizo este texto e a data no topo.</p>"),
     ]
     corpo = "".join(f'<section class="block"><h2>{t}</h2>{h}</section>' for t, h in secoes)
-    return head(tit, desc, "/privacidade/", '<link rel="stylesheet" href="/assets/artigos.css">\n  ' + ld_script(PESSOA, SITE_LD, ld, bc)).replace('property="og:type" content="article"', 'property="og:type" content="website"').replace('href="#alerta"', 'href="/#alerta"') + f"""
+    return head(tit, desc, "/privacidade/", '<link rel="stylesheet" href="/assets/artigos.css">\n  ' + ld_script(PESSOA, SITE_LD, ld, bc)).replace('property="og:type" content="article"', 'property="og:type" content="website"').replace('href="#alerta"', 'href="/simulados/#alerta"') + f"""
   <main id="topo" class="artigo">
     <section class="hero hero-guide">
       <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a><span>/</span><b>Privacidade</b></nav>
@@ -1055,7 +1059,80 @@ def atalho(destino):
 <meta http-equiv="refresh" content="0;url={destino}"></head><body><a href="{destino}">Continuar</a></body></html>
 """
 
-# ---------------------------------------------------------------- página inicial
+# ---------------------------------------------------------------- página inicial (concursos)
+def pagina_concursos():
+    pg = {"@type": "WebPage", "@id": f"{DOMINIO}/#pagina", "url": f"{DOMINIO}/", "name": concursos.TITULO, "description": concursos.DESC,
+          "inLanguage": "pt-BR", "isPartOf": {"@id": f"{DOMINIO}/#site"}, "about": {"@id": f"{DOMINIO}/#raphael"}}
+    h = head(concursos.TITULO, concursos.DESC, "/", '<meta name="msvalidate.01" content="B424C43B8CFFA85E87E25DE7EEF70EAB">\n  ' + concursos.ANTIGOS + "\n  " + concursos.ESTILO + "\n  " + ld_script({**PESSOA, "jobTitle": "Profissional de TI", "description": "20+ anos de TI, iniciante em concursos."}, SITE_LD, pg), imagem="/assets/raphael-og.jpg")
+    h = h.replace('property="og:type" content="article"', 'property="og:type" content="website"').replace('>Receber cupons</a>', '>Receber o Radar</a>')
+    h = h.replace("/assets/raphael-og.jpg", "/assets/og/concursos.jpg").replace("/assets/og/certificacoes.jpg", "/assets/og/concursos.jpg")
+    gratis = "".join(f'<a class="olink" href="/simulado-{c.lower()}/"><b>Simulado {c} grátis</b><span>{len(q)} questões com explicação →</span></a>' for c, q in SIMULADOS_GRATIS.items() if c in ['AZ-900', 'SC-900', 'AI-901', 'PL-900', 'DP-900', 'AB-900'])
+    return h + concursos.CORPO.replace("<!--gratis-->", gratis) + concursos.RODAPE
+
+# ---------------------------------------------------------------- questões de concurso
+def _moldura_concurso(html):
+    """Topo e rodapé das páginas de concurso: Radar no lugar de cupons, sem textos da Microsoft."""
+    return html.replace('href="#alerta">Receber cupons</a>', 'href="/#alerta">Receber o Radar</a>')
+
+def _rodape_concurso(scripts):
+    r = rodape(scripts)
+    r = re.sub(r'<p>Conteúdo independente baseado no Microsoft Learn.*?</p>', '<p>Site independente, sem vínculo com órgãos públicos ou bancas. O edital e o gabarito oficiais sempre valem mais que esta página.</p>', r, flags=re.S)
+    return re.sub(r'<div class="dock" id="dock">.*?</div>', '<div class="dock" id="dock"><a class="btn btn-primary btn-block" href="/#alerta">Receber o Radar de concursos</a></div>', r, flags=re.S)
+
+def pagina_questoes():
+    titulo, desc = "Questões de concurso de TI e informática, com filtros", "Questões de TI e de informática para concursos, com filtro por banca, concurso, ano e assunto. Provas reais e inéditas, com explicação. Grátis e sem cadastro."
+    chip = lambda k, v, t: f'<button type="button" class="bq-chip" data-chip="{k}" data-v="{v}" aria-pressed="{"false" if v else "true"}">{t}</button>'
+    sel = lambda k, rot, todos: f'<label>{rot}<select id="bq-{k}" data-todos="{todos}"><option value="">{todos}</option></select></label>'
+    ld = {"@type": "CollectionPage", "@id": f"{DOMINIO}/questoes/#pagina", "url": f"{DOMINIO}/questoes/", "name": titulo, "description": desc, "inLanguage": "pt-BR", "isPartOf": {"@id": f"{DOMINIO}/#site"}}
+    css = '<link rel="stylesheet" href="/assets/simulado.css">\n  <style>' + open(os.path.join(SITE, "assets", "questoes.css"), encoding="utf-8").read() + '</style>\n  '
+    return _moldura_concurso(head(titulo, desc, "/questoes/", css + ld_script(PESSOA, SITE_LD, ld), imagem="/assets/og/concursos.jpg")) + f"""
+  <main id="topo">
+    <section class="hero hero-guide">
+      <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a><span>/</span><b>Questões</b></nav>
+      <h1>Questões de <span class="grad">concurso</span></h1>
+      <p class="lead">Filtre por banca, concurso, ano ou assunto e comece a treinar. Há questões de provas reais e inéditas, todas com explicação.</p>
+    </section>
+    <div class="sq-wrap" id="banco">
+      <div class="ct-faixa" id="ctFaixa" hidden></div>
+      <div class="bq-atalhos" id="bqAtalhos"></div>
+      <div class="bq-filtros">
+        <div class="bq-linha" role="group" aria-label="Trilha"><span>Trilha</span>{chip("trilha", "", "Todas")}{chip("trilha", "ti", "Cargo de TI")}{chip("trilha", "info", "Informática na prova")}</div>
+        <div class="bq-linha" role="group" aria-label="Origem"><span>Origem</span>{chip("origem", "", "Todas")}{chip("origem", "prova", "Provas reais")}{chip("origem", "inedita", "Inéditas")}</div>
+        <details id="bqDet" open><summary id="bqMais">Mais filtros</summary>
+          <div class="bq-grade">{sel("banca", "Banca", "Todas as bancas")}{sel("concurso", "Concurso", "Todos os concursos")}{sel("ano", "Ano", "Todos os anos")}{sel("disciplina", "Disciplina", "Todas as disciplinas")}{sel("assunto", "Assunto", "Todos os assuntos")}
+            <label>Minhas respostas<select id="bq-situacao"><option value="">Todas</option><option value="revisar">Para revisar hoje</option><option value="nova">Não respondidas</option><option value="errada">Que eu errei</option><option value="certa">Que eu acertei</option></select></label>
+            <label>Buscar palavra<input id="bq-busca" type="search" placeholder="Ex.: LGPD" autocomplete="off"></label></div>
+        </details>
+      </div>
+      <div class="bq-topo"><b id="bqTotal" role="status">Carregando…</b><div id="bqAtivos"></div></div>
+      <div id="bqLista"><noscript><p>Esta página precisa de JavaScript para carregar as questões.</p></noscript></div>
+      <section class="block"><h2>O que você encontra aqui</h2>
+        <p><b>Cargo de TI:</b> bancos de dados e SQL, BI e ETL, engenharia de software e requisitos, processos de negócio e BPMN, governança com ITIL e COBIT, projetos e métodos ágeis, segurança da informação, inteligência artificial, LGPD, Marco Civil da Internet e raciocínio lógico.</p>
+        <p><b>Informática na prova:</b> golpes e malware, senhas e autenticação, noções de banco de dados e conceitos de inteligência artificial.</p>
+        <p><b>Concursos:</b> DATAPREV 2026 (FGV) e questões inéditas com base no edital do Banco Central 2026.</p></section>
+      <section class="block"><h2>Como funciona a revisão</h2>
+        <p>Errou uma questão? Ela volta no dia seguinte. Se você acertar na revisão, ela volta em 7 dias e depois em 30. Errou de novo, o ciclo recomeça.</p></section>
+      <section class="block"><h2>Prova real ou inédita?</h2>
+        <p><b>Prova real:</b> texto da banca, com crédito, número da questão e gabarito definitivo.</p>
+        <p><b>Inédita:</b> escrita para este site a partir do edital, nos formatos que a banca usa. Não é da banca e não prevê o que vai cair.</p>
+        <p>Sem login, seu histórico fica só neste navegador. Com login, fica na sua conta. As explicações são deste site. Achou um erro? <a href="https://www.instagram.com/raphaelbarretopro/" target="_blank" rel="noopener">Fale comigo no Instagram</a>.</p></section>
+    </div>
+  </main>""" + _rodape_concurso(["conta.js", "questoes.js"])
+
+def pagina_conta():
+    titulo, desc = "Meu desempenho nas questões", "Entre com o Google e acompanhe seu histórico nas questões de concurso."
+    css = '<link rel="stylesheet" href="/assets/simulado.css">\n  <style>' + open(os.path.join(SITE, "assets", "questoes.css"), encoding="utf-8").read() + '</style>'
+    h = _moldura_concurso(head(titulo, desc, "/minha-conta/", css)).replace('content="index, follow, max-image-preview:large, max-snippet:-1"', 'content="noindex"')
+    return h + """
+  <main id="topo">
+    <section class="hero hero-guide">
+      <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a><span>/</span><a href="/questoes/">Questões</a><span>/</span><b>Meu desempenho</b></nav>
+      <h1>Meu <span class="grad">desempenho</span></h1>
+    </section>
+    <div class="sq-wrap" id="conta"><noscript><p>Esta página precisa de JavaScript.</p></noscript></div>
+  </main>""" + _rodape_concurso(["conta.js", "minha-conta.js"])
+
+# ---------------------------------------------------------------- simulados e cupons
 def dados_site():
     """Lê site/assets/dados.js com o Node."""
     js = ("global.window={};const fs=require('fs');eval(fs.readFileSync(process.argv[1],'utf8'));"
@@ -1066,7 +1143,7 @@ def dados_site():
 def mil(n): return f"{n:,}".replace(",", ".")
 
 def pagina_inicial():
-    """Escreve simulados, depoimentos e números dentro do index.html (entre os marcadores gerar:).
+    """Escreve simulados, depoimentos e números dentro de simulados/index.html (entre os marcadores gerar:).
     O app.js redesenha tudo no navegador; cupom e preço ficam só lá, porque vencem."""
     d = dados_site()
     ms = [x for x in d["l"] if x["trilha"] == "microsoft"]
@@ -1086,7 +1163,7 @@ def pagina_inicial():
                   f'<a class="guide-link" href="/certificacoes/{x["id"]}/">Ver o guia da {x["codigo"]} →</a>{livre}{vols}</article>')
     reviews = "".join(f'<article class="review"><blockquote>“{e(r["texto"])}”</blockquote><footer>{e(r["nome"])} · {e(r["exame"])}</footer></article>'
                       for r in d["d"] if r.get("trilha") != "aws")
-    p = os.path.join(SITE, "index.html")
+    p = os.path.join(SITE, "simulados", "index.html")
     h = open(p, encoding="utf-8", newline="").read()
     nl = "\r\n" if "\r\n" in h else "\n"
     def troca(nome, txt):
@@ -1118,13 +1195,15 @@ if __name__ == "__main__":
         grava(f"{c['id']}/index.html", atalho(f"/certificacoes/{c['id']}/"))
     for cod in SIMULADOS_GRATIS:
         grava(f"simulado-{cod.lower()}/index.html", pagina_simulado(cod))
+    grava("questoes/index.html", pagina_questoes())
+    grava("minha-conta/index.html", pagina_conta())
     grava("sobre/index.html", pagina_sobre())
     grava("privacidade/index.html", pagina_privacidade())
     grava("artigos/index.html", pagina_artigos())
     for a in ARTIGOS:
         grava(f"artigos/{a['slug']}/index.html", pagina_artigo(a))
     hoje = date.today().isoformat()
-    urls = ["/", "/certificacoes/", "/artigos/", "/sobre/", "/privacidade/"] + [f"/artigos/{a['slug']}/" for a in ARTIGOS] + [f"/simulado-{cod.lower()}/" for cod in SIMULADOS_GRATIS] + [f"/certificacoes/{c['id']}/" for c in TODAS]
+    urls = ["/", "/questoes/"] + ["/simulados/", "/certificacoes/", "/artigos/", "/sobre/", "/privacidade/"] + [f"/artigos/{a['slug']}/" for a in ARTIGOS] + [f"/simulado-{cod.lower()}/" for cod in SIMULADOS_GRATIS] + [f"/certificacoes/{c['id']}/" for c in TODAS]
     grava("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
           "".join(f"  <url><loc>{DOMINIO}{u}</loc><lastmod>{hoje}</lastmod></url>\n" for u in urls) + "</urlset>\n")
     grava("robots.txt", "# raphaelbarreto.com.br\nUser-agent: *\nAllow: /\n\n# Parâmetros que só mudam a visão da mesma página\n"
@@ -1136,8 +1215,9 @@ if __name__ == "__main__":
   <main id="topo"><section class="hero hero-guide">
     <h1>Página não encontrada</h1>
     <p class="lead">O endereço mudou ou não existe mais. Escolha por onde continuar:</p>
-    <div class="cta-row"><a class="btn btn-primary" href="/">Ver os simulados</a><a class="btn btn-ghost" href="/certificacoes/">Ver as certificações</a></div>
+    <div class="cta-row"><a class="btn btn-primary" href="/">Concursos de TI</a><a class="btn btn-ghost" href="/simulados/">Simulados Microsoft</a><a class="btn btn-ghost" href="/certificacoes/">Ver as certificações</a></div>
   </section></main>"""
-    grava("404.html", erro.replace('href="#alerta"', 'href="/#alerta"') + rodape([]))
+    grava("404.html", erro.replace('href="#alerta"', 'href="/simulados/#alerta"') + rodape([]))
+    grava("index.html", pagina_concursos())
     pagina_inicial()
     print(f"OK: {len(CERTS)} páginas de certificação + guia + sitemap geradas em site/")

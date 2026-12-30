@@ -5,12 +5,13 @@ Site estático (HTML + CSS + JS). A pasta `site/` é o que vai para o ar.
 ## Estrutura
 | Página | Endereço | O que é |
 |---|---|---|
-| Início (link da bio) | `/` | Oferta da semana, simulados Microsoft e AWS, quiz, alerta de cupom, depoimentos |
+| Início (link da bio) | `/` | Concursos de TI: Radar, trilhas, Método do Zero e cadastro. Textos em `ferramentas/concursos.py` |
+| Simulados e cupons | `/simulados/` | Oferta da semana, simulados Microsoft e AWS, quiz, alerta de cupom, depoimentos |
 | Guia de certificações | `/certificacoes/` | As 50 certificações Microsoft ativas (nov/2026) com filtros, busca, quiz, rotas, níveis e checklist |
 | Página de cada certificação | `/certificacoes/az-104/` etc. | O que é, resumo do exame, para quem é, o que cai na prova (pesos oficiais), como se preparar, rota, links oficiais e caixa do simulado/cupom |
 
 Atalhos curtos para stories: `/az-104`, `/sc-200`, `/pl-300`… (todas as 50) levam à página da certificação.
-`/clf-c02`, `/aif-c01`, `/saa-c03`, `/cupons`, `/quiz` levam à home. `/microsoft` leva ao guia.
+`/clf-c02`, `/aif-c01`, `/saa-c03`, `/cupons`, `/quiz` levam a `/simulados/`. `/microsoft` leva ao guia.
 Todos mantêm os `utm_` para a medição. O guia também aceita filtro pela URL: `/certificacoes/?trilha=seguranca` ou `?nivel=Expert`.
 
 ## Antes de publicar
@@ -31,6 +32,9 @@ Todos mantêm os `utm_` para a medição. O guia também aceita filtro pela URL:
   certificação automaticamente pelo `ferramentas/gerar.py`.
 
 ## Dia a dia
+- **Radar de concursos:** edite a lista `RADAR` e a data `RADAR_ATUALIZADO` em `ferramentas/concursos.py` e rode
+  `python ferramentas/gerar.py`. A página muda sozinha para "Aberta" ou "Encerrada" conforme as datas.
+  No Supabase, os interessados aparecem em `inscritos` com interesses que começam por `OUTRA: CONCURSO`.
 - **Trocar cupom:** edite só `dados.js` (código + validade). Home, guia, páginas de certificação e quiz
   usam o mesmo cupom automaticamente.
 - **Oferta da semana:** mude `ofertaDaSemana` para o id do simulado (ex.: `"az-900"`).
@@ -170,3 +174,23 @@ Quando alguém compartilha uma página, aparece a imagem de `site/assets/og/<có
 
     node ferramentas/og.mjs          # todas
     node ferramentas/og.mjs az-104   # só uma
+
+## Banco de questões de concurso (/questoes/)
+- As questões ficam no Supabase, na tabela `questoes`. Este repositório é público: **nunca** coloque aqui enunciados, gabaritos ou a carga.
+- Estrutura e regras de acesso: `supabase/questoes.sql`. Rode uma vez no SQL Editor. Se rodar o `social.sql` de novo, rode este depois.
+- Conteúdo: pasta privada `banco-questoes-privado`. Rode `python gera_carga.py` e cole `carga-questoes.sql` no SQL Editor.
+- Limite por endereço de internet: tabela `questoes_config` (`por_hora`, `por_dia`).
+- Os filtros ficam no endereço. Exemplo para a bio: `/questoes/?banca=FGV&trilha=info`.
+
+### Login com Google (/minha-conta/)
+1. **Google Cloud** (console.cloud.google.com): crie um projeto, abra **Google Auth Platform** e preencha a marca: nome do app, e-mail de suporte, domínio `raphaelbarreto.com.br` e o link `/privacidade/`.
+2. Em **Audience**, escolha **External** e publique o app (**In production**). Em modo de teste, só entram as contas da lista.
+3. Em **Clients**, crie um cliente **Web application**. Em *Authorized JavaScript origins*, coloque `https://raphaelbarreto.com.br`. Em *Authorized redirect URIs*, cole o endereço que aparece na tela do Google no Supabase.
+4. **Supabase > Authentication > Sign In / Providers > Google**: ative e cole o Client ID e o Client secret. O secret fica só no Supabase.
+5. Cole o **Client ID** em `googleClientId`, em `site/assets/dados.js`. Enquanto estiver vazio, o botão fica escondido.
+- Ver alunos: no SQL Editor, `select * from alunos_resumo;`.
+
+### Convite do Instagram e avisos de concursos
+- O convite aparece a cada 15 respostas (`CADA`, em `site/assets/questoes.js`) e ao concluir um bloco. Nunca bloqueia questões.
+- Lista para enviar avisos: no SQL Editor, `select * from lista_radar;`. Se alguém pedir para sair, marque `descadastrado`.
+- Conferir quem segue: `conferir_seguidores.py`, na pasta privada. Rode, por exemplo, uma vez por mês.

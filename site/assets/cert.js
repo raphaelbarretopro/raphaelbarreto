@@ -24,7 +24,7 @@
       <h2>${soon ? `Simulado ${esc(code)} chegando` : `Quer um simulado ${esc(code)}?`}</h2>
       <p class="muted">${soon ? "Entre na lista e receba o cupom de estreia no dia do lançamento." : "Os próximos simulados saem de acordo com a procura. Deixe seu contato e eu aviso quando lançar, com cupom de estreia."}</p>
       <a class="btn btn-primary btn-block" href="#alerta" data-notify="${esc(code)}">🔔 ${soon ? "Avise-me no lançamento" : "Quero este simulado"}</a>
-      <a class="btn btn-ghost btn-block" href="/">Ver simulados disponíveis</a>`;
+      <a class="btn btn-ghost btn-block" href="/simulados/">Ver simulados disponíveis</a>`;
   }
   track("ver_certificacao", { exame: code });
 

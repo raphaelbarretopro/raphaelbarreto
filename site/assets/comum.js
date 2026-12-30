@@ -156,7 +156,7 @@
     f.contato.classList.toggle("err", !(email || fone));
     msg.className = "form-msg bad";
     if (!nome || !(email || fone)) { msg.textContent = "Preencha seu nome e um WhatsApp (com DDD) ou e-mail válido."; return; }
-    if (!f.consent.checked) { msg.textContent = "Marque a autorização para receber os cupons."; return; }
+    if (!f.consent.checked) { msg.textContent = f.dataset.aceite || "Marque a autorização para receber os cupons."; return; }
     const interesses = $$('[name="interesses"]', f).filter(i => (i.type === "checkbox" ? i.checked : i.value)).map(i => i.value).join(", ");
     const data = new URLSearchParams({
       nome, contato, tipo: email ? "email" : "whatsapp", interesses,
@@ -186,7 +186,7 @@
       else if (S.formEndpoint) await fetch(S.formEndpoint, { method: "POST", mode: "no-cors", body: data });
       else if (!S.modoDemo) throw new Error("sem endpoint");
       msg.className = "form-msg ok";
-      msg.textContent = `Pronto, ${nome.split(" ")[0]}! Você vai receber os próximos cupons antes de todo mundo.`;
+      msg.textContent = `Pronto, ${nome.split(" ")[0]}! ${f.dataset.ok || "Você vai receber os próximos cupons antes de todo mundo."}`;
       f.reset(); track("lead", { interesses });
       try { window.fbq && fbq("track", "Lead"); } catch (e2) {}
     } catch (err) {

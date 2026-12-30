@@ -74,7 +74,7 @@
   };
   const info = (code) => CERTS[code] || AWS[code] || { nomePt: code, nivel: "", resumo: "" };
   const isAws = (code) => !!AWS[code];
-  const pageUrl = (code) => isAws(code) ? `/#${code.toLowerCase()}` : `/certificacoes/${code.toLowerCase()}/`;
+  const pageUrl = (code) => isAws(code) ? `/simulados/#${code.toLowerCase()}` : `/certificacoes/${code.toLowerCase()}/`;
 
   const answers = {};
   let step = 0;
