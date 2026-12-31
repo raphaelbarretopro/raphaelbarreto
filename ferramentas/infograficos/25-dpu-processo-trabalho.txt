@@ -1,0 +1,887 @@
+= organizacao-da-justica-do-trabalho | azul | predio | Processo do Trabalho | Justiça | do Trabalho | Organização da Justiça do Trabalho
+s Três órgãos julgam. Um conselho cuida da administração
+a Processo do Trabalho: organização da Justiça do Trabalho
+f Constituição, arts. 111 a 116; CLT, arts. 668 e 669; Leis nº 7.701/1988 e nº 14.824/2024, no Planalto; Súmulas 10 e 180 do STJ.
+@ 31/12/2026
+# Os órgãos (CF, art. 111) | 3
+- TST | 27 ministros, de 35 a 70 anos
+- TRT | No mínimo 7 juízes, de 30 a 70 anos
+- Juiz do trabalho | Atua na Vara, sozinho
+t Quem faz o quê | Órgão | Papel
+- Vara do Trabalho | Julga a reclamação do trabalhador
+- TRT | Recurso da Vara e dissídio coletivo regional
+- TST, Turmas | Recurso de revista
+- TST, SDI | Uniformiza os dissídios individuais
+- TST, SDC | Dissídio coletivo que passa de um TRT
+c predio | CSJT | Administra | Supervisão de orçamento, finanças e patrimônio; Primeiro e segundo graus; Decisão vinculante | Não julga processo trabalhista
+c pessoa | Juiz de direito | Onde não há Vara | Julga a causa trabalhista. O recurso vai para o TRT, e não para o Tribunal de Justiça. | CF, art. 112
+c pessoas | Quinto | 1/5 das vagas | Advogados e membros do Ministério Público do Trabalho, com mais de dez anos de atividade | No TST e nos TRTs
+! seta | <b>Instalou a Vara?</b> O juiz de direito perde a competência na hora, até para executar a própria sentença (Súmula 10 do STJ).
+p Não há mais juiz classista | A Emenda nº 24/1999 acabou com a Junta. Onde a CLT diz Junta, leia Vara.
+p CSJT não é instância | Ele administra. Quem julga recurso é o TRT e o TST.
+p Lei nº 7.701 | É ela que divide o TST em seções de dissídios coletivos e individuais.
+r O TST julga. // O CSJT administra.
+
+= competencia-da-justica-do-trabalho | verde | alvo | Processo do Trabalho | O que a Justiça | do Trabalho julga | Competência material da Justiça do Trabalho
+s A lista do art. 114, que cresceu com a Emenda nº 45/2004
+a Processo do Trabalho: competência
+f Constituição, art. 114; Súmulas Vinculantes 22, 23 e 53; ADI 3.684 e Temas 853, 928 e 1.166 do STF; Súmulas 300, 368 e 389 do TST.
+@ 31/12/2026
+t A lista do art. 114 | Assunto | Exemplo
+- Relação de trabalho | Verbas do contrato
+- Greve | Posse da empresa ocupada
+- Sindicatos | Quem representa a categoria
+- Ações constitucionais | Mandado de segurança e habeas corpus na matéria
+- Dano moral e material | Acidente contra o empregador
+- Fiscalização | Multa do auditor contra o empregador
+- Contribuição ao INSS | Sobre a própria condenação
+c cadeado | Súmula Vinculante 22 | Acidente | Indenização contra o empregador é da Justiça do Trabalho. | Vale para dano moral e material
+c predio | Súmula Vinculante 23 | Greve | Ação possessória por greve de trabalhador da iniciativa privada | Interdito proibitório, por exemplo
+c dinheiro | Súmula Vinculante 53 | INSS de ofício | Só alcança a condenação e o acordo homologado. | Não cobra o tempo apenas declarado
+! nao | <b>Não julga crime.</b> Nem os cometidos contra a organização do trabalho (STF, ADI 3.684).
+p Relação de trabalho é mais ampla que emprego | O autônomo pessoa física também pode caber, conforme o caso.
+p Guia do seguro-desemprego não entregue | A indenização contra o empregador fica na Justiça do Trabalho (Súmula 389 do TST).
+p Reflexo na previdência privada | Se o réu é o empregador, julga a Justiça do Trabalho (Tema 1.166).
+r Nasceu do trabalho? // Comece pelo art. 114.
+
+= justica-do-trabalho-ou-outra-justica | terra | balanca | Processo do Trabalho | Trabalhista | ou outra Justiça? | Delimitação com a Justiça Federal e a Estadual
+s Olhe quem é o réu, qual é o vínculo e o que se pede
+a Processo do Trabalho: competência
+f ADI 3.395 e Temas 190, 414, 544, 550, 606, 853, 928, 1.092 e 1.143 do STF, no portal do STF; Súmula 363 do STJ; Tema 32 do TST (agosto de 2026).
+@ 31/12/2026
+t Servidor e empregado público | Situação | Quem julga
+- Estatutário | Justiça comum
+- Contrato temporário do poder público | Justiça comum
+- Celetista cobra parcela trabalhista | Justiça do Trabalho
+- Celetista cobra parcela administrativa | Justiça comum (Tema 1.143)
+- Demissão de empregado público | Justiça comum (Tema 606)
+- Greve de celetista da Administração direta, autarquia e fundação | Justiça comum (Tema 544)
+t Outros casos | Situação | Quem julga
+- Benefício por acidente, contra o INSS | Justiça Estadual (Tema 414)
+- Seguro-desemprego negado pela União | Justiça Federal
+- Previdência privada, contra a entidade | Justiça comum (Tema 190)
+- Representante comercial | Justiça comum (Tema 550)
+- Honorários de profissional liberal | Justiça Estadual (Súmula 363 do STJ)
+c cofre | FGTS | Depende do motivo | Saque ligado ao fim ou à suspensão do contrato: Justiça do Trabalho; Outros saques: Justiça comum | TST, Tema 32, de 2026
+c seta | Conflito | Quem resolve | Entre Varas do mesmo TRT: o TRT; Entre juiz do trabalho e juiz comum: o STJ; Entre TST e outro tribunal: o STF | Vara e seu TRT não têm conflito
+! relogio | <b>Mudou de celetista para estatutário?</b> O período celetista continua na Justiça do Trabalho (Tema 928).
+p Acidente tem dois caminhos | Contra o empregador, Trabalho. Contra o INSS, Estadual.
+p Pejotização está aberta | O Tema 1.389 do STF ainda vai dizer quem julga a fraude. Sem tese em 31/12/2026.
+p Admitido sem concurso antes de 1988, pela CLT | A verba trabalhista é da Justiça do Trabalho (Tema 853).
+r Mesmo fato, réu diferente: // pode mudar a Justiça.
+
+= competencia-territorial-e-imunidade | petroleo | seta | Processo do Trabalho | Onde ajuizar | e contra quem | Competência territorial, funcional e imunidade de jurisdição
+s A regra é o lugar onde se trabalha. O TST abriu uma exceção em 2026
+a Processo do Trabalho: competência
+f CLT, arts. 651 e 800, no Planalto; Tema 215 do TST (agosto de 2026); Tema 947 do STF; OJ 416 da SDI-1 do TST.
+@ 31/12/2026
+t Onde ajuizar (CLT, art. 651) | Situação | Lugar
+- Regra | Onde o serviço é prestado, mesmo contratado em outro lugar
+- Viajante | Filial a que está subordinado. Na falta, domicílio ou local mais próximo
+- Empresa que atua fora do lugar do contrato | Onde contratou ou onde prestou o serviço
+- Brasileiro no exterior | Pode ajuizar no Brasil, se não houver tratado em contrário
+c pessoa | Tema 215 do TST | Domicílio do trabalhador | É exceção; Quando o outro foro impede ou encarece demais o acesso; Vale para empresa de qualquer porte | Tese de agosto de 2026
+c predio | Organismo internacional | Imunidade do tratado | ONU, por exemplo. Só responde se renunciar de forma expressa. | STF, Tema 947
+c empresa | Estado estrangeiro | Imunidade relativa | Pode ser réu em causa trabalhista. Já a execução encontra imunidade, em regra. | Atos de gestão
+# Competência funcional | 3
+- Vara | Reclamação e inquérito
+- TRT | Rescisória e segurança contra juiz
+- TST | Uniformizar e dissídio nacional
+! alerta | <b>Morar longe não basta sozinho.</b> É preciso mostrar que o acesso ficou inviável ou caro demais.
+p Territorial é relativa | Sem exceção no prazo, a competência se prorroga.
+p Foro de eleição não vale | A regra do CPC sobre escolha de foro não se aplica ao contrato de emprego (IN 39 do TST).
+p Embaixada não é ONU | Uma tem imunidade relativa. A outra, a que o tratado garantir.
+r Regra: onde trabalhou. // Exceção: onde consegue ter acesso.
+
+= principios-do-processo-do-trabalho | roxo | lampada | Processo do Trabalho | Princípios | do processo | Princípios do processo do trabalho
+s Um processo mais simples, mais rápido e que busca o acordo
+a Processo do Trabalho: princípios
+f Constituição, art. 5º; CLT, arts. 764, 765, 791, 840 e 893, no Planalto; Resoluções CNJ nº 492/2023 e nº 598/2024; Súmula 214 do TST.
+@ 31/12/2026
+t Princípio e exemplo | Princípio | Na prática
+- Proteção | Faltou o autor: arquiva. Faltou o réu: revelia
+- Oralidade | Reclamação e defesa podem ser verbais
+- Conciliação | O juiz propõe acordo no começo e no fim
+- Simplicidade | Petição com breve exposição dos fatos
+- Concentração | Atos reunidos em audiência
+- Celeridade | O juiz dirige e cuida do andamento rápido
+- Interlocutória irrecorrível | Discute-se só no recurso da decisão final
+c pessoas | Perspectiva de gênero | Resolução nº 492 | O juiz olha para estereótipos e desigualdades ao ler a prova. | CNJ, 2023
+c balanca | Perspectiva racial | Resolução nº 598 | O protocolo é obrigatório em todo o Judiciário. | CNJ, 2024
+c escudo | Igualdade real | Partes desiguais | Quem tem menos meios pode precisar de tratamento diferente. | Base do acesso à justiça
+! aperto | <b>Acordo cabe a qualquer tempo,</b> mesmo depois de encerrada a fase de conciliação (CLT, art. 764, § 3º).
+p Proteção não é torcida | Na dúvida sobre a prova, vale o ônus de provar, e não o favor ao empregado.
+p Irrecorrível de imediato | A decisão pode ser atacada depois. A Súmula 214 traz três exceções.
+p Perspectiva não é parcialidade | O protocolo é método para enxergar a desigualdade do caso.
+r Falar, conciliar e decidir // no menor número de atos.
+
+= cpc-no-processo-do-trabalho | vinho | livro | Processo do Trabalho | O CPC entra | quando? | Aplicação do CPC, Reforma e processo eletrônico
+s Duas perguntas: a CLT é omissa? A regra combina?
+a Processo do Trabalho: fontes e aplicação do CPC
+f CLT, arts. 769 e 889; CPC, art. 15; Lei nº 11.419/2006, no Planalto; Instruções Normativas nº 39/2016 e nº 41/2018 do TST; Resolução CNJ nº 354/2020.
+@ 31/12/2026
+> O teste
+- 1 | A CLT trata do assunto?
+- 2 | Não, ou trata de forma incompleta
+- 3 | A regra do CPC é compatível?
+- 4 | Aplica-se o CPC
+t IN 39 do TST | Aplica | Não aplica
+- Tutela provisória | Foro de eleição
+- Fundamentação da sentença | Negócio processual do art. 190
+- Ônus dinâmico da prova | Ônus combinado por contrato
+- Parcelamento do art. 916 | Audiência de conciliação do art. 334
+- Amigo da corte | Prazo de contestação do art. 335
+c livro | Subsidiária ou supletiva? | Falta tudo ou parte | Subsidiária: a CLT nada diz; Supletiva: a CLT diz pouco | CPC, art. 15
+c relogio | IN 41 do TST | Reforma de 2017 | Regra processual vale na hora, sem mexer no que já aconteceu; Honorários do art. 791-A: ações desde 11/11/2017 | Direito intertemporal
+c nuvem | Audiência a distância | Telepresencial | Em regra, a pedido da parte. O juiz decide. | Resolução CNJ nº 354/2020
+! olho | <b>Na execução, a ordem muda:</b> primeiro a CLT, depois a Lei de Execução Fiscal, por fim o CPC (CLT, art. 889).
+p Omissão sozinha não basta | Sem compatibilidade, o CPC fica de fora.
+p Dias úteis não vêm do CPC | Estão na própria CLT (art. 775), desde a Reforma.
+p Instrução normativa não é lei | Ela orienta a leitura do TST, e pode ter ficado para trás em algum ponto.
+r Omissão e compatibilidade: // as duas chaves do CPC.
+
+= partes-e-jus-postulandi | azul | pessoas | Processo do Trabalho | Quem fala | no processo | Partes, representação, substituição e má-fé
+s Dá para ir sem advogado, mas não até o fim
+a Processo do Trabalho: partes e representação
+f CLT, arts. 791, 793 a 793-D, 842 e 843; CPC, art. 72, no Planalto; Tema 823 do STF; Súmula 425 e OJ 310 da SDI-1 do TST.
+@ 31/12/2026
+t Jus postulandi (Súmula 425) | Pode sem advogado | Precisa de advogado
+- Reclamação na Vara | Recurso ao TST
+- Recurso ao TRT | Ação rescisória
+- Defesa do empregador | Mandado de segurança
+- Audiência | Acordo extrajudicial (art. 855-B)
+t Quem precisa de apoio | Pessoa | Quem atua
+- Menor de 18 anos | Representante legal. Na falta, MPT, sindicato, MP estadual ou curador
+- Sem representante, ou com interesse contrário ao dele | Curador especial, função da Defensoria
+- Indígena e comunidade | Podem ajuizar em nome próprio. O MP acompanha
+- Migrante | Tem acesso à justiça, com ou sem documento
+c pessoas | Sindicato | Substituto processual | Direito coletivo e individual da categoria; Sem autorização de cada um; Também na liquidação e na execução | STF, Tema 823
+c doc | Várias pessoas juntas | Reclamação plúrima | Mesma matéria e mesma empresa ou estabelecimento | CLT, art. 842
+c alerta | Má-fé | Mais de 1% e menos de 10% | Sobre o valor corrigido da causa, mais indenização, honorários e despesas | CLT, art. 793-C
+! alerta | <b>Testemunha que mente de propósito também paga multa</b> (CLT, art. 793-D).
+p Substituir não é representar | O substituto age em nome próprio. O representante, em nome do outro.
+p Advogados diferentes | Prazo em dobro para litisconsortes não vale aqui (OJ 310).
+p Preposto não precisa ser empregado | Vale desde 2017 (CLT, art. 843, § 3º).
+r Sozinho, até o TRT. // No TST, só com advogado ou defensor.
+
+= justica-gratuita-trabalhista | verde | dinheiro | Processo do Trabalho | Justiça gratuita | depois da ADC 80 | Justiça gratuita no processo do trabalho
+s Em setembro de 2026 o STF trocou o critério de renda
+a Processo do Trabalho: justiça gratuita
+f CLT, art. 790, §§ 3º e 4º; Lei nº 9.289/1996, art. 14, com a Lei nº 15.498/2026, no Planalto; ADC 80 do STF, julgada em 03/09/2026 (acórdão a conferir).
+@ 31/12/2026
+t O que mudou | Antes | Agora
+- Salário de até 40% do teto do INSS | Renda de até R$ 5.000 por mês
+- Declaração da pessoa bastava (Súmula 463, I) | Item I da súmula é inconstitucional
+- Critério só trabalhista | Vale para todo o Judiciário, menos o 1º grau dos Juizados, até nova lei
+t Quanto a pessoa ganha? | Renda | O que acontece
+- Até R$ 5.000 | Presume-se a falta de recursos. Precisa comprovar a renda
+- Acima de R$ 5.000 | Ainda pode ter. Precisa provar que não consegue pagar
+c balanca | Presunção relativa | Admite prova contrária | Patrimônio ou renda da família incompatível pode afastar o benefício. | ADC 80
+c doc | Lei nº 15.498/2026 | Mesma ideia | Presume a insuficiência de quem comprova renda na faixa de redução máxima do Imposto de Renda. | De 04/09/2026
+c escudo | Assistido pela DPU | Mesma regra | A presunção de até R$ 5.000 também alcança quem a Defensoria atende. | ADC 80
+! relogio | <b>Vale para processos novos:</b> os ajuizados depois da publicação da ata do julgamento, em setembro de 2026.
+p R$ 5.000 não é teto | Quem ganha mais ainda pode conseguir, com prova.
+p O texto da CLT engana | O Planalto ainda mostra os 40%. O STF declarou esse trecho inconstitucional.
+p O valor pode mudar | Ele acompanha a tabela do Imposto de Renda.
+r Até cinco mil, presume. // Acima disso, prova.
+
+= custas-e-honorarios-trabalhistas | terra | grafico | Processo do Trabalho | Custas | e honorários | Custas, honorários periciais e advocatícios
+s Quem perde paga. Quem tem justiça gratuita, só em condições especiais
+a Processo do Trabalho: justiça gratuita
+f CLT, arts. 789 a 791-A e 844; Lei nº 5.584/1970, arts. 14 e 18, no Planalto; ADI 5.766 do STF; Súmula 457 do TST; Resolução TST nº 225/2025.
+@ 31/12/2026
+c dinheiro | Custas | 2% | Mínimo de R$ 10,64; Máximo de quatro vezes o teto do INSS | CLT, art. 789
+c pessoa | Honorários do advogado | De 5% a 15% | Sobre a condenação, o proveito ou a causa; Vale contra a Fazenda Pública | CLT, art. 791-A
+c olho | Honorários do perito | Paga quem perdeu a perícia | O juiz não pode exigir adiantamento. | CLT, art. 790-B
+t Com justiça gratuita (ADI 5.766) | Despesa | Como fica
+- Perícia perdida | A União paga (Súmula 457)
+- Honorários do outro advogado | Suspensos por 2 anos. Só cobra quem provar que a situação mudou
+- Crédito ganho no processo | Não pode ser usado, sozinho, para pagar honorários
+- Falta sem justificativa à audiência | Paga custas. Tem 15 dias para justificar
+# Não pagam custas (art. 790-A) | 3
+- Justiça gratuita | Salvo a falta à audiência
+- Poder público | União, estados, municípios, autarquias e fundações
+- MPT | Ministério Público do Trabalho
+! alerta | <b>Faltou e não justificou?</b> Pagar as custas é condição para entrar com nova ação (CLT, art. 844, § 3º).
+p Ganhou metade e perdeu metade | Cada parte paga ao advogado da outra. Não há compensação.
+p Conselho profissional não é isento | A isenção do poder público não o alcança.
+p Súmula 219 foi cancelada | Desde 2025, os honorários seguem o art. 791-A. O sindicato ainda presta assistência, até a não associado.
+r O STF derrubou o desconto no crédito, // mas manteve as custas de quem falta.
+
+= dpu-na-justica-do-trabalho | petroleo | escudo | Processo do Trabalho | A DPU | na área trabalhista | Defensoria Pública da União na Justiça do Trabalho
+s Atribuição prevista em lei, com prazo em dobro e intimação pessoal
+a Processo do Trabalho: justiça gratuita
+f Constituição, art. 134; Lei Complementar nº 80/1994, arts. 4º, 14 e 44, no Planalto; Resolução CSDPU nº 240/2025; Tema 1.002 do STF.
+@ 31/12/2026
+c predio | Onde atua | Art. 14 | A DPU atua na Justiça Federal, do Trabalho, Eleitoral, Militar, nos Tribunais Superiores e na União administrativa. | LC nº 80/1994
+c relogio | Prazo | Em dobro | Para todas as manifestações, com intimação pessoal | LC nº 80, art. 44, I
+c cadeado | Poderes | Sem procuração | Só precisa dela quando a lei exige poder especial. | LC nº 80, art. 44, XI
+t Quem a DPU presume necessitado | Situação | Renda
+- Regra geral | Família com até 2 salários mínimos
+- Por pessoa da família | Até meio salário mínimo
+- Bolsa Família ou BPC | Já presume
+- Empregador, em causa trabalhista | Até 1,5 salário mínimo
+t Não confunda | Assistência da DPU | Justiça gratuita
+- Quem decide é o defensor | Quem decide é o juiz
+- Resolução da DPU | ADC 80 e Lei nº 15.498/2026
+- Dá defesa completa | Dispensa despesas
+! check | <b>Passou do limite?</b> O caso não se encerra: o defensor ainda avalia a vulnerabilidade concreta.
+p DPU também defende empregador | O empregador doméstico pobre, por exemplo.
+p Honorários vão para a instituição | A Defensoria recebe até do ente que integra (Tema 1.002). O defensor não fica com eles.
+p Jus postulandi não substitui a DPU | Ir sozinho é faculdade. Assistência integral é direito.
+r Dois salários para a DPU. // Cinco mil reais para o juiz.
+
+= atos-e-prazos-trabalhistas | roxo | relogio | Processo do Trabalho | Atos | e prazos | Comunicação dos atos e contagem dos prazos
+s Dias úteis, notificação pelo correio e recesso
+a Processo do Trabalho: atos e prazos
+f CLT, arts. 774 a 775-A, 841 e 884; Leis nº 5.584/1970, nº 9.494/1997 e nº 11.419/2006, no Planalto; Súmulas 1, 16 e 262 do TST.
+@ 31/12/2026
+# Prazos que mais caem | 6
+- 5 dias | Embargos de declaração
+- 5 dias | Exceção de território
+- 8 dias | Recursos em geral
+- 8 dias | Impugnar os cálculos
+- 15 dias | Recurso ao STF
+- 48 horas | Pagar na execução
+> Como contar (art. 775)
+- 1 | Exclui o dia do começo
+- 2 | Conta só dias úteis
+- 3 | Inclui o dia do vencimento
+c doc | Notificação inicial | Pelo correio | Não precisa ser entregue nas mãos do réu; Presume-se recebida 48 horas depois de postada | Súmula 16 do TST
+c relogio | Tempo de defesa | 5 dias | É o mínimo entre receber a notificação e a audiência. | CLT, art. 841
+c cadeado | Recesso | 20/12 a 20/01 | O prazo fica suspenso. O juiz e o defensor seguem com suas atribuições. | CLT, art. 775-A
+t Prazo maior | Quem | Benefício
+- Defensoria | Dobro, com intimação pessoal
+- Fazenda Pública | Dobro para recorrer; 30 dias para embargar a execução
+- MPT | Dobro
+! nuvem | <b>No processo eletrônico,</b> a petição enviada até 24 horas do último dia é tempestiva (Lei nº 11.419/2006, art. 3º).
+p Notificado no sábado | O prazo começa no primeiro dia útil, e a contagem, no seguinte (Súmula 262).
+p Suspender não é interromper | Suspenso, o prazo volta de onde parou. Interrompido, recomeça.
+p Edital é exceção | Só quando o réu não é achado ou cria embaraço.
+r Oito dias para recorrer. // Cinco para esclarecer.
+
+= nulidades-trabalhistas | vinho | nao | Processo do Trabalho | Nulidades | e preclusão | Nulidades no processo do trabalho
+s Sem prejuízo, o ato fica como está
+a Processo do Trabalho: nulidades
+f CLT, arts. 794 a 798 e 893, § 1º, no Planalto; CPC, art. 278.
+@ 31/12/2026
+> As perguntas, em ordem
+- 1 | Houve prejuízo?
+- 2 | Dá para corrigir ou repetir?
+- 3 | Quem reclama causou o erro?
+- 4 | Reclamou na primeira vez?
+t As regras | Regra | Artigo da CLT
+- Só há nulidade com prejuízo claro | 794
+- A parte precisa alegar logo | 795
+- Se dá para corrigir, não anula | 796, a
+- Quem causou não pode alegar | 796, b
+- O juiz diz quais atos caem | 797
+- Só caem os atos que dependem do nulo | 798
+c relogio | Quando alegar | Na primeira vez | Assim que puder falar na audiência ou nos autos. Depois, perde a chance. | CLT, art. 795
+c predio | De ofício | Incompetência absoluta | O juiz declara e manda o processo para o lugar certo. | CLT, art. 795, § 1º
+c olho | Preclusão | Perda da chance | Pelo tempo; Por ato incompatível; Por já ter praticado o ato | Temporal, lógica e consumativa
+! doc | <b>O protesto em ata</b> é o costume de registrar na hora a discordância, porque a decisão do meio do processo não tem recurso imediato.
+p Foro, no art. 795, não é território | A leitura comum é incompetência absoluta. A territorial precisa de exceção.
+p Nulidade não é castigo | O objetivo é proteger a defesa, e não punir a forma errada.
+p Nem tudo cai junto | O ato independente é aproveitado.
+r Sem prejuízo, // sem nulidade.
+
+= conciliacao-previa-e-arbitragem | azul | aperto | Processo do Trabalho | Resolver | sem sentença | Conciliação prévia, CEJUSC e arbitragem
+s Três caminhos de acordo, cada um com seu limite
+a Processo do Trabalho: conciliação prévia
+f CLT, arts. 507-A e 625-A a 625-H; Lei nº 9.307/1996, no Planalto; Constituição, art. 114, §§ 1º e 2º; ADIs 2.139, 2.160 e 2.237 do STF.
+@ 31/12/2026
+t Três caminhos | Caminho | Quem conduz
+- Comissão de Conciliação Prévia | Representantes de empregados e empregadores
+- CEJUSC trabalhista | Centro da própria Justiça do Trabalho
+- Arbitragem | Árbitro escolhido pelas partes
+> Na Comissão de Conciliação Prévia
+- 1 | O trabalhador apresenta a demanda
+- 2 | Sessão em até 10 dias
+- 3 | Com acordo: título executivo. Sem acordo: declaração
+c pessoas | Composição | De 2 a 10 membros | Na comissão da empresa, metade é indicada pelo empregador e metade é eleita. | CLT, art. 625-B
+c relogio | Prescrição | Suspende | Para de correr com a provocação e volta depois da tentativa. | CLT, art. 625-G
+c dinheiro | Arbitragem individual | Dois tetos do INSS | Salário acima disso; Iniciativa do empregado ou concordância expressa | CLT, art. 507-A
+! check | <b>Passar pela comissão é opcional.</b> O STF decidiu que o trabalhador pode ir direto à Justiça.
+p Quitação tem limite | Para o STF, ela alcança o que foi discutido na comissão, e não tudo do contrato.
+p Arbitragem coletiva é da Constituição | Não depende de salário alto (art. 114, § 1º).
+p Conciliador não decide | Ele aproxima. Quem decide é o árbitro ou o juiz.
+r A comissão convida, // não tranca a porta do juiz.
+
+= acordo-extrajudicial-trabalhista | verde | check | Processo do Trabalho | Acordo | extrajudicial | Homologação de acordo extrajudicial
+s As partes chegam prontas. O juiz confere
+a Processo do Trabalho: acordo extrajudicial
+f CLT, arts. 855-B a 855-E e 477, no Planalto; Resolução CNJ nº 586/2024; Súmula 418 do TST.
+@ 31/12/2026
+> O caminho
+- 1 | Petição conjunta
+- 2 | Advogados diferentes
+- 3 | Juiz analisa em 15 dias
+- 4 | Marca audiência, se precisar
+- 5 | Sentença
+c pessoas | Advogado | Um para cada lado | É obrigatório. O trabalhador pode usar o do sindicato. | CLT, art. 855-B
+c relogio | Prescrição | Fica suspensa | Só para os direitos escritos na petição; Volta no dia útil seguinte ao trânsito da decisão que negar | CLT, art. 855-E
+c dinheiro | Rescisão | Prazo continua | O acordo não adia o pagamento das verbas nem afasta a multa do art. 477. | CLT, art. 855-C
+t Quitação geral (Resolução nº 586) | Precisa ter | Não alcança
+- Cláusula expressa | Sequela de acidente ou doença desconhecida
+- Advogados distintos | Fato que a pessoa não conhecia
+- Nenhum vício de vontade | Quem não participou do acordo
+- Pais ou curador, se menor de 16 anos ou incapaz | Valor ressalvado no texto
+! alerta | <b>O juiz não é obrigado a homologar</b> (Súmula 418 do TST). Pela Resolução do CNJ, não cabe homologar só uma parte.
+p Aqui não há jus postulandi | Sem advogado, o pedido não anda.
+p É jurisdição voluntária | Não há autor contra réu. Há dois interessados.
+p Suspende, não interrompe | O prazo volta de onde parou.
+r Dois advogados, // uma petição.
+
+= peticao-inicial-trabalhista | terra | doc | Processo do Trabalho | Petição | inicial | Reclamação trabalhista: requisitos e valor do pedido
+s Desde novembro de 2026, o valor do pedido voltou a importar muito
+a Processo do Trabalho: dissídio individual
+f CLT, arts. 840 e 841; CPC, arts. 321 e 324, no Planalto; ADI 6.002 do STF, julgada em 25/11/2026 (acórdão a conferir); Súmula 263 do TST.
+@ 31/12/2026
+# O que a petição escrita traz | 5
+- Juízo | A quem se dirige
+- Partes | Quem é quem
+- Fatos | Breve exposição
+- Pedido | Certo, determinado e com valor
+- Assinatura | Com data
+t O que o STF decidiu na ADI 6.002 | Situação | Resultado
+- Regra | O valor de cada pedido limita a condenação
+- Não dá para calcular antes | Estimativa justificada, com dados concretos. Não limita
+- Faltou o valor | O juiz manda corrigir antes de extinguir
+c relogio | Desde quando | Ações novas | Vale para as ajuizadas a partir da publicação da ata, em 27/11/2026. | As antigas seguem o critério anterior
+c olho | Exemplo de estimativa | Horas extras | O cartão de ponto está com a empresa. O trabalhador explica por que não consegue calcular. | CPC, art. 324, § 1º
+c doc | Emenda | 15 dias | O juiz diz o que falta. Só depois pode indeferir. | CPC, art. 321
+! seta | <b>Depois da contestação,</b> o autor só desiste da ação com o consentimento do réu (CLT, art. 841, § 3º).
+p Pode ser verbal | O servidor passa para o papel (CLT, art. 840, § 2º).
+p Frase pronta não é justificativa | Dizer apenas que o valor é estimado não atende ao STF.
+p Material antigo erra aqui | Até 2026, o TST tratava o valor como mera estimativa.
+r Pediu com valor? // Em regra, esse é o teto.
+
+= audiencia-trabalhista | petroleo | pessoas | Processo do Trabalho | A audiência | trabalhista | Comparecimento, arquivamento, revelia e atraso
+s Quem falta sofre consequência diferente
+a Processo do Trabalho: dissídio individual
+f CLT, arts. 731, 732, 764, 815, 843, 844, 846 a 850, com a Lei nº 14.657/2023, no Planalto; Súmulas 9 e 74 do TST.
+@ 31/12/2026
+> A ordem da audiência
+- 1 | Tentativa de acordo
+- 2 | Defesa
+- 3 | Provas
+- 4 | Razões finais
+- 5 | Nova tentativa de acordo
+- 6 | Sentença
+t Quem faltou? | Falta | Consequência
+- Reclamante, na primeira | Arquiva e paga custas
+- Reclamado, na primeira | Revelia e confissão sobre os fatos
+- Quem devia depor, na instrução | Confissão ficta, se foi avisado
+- Só o advogado da empresa veio | Defesa e documentos são aceitos
+t Atraso (art. 815) | Situação | O que pode
+- Juiz não chegou em 15 minutos | As partes podem ir embora
+- Audiência não começou em 30 minutos, sem justificativa | Partes e advogados podem ir. Remarca sem punição
+c pessoa | Quem representa | Substituto | Empresa: preposto que conheça os fatos; Empregado doente: colega da profissão ou sindicato | CLT, art. 843
+c nao | Revelia sem efeito | Quatro casos | Outro réu contestou; Direito indisponível; Falta documento essencial; História sem sentido ou contra a prova | CLT, art. 844, § 4º
+c relogio | Arquivou duas vezes seguidas | 6 meses | Perde por esse tempo o direito de reclamar. | CLT, art. 732
+! alerta | <b>Os 30 minutos valem só para demora injustificada.</b> O registro deve ser feito.
+p Colega não depõe no lugar do doente | Ele só evita o arquivamento, na leitura comum.
+p Revelia não resolve tudo | A perícia de insalubridade continua necessária.
+p Não existe tolerância para a parte | Os minutos são para o atraso do juízo.
+r Autor falta: arquiva. // Réu falta: revelia.
+
+= defesa-e-prescricao-trabalhista | roxo | escudo | Processo do Trabalho | Defesa | e prescrição | Resposta do reclamado e prescrição no processo
+s Tudo na defesa, e a prescrição só para quem alega
+a Processo do Trabalho: dissídio individual
+f CLT, arts. 11, 767, 799 a 802, 847 e 853, no Planalto; Temas 91 e 170 do TST; Súmulas 18 e 153 do TST; ADC 86 do STF, pendente.
+@ 31/12/2026
+c relogio | Defesa | 20 minutos | Oral, na audiência; Ou escrita no PJe, até a audiência | CLT, art. 847
+c seta | Exceção de território | 5 dias | Conta da notificação; Peça própria, antes da audiência; Suspende o processo | CLT, art. 800
+c dinheiro | Compensação | Só na defesa | E só de dívida trabalhista. | CLT, art. 767, e Súmula 18
+t Tipos de defesa | Tipo | Exemplo
+- Contra o processo | Falta de pedido claro
+- Direta | Nunca trabalhou aqui
+- Indireta | Trabalhou, mas a verba já foi paga
+- Reconvenção | A empresa também pede algo contra o autor
+t Prescrição | Pergunta | Resposta
+- Quais prazos? | 2 anos depois do fim do contrato, alcançando 5 anos
+- O juiz declara sozinho? | Não. A parte precisa alegar (Tema 91)
+- Até quando alegar? | Na instância ordinária (Súmula 153)
+- O que a ação interrompe? | Só os pedidos idênticos, mesmo se extinta
+! relogio | <b>O protesto judicial ainda interrompe,</b> para o TST (Tema 170). O STF vai analisar o art. 11, § 3º, na ADC 86.
+p A intercorrente é diferente | Na execução, o juiz pode declarar de ofício, depois de ouvir o credor.
+p Decadência no inquérito | O empregador tem 30 dias da suspensão do empregado estável para ajuizar.
+p Tema 91 é de setembro de 2026 | Livro anterior pode trazer a discussão como aberta.
+r Na fase de conhecimento, // prescrição só com pedido da parte.
+
+= ritos-sumario-e-sumarissimo | azul | aperto | Processo do Trabalho | Três ritos, | três tamanhos | Procedimentos sumário, sumaríssimo e ordinário
+s O valor da causa escolhe o caminho
+a Processo do Trabalho: ritos sumário e sumaríssimo
+f CLT, arts. 821, 852-A a 852-I, 895 e 896, § 9º; Lei nº 5.584/1970, art. 2º, no Planalto; Súmula 356 do TST.
+@ 31/12/2026
+t Compare | Sumário | Sumaríssimo | Ordinário
+- Até 2 salários mínimos | Até 40 | Acima de 40
+- Dispensa resumo dos depoimentos | Audiência única | Audiência pode ser dividida
+- 3 testemunhas, em regra | 2 testemunhas | 3 testemunhas
+- Só recorre por matéria constitucional | Recorre, com limites | Recursos normais
+c nao | Fora do sumaríssimo | Poder público | Administração direta, autárquica e fundacional | Estatal pode
+c relogio | Prazos do sumaríssimo | 15 e 30 dias | Apreciação em 15 dias do ajuizamento; Se a audiência parar, solução em até 30 | CLT, arts. 852-B e 852-H
+c doc | Sentença | Sem relatório | Basta o resumo dos fatos importantes. | CLT, art. 852-I
+t No sumaríssimo | Tema | Regra
+- Pedido | Com valor indicado
+- Endereço do réu | O autor informa certo. Não há edital
+- Testemunha | Vem sem intimação. Só intima se provar o convite
+- Recurso de revista | Súmula do TST, súmula vinculante ou Constituição
+! alerta | <b>Faltou valor ou endereço?</b> A CLT manda arquivar e cobrar custas (art. 852-B, § 1º).
+p Inquérito tem seis testemunhas | É a exceção do art. 821.
+p Orientação jurisprudencial não basta | No sumaríssimo, a revista exige súmula, e não OJ (Súmula 442 do TST).
+p O salário mínimo é o do ajuizamento | Não importa o da sentença.
+r Dois, quarenta // e acima de quarenta.
+
+= intervencao-de-terceiros-trabalhista | terra | pessoas | Processo do Trabalho | Quem entra | no processo | Intervenção de terceiros no processo do trabalho
+s Cabe quando ajuda a causa e a Justiça do Trabalho pode julgar
+a Processo do Trabalho: intervenção de terceiros
+f CPC, arts. 119 a 138; CLT, art. 855-A; Lei nº 9.469/1997, art. 5º, no Planalto; Súmula 82 do TST; Instrução Normativa nº 39/2016 do TST.
+@ 31/12/2026
+t Figura por figura | Figura | No processo do trabalho
+- Assistência | Cabe, com interesse jurídico (Súmula 82)
+- Desconsideração | Cabe (CLT, art. 855-A)
+- Amigo da corte | Cabe (IN 39)
+- Chamamento ao processo | Admitido em casos de solidariedade
+- Denunciação da lide | Discutida. Depende da competência
+c balanca | O filtro | Competência | A briga entre a empresa e o terceiro também precisa caber no art. 114. | Seguradora é o exemplo clássico
+c olho | Assistência | Interesse jurídico | Interesse só econômico não basta. | Súmula 82 do TST
+c predio | União | Interesse econômico basta | Pessoa de direito público pode intervir mesmo com reflexo indireto. | Lei nº 9.469/1997, art. 5º
+> O juiz pergunta
+- 1 | A lei permite?
+- 2 | A Justiça do Trabalho pode julgar?
+- 3 | Vai atrasar o crédito do trabalhador?
+! alerta | <b>Quer cobrar da empresa do mesmo grupo?</b> Coloque-a na petição inicial. O STF não aceita mais, em regra, incluí-la só na execução (Tema 1.232).
+p Amigo da corte não é parte | Ele ajuda com informação e tem poderes limitados.
+p Oposição mudou de lugar | No CPC de 2015 é procedimento especial, e não intervenção.
+p Tomador de serviços também entra no início | A responsabilidade dele depende de ter participado do processo.
+r Terceiro entra se couber na causa // e na competência.
+
+= desconsideracao-e-grupo-economico | vinho | empresa | Processo do Trabalho | Sócio e grupo | na execução | Desconsideração da personalidade e grupo econômico
+s Depois do Tema 1.232, a ordem das coisas mudou
+a Processo do Trabalho: desconsideração da personalidade e grupo econômico
+f CLT, arts. 2º, 10-A, 448-A e 855-A; CPC, arts. 133 a 137; Lei nº 11.101/2005, art. 82-A, no Planalto; Tema 1.232 do STF; Tema 26 do TST.
+@ 31/12/2026
+t Tema 1.232 do STF | Situação | Pode cobrar na execução?
+- Empresa do grupo que não foi ré | Não. Deve estar na petição inicial
+- Empresa sucessora | Sim, com incidente
+- Abuso da personalidade | Sim, com incidente
+c pessoas | Grupo econômico | Três provas | Interesse integrado; Comunhão efetiva de interesses; Atuação conjunta | Ter os mesmos sócios não basta
+c predio | Recuperação judicial | Tema 26 do TST | A Justiça do Trabalho pode desconsiderar, salvo ordem do juízo da recuperação; Exige abuso, e não só dívida | Maio de 2026
+c relogio | Sócio que saiu | 2 anos | Responde depois da empresa e dos sócios atuais, pelo período em que foi sócio; Fraude: solidário | CLT, art. 10-A
+t Recurso contra o incidente (art. 855-A) | Fase | O que cabe
+- Conhecimento | Nada de imediato
+- Execução | Agravo de petição, sem garantir o juízo
+- No tribunal, pelo relator | Agravo interno
+! cadeado | <b>O incidente suspende o processo,</b> mas a tutela de urgência cautelar continua possível.
+p Falência é outro caso | Só o juízo falimentar desconsidera a personalidade da falida (Lei nº 11.101/2005, art. 82-A).
+p Maior ou menor? | Se basta a falta de bens é debate do Tema 42 do TST. Confira antes da prova.
+p Vale para o passado também | O STF aplicou a regra a redirecionamentos antigos, com ressalvas, como a coisa julgada.
+r Grupo entra no começo. // Sócio entra pelo incidente.
+
+= onus-da-prova-trabalhista | verde | balanca | Processo do Trabalho | Quem precisa | provar? | Ônus da prova no processo do trabalho
+s Quem afirma prova, mas o juiz pode inverter
+a Processo do Trabalho: provas
+f CLT, arts. 74, 818 e 765, no Planalto; Tema 73 do TST; Tema 1.118 do STF; Súmulas 6, 212, 338 e 443 do TST.
+@ 31/12/2026
+t A regra (art. 818) | Quem | Prova o quê
+- Reclamante | O fato que cria o direito
+- Reclamado | O que impede, muda ou acaba com o direito
+> Para inverter o ônus
+- 1 | Lei prevê, ou é difícil demais provar
+- 2 | Decisão fundamentada
+- 3 | Antes da instrução
+- 4 | Chance de provar, com adiamento se pedir
+t Casos conhecidos | Fato | Quem prova
+- Jornada, em empresa com mais de 20 empregados | Empresa, com os cartões (Súmula 338)
+- Trabalho externo sem controle possível | Empresa (Tema 73)
+- Fim do contrato, se ela nega a dispensa | Empresa (Súmula 212)
+- Diferença entre colegas, na equiparação | Empresa (Súmula 6, VIII)
+- Dispensa de doente grave com estigma | Empresa afasta a presunção (Súmula 443)
+- Falha do poder público ao fiscalizar a terceirizada | Trabalhador (STF, Tema 1.118)
+c olho | Cartão britânico | Não vale | Horários iguais todos os dias não provam a jornada. | Súmula 338, III
+c nao | Limite | Prova impossível | A inversão não pode criar tarefa impossível para a outra parte. | CLT, art. 818, § 3º
+c livro | Combinar o ônus | Não aqui | O acordo das partes sobre ônus da prova não se aplica. | IN 39 do TST
+! alerta | <b>Inverter sem avisar é surpresa.</b> A parte precisa saber antes para poder provar.
+p A CLT já traz o ônus dinâmico | Está no art. 818, desde 2017.
+p Mais de 20, e não mais de 10 | O número do art. 74 mudou em 2019. A Súmula 338 traz o antigo.
+p In dubio pro operario não é regra de prova | Sem prova, perde quem tinha o ônus.
+r Criou o direito? Autor prova. // Derrubou? Réu prova.
+
+= provas-em-especie-trabalhistas | petroleo | olho | Processo do Trabalho | As provas, | uma a uma | Depoimento, documento, perícia, testemunha e prova digital
+s Do depoimento ao celular
+a Processo do Trabalho: provas
+f CLT, arts. 195, 820 a 830 e 848; CPC, arts. 372, 430 e 481, no Planalto; Tema 72 do TST; Súmulas 74, 357 e 453 do TST; decisões da SDI-2 sobre geolocalização.
+@ 31/12/2026
+t Prova por prova | Prova | O que lembrar
+- Depoimento | Confissão real vale mais que a ficta
+- Documento | O advogado pode declarar a cópia autêntica
+- Perícia | Obrigatória para insalubridade e periculosidade
+- Inspeção judicial | O juiz vai ver com os próprios olhos
+- Prova emprestada | Vale, com direito de contestar
+- Digital | Mensagem, registro de acesso e localização
+c pessoas | Testemunha | 3, 2 ou 6 | Ordinário: 3 por parte; Sumaríssimo: 2; Inquérito: 6 | CLT, arts. 821 e 852-H
+c nao | Sem compromisso | Só informa | Parente até o terceiro grau; Amigo íntimo; Inimigo | CLT, art. 829
+c nuvem | Localização do celular | Aceita, com limite | Só nos dias e horários discutidos, e em sigilo | SDI-2 do TST, 2025
+# Fatos difíceis de provar | 3
+- Trabalho escravo | Autos de fiscalização, fotos, alojamento e dívidas
+- Assédio | Indícios, mensagens e a palavra da vítima com peso
+- Discriminação | Padrão de tratamento e números da empresa
+! check | <b>Testemunha que também processa a empresa não é suspeita só por isso.</b> É preciso provar a parcialidade (Tema 72 do TST).
+p Revel também tem perícia | A lei exige o perito para a insalubridade.
+p Pagou o adicional por conta própria? | A perícia de periculosidade fica dispensada (Súmula 453).
+p Confissão ficta cede | A prova que já está nos autos pode derrubá-la (Súmula 74).
+r Processar a mesma empresa // não cala a testemunha.
+
+= tutelas-provisorias-trabalhistas | roxo | relogio | Processo do Trabalho | Decisão | antes do fim | Tutelas provisórias e reintegração
+s O CPC entra aqui, com duas liminares próprias da CLT
+a Processo do Trabalho: tutelas provisórias
+f CPC, arts. 294 a 311; CLT, art. 659, IX e X, no Planalto; Súmulas 396 e 414 do TST; Instrução Normativa nº 39/2016 do TST.
+@ 31/12/2026
+t Duas famílias | Urgência | Evidência
+- Há perigo na demora | Não precisa de perigo
+- Direito provável | Direito muito forte
+- Exemplo: salário de quem está doente | Exemplo: tese repetitiva e prova documental
+c seta | Transferência | Liminar da CLT | Suspende a transferência irregular do empregado. | Art. 659, IX
+c pessoas | Dirigente sindical | Liminar da CLT | Reintegra o dirigente afastado, suspenso ou dispensado. | Art. 659, X
+c escudo | Outros casos | CPC | Gestante, acidentado e membro da CIPA; Plano de saúde cortado; Dispensa discriminatória | Com prova da urgência
+t Como atacar (Súmula 414) | Quando foi dada | O que cabe
+- Antes da sentença | Mandado de segurança
+- Na sentença | Recurso ordinário, com pedido de efeito suspensivo
+- Veio a sentença depois | O mandado de segurança perde o objeto
+! dinheiro | <b>Acabou o período de estabilidade?</b> Em regra, sobra o salário do período, e não a volta ao emprego (Súmula 396).
+p Interlocutória sem recurso | Por isso cabe mandado de segurança.
+p Dar a sentença não extra petita | Quem pediu reintegração pode receber a indenização.
+p Evidência não é certeza | A decisão ainda pode mudar no fim.
+r Antes da sentença, segurança. // Na sentença, recurso.
+
+= sentenca-e-coisa-julgada-trabalhista | azul | doc | Processo do Trabalho | Sentença | e coisa julgada | Sentença, natureza das parcelas e efeitos no INSS
+s Além de decidir, a sentença diz o que é salário e o que é indenização
+a Processo do Trabalho: sentença e coisa julgada
+f CLT, arts. 831 a 836, no Planalto; CPC, art. 489; Tema 1.188 do STJ; Súmulas 100, 259 e 368 do TST.
+@ 31/12/2026
+# O que a decisão traz (art. 832) | 5
+- Partes | Quem litigou
+- Resumo | Pedido e defesa
+- Provas | Como foram lidas
+- Fundamentos | O porquê
+- Conclusão | O que foi decidido
+t A mais, no trabalho | Item | Para quê
+- Prazo e condições | Dizer como cumprir
+- Custas | Dizer quanto e quem paga
+- Natureza das parcelas | Saber onde incide o INSS
+c aperto | Acordo homologado | Irrecorrível na hora | Para as partes, só ação rescisória; A União pode recorrer sobre as contribuições | CLT, art. 831, e Súmula 259
+c dinheiro | Acordo só com indenização | Tem limite | A parte salarial não pode ficar abaixo do salário mínimo ou do piso, por mês, em regra. | CLT, art. 832, § 3º-A
+c predio | No INSS | Não basta sozinha | A sentença de acordo só vale como começo de prova se houver outros elementos da época. | STJ, Tema 1.188
+! alerta | <b>O INSS não foi parte.</b> Por isso o reconhecimento de vínculo não o obriga automaticamente a contar o tempo.
+p Transita na data da homologação | O acordo judicial transita quando é homologado (Súmula 100, V).
+p Justiça do Trabalho não cobra o INSS de todo o vínculo | Só sobre o que condenou em dinheiro ou homologou.
+p Erro de escrita se corrige | Antes da execução, de ofício ou a pedido (CLT, art. 833).
+r Vale entre as partes. // No INSS, ainda precisa de prova.
+
+= recursos-trabalhistas-regras-e-preparo | terra | dinheiro | Processo do Trabalho | Recursos: | regras e preparo | Pressupostos, custas e depósito recursal
+s O empregador paga para recorrer. O trabalhador, só as custas
+a Processo do Trabalho: recursos
+f CLT, arts. 893, 897, § 7º, e 899; Lei nº 5.584/1970, no Planalto; Ato SEGJUD.GP nº 381/2026 do TST; Súmulas 86, 161, 214 e 303 e OJ 140 da SDI-1 do TST.
+@ 31/12/2026
+c relogio | Prazo | 8 dias | Quase todos; Exceções: 5 dias para esclarecer e 15 para o STF | Lei nº 5.584/1970, art. 6º
+c seta | Efeito | Só devolutivo | Dá para executar de forma provisória, até a penhora. | CLT, art. 899
+c dinheiro | Depósito recursal | Só o empregador | Garante a futura execução; Só com condenação em dinheiro | Súmula 161 do TST
+t Limites do depósito desde 01/08/2026 | Recurso | Valor máximo
+- Ordinário | R$ 14.411,57
+- Revista, embargos e recurso em rescisória | R$ 28.823,14
+- Agravo de instrumento | Metade do depósito do recurso trancado
+t Quem paga menos | Metade | Nada
+- Entidade sem fins lucrativos | Justiça gratuita
+- Empregador doméstico | Entidade filantrópica
+- MEI, microempresa e pequeno porte | Empresa em recuperação judicial
+# Quando a interlocutória tem recurso (Súmula 214) | 3
+- Contra o TST | TRT decide contra súmula ou OJ
+- Mesmo tribunal | Cabe recurso interno
+- Território | Remessa para outro TRT
+! check | <b>Depósito a menor não mata o recurso na hora:</b> há 5 dias para completar (OJ 140).
+p Fiança e seguro substituem | A fiança bancária e o seguro garantia judicial (art. 899, § 11).
+p Massa falida é isenta | De custas e de depósito (Súmula 86). Liquidação extrajudicial, não.
+p Remessa necessária existe aqui | Condenação alta da Fazenda sobe sozinha ao tribunal (CPC, art. 496).
+r Oito dias, custas // e depósito do patrão.
+
+= recursos-trabalhistas-em-especie | vinho | seta | Processo do Trabalho | Qual recurso | usar? | Recursos em espécie no processo do trabalho
+s Olhe de onde vem a decisão e em que fase está
+a Processo do Trabalho: recursos
+f CLT, arts. 893 a 897-A; Lei nº 7.701/1988, no Planalto; Constituição, art. 102, III.
+@ 31/12/2026
+t Da decisão ao recurso | Decisão | Recurso
+- Sentença da Vara | Ordinário, ao TRT
+- Ação que começou no TRT | Ordinário, ao TST
+- Acórdão do TRT em ordinário | De revista, ao TST
+- Turmas do TST divergem | Embargos, à SDI
+- Decisão na execução | Agravo de petição, ao TRT
+- Recurso barrado | Agravo de instrumento
+- Decisão só do relator | Agravo interno
+- Última decisão, com tema constitucional | Extraordinário, ao STF
+c olho | Embargos de declaração | 5 dias | Omissão e contradição; Obscuridade, pelo CPC; Erro no exame dos requisitos do recurso | CLT, art. 897-A
+c doc | Agravo de petição | Delimitar | Diga quais matérias e valores contesta. O resto já pode ser pago. | CLT, art. 897, § 1º
+c pessoas | Dissídio coletivo | Ordinário ao TST | O presidente do TST pode dar efeito suspensivo por até 120 dias. | Lei nº 7.701/1988, art. 9º
+! seta | <b>Embargos de declaração interrompem o prazo</b> dos outros recursos, salvo se fora do prazo, sem assinatura ou com representação irregular.
+p Agravo de instrumento é outro | No CPC ataca interlocutória. Aqui, só destranca recurso.
+p Agravo de petição não é petição | É o recurso da execução.
+p Efeito modificativo exige ouvir o outro | A parte contrária fala em 5 dias.
+r Conhecimento: ordinário. // Execução: agravo de petição.
+
+= recurso-de-revista | roxo | alvo | Processo do Trabalho | Recurso | de revista | Recurso de revista, transcendência e agravos
+s Serve para unificar o Direito, e não para rever prova
+a Processo do Trabalho: recursos
+f CLT, arts. 896 e 896-A, no Planalto; Instrução Normativa nº 40/2016 do TST, com a Resolução nº 226/2026; Súmulas 126, 297 e 442 do TST.
+@ 31/12/2026
+# Quando cabe (art. 896) | 3
+- Divergência | Outro TRT, a SDI ou súmula decidiu diferente
+- Norma local | Lei estadual, norma coletiva ou regulamento lido de outro jeito
+- Violação | Ofensa literal à lei federal ou direta à Constituição
+t Caminho mais estreito | Situação | Só cabe por
+- Sumaríssimo | Súmula do TST, súmula vinculante ou Constituição
+- Execução | Constituição
+- Execução fiscal e certidão de débitos | Lei federal, divergência ou Constituição
+t Transcendência (art. 896-A) | Tipo | Sinal
+- Econômica | Valor alto da causa
+- Política | Desrespeito à jurisprudência do TST ou do STF
+- Social | Trabalhador pede direito social da Constituição
+- Jurídica | Questão nova sobre a lei trabalhista
+c doc | A petição precisa | Mostrar o trecho | Trecho com o prequestionamento; Norma violada; Comparação ponto a ponto | Art. 896, § 1º-A
+c nao | Não serve para | Rever fatos | Prova e fatos ficam no TRT. | Súmula 126 do TST
+c predio | Quem examina primeiro | Presidente do TRT | Não avalia a transcendência. Isso é do TST. | Art. 896-A, § 6º
+t O TRT barrou (regra de abril de 2026) | Motivo | Recurso
+- Regra | Agravo de instrumento, ao TST
+- Tese vinculante do TST | Agravo interno, no TRT
+- Tese vinculante do STF | Agravo de instrumento, ao TST
+! relogio | <b>A última linha é de abril de 2026.</b> Antes, a tese do STF também levava ao agravo interno.
+p Dois motivos, dois agravos | A decisão pode exigir os dois ao mesmo tempo, um para cada parte.
+p Quatro tipos, basta um | A transcendência é econômica, política, social ou jurídica.
+p Art. 896-A, § 5º | O TST considerou inconstitucional o trecho que tornava irrecorrível a decisão do relator.
+r Tese do TST: agravo interno. // Tese do STF: agravo de instrumento.
+
+= precedentes-trabalhistas | petroleo | livro | Processo do Trabalho | Precedentes | e súmulas | Recursos repetitivos, súmulas e reclamação
+s Uma tese para milhares de processos iguais
+a Processo do Trabalho: precedentes
+f CLT, arts. 8º, § 2º, 896-B e 896-C; CPC, arts. 927, 947, 976 e 988, no Planalto; Resolução TST nº 225/2025; ADI 6.188 do STF.
+@ 31/12/2026
+t Três incidentes | Sigla | Quando
+- IRR | Muitos recursos de revista com a mesma questão
+- IRDR | Muitos processos iguais, com risco à igualdade
+- IAC | Questão relevante, sem repetição
+> O repetitivo no TST
+- 1 | Ministro propõe a afetação
+- 2 | Maioria simples aprova
+- 3 | SDI ou Pleno julga
+- 4 | A tese vale para todos
+c nao | Limite das súmulas | Não criam lei | Não podem restringir direito nem criar obrigação sem lei. | CLT, art. 8º, § 2º
+c balanca | Fugir da tese | Dois caminhos | Distinguir: o caso é diferente; Superar: a tese envelheceu | Com fundamentação
+c escudo | Reclamação | Fazer cumprir | Preserva a competência e garante a decisão do tribunal. | CPC, art. 988
+t O TST cancelou em 2025 | Súmula | Assunto
+- 114 | Prescrição intercorrente
+- 219 e 329 | Honorários
+- 268 | Prescrição e ação arquivada
+- 377 | Preposto empregado
+- 439 | Juros do dano moral
+! alerta | <b>Foram 36 enunciados cancelados de uma vez,</b> desde 1º/07/2025. Confira a súmula antes de decorar.
+p Regra rígida para súmula caiu | O STF derrubou na ADI 6.188 as exigências da Reforma para o TST editar súmula.
+p Tese suspensa não vincula | É o caso do IRDR 1 do TST, sobre comum acordo.
+p Reclamação não é recurso | Não serve contra decisão que já transitou em julgado.
+r Súmula orienta. // Tese repetitiva obriga.
+
+= liquidacao-trabalhista | verde | grafico | Processo do Trabalho | Liquidação | e correção | Cálculos, juros e correção monetária
+s Três períodos, três contas
+a Processo do Trabalho: liquidação
+f CLT, art. 879; Código Civil, arts. 389 e 406, com a Lei nº 14.905/2024, no Planalto; ADC 58 do STF; decisão da SDI-1 e Tema 174 do TST.
+@ 31/12/2026
+# Três jeitos de liquidar (art. 879) | 3
+- Cálculo | Só contas
+- Arbitramento | Precisa de um perito
+- Artigos | Precisa provar fato novo
+> O caminho
+- 1 | Contas apresentadas
+- 2 | 8 dias para impugnar, item por item
+- 3 | União fala em 10 dias
+- 4 | Juiz homologa
+t Como corrigir | Período | Índice
+- Antes da ação | IPCA-E mais juros pela TR
+- Do ajuizamento até 29/08/2024 | Selic, que já inclui juros
+- Desde 30/08/2024 | IPCA mais a taxa legal
+c dinheiro | Taxa legal | Selic menos IPCA | Se der negativo, conta como zero. | Código Civil, art. 406
+c nao | TR do art. 879, § 7º | Inconstitucional | O texto ainda está na CLT, mas o STF afastou esse índice para corrigir. | ADC 58
+c cadeado | Fidelidade | Não muda a sentença | Na liquidação não se rediscute a causa. | CLT, art. 879, § 1º
+! alerta | <b>Não impugnou em 8 dias? Perdeu a chance.</b> A impugnação precisa dizer o item e o valor.
+p Selic não soma com juros | Ela já traz correção e juros juntos.
+p Homologar o cálculo não abre recurso | A discussão volta depois da garantia do juízo (Tema 174 do TST).
+p Fazenda Pública tem regra própria | A tabela acima é da condenação de empresa.
+r Antes: IPCA-E. No meio: Selic. // Agora: IPCA e taxa legal.
+
+= execucao-trabalhista | azul | cadeado | Processo do Trabalho | Execução | trabalhista | Títulos, início, protesto e prescrição intercorrente
+s Quem tem advogado precisa pedir. Quem não tem conta com o juiz
+a Processo do Trabalho: execução
+f CLT, arts. 11-A, 876 a 883-A, 889 e 899; Constituição, art. 100, no Planalto; Tema 39 do TST (setembro de 2026).
+@ 31/12/2026
+t O que se executa | Judicial | Extrajudicial
+- Sentença transitada ou sem efeito suspensivo | Ajuste de conduta com o MPT
+- Acordo não cumprido | Termo da Comissão de Conciliação Prévia
+- Contribuição ao INSS sobre a condenação | Multa da fiscalização, inscrita em dívida ativa
+> Como anda
+- 1 | A parte requer
+- 2 | Citação por oficial
+- 3 | 48 horas para pagar ou garantir
+- 4 | Penhora
+- 5 | Embargos ou leilão
+c pessoa | De ofício | Só sem advogado | O juiz começa sozinho apenas se a parte não tiver advogado. | CLT, art. 878
+c alerta | Protesto e cadastro | 45 dias | Contam da citação, se não houver garantia do juízo. | CLT, art. 883-A
+c relogio | Prescrição intercorrente | 2 anos | Começa quando o credor descumpre ordem do juiz. | CLT, art. 11-A
+t Tema 39 do TST | Exigência | Detalhe
+- Intimação | Pessoal ao credor, específica e com aviso da consequência
+- Antes de declarar | Ouvir o credor
+- Data do título | Não importa
+t Contra a Fazenda | Valor | Como paga
+- Pequeno | Requisição de pequeno valor
+- Acima do limite | Precatório
+! seta | <b>Execução provisória para na penhora</b> (CLT, art. 899). O recurso não suspende o começo.
+p Súmula 114 foi cancelada | Ela dizia que não havia prescrição intercorrente no trabalho.
+p Falta de bens não é culpa do credor | O prazo nasce da ordem descumprida.
+p A CLT vem antes | Depois, a Lei de Execução Fiscal, e só então o CPC.
+r Dois anos parado, // depois de ordem clara do juiz.
+
+= penhora-e-recuperacao-trabalhista | terra | cofre | Processo do Trabalho | Penhora | e recuperação | Penhora, bem de família, leilão, recuperação e falência
+s O que pode ser penhorado e o que muda na empresa em crise
+a Processo do Trabalho: execução
+f CLT, arts. 882 e 888; CPC, art. 833; Leis nº 8.009/1990 e nº 11.101/2005, arts. 6º, 54, 82-A e 83, no Planalto; Tema 90 do STF; Tema 75 do TST.
+@ 31/12/2026
+t Pode penhorar? | Bem | Resposta
+- Salário do devedor | Até 50% do líquido, deixando ao menos um salário mínimo (Tema 75)
+- Casa da família | Não, em regra. Crédito trabalhista não é exceção
+- Casa do empregador doméstico | Também protegida, desde 2015
+- Dinheiro em conta | Sim. É o primeiro da ordem
+# Depois da penhora | 3
+- Adjudicação | O credor fica com o bem
+- Arrematação | Outro compra no leilão
+- Remição | O devedor paga e encerra
+> Empresa em recuperação judicial
+- 1 | A Justiça do Trabalho apura o valor
+- 2 | Emite a certidão do crédito
+- 3 | O credor habilita no juízo da recuperação
+- 4 | O pagamento segue o plano
+c relogio | No plano | Até 1 ano | Crédito trabalhista vencido até o pedido; Pode chegar a mais 2 anos, com garantias e aprovação | Lei nº 11.101/2005, art. 54
+c dinheiro | Salário atrasado | 30 dias | Até 5 salários mínimos por trabalhador, dos três meses antes do pedido | Art. 54, § 1º
+c grafico | Na falência | 150 salários mínimos | É o limite da preferência por credor. O que passar vira crédito comum. | Acidente de trabalho não tem limite
+! predio | <b>Apurar é da Justiça do Trabalho. Pagar é do juízo da recuperação ou da falência</b> (STF, Tema 90).
+p Seguro garantia também serve | Para garantir a execução (CLT, art. 882).
+p Preferência na adjudicação é do exequente | No leilão, o sinal é de 20% (CLT, art. 888).
+p A exceção do empregado doméstico acabou | A Lei Complementar nº 150/2015 a revogou.
+r Uma Justiça calcula, // a outra paga.
+
+= defesa-do-executado-trabalhista | vinho | escudo | Processo do Trabalho | Defesa | do executado | Embargos, terceiro, pré-executividade e fraude
+s Primeiro garante, depois discute. Com exceções
+a Processo do Trabalho: defesa do executado
+f CLT, art. 884; CPC, arts. 674, 675, 792 e 916; Lei nº 9.494/1997, art. 1º-B, no Planalto; Temas 144 e 174 do TST; Súmula 375 do STJ.
+@ 31/12/2026
+t Quatro defesas | Defesa | Quem usa e quando
+- Embargos à execução | Devedor, 5 dias depois da garantia
+- Impugnação aos cálculos | Credor, no mesmo prazo
+- Embargos de terceiro | Quem não deve e teve o bem atingido
+- Exceção de pré-executividade | Devedor, sem garantia, com prova pronta
+c cadeado | Garantia do juízo | É a regra | Dispensa: entidade filantrópica e seus diretores; Fazenda Pública não garante | CLT, art. 884, § 6º
+c relogio | Fazenda Pública | 30 dias | Prazo maior para embargar | Lei nº 9.494/1997, art. 1º-B
+c nao | Título inexigível | Lei inconstitucional | Quando o STF já afastou a lei ou a leitura em que a sentença se apoia | CLT, art. 884, § 5º
+t E depois da decisão? | Decisão | Cabe agravo de petição?
+- Julga os embargos | Sim
+- Homologa os cálculos | Não de imediato (Tema 174)
+- Rejeita a pré-executividade | Não de imediato (Tema 144)
+- Acolhe e encerra a execução | Sim
+t Fraude | À execução | Contra credores
+- Já há processo | Ainda não há processo
+- O ato não vale para o credor | Precisa de ação própria
+- Fere também a Justiça | Fere só o credor
+! doc | <b>Parcelamento do CPC cabe:</b> 30% de entrada e o resto em até seis vezes (art. 916 e IN 39 do TST), mas não no cumprimento de sentença, pelo texto do CPC.
+p Má-fé do comprador se prova | Ou havia registro da penhora (Súmula 375 do STJ).
+p Matéria dos embargos | A CLT fala em cumprimento, quitação e prescrição. A prática admite outras do CPC.
+p Terceiro não é devedor oculto | Se foi incluído como responsável, a defesa é outra.
+r Garantiu? Embargue em cinco dias. // Prova pronta? Exceção.
+
+= acoes-especiais-trabalhistas | roxo | chave | Processo do Trabalho | Ações | especiais | Rescisória, mandado de segurança, inquérito e outras
+s Cada uma com seu prazo e seu tribunal
+a Processo do Trabalho: ações especiais
+f CLT, arts. 494, 836, 853 a 855; CPC, arts. 539, 550, 700 e 966; Leis nº 12.016/2009 e nº 14.824/2024, no Planalto; Súmulas Vinculantes 21 e 25; Súmulas 62 e 414 do TST.
+@ 31/12/2026
+t Prazo e detalhe | Ação | Prazo | Lembre
+- Rescisória | 2 anos do trânsito | Depósito de 20% da causa
+- Mandado de segurança | 120 dias | Direito líquido e certo
+- Inquérito | 30 dias da suspensão | Dispensar empregado estável
+t Outras ações | Ação | Quando usar
+- Consignação | O empregado recusa, sumiu ou morreu, e a empresa quer pagar
+- Monitória | Há prova escrita, mas sem força de título
+- Exigir contas | Saber o saldo, como o de comissões
+- Anulatória de multa | Atacar auto da fiscalização do trabalho, sem depósito prévio
+- Habeas corpus | Ameaça à liberdade. Não há prisão de depositário infiel
+- Correição parcial | Erro de procedimento, sem recurso. Segue o regimento do tribunal
+t Onde ajuizar | Alvo | Tribunal
+- Sentença da Vara | Rescisória no TRT
+- Acórdão de mérito do TST | Rescisória no TST
+- Ato do juiz da Vara | Segurança no TRT
+! check | <b>Sem recursos?</b> Quem prova miserabilidade não faz o depósito da rescisória (CLT, art. 836).
+p Quem tem estabilidade e precisa do inquérito | Dirigente sindical e o antigo decenal. Gestante e cipeiro, não.
+p Segurança não substitui recurso | Se cabe recurso próprio, ela não serve, em regra.
+p Art. 709 da CLT saiu | A Lei nº 14.824/2024 revogou o artigo do corregedor. Livro antigo ainda o cita.
+r Dois anos, 120 dias // e 30 dias.
+
+= dissidio-coletivo | verde | pessoas | Processo do Trabalho | Dissídio | coletivo | Comum acordo, sentença normativa e ação de cumprimento
+s A Justiça só cria a norma se os dois lados aceitarem
+a Processo do Trabalho: dissídio coletivo
+f Constituição, art. 114, §§ 1º a 3º; CLT, arts. 616, 856 a 874; Lei nº 7.701/1988, no Planalto; Tema 841 e ARE 1.563.175 do STF; Súmula 246 do TST.
+@ 31/12/2026
+t Três tipos | Tipo | Para quê
+- Econômico | Criar condições de trabalho
+- Jurídico | Interpretar norma que já existe
+- De greve | Julgar o movimento e resolver o conflito
+> Dissídio econômico
+- 1 | Negociar primeiro
+- 2 | Negociação falhou
+- 3 | Comum acordo para ajuizar
+- 4 | Sentença normativa
+- 5 | Não cumpriu: ação de cumprimento
+c aperto | Comum acordo | É exigência | O STF confirmou que a regra é constitucional. | Tema 841
+c nao | Recusa de negociar | Não supre o acordo | O TST tinha tese contrária (IRDR 1). Foi suspensa em 27/05/2026, por decisão do STF. | Em revisão no TST
+c predio | MPT | Greve essencial | Pode ajuizar quando há risco ao interesse público, sem comum acordo. | CF, art. 114, § 3º
+t Sentença normativa | Ponto | Regra
+- Quem julga | TRT; ou TST, se passar de uma região
+- Vigência máxima | 4 anos
+- Revisão | Depois de 1 ano, se os fatos mudaram
+- Limite | Respeitar a lei e o que já foi convencionado
+- Não foi cumprida | Ação de cumprimento na Vara, do empregado ou do sindicato, sem rediscutir a norma
+! relogio | <b>Não precisa esperar o trânsito em julgado</b> para ajuizar a ação de cumprimento (Súmula 246 do TST).
+p Sentença normativa não se executa | Ela cria a regra. Quem cobra é a ação de cumprimento.
+p Comum acordo é só no econômico | Greve e dissídio jurídico não dependem dele.
+p Acordo pode ser tácito | Se a outra parte não se opõe na defesa, o TST aceita. Recusa expressa barra.
+r Sem comum acordo, // sem dissídio econômico.
+
+= tutela-coletiva-trabalhista | petroleo | pessoas | Processo do Trabalho | Tutela coletiva | trabalhista | Ação civil pública e ação coletiva no trabalho
+s Uma ação só protege o grupo inteiro
+a Processo do Trabalho: tutela coletiva trabalhista
+f Leis nº 7.347/1985 e nº 8.078/1990, arts. 81 a 104; Lei Complementar nº 75/1993, art. 83, no Planalto; ADI 3.943 e Temas 823 e 1.075 do STF; OJ 130 da SDI-2 do TST.
+@ 31/12/2026
+t Três direitos | Direito | Exemplo no trabalho
+- Difuso | Vaga anunciada só para homens
+- Coletivo | Ambiente inseguro para toda a categoria
+- Individual homogêneo | Mesma verba não paga a muitos
+t Quem ajuíza | Legitimado | Base
+- MPT | LC nº 75, art. 83, III
+- Sindicato | CF, art. 8º, III, e Tema 823
+- Defensoria | Lei nº 7.347, art. 5º, II, e ADI 3.943
+- Associação | Com um ano de vida e finalidade ligada ao tema
+t Onde ajuizar (OJ 130) | Tamanho do dano | Vara
+- Local | A do lugar
+- Regional | Qualquer uma das cidades atingidas
+- Mais de um TRT, ou nacional | Qualquer Vara das sedes dos TRTs
+c pessoa | Tenho ação individual | Posso esperar | As duas convivem; Para aproveitar a coletiva, peça suspensão em 30 dias da ciência | CDC, art. 104
+c check | Coletiva perdeu | Individual continua | Quem não participou ainda pode ajuizar a sua. | CDC, art. 103
+c predio | Alcance | Todo o grupo | A decisão não fica presa ao território do juiz. | STF, Tema 1.075
+! doc | <b>Antes da ação,</b> o MPT pode firmar termo de ajuste de conduta. Se for descumprido, é executado na Justiça do Trabalho (CLT, art. 876).
+p Ambiente de trabalho é trabalhista | Ação sobre segurança e saúde fica na Justiça do Trabalho (Súmula 736 do STF).
+p Já ajuizada, o juízo fica prevento | As ações iguais seguem para a mesma Vara.
+p Ação coletiva não é dissídio coletivo | Uma aplica a lei. O outro cria norma.
+r A coletiva ajuda o trabalhador, // sem tirar a ação dele.

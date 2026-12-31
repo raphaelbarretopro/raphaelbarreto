@@ -219,28 +219,29 @@ r Direito de ação, sim. // Abuso, não.
 = gratuidade-da-justica | verde | dinheiro | Processo Civil | Gratuidade | da justiça | Gratuidade da justiça
 s Quem tem direito, o que cobre e o que não pode ser exigido
 a Processo Civil: sujeitos do processo
-f Código de Processo Civil, arts. 98 a 102, no Planalto; Constituição, art. 5º, LXXIV; Tema 1.178 e Súmula 481 do STJ.
+f CPC, arts. 98 a 102; Lei nº 9.289/1996, art. 14, com a Lei nº 15.498/2026, no Planalto; ADC 80 do STF (03/09/2026, acórdão a conferir); Tema 1.178 e Súmula 481 do STJ.
 @ 31/12/2026
 t Não confunda | Gratuidade da justiça | Assistência jurídica integral
 - Dispensa de adiantar despesas | Defesa e orientação sem custo
 - Quem decide é o juiz | Quem presta é a Defensoria
 - Pode ter advogado particular | Vale dentro e fora do processo
 t Quem pede | Pessoa | O que mostrar
-- Natural | Basta declarar: presume-se verdade
+- Natural, até R$ 5.000 por mês | Comprovar a renda: a falta de recursos se presume
+- Natural, acima de R$ 5.000 | Provar que não consegue pagar
 - Jurídica | Precisa provar que não pode pagar
 - Estrangeira | Tem o mesmo direito
 c nao | Negar de cara | Proibido | O juiz não pode negar só por critério objetivo, como renda; Deve dizer a dúvida e dar chance de provar | Tema 1.178 do STJ
 c check | O que cobre | Quase tudo | Custas e perícia; Exame de DNA; Depósito para recorrer; Atos de cartório ligados ao processo | Art. 98, § 1º
 c relogio | Perdeu a causa? | Dívida suspensa | Só pode ser cobrada em 5 anos, se a situação melhorar. Depois, acaba. | Art. 98, § 3º
-> Recurso
+# Recurso | 3
 - Negou ou revogou | Agravo de instrumento
 - Decidiu na sentença | Apelação
 - Até o relator decidir | Não precisa pagar o preparo
 ! alerta | <b>Multa processual não entra na gratuidade.</b> A pessoa paga ao final (art. 98, § 4º).
-p Pode ser parcial | O juiz pode reduzir ou parcelar despesas.
+p Mudou em setembro de 2026 | Antes, a declaração da pessoa natural bastava. O 1º grau dos Juizados ficou fora da decisão.
 p É pessoal | Não passa para o herdeiro nem para o litisconsorte sem novo pedido.
 p Má-fé custa caro | Revogado o benefício por má-fé, a multa vai até dez vezes o valor das despesas.
-r Pessoa natural declara. // Pessoa jurídica prova.
+r Até cinco mil, presume. // Acima disso, prova.
 
 = litisconsorcio-e-terceiros | terra | pessoas | Processo Civil | Litisconsórcio | e terceiros | Litisconsórcio e intervenção de terceiros
 s Mais de uma pessoa no mesmo lado e quem entra depois
