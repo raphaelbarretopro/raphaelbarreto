@@ -981,7 +981,7 @@ html:not(.vivo) .avatar::before,html:not(.vivo) .cert-hero *,html:not(.vivo) .ce
     </div>
     <script>(()=>{const q=new URLSearchParams(location.search),p=q.get("painel")||"",t=q.get("topico")||"";if(/^[a-z0-9-]+\/[a-z0-9-]+$/.test(p)){const ok=/^[0-9a-f]{8}\d*$/.test(t),v=document.getElementById("rsVolta"),r=document.getElementById("rsQ");v.href="/concursos/"+p+"/"+(ok?"?t="+t:"");v.hidden=false;r.href+="&painel="+p+(ok?"&topico="+t:"")+(/^[A-Za-zÀ-ú ]+$/.test(q.get("banca")||"")?"&banca="+encodeURIComponent(q.get("banca")):"")}
       // O botão de questões só aparece se já houver questão do assunto (e da banca, para quem veio do painel)
-      const A=["Interpretação de textos"],b=q.get("painel")&&q.get("banca");addEventListener("rb:pronto",()=>window.CONTA&&CONTA.rpc("questoes_indice").then(l=>{const n=l.filter(x=>A.includes(x.assunto)&&(!b||x.banca===b)).length;if(n){const e=document.getElementById("rsQ");e.hidden=false;e.textContent="Resolver "+n+(n>1?" questões":" questão")}}).catch(()=>{}))})()</script>
+      const A=["Interpretação de textos"],b=q.get("painel")&&q.get("banca");addEventListener("rb:pronto",()=>window.CONTA&&CONTA.rpc("questoes_indice").then(l=>{const n=l.filter(x=>(x.situacao||"valida")==="valida"&&(x.assuntos||[x.assunto]).some(a=>A.includes(a))&&(!b||x.banca===b)).length;if(n){const e=document.getElementById("rsQ");e.hidden=false;e.textContent="Resolver "+n+(n>1?" questões":" questão")}}).catch(()=>{}))})()</script>
   </main>
   <footer class="footer">
     <div class="social" id="social"></div>

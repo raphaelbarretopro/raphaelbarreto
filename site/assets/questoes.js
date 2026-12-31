@@ -34,16 +34,23 @@
   catch (e) { $("#bqTotal").textContent = "Questões"; $("#bqLista").innerHTML = `<div class="sq"><p>${falha(e)}</p><button type="button" class="btn btn-primary" onclick="location.reload()">Tentar de novo</button></div>`; return; }
 
   const norm = (s) => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-  todas.forEach(q => q._t = norm([q.disciplina, q.assunto, q.banca, q.concurso, q.cargo, q.ano].join(" ")));
+  todas.forEach(q => {
+    q.assuntos = q.assuntos || [q.assunto]; q.cargos = q.cargos || [q.cargo]; q.orgao = q.orgao || q.concurso; q.situacao = q.situacao || "valida";
+    q._t = norm([q.disciplina, ...q.assuntos, q.banca, q.orgao, q.concurso, ...q.cargos, q.ano].join(" "));
+  });
+  const ESTADO = { desatualizada: "Desatualizada", anulada: "Anulada" };
   const situacao = (q) => { const f = feitas[q.id]; return !f ? "nova" : f.ok ? "certa" : "errada"; };
   const CAMPOS = {
     trilha: (q, v) => q.trilhas.includes(v), origem: (q, v) => q.origem === v, banca: (q, v) => q.banca === v, concurso: (q, v) => q.concurso === v,
-    ano: (q, v) => String(q.ano) === v, disciplina: (q, v) => q.disciplina === v, assunto: (q, v) => q.assunto === v, situacao: (q, v) => v === "revisar" ? revisar(q.id) : situacao(q) === v, dia: (q) => !!dia && q.id === dia.id,
-    temas: (q, v) => v.split("|").includes(q.assunto),   // assuntos de um tópico do edital
+    ano: (q, v) => String(q.ano) === v, disciplina: (q, v) => q.disciplina === v, assunto: (q, v) => q.assuntos.includes(v), orgao: (q, v) => q.orgao === v, cargo: (q, v) => q.cargos.includes(v), nivel: (q, v) => q.nivel === v,
+    estado: (q, v) => v === "todas" || q.situacao === v, situacao: (q, v) => v === "revisar" ? q.situacao === "valida" && revisar(q.id) : situacao(q) === v, dia: (q) => !!dia && q.id === dia.id,
+    temas: (q, v) => v.split("|").some(a => q.assuntos.includes(a)),   // assuntos de um tópico do edital
     busca: (q, v) => norm(v).split(/\s+/).filter(Boolean).every(p => q._t.includes(p)),
   };
-  const valor = { concurso: q => q.concurso, banca: q => q.banca, ano: q => q.ano, disciplina: q => q.disciplina, assunto: q => q.assunto };
-  const NOMES = { trilha: { ti: "Cargo de TI", info: "Informática na prova" }, origem: { prova: "Provas reais", inedita: "Inéditas" }, dia: { hoje: "Questão do dia" }, situacao: { revisar: "Para revisar hoje", nova: "Não respondidas", errada: "Que eu errei", certa: "Que eu acertei" } };
+  const valor = { disciplina: q => [q.disciplina], assunto: q => q.assuntos, banca: q => [q.banca], orgao: q => [q.orgao], ano: q => [q.ano], cargo: q => q.cargos, nivel: q => q.nivel ? [q.nivel] : [] };
+  // Em que disciplina mostrar cada assunto: a que mais usa o assunto como principal
+  const casa = {}; { const c = {}; todas.forEach(q => q.assuntos.forEach((a, i) => { const x = c[a] = c[a] || {}; x[q.disciplina] = (x[q.disciplina] || 0) + (i ? 1 : 1000); })); for (const a in c) casa[a] = Object.keys(c[a]).sort((x, y) => c[a][y] - c[a][x])[0]; }
+  const NOMES = { nivel: { medio: "Nível médio", superior: "Nível superior" }, estado: { todas: "Todas as situações", desatualizada: "Só desatualizadas", anulada: "Só anuladas" }, trilha: { ti: "Cargo de TI", info: "Informática na prova" }, origem: { prova: "Provas reais", inedita: "Inéditas" }, dia: { hoje: "Questão do dia" }, situacao: { revisar: "Para revisar hoje", nova: "Não respondidas", errada: "Que eu errei", certa: "Que eu acertei" } };
   const F = {};
   if (innerWidth < 700) $("#bqDet").open = false;
   new URLSearchParams(location.search).forEach((v, k) => { if (CAMPOS[k] && v) F[k] = v.slice(0, k === "temas" ? 900 : 80); });
@@ -51,7 +58,8 @@
   const qs = new URLSearchParams(location.search), painel = /^[a-z0-9-]+\/[a-z0-9-]+$/.test(qs.get("painel") || "") ? { painel: qs.get("painel"), ...(/^[0-9a-f]{8}\d*$/.test(qs.get("topico") || "") ? { topico: qs.get("topico") } : {}) } : null;
   if (painel) raiz.insertAdjacentHTML("afterbegin", `<div class="ct-faixa"><p>Suas respostas entram no painel do concurso.</p><div class="ct-acoes"><a class="btn btn-ghost" href="/concursos/${painel.painel}/${painel.topico ? `?t=${painel.topico}` : ""}">← Voltar ao painel</a></div></div>`);
   const nomeF = (k) => k === "temas" ? "Tópico: " + F.temas.split("|").slice(0, 2).join(", ") + (F.temas.split("|").length > 2 ? "…" : "") : (NOMES[k] || {})[F[k]] || F[k];
-  const passa = (q, menos) => Object.keys(F).every(k => k === menos || CAMPOS[k](q, F[k]));
+  // Desatualizadas e anuladas ficam de fora até a pessoa pedir
+  const passa = (q, menos) => (F.estado || q.situacao === "valida") && Object.keys(F).every(k => k === menos || CAMPOS[k](q, F[k]));
 
   let lista = [], pos = 0, sessao = {};
   const plural = (n) => `${n} ${n === 1 ? "questão" : "questões"}`;
@@ -59,21 +67,24 @@
   function pintarFiltros() {
     for (const k in valor) {
       const base = todas.filter(q => passa(q, k)), n = {};
-      base.forEach(q => n[valor[k](q)] = (n[valor[k](q)] || 0) + 1);
+      base.forEach(q => valor[k](q).forEach(v => n[v] = (n[v] || 0) + 1));
       if (F[k] && !n[F[k]]) n[F[k]] = 0;
       const ops = Object.keys(n).sort((a, b) => k === "ano" ? b - a : a.localeCompare(b, "pt-BR"));
       const s = $(`#bq-${k}`);
-      s.innerHTML = `<option value="">${esc(s.dataset.todos)}</option>` + ops.map(o => `<option value="${esc(o)}">${esc(o)} (${n[o]})</option>`).join("");
+      const op = (o) => `<option value="${esc(o)}">${esc((NOMES[k] || {})[o] || o)} (${n[o]})</option>`;
+      // Assunto aparece dentro da disciplina, como nas árvores dos grandes sites
+      const grupos = k === "assunto" && !F.disciplina ? [...new Set(ops.map(o => casa[o] || "Outros"))].sort((a, b) => a.localeCompare(b, "pt-BR")) : null;
+      s.innerHTML = `<option value="">${esc(s.dataset.todos)}</option>` + (grupos ? grupos.map(g => `<optgroup label="${esc(g)}">${ops.filter(o => (casa[o] || "Outros") === g).map(op).join("")}</optgroup>`).join("") : ops.map(op).join(""));
       s.value = F[k] || "";
     }
-    $("#bq-situacao").value = F.situacao || "";
+    $("#bq-situacao").value = F.situacao || ""; $("#bq-estado").value = F.estado || "";
     if (document.activeElement !== $("#bq-busca")) $("#bq-busca").value = F.busca || "";
     $$("[data-chip]", raiz).forEach(b => b.setAttribute("aria-pressed", String((F[b.dataset.chip] || "") === b.dataset.v)));
     const ativos = Object.keys(F);
     $("#bqAtivos").innerHTML = ativos.map(k => `<button type="button" class="bq-tag" data-tirar="${k}" aria-label="Tirar filtro ${esc(nomeF(k))}">${esc(nomeF(k))} ✕</button>`).join("")
       + (ativos.length ? '<button type="button" class="bq-limpar" data-limpar>Limpar filtros</button>' : "");
     $("#bqTotal").textContent = plural(lista.length);
-    const nrev = todas.filter(q => revisar(q.id)).length, b = $("#bqAtalhos");
+    const nrev = todas.filter(q => CAMPOS.situacao(q, "revisar")).length, b = $("#bqAtalhos");
     b.innerHTML = (dia ? `<button type="button" class="bq-atalho" data-so="dia" data-v="hoje" aria-pressed="${!!F.dia}"><b>Questão do dia</b><span>${dia.dia.slice(8)}/${dia.dia.slice(5, 7)}</span></button>` : "")
       + `<button type="button" class="bq-atalho" data-so="situacao" data-v="revisar" aria-pressed="${F.situacao === "revisar"}"><b>Revisão de hoje</b><span>${nrev ? plural(nrev) : "em dia"}</span></button>`;
     $("#bqMais").textContent = `Mais filtros${ativos.filter(k => !["trilha", "origem", "dia"].includes(k)).length ? " (em uso)" : ""}`;
@@ -198,33 +209,35 @@
     const real = q.origem === "prova", s = situacao(q);
     alvo.innerHTML = `<article class="sq respondivel">
       <small>${pos + 1} de ${lista.length}${s === "nova" ? "" : s === "certa" ? " · você já acertou esta" : " · você já errou esta"}</small>
-      <div class="bq-tags">${real ? tag("origem", "prova", "Prova real") : `<button type="button" class="bq-tag bq-ined" data-f="origem" data-v="inedita">Inédita, estilo ${esc(q.banca)}</button>`}${real ? tag("banca", q.banca) : ""}${tag("concurso", q.concurso)}${tag("disciplina", q.disciplina)}${tag("assunto", q.assunto)}</div>
+      <div class="bq-tags">${real ? tag("origem", "prova", "Prova real") : `<button type="button" class="bq-tag bq-ined" data-f="origem" data-v="inedita">Inédita, estilo ${esc(q.banca)}</button>`}${real ? tag("banca", q.banca) : ""}${tag("concurso", q.concurso)}${tag("disciplina", q.disciplina)}${q.assuntos.map(a => tag("assunto", a)).join("")}</div>
+      ${ESTADO[q.situacao] ? `<p class="bq-estado"><b>${ESTADO[q.situacao]}.</b> ${q.situacao === "anulada" ? "A banca anulou esta questão. Ela não conta nos seus acertos." : "A resposta valia na época da prova. Veja na explicação o que mudou. Ela não entra na sua revisão nem no painel dos concursos."}</p>` : ""}
       ${q.antes.length ? `<div class="sq-ctx">${q.antes.map(bloco).join("")}</div>` : ""}
       <h2 tabindex="-1">${esc(q.pergunta)}</h2>
       <ul class="sq-ops">${q.ops.map((o, i) => `<li><button type="button" class="sq-op" data-i="${i}"><i>${letras(q)[i]}</i><span>${esc(o)}</span></button></li>`).join("")}</ul>
       <p class="sq-aviso" role="status"></p>
       <div class="bq-expl" hidden><p></p></div><p class="bq-rev" hidden></p>${F.dia ? `<button type="button" class="btn btn-ghost bq-comp" data-imagem>Compartilhar a questão do dia</button>` : ""}
-      <p class="bq-fonte">${real ? `${esc(q.banca)}, ${esc(q.concurso)}, ${esc(q.cargo)}, questão ${q.numero} (${esc(q.caderno)}).` : `Questão criada para este site com base no edital ${esc(q.concurso)} (${esc(q.cargo)}). Não é da ${esc(q.banca)}.`} <a href="${esc(q.pagina)}" target="_blank" rel="noopener">Página oficial ↗</a></p>
+      <p class="bq-fonte">${real ? `${esc(q.banca)}, ${esc(q.concurso)}, ${esc(q.cargos.join("; "))}, questão ${q.numero} (${esc(q.caderno)}).` : `Questão criada para este site com base no edital ${esc(q.concurso)} (${esc(q.cargos.join("; "))}). Não é da ${esc(q.banca)}.`} <a href="${esc(q.pagina)}" target="_blank" rel="noopener">Página oficial ↗</a></p>
       <div class="bq-nav"><button type="button" class="btn btn-ghost" data-ir="-1"${pos ? "" : " disabled"}>← Anterior</button><button type="button" class="btn btn-ghost" data-ir="1">${pos === lista.length - 1 ? "Ver resultado" : "Pular →"}</button></div>
     </article>`;
     if (sessao[q.id] != null) revelar(q, sessao[q.id]);
     if (foco) { scrollTo({ top: alvo.getBoundingClientRect().top + scrollY - 90, behavior: "instant" }); $("h2", alvo).focus({ preventScroll: true }); }
   }
   function revelar(q, i) {
-    const a = $("#bqLista"), ok = i === q.certa;
-    $$(".sq-op", a).forEach((b, j) => { b.setAttribute("aria-disabled", "true"); if (j === q.certa) b.classList.add("ok"); else if (j === i) b.classList.add("erro"); });
-    $(".sq-aviso", a).textContent = ok ? "✓ Você acertou." : `✗ Não foi dessa vez. ${q.formato === "ce" ? `O item está ${q.certa ? "errado" : "certo"}.` : `A certa é a ${letras(q)[q.certa]}.`}`;
+    const a = $("#bqLista"), ok = i === q.certa, nula = q.situacao === "anulada";
+    $$(".sq-op", a).forEach((b, j) => { b.setAttribute("aria-disabled", "true"); if (nula) return; if (j === q.certa) b.classList.add("ok"); else if (j === i) b.classList.add("erro"); });
+    $(".sq-aviso", a).textContent = nula ? "Questão anulada: não há resposta certa." : ok ? "✓ Você acertou." : `✗ Não foi dessa vez. ${q.formato === "ce" ? `O item está ${q.certa ? "errado" : "certo"}.` : `A certa é a ${letras(q)[q.certa]}.`}`;
     $(".bq-expl p", a).innerHTML = `<b>Explicação.</b> ${esc(q.expl)}`; $(".bq-expl", a).hidden = false;
     const f = feitas[q.id], rv = $(".bq-rev", a);
     if (f && f.et) { rv.textContent = `Volta para a sua revisão em ${f.px.slice(8)}/${f.px.slice(5, 7)}.`; rv.hidden = false; }
     const p = $('[data-ir="1"]', a); p.className = "btn btn-primary"; p.textContent = pos === lista.length - 1 ? "Ver resultado →" : "Próxima →";
   }
   function resultado() {
-    const r = lista.filter(q => sessao[q.id] != null), ok = r.filter(q => sessao[q.id] === q.certa).length, d = {};
+    const r = lista.filter(q => sessao[q.id] != null && q.situacao !== "anulada"), ok = r.filter(q => sessao[q.id] === q.certa).length, d = {};
+    const pulou = lista.filter(q => sessao[q.id] == null).length;
     r.forEach(q => { const x = d[q.disciplina] = d[q.disciplina] || [0, 0]; x[1]++; if (sessao[q.id] === q.certa) x[0]++; });
     $("#bqLista").innerHTML = `<section class="sq-res" tabindex="-1"><h2>Seu resultado</h2>
-      ${r.length ? `<p class="sq-nota"><b>${Math.round(ok / r.length * 100)}%</b><span>Você acertou ${ok} de ${r.length}${r.length < lista.length ? ` e pulou ${lista.length - r.length}` : ""}.</span></p>
-      <ul class="sq-areas">${Object.keys(d).map(k => { const v = Math.round(d[k][0] / d[k][1] * 100); return `<li><p><span>${esc(k)}</span><b>${v}%</b></p><div class="sq-barra" aria-hidden="true"><i style="width:${v}%"></i></div><small>${d[k][0]} de ${d[k][1]} certas</small></li>`; }).join("")}</ul>` : "<p>Você pulou todas as questões deste filtro.</p>"}
+      ${r.length ? `<p class="sq-nota"><b>${Math.round(ok / r.length * 100)}%</b><span>Você acertou ${ok} de ${r.length}${pulou ? ` e pulou ${pulou}` : ""}.</span></p>
+      <ul class="sq-areas">${Object.keys(d).map(k => { const v = Math.round(d[k][0] / d[k][1] * 100); return `<li><p><span>${esc(k)}</span><b>${v}%</b></p><div class="sq-barra" aria-hidden="true"><i style="width:${v}%"></i></div><small>${d[k][0]} de ${d[k][1]} certas</small></li>`; }).join("")}</ul>` : `<p>${pulou === lista.length ? "Você pulou todas as questões deste filtro." : "Questão anulada não conta na nota."}</p>`}
       <div class="cta-row">${ok < r.length ? '<button type="button" class="btn btn-primary" data-erradas>Revisar as que errei</button>' : ""}<button type="button" class="btn btn-ghost" data-denovo>Refazer estas</button><button type="button" class="btn btn-ghost" data-limpar>Limpar filtros</button></div>${!conv.fim && r.length >= 5 && conv.n - conv.visto >= 5 ? convite() : ""}</section>`;
     scrollTo({ top: $("#bqLista").getBoundingClientRect().top + scrollY - 90, behavior: "instant" });
     $(".sq-res", raiz).focus({ preventScroll: true });
@@ -247,7 +260,7 @@
     else if (b.classList.contains("sq-op")) {
       const q = lista[pos]; if (sessao[q.id] != null || b.closest("[aria-busy]")) return;
       const i = +d.i, alvo = $("#bqLista"), minha = vez;
-      if (q.certa == null) {
+      if (q.expl == null) {
         alvo.setAttribute("aria-busy", "true"); b.setAttribute("aria-pressed", "true"); $(".sq-aviso", alvo).textContent = "Conferindo…";
         try { Object.assign(q, await rpc("questao_responder", { p_id: q.id, p_escolha: i })); }
         catch (er) { if (minha === vez) { alvo.removeAttribute("aria-busy"); b.removeAttribute("aria-pressed"); $(".sq-aviso", alvo).textContent = falha(er); } return; }
@@ -256,7 +269,10 @@
       }
       const ok = i === q.certa;
       if (!Object.keys(sessao).length) track("questoes_inicio", { banca: F.banca || "todas" });
-      sessao[q.id] = i; feitas[q.id] = agendar({ ...feitas[q.id], ok: ok ? 1 : 0 }, ok); salvar(); anotarDia(ok); revelar(q, i);
+      sessao[q.id] = i;
+      if (q.situacao === "valida") { feitas[q.id] = agendar({ ...feitas[q.id], ok: ok ? 1 : 0 }, ok); salvar(); anotarDia(ok); }
+      else if (q.situacao === "desatualizada") { feitas[q.id] = { ok: ok ? 1 : 0 }; salvar(); }
+      revelar(q, i);
       conv.n = (conv.n || 0) + 1; guardaConv();
       if (!conv.fim && conv.n - conv.visto >= CADA) $(".bq-nav", raiz).insertAdjacentHTML("beforebegin", convite());
     }

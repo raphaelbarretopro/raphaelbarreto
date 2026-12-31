@@ -26,9 +26,9 @@
   /* Liga o banco aos tópicos: questão -> banca do concurso -> assunto -> tópicos que cobram o assunto.
      Questão de outra banca nunca entra, nem no placar nem nos indicadores. */
   const ligar = () => {
-    const por = {}, dela = banco.filter(q => q.banca === C.banca);
+    const por = {}, dela = banco.filter(q => q.banca === C.banca && (q.situacao || "valida") === "valida");
     $$(".ed-origem button").forEach(b => { const n = dela.filter(q => !b.dataset.o || q.origem === b.dataset.o).length; b.textContent = `${{ prova: "Provas reais", inedita: "Inéditas" }[b.dataset.o] || "Todas"} (${n})`; });
-    dela.filter(q => !origem || q.origem === origem).forEach(q => (por[q.assunto] = por[q.assunto] || []).push(q.id));
+    dela.filter(q => !origem || q.origem === origem).forEach(q => (q.assuntos || [q.assunto]).forEach(a => (por[a] = por[a] || []).push(q.id)));
     T.forEach(t => t.q = [...new Set(t.a.flatMap(x => por[x] || []))]);
   };
   async function doBanco() {

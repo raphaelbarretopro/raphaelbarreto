@@ -138,4 +138,12 @@ def conferir(questoes):
         if b is None: r.append(f"{q['id']}: banca “{q['banca']}” não está em BANCAS (temas.py). Aceitas: {', '.join(BANCAS)}")
         elif q["formato"] not in b: r.append(f"{q['id']}: a {q['banca']} não usa o formato “{q['formato']}”")
         elif len(q["ops"]) != b[q["formato"]]: r.append(f"{q['id']}: a {q['banca']} usa {b[q['formato']]} alternativas neste formato, e a questão tem {len(q['ops'])}")
-    return r + [f"{q['id']}: assunto “{q['assunto']}” não está no catálogo (temas.py). Sugestões: {', '.join(sugerir(q['assunto'] + ' ' + q['pergunta'])) or 'nenhuma'}" for q in questoes if q["assunto"] not in TODOS]
+        todos = [q["assunto"], *q["outros_assuntos"]]
+        if len(set(todos)) != len(todos): r.append(f"{q['id']}: assunto repetido")
+        for a in todos:
+            if a not in TODOS: r.append(f"{q['id']}: assunto “{a}” não está no catálogo (temas.py). Sugestões: {', '.join(sugerir(a + ' ' + q['pergunta'])) or 'nenhuma'}")
+        if not q["orgao"] or not q["cargos"]: r.append(f"{q['id']}: falta o órgão ou o cargo")
+        if q["nivel"] not in ("medio", "superior"): r.append(f"{q['id']}: nível deve ser medio ou superior")
+        if q["situacao"] not in ("valida", "desatualizada", "anulada"): r.append(f"{q['id']}: situação “{q['situacao']}” não existe")
+        if (q["certa"] is None) != (q["situacao"] == "anulada"): r.append(f"{q['id']}: só questão anulada fica sem gabarito")
+    return r

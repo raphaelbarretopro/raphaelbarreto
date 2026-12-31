@@ -1047,7 +1047,7 @@ def pagina_questoes():
     <section class="hero hero-guide">
       <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a><span>/</span><b>Questões</b></nav>
       <h1>Questões de <span class="grad">concurso</span></h1>
-      <p class="lead">Filtre por banca, concurso, ano ou assunto e comece a treinar. Há questões de provas reais e inéditas, todas com explicação.</p>
+      <p class="lead">Escolha a disciplina e o assunto, filtre por banca, órgão ou ano e comece a treinar. Há questões de provas reais e inéditas, todas com explicação.</p>
     </section>
     <div class="sq-wrap" id="banco">
       <div class="ct-faixa" id="ctFaixa" hidden></div>
@@ -1056,8 +1056,9 @@ def pagina_questoes():
         <div class="bq-linha" role="group" aria-label="Trilha"><span>Trilha</span>{chip("trilha", "", "Todas")}{chip("trilha", "ti", "Cargo de TI")}{chip("trilha", "info", "Informática na prova")}</div>
         <div class="bq-linha" role="group" aria-label="Origem"><span>Origem</span>{chip("origem", "", "Todas")}{chip("origem", "prova", "Provas reais")}{chip("origem", "inedita", "Inéditas")}</div>
         <details id="bqDet" open><summary id="bqMais">Mais filtros</summary>
-          <div class="bq-grade">{sel("banca", "Banca", "Todas as bancas")}{sel("concurso", "Concurso", "Todos os concursos")}{sel("ano", "Ano", "Todos os anos")}{sel("disciplina", "Disciplina", "Todas as disciplinas")}{sel("assunto", "Assunto", "Todos os assuntos")}
+          <div class="bq-grade">{sel("disciplina", "Disciplina", "Todas as disciplinas")}{sel("assunto", "Assunto", "Todos os assuntos")}{sel("banca", "Banca", "Todas as bancas")}{sel("orgao", "Órgão", "Todos os órgãos")}{sel("ano", "Ano", "Todos os anos")}{sel("cargo", "Cargo", "Todos os cargos")}{sel("nivel", "Escolaridade", "Todos os níveis")}
             <label>Minhas respostas<select id="bq-situacao"><option value="">Todas</option><option value="revisar">Para revisar hoje</option><option value="nova">Não respondidas</option><option value="errada">Que eu errei</option><option value="certa">Que eu acertei</option></select></label>
+            <label>Situação da questão<select id="bq-estado"><option value="">Só válidas</option><option value="todas">Incluir desatualizadas e anuladas</option><option value="desatualizada">Só desatualizadas</option><option value="anulada">Só anuladas</option></select></label>
             <label>Buscar palavra<input id="bq-busca" type="search" placeholder="Ex.: LGPD" autocomplete="off"></label></div>
         </details>
       </div>
@@ -1069,6 +1070,8 @@ def pagina_questoes():
         <p><b>Concursos:</b> DATAPREV 2026 (FGV) e questões inéditas com base no edital do Banco Central 2026.</p></section>
       <section class="block"><h2>Como funciona a revisão</h2>
         <p>Errou uma questão? Ela volta no dia seguinte. Se você acertar na revisão, ela volta em 7 dias e depois em 30. Errou de novo, o ciclo recomeça.</p></section>
+      <section class="block"><h2>Desatualizada ou anulada?</h2>
+        <p><b>Desatualizada:</b> a lei, a norma ou o produto mudou depois da prova. <b>Anulada:</b> a banca cancelou a questão. As duas ficam escondidas. Para ver, mude o filtro “Situação da questão”.</p></section>
       <section class="block"><h2>Prova real ou inédita?</h2>
         <p><b>Prova real:</b> texto da banca, com crédito, número da questão e gabarito definitivo.</p>
         <p><b>Inédita:</b> escrita para este site a partir do edital, nos formatos que a banca usa. Não é da banca e não prevê o que vai cair.</p>

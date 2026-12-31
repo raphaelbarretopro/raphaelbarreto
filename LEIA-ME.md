@@ -182,6 +182,8 @@ Quando alguém compartilha uma página, aparece a imagem de `site/assets/og/<có
 - Estrutura e regras de acesso: `supabase/questoes.sql`. Rode uma vez no SQL Editor. Se rodar o `social.sql` de novo, rode este depois.
 - Conteúdo: pasta privada `banco-questoes-privado`. Rode `python gera_carga.py` e cole `carga-questoes.sql` no SQL Editor.
 - Limite por endereço de internet: tabela `questoes_config` (`por_hora`, `por_dia`).
+- Organização: disciplina > assunto principal, mais as etiquetas `outros_assuntos`, `banca`, `orgao`, `ano`, `cargos`, `nivel` (medio, superior) e `situacao` (valida, desatualizada, anulada). Só as válidas aparecem por padrão, entram no painel dos concursos e na questão do dia.
+- Anulada: `certa` vazia e o motivo na explicação. Desatualizada: a explicação diz o que mudou.
 - Os filtros ficam no endereço. Exemplo para a bio: `/questoes/?banca=FGV&trilha=info`.
 
 ### Login com Google (/minha-conta/)

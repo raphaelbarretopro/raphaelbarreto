@@ -13,24 +13,41 @@ create table if not exists public.questoes (
   origem      text not null check (origem in ('prova','inedita')),
   trilhas     text[] not null check (cardinality(trilhas) > 0 and trilhas <@ array['ti','info']),
   banca       text not null,
+  orgao       text not null default '',                 -- só o órgão, sem o ano: junta as provas de anos e bancas diferentes
   concurso    text not null,
   ano         int  not null check (ano between 1990 and 2100),
-  cargo       text not null default '',
+  cargos      text[] not null default '{}',             -- a mesma questão pode ter caído para vários cargos
+  nivel       text check (nivel in ('medio','superior')),
   numero      int,
   caderno     text not null default '',
   pagina      text not null default '',
   disciplina  text not null,
-  assunto     text not null,
+  assunto     text not null,                            -- o principal
+  outros_assuntos text[] not null default '{}',         -- os demais que a questão cobra
+  situacao    text not null default 'valida' check (situacao in ('valida','desatualizada','anulada')),
   formato     text not null default 'ae' check (formato in ('ae','ce')),
   antes       jsonb not null default '[]',
   pergunta    text not null,
   ops         jsonb not null,
-  certa       int  not null,
+  certa       int,                                      -- vazia só em questão anulada
   expl        text not null,
   atualizada  timestamptz not null default now(),
   check (jsonb_array_length(ops) = case formato when 'ce' then 2 else 5 end and certa >= 0 and certa < jsonb_array_length(ops)),
   check (origem = 'inedita' or numero is not null)
 );
+
+-- Banco criado antes de 31/12/2026: acrescenta as colunas novas e aproveita o que já existe.
+alter table public.questoes add column if not exists orgao text not null default '', add column if not exists cargos text[] not null default '{}',
+  add column if not exists nivel text check (nivel in ('medio','superior')), add column if not exists outros_assuntos text[] not null default '{}',
+  add column if not exists situacao text not null default 'valida' check (situacao in ('valida','desatualizada','anulada'));
+alter table public.questoes alter column certa drop not null;
+alter table public.questoes drop constraint if exists questoes_gabarito;
+alter table public.questoes add constraint questoes_gabarito check (situacao = 'anulada' or certa is not null);
+do $$ begin
+  if exists (select 1 from information_schema.columns where table_schema = 'public' and table_name = 'questoes' and column_name = 'cargo') then
+    execute 'update public.questoes set cargos = array[cargo] where cargos = ''{}'' and cargo <> ''''';
+  end if;
+end $$;
 
 -- Contador por endereço e por hora. Guarda só um código embaralhado, nunca o endereço, e apaga depois de 2 dias.
 create table if not exists public.questoes_acessos (
@@ -90,8 +107,9 @@ end $$;
 -- Só etiquetas, para montar os filtros. Sem enunciado, alternativas ou gabarito.
 create or replace function public.questoes_indice() returns json
 language sql stable security definer set search_path = '' as $$
-  select coalesce(json_agg(json_build_object('id', id, 'origem', origem, 'trilhas', trilhas, 'banca', banca, 'concurso', concurso, 'ano', ano,
-    'cargo', cargo, 'disciplina', disciplina, 'assunto', assunto, 'formato', formato) order by origem desc, ano desc, concurso, numero nulls last, id), '[]'::json)
+  select coalesce(json_agg(json_build_object('id', id, 'origem', origem, 'trilhas', trilhas, 'banca', banca, 'orgao', orgao, 'concurso', concurso, 'ano', ano,
+    'cargo', array_to_string(cargos, '; '), 'cargos', cargos, 'nivel', nivel, 'disciplina', disciplina, 'assunto', assunto, 'assuntos', assunto || outros_assuntos,
+    'situacao', situacao, 'formato', formato) order by origem desc, ano desc, concurso, numero nulls last, id), '[]'::json)
   from public.questoes where publicada
 $$;
 
@@ -110,13 +128,13 @@ create or replace function public.questao_do_dia() returns json
 language plpgsql security definer set search_path = '' as $$
 declare h date := (now() at time zone 'America/Sao_Paulo')::date; v text;
 begin
-  select d.questao into v from public.questoes_dia d join public.questoes q on q.id = d.questao and q.publicada where d.dia = h;
+  select d.questao into v from public.questoes_dia d join public.questoes q on q.id = d.questao and q.publicada and q.situacao = 'valida' where d.dia = h;
   if v is null then
     select q.id into v from public.questoes q left join (select questao, max(dia) as saiu from public.questoes_dia group by 1) d on d.questao = q.id
-      where q.publicada order by d.saiu nulls first, (length(q.antes::text) + length(q.pergunta) + length(q.ops::text) > 900), md5(q.id || h::text) limit 1;
+      where q.publicada and q.situacao = 'valida' order by d.saiu nulls first, (length(q.antes::text) + length(q.pergunta) + length(q.ops::text) > 900), md5(q.id || h::text) limit 1;
     if v is null then return null; end if;
     insert into public.questoes_dia as x (dia, questao) values (h, v)
-      on conflict (dia) do update set questao = case when exists (select 1 from public.questoes q where q.id = x.questao and q.publicada) then x.questao else excluded.questao end
+      on conflict (dia) do update set questao = case when exists (select 1 from public.questoes q where q.id = x.questao and q.publicada and q.situacao = 'valida') then x.questao else excluded.questao end
       returning questao into v;
   end if;
   return json_build_object('id', v, 'dia', h);
@@ -124,15 +142,18 @@ end $$;
 
 create or replace function public.questao_responder(p_id text, p_escolha int) returns json
 language plpgsql security definer set search_path = '' as $$
-declare r json; h date := (now() at time zone 'America/Sao_Paulo')::date;
+declare r json; v_sit text; h date := (now() at time zone 'America/Sao_Paulo')::date;
 begin
   perform public._questoes_limite();
-  select json_build_object('certa', certa, 'expl', expl) into r
+  select json_build_object('certa', certa, 'expl', expl), situacao into r, v_sit
     from public.questoes where id = p_id and publicada and p_escolha >= 0 and p_escolha < jsonb_array_length(ops);
   if r is null then raise exception 'resposta invalida'; end if;
-  if auth.uid() is not null then
+  -- Anulada não tem gabarito: não entra no histórico. Desatualizada entra, mas não volta para revisão.
+  if auth.uid() is not null and v_sit <> 'anulada' then
     insert into public.respostas (usuario, questao, escolha, acertou) values (auth.uid(), p_id, p_escolha, p_escolha = (r->>'certa')::int);
-    if p_escolha <> (r->>'certa')::int then
+    if v_sit <> 'valida' then
+      delete from public.revisoes where usuario = auth.uid() and questao = p_id;
+    elsif p_escolha <> (r->>'certa')::int then
       insert into public.revisoes (usuario, questao, etapa, prox) values (auth.uid(), p_id, 1, h + 1)
         on conflict (usuario, questao) do update set etapa = 1, prox = excluded.prox;
     else
@@ -153,8 +174,10 @@ begin
   return json_build_object(
     'questoes', (select coalesce(json_agg(json_build_object('id', x.questao, 'ok', x.acertou, 'em', x.em, 'vezes', x.vezes)), '[]'::json) from (
       select distinct on (questao) questao, acertou, em, count(*) over (partition by questao) as vezes
-      from public.respostas where usuario = u order by questao, em desc, id desc) x),
-    'revisoes', (select coalesce(json_agg(json_build_object('id', v.questao, 'etapa', v.etapa, 'prox', v.prox)), '[]'::json) from public.revisoes v where v.usuario = u),
+      from public.respostas where usuario = u and questao not in (select q.id from public.questoes q where q.situacao = 'anulada')
+      order by questao, em desc, id desc) x),
+    'revisoes', (select coalesce(json_agg(json_build_object('id', v.questao, 'etapa', v.etapa, 'prox', v.prox)), '[]'::json) from public.revisoes v
+      join public.questoes q on q.id = v.questao and q.publicada and q.situacao = 'valida' where v.usuario = u),
     'dias', (select coalesce(json_agg(json_build_object('dia', d.dia, 'n', d.n, 'ok', d.ok) order by d.dia), '[]'::json) from (
       select (em at time zone 'America/Sao_Paulo')::date as dia, count(*) as n, count(*) filter (where acertou) as ok
       from public.respostas where usuario = u and em > now() - interval '30 days' group by 1) d));

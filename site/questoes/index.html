@@ -1054,6 +1054,8 @@ fieldset.sq-parte legend{float:none;width:100%;display:contents}
 .bq-atalho b{font:600 16px var(--display)}.bq-atalho span{color:var(--ink2);font-size:14px}
 .bq-atalho[aria-pressed=true]{background:rgba(79,140,255,.32);border-color:#4f8cff}
 .bq-rev{margin:10px 0 0;color:#a9c5ff;font-size:14.5px}.bq-comp{margin-top:14px}
+
+.bq-estado{margin:12px 0 0;padding:10px 14px;border-radius:12px;border:1px solid rgba(251,191,36,.45);background:rgba(251,191,36,.1);font-size:15px;color:var(--ink2)}.bq-estado b{color:var(--ink)}
 </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://raphaelbarreto.com.br/#raphael", "name": "Raphael Barreto", "url": "https://raphaelbarreto.com.br/sobre/", "image": "https://raphaelbarreto.com.br/assets/raphael.webp", "jobTitle": "Microsoft Certified Educator", "description": "Profissional de TI há 21 anos, instrutor no SENAI-RJ (FIRJAN), Microsoft Certified Educator e AWS Academy Educator.", "sameAs": ["https://www.udemy.com/user/raphael-barreto-de-oliveira-2/", "https://www.instagram.com/raphaelbarretopro/", "https://www.linkedin.com/in/raphaelbarretopro/", "https://www.youtube.com/@Raphaelbarretopro"]}, {"@type": "WebSite", "@id": "https://raphaelbarreto.com.br/#site", "name": "Raphael Barreto", "url": "https://raphaelbarreto.com.br/", "inLanguage": "pt-BR", "publisher": {"@id": "https://raphaelbarreto.com.br/#raphael"}}, {"@type": "CollectionPage", "@id": "https://raphaelbarreto.com.br/questoes/#pagina", "url": "https://raphaelbarreto.com.br/questoes/", "name": "Questões de concurso de TI e informática, com filtros", "description": "Questões de TI e de informática para concursos, com filtro por banca, concurso, ano e assunto. Provas reais e inéditas, com explicação. Grátis e sem cadastro.", "inLanguage": "pt-BR", "isPartOf": {"@id": "https://raphaelbarreto.com.br/#site"}}]}</script>
 </head>
@@ -1077,7 +1079,7 @@ fieldset.sq-parte legend{float:none;width:100%;display:contents}
     <section class="hero hero-guide">
       <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a><span>/</span><b>Questões</b></nav>
       <h1>Questões de <span class="grad">concurso</span></h1>
-      <p class="lead">Filtre por banca, concurso, ano ou assunto e comece a treinar. Há questões de provas reais e inéditas, todas com explicação.</p>
+      <p class="lead">Escolha a disciplina e o assunto, filtre por banca, órgão ou ano e comece a treinar. Há questões de provas reais e inéditas, todas com explicação.</p>
     </section>
     <div class="sq-wrap" id="banco">
       <div class="ct-faixa" id="ctFaixa" hidden></div>
@@ -1086,8 +1088,9 @@ fieldset.sq-parte legend{float:none;width:100%;display:contents}
         <div class="bq-linha" role="group" aria-label="Trilha"><span>Trilha</span><button type="button" class="bq-chip" data-chip="trilha" data-v="" aria-pressed="true">Todas</button><button type="button" class="bq-chip" data-chip="trilha" data-v="ti" aria-pressed="false">Cargo de TI</button><button type="button" class="bq-chip" data-chip="trilha" data-v="info" aria-pressed="false">Informática na prova</button></div>
         <div class="bq-linha" role="group" aria-label="Origem"><span>Origem</span><button type="button" class="bq-chip" data-chip="origem" data-v="" aria-pressed="true">Todas</button><button type="button" class="bq-chip" data-chip="origem" data-v="prova" aria-pressed="false">Provas reais</button><button type="button" class="bq-chip" data-chip="origem" data-v="inedita" aria-pressed="false">Inéditas</button></div>
         <details id="bqDet" open><summary id="bqMais">Mais filtros</summary>
-          <div class="bq-grade"><label>Banca<select id="bq-banca" data-todos="Todas as bancas"><option value="">Todas as bancas</option></select></label><label>Concurso<select id="bq-concurso" data-todos="Todos os concursos"><option value="">Todos os concursos</option></select></label><label>Ano<select id="bq-ano" data-todos="Todos os anos"><option value="">Todos os anos</option></select></label><label>Disciplina<select id="bq-disciplina" data-todos="Todas as disciplinas"><option value="">Todas as disciplinas</option></select></label><label>Assunto<select id="bq-assunto" data-todos="Todos os assuntos"><option value="">Todos os assuntos</option></select></label>
+          <div class="bq-grade"><label>Disciplina<select id="bq-disciplina" data-todos="Todas as disciplinas"><option value="">Todas as disciplinas</option></select></label><label>Assunto<select id="bq-assunto" data-todos="Todos os assuntos"><option value="">Todos os assuntos</option></select></label><label>Banca<select id="bq-banca" data-todos="Todas as bancas"><option value="">Todas as bancas</option></select></label><label>Órgão<select id="bq-orgao" data-todos="Todos os órgãos"><option value="">Todos os órgãos</option></select></label><label>Ano<select id="bq-ano" data-todos="Todos os anos"><option value="">Todos os anos</option></select></label><label>Cargo<select id="bq-cargo" data-todos="Todos os cargos"><option value="">Todos os cargos</option></select></label><label>Escolaridade<select id="bq-nivel" data-todos="Todos os níveis"><option value="">Todos os níveis</option></select></label>
             <label>Minhas respostas<select id="bq-situacao"><option value="">Todas</option><option value="revisar">Para revisar hoje</option><option value="nova">Não respondidas</option><option value="errada">Que eu errei</option><option value="certa">Que eu acertei</option></select></label>
+            <label>Situação da questão<select id="bq-estado"><option value="">Só válidas</option><option value="todas">Incluir desatualizadas e anuladas</option><option value="desatualizada">Só desatualizadas</option><option value="anulada">Só anuladas</option></select></label>
             <label>Buscar palavra<input id="bq-busca" type="search" placeholder="Ex.: LGPD" autocomplete="off"></label></div>
         </details>
       </div>
@@ -1099,6 +1102,8 @@ fieldset.sq-parte legend{float:none;width:100%;display:contents}
         <p><b>Concursos:</b> DATAPREV 2026 (FGV) e questões inéditas com base no edital do Banco Central 2026.</p></section>
       <section class="block"><h2>Como funciona a revisão</h2>
         <p>Errou uma questão? Ela volta no dia seguinte. Se você acertar na revisão, ela volta em 7 dias e depois em 30. Errou de novo, o ciclo recomeça.</p></section>
+      <section class="block"><h2>Desatualizada ou anulada?</h2>
+        <p><b>Desatualizada:</b> a lei, a norma ou o produto mudou depois da prova. <b>Anulada:</b> a banca cancelou a questão. As duas ficam escondidas. Para ver, mude o filtro “Situação da questão”.</p></section>
       <section class="block"><h2>Prova real ou inédita?</h2>
         <p><b>Prova real:</b> texto da banca, com crédito, número da questão e gabarito definitivo.</p>
         <p><b>Inédita:</b> escrita para este site a partir do edital, nos formatos que a banca usa. Não é da banca e não prevê o que vai cair.</p>
