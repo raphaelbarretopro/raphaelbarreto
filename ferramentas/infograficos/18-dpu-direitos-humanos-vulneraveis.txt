@@ -270,7 +270,7 @@ f Código de Processo Penal, arts. 226, 240 e 244, no Planalto; decisões do STF
 @ 31/12/2026
 c alerta | Filtragem racial | Suspeito pela cor | A abordagem não pode se basear em raça, cor ou aparência. | STF, HC 208.240
 c olho | Busca pessoal | Precisa de fundada suspeita | Denúncia anônima ou impressão do policial, sozinhas, não bastam. | STJ, RHC 158.580
-c nao | Reconhecimento | Tem rito obrigatório | Foto sozinha não condena. Sem o rito do art. 226, a prova é inválida. | STJ, HC 598.886
+c nao | Reconhecimento | Tem rito obrigatório | Foto sozinha não condena. Sem o rito do art. 226, a prova é inválida. | STJ, Tema 1.258
 > O rito do reconhecimento (art. 226)
 - Descrever | A pessoa conta como era o suspeito
 - Alinhar | Colocar ao lado de pessoas parecidas
