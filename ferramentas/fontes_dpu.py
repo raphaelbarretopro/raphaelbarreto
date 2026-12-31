@@ -1,4 +1,4 @@
-"""Fontes da DPU (Grupos III e IV e Direito Civil). Cada página do Planalto foi aberta e o número da norma conferido em 31/12/2026. referencias.py junta tudo."""
+"""Fontes da DPU (Grupos III e IV, Direito Civil e Processo Civil). Cada página do Planalto foi aberta e o número da norma conferido em 31/12/2026. referencias.py junta tudo."""
 P = "https://www.planalto.gov.br/ccivil_03/"
 F_DPU = {
  "l6683": ("Lei 6.683/1979, anistia", P + "leis/l6683.htm", "lei"),
@@ -142,6 +142,17 @@ F_DPU = {
  "l12318": ("Lei 12.318/2010, alienação parental", P + "_ato2007-2010/2010/lei/l12318.htm", "lei"),
  "l11804": ("Lei 11.804/2008, alimentos gravídicos", P + "_ato2007-2010/2008/lei/l11804.htm", "lei"),
  "d3413": ("Decreto 3.413/2000, Convenção da Haia sobre subtração de crianças", P + "decreto/d3413.htm", "lei"),
+ "l9099": ("Lei 9.099/1995, Juizados Especiais", P + "leis/l9099.htm", "lei"),
+ "l12153": ("Lei 12.153/2009, Juizados Especiais da Fazenda Pública", P + "_ato2007-2010/2009/lei/l12153.htm", "lei"),
+ "l9307": ("Lei 9.307/1996, arbitragem", P + "leis/l9307.htm", "lei"),
+ "l8437": ("Lei 8.437/1992, liminares contra o poder público", P + "leis/l8437.htm", "lei"),
+ "l9494": ("Lei 9.494/1997, tutela contra a Fazenda Pública", P + "leis/l9494.htm", "lei"),
+ "l9469": ("Lei 9.469/1997, intervenção e acordos da União", P + "leis/l9469.htm", "lei"),
+ "l11419": ("Lei 11.419/2006, processo eletrônico", P + "_ato2004-2006/2006/lei/l11419.htm", "lei"),
+ "l15484": ("Lei 15.484/2026, relevância no recurso especial", P + "_ato2023-2026/2026/lei/L15484.htm", "lei"),
+ "l15479": ("Lei 15.479/2026, pensão por transferência automática", P + "_ato2023-2026/2026/lei/L15479.htm", "lei"),
+ "l13876": ("Lei 13.876/2019, perícias em ações do INSS", P + "_ato2019-2022/2019/lei/L13876.htm", "lei"),
+ "ec136": ("Emenda Constitucional 136/2025, precatórios", P + "constituicao/emendas/emc/emc136.htm", "lei"),
 }
 R_DPU = {
  "Constitucional: história constitucional": ["l6683", "l10559", "l12528"],
@@ -272,4 +283,28 @@ R_DPU = {
  "Civil: sucessão legítima": ["cc"],
  "Civil: testamento e inventário": ["cc"],
  "Civil: LINDB e conflito de normas": ["d3413"],
+ "Processo Civil: normas fundamentais": ["cpc"],
+ "Processo Civil: jurisdição": ["cpc"],
+ "Processo Civil: ação": ["cpc"],
+ "Processo Civil: competência": ["cpc", ('cf', 'art109', 'art. 109'), "l13876"],
+ "Processo Civil: processo e negócios processuais": ["cpc"],
+ "Processo Civil: sujeitos do processo": ["cpc", "l1060", "l9469", "l13876"],
+ "Processo Civil: Defensoria Pública no processo": [('cpc', 'art185', 'arts. 185 a 187'), "lc80"],
+ "Processo Civil: atos processuais e prazos": ["cpc", "l11419"],
+ "Processo Civil: tutela provisória": ["cpc", "l8437", "l9494"],
+ "Processo Civil: procedimento comum": ["cpc"],
+ "Processo Civil: provas": ["cpc"],
+ "Processo Civil: sentença e coisa julgada": ["cpc"],
+ "Processo Civil: cumprimento de sentença": ["cpc", "l15479"],
+ "Processo Civil: execução": ["cpc", "l6830", "l14711"],
+ "Processo Civil: Fazenda Pública em juízo": ["cpc", ('cf', 'art100', 'art. 100'), "ec136", "l9469"],
+ "Processo Civil: Juizados Especiais": ["l10259", "l9099", "l12153"],
+ "Processo Civil: conciliação e mediação": ["l13140", "l9307", "cpc"],
+ "Processo Civil: procedimentos especiais": ["cpc", "lrp"],
+ "Processo Civil: ações constitucionais individuais": ["l12016", "l9507", "l13300"],
+ "Processo Civil: processos nos tribunais": ["cpc"],
+ "Processo Civil: precedentes": ["cpc", "l11417", "l15484"],
+ "Processo Civil: teoria dos recursos": ["cpc"],
+ "Processo Civil: recursos em espécie": ["cpc", "l15484", ('cf', 'art105', 'art. 105')],
+ "Processo Civil: processo individual e coletivo": ["cpc"],
 }

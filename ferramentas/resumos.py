@@ -239,7 +239,7 @@ for _r in RESUMOS:
 def resumos_do_topico(texto, assuntos):
     r = [x for rx, x in _T if rx.search(limpo(texto))]
     for a in assuntos: r += [x for x in POR.get(a, []) if x not in r]
-    return r[:3]
+    return r[:4]
 def titulo(r): return f"{r['t'][0]} {r['t'][1]}"
 def poster(r, img=False):
     peg = "".join(f"<li><b>{a}</b>{b}</li>" for a, b in r["peg"])

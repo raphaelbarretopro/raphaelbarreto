@@ -1,0 +1,913 @@
+= processo-civil-normas-fundamentais | azul | balanca | Processo Civil | Normas | fundamentais | Normas fundamentais do processo civil
+s Os primeiros artigos do CPC explicam como todo o resto deve ser lido
+a Processo Civil: normas fundamentais
+f Código de Processo Civil, arts. 1º a 15, 489 e 1.046; Constituição, art. 5º, no Planalto.
+@ 31/12/2026
+# Princípios que mais caem | 6
+- Contraditório | Falar e influenciar a decisão
+- Não surpresa | O juiz ouve antes de decidir
+- Boa-fé | Vale para todos no processo
+- Cooperação | Todos ajudam a chegar ao mérito
+- Paridade de armas | Tratamento equilibrado
+- Tempo razoável | Inclui receber o que ganhou
+t Pode decidir sem ouvir a outra parte? | Situação | Pode?
+- Tutela de urgência | Sim, e o contraditório vem depois
+- Tutela da evidência com tese firmada ou depósito | Sim
+- Mandado de pagamento na ação monitória | Sim
+- Matéria que o juiz conhece de ofício | Não: precisa ouvir antes (art. 10)
+c doc | Fundamentar | Não basta copiar | Explicar a relação da lei com o caso; Enfrentar os argumentos que mudariam o resultado; Justificar por que não segue o precedente | Art. 489, § 1º
+c relogio | Lei nova | Vale na hora | Aplica-se aos processos em curso; Respeita os atos já praticados | Art. 14
+c livro | Outros processos | Supletiva e subsidiária | O CPC completa o processo eleitoral, o trabalhista e o administrativo. | Art. 15
+! aperto | <b>Primazia do mérito:</b> antes de extinguir o processo, o juiz dá chance de corrigir o defeito (arts. 4º, 6º e 317).
+p Decidir de ofício não é decidir calado | O juiz pode conhecer da prescrição sozinho, mas ouve as partes antes.
+p Boa-fé é objetiva | Conta o comportamento, e não só a intenção.
+p Ordem cronológica é preferencial | A lei diz "preferencialmente". Não é obrigação absoluta.
+r Ninguém deve ser surpreendido // por uma decisão.
+
+= acesso-a-justica-e-vulnerabilidade-processual | vinho | pessoas | Processo Civil | Acesso à justiça e | vulnerabilidade | Acesso à justiça e vulnerabilidade processual
+s O processo precisa se adaptar a quem tem mais dificuldade de participar
+a Processo Civil: normas fundamentais
+f Código de Processo Civil, arts. 139, 162, 198, 199, 246, 699-A e 1.048, no Planalto; Resoluções nº 425/2021, nº 454/2022 e nº 492/2023 do CNJ.
+@ 31/12/2026
+t Obstáculos e respostas | Obstáculo | O que ajuda
+- Econômico | Gratuidade e Defensoria Pública
+- Geográfico | Justiça itinerante e atos por vídeo
+- Cultural ou de língua | Intérprete e linguagem simples
+- Tecnológico | Equipamento no fórum e ato em papel onde ele faltar
+c relogio | Tramitação prioritária | Quem tem | Pessoa com 60 anos ou mais; Doença grave; Criança e adolescente; Vítima de violência doméstica | Art. 1.048
+c olho | Perspectiva de gênero | Julgar sem estereótipo | O protocolo do CNJ é de observância obrigatória. | Resolução nº 492/2023
+c pessoas | Povos indígenas | Escuta própria | Identificar o povo e a língua; Garantir intérprete quando preciso | Resolução nº 454/2022
+c predio | Situação de rua | Porta aberta | Falta de documento ou de endereço não pode impedir o atendimento. | Resolução nº 425/2021
+! escudo | <b>O juiz pode adaptar:</b> aumentar prazos e mudar a ordem das provas conforme a necessidade do conflito (art. 139, VI).
+p Prioridade não morre com a parte | Passa ao cônjuge ou companheiro sobrevivente.
+p Prazo só se aumenta antes do fim | Depois de encerrado, o juiz não pode mais ampliar.
+p Igualdade não é tratar todos igual | É dar a cada um condição real de participar.
+r Processo justo // é processo acessível.
+
+= jurisdicao-e-cooperacao | roxo | predio | Processo Civil | Jurisdição e | cooperação | Jurisdição nacional e cooperação internacional
+s O que o Brasil julga e como ele conversa com outros países
+a Processo Civil: jurisdição
+f Código de Processo Civil, arts. 16, 21 a 41, 67 a 69 e 960 a 965, no Planalto; Resolução nº 350/2020 do CNJ.
+@ 31/12/2026
+# Características da jurisdição | 4
+- Inércia | Espera ser chamada
+- Substitutividade | O juiz decide no lugar das partes
+- Imparcialidade | O juiz é um terceiro
+- Definitividade | A decisão pode ficar imutável
+t O Brasil julga | Concorrente | Exclusiva
+- Outro país também pode julgar | Só o Brasil pode julgar
+- Réu com domicílio no Brasil | Imóvel situado no Brasil
+- Obrigação ou fato no Brasil | Inventário e testamento de bens no Brasil
+- Alimentos e consumo, se a pessoa mora aqui | Partilha, no divórcio, de bens no Brasil
+c doc | Decisão estrangeira | Passa pelo STJ | O STJ homologa a sentença ou dá o exequatur; O juiz federal executa | Arts. 961 e 965
+c check | Divórcio consensual | Não precisa do STJ | A sentença estrangeira de divórcio consensual vale direto no Brasil. | Art. 961, § 5º
+c seta | Auxílio direto | Sem carta rogatória | Usado quando a medida não depende de decisão estrangeira para ser analisada aqui. | Art. 28
+! aperto | <b>Cooperação nacional:</b> juízes brasileiros se ajudam sem forma rígida, em atos como penhora, prova e reunião de processos (arts. 67 a 69).
+p Ação no exterior não impede ação no Brasil | Não há litispendência, salvo tratado.
+p Sem tratado também se coopera | Basta reciprocidade pela via diplomática. Para homologar sentença, nem isso se exige.
+p STJ não rejulga | Ele só confere requisitos, como citação regular e respeito à ordem pública.
+r STJ homologa. // Juiz federal executa.
+
+= acao-e-interesse-de-agir | verde | alvo | Processo Civil | Ação e interesse | de agir | Ação, legitimidade e interesse de agir
+s Quem pode pedir, quando pode e se antes precisa ir ao INSS
+a Processo Civil: ação
+f Código de Processo Civil, arts. 17 a 20, 330, 337 e 485, no Planalto; Tema 350 do STF.
+@ 31/12/2026
+# Elementos da ação | 3
+- Partes | Quem pede e contra quem
+- Causa de pedir | Os fatos e o direito
+- Pedido | O que se quer
+t Legitimidade | Tipo | Quem pede
+- Ordinária | O dono do direito, em nome próprio
+- Extraordinária | Um pede, em nome próprio, direito de outro
+- Representação | Um age em nome de outro: a mãe pelo filho
+c predio | Benefício do INSS | Pedir antes | Sem requerimento, falta interesse de agir; Não é preciso esgotar os recursos administrativos | Tema 350 do STF
+c check | Quando não precisa pedir antes | Três casos | O INSS passou do prazo legal; O entendimento dele é sabidamente contrário; Revisão ou restabelecimento, sem fato novo | Tema 350 do STF
+c doc | Interesse de agir | Necessário e adequado | A ação precisa ser útil. Pode ser só para declarar que uma relação existe. | Arts. 17 e 19
+! alerta | <b>Falta de legitimidade ou de interesse</b> extingue o processo sem julgar o mérito, e o juiz pode ver isso de ofício (art. 485, VI e § 3º).
+p Requerimento não é esgotamento | Pedir uma vez basta. Recorrer no INSS é opção.
+p "Possibilidade jurídica do pedido" | O CPC de 2015 não a menciona mais como condição da ação.
+p Substituição e sucessão | Na substituição, pede-se direito alheio. Na sucessão, troca-se a parte.
+r Primeiro o pedido ao INSS. // Depois, a Justiça.
+
+= competencia-no-cpc | terra | seta | Processo Civil | Competência | no CPC | Competência: critérios, foro e modificação
+s Absoluta ou relativa, conexão e o foro escolhido em contrato
+a Processo Civil: competência
+f Código de Processo Civil, arts. 43 a 66, com a Lei nº 14.879/2024, no Planalto; Súmula 33 do STJ.
+@ 31/12/2026
+t Absoluta ou relativa? | Absoluta | Relativa
+- Matéria, pessoa e função | Território e valor, em regra
+- O juiz declara de ofício | O réu precisa alegar
+- Pode ser alegada a qualquer tempo | Se o réu cala, prorroga
+- As partes não mudam | As partes podem mudar
+t Foros especiais | Ação | Onde
+- Alimentos | Domicílio de quem recebe
+- Divórcio | Guardião do filho incapaz e, sem filho, último domicílio do casal
+- Vítima de violência doméstica | Domicílio dela
+- Imóvel | Situação do imóvel
+c doc | Foro de eleição | Regra desde 2024 | Escrito e ligado a um negócio certo; Ligado ao domicílio de uma parte ou ao local da obrigação | Art. 63, § 1º
+c nao | Juízo aleatório | Prática abusiva | Sem vínculo com as partes nem com o negócio, o juiz pode declinar de ofício. | Art. 63, § 5º
+c aperto | Conexão e continência | Juntar processos | Conexão: mesmo pedido ou mesma causa de pedir; Prevento é o juízo do primeiro registro ou distribuição | Arts. 55 a 59
+! volta | <b>Processo aproveitado:</b> reconhecida a incompetência, os autos vão ao juízo certo e as decisões valem até ele decidir de novo (art. 64, §§ 3º e 4º).
+p Consumidor pode ter foro eleito | Só quando a escolha for favorável a ele.
+p Juiz sentenciou, não reúne mais | Processos conexos não se juntam se um já foi julgado.
+p Competência se fixa no começo | Mudança de endereço depois não altera nada (art. 43).
+r Relativa: o réu alega. // Absoluta: o juiz declara.
+
+= competencia-da-justica-federal | azul | predio | Processo Civil | Justiça Federal: | quando e onde | Competência da Justiça Federal cível
+s Quem atrai a causa para a Justiça Federal e onde a pessoa pode ajuizar
+a Processo Civil: competência
+f Constituição, art. 109; Código de Processo Civil, arts. 45, 51 e 52; Leis nº 5.010/1966, art. 15, e nº 13.876/2019, no Planalto; Tema 374 do STF; ADIs 5.492 e 5.737; Súmula 150 do STJ.
+@ 31/12/2026
+t Atrai a Justiça Federal? | Quem está no processo | Vai para a Federal?
+- União, INSS e outras autarquias | Sim
+- Caixa e Correios (empresas públicas) | Sim
+- Banco do Brasil e Petrobras (economia mista) | Em regra, não
+- Falência, acidente do trabalho, eleitoral e trabalhista | Não
+t Ação contra a União: onde propor | Opção | Exemplo
+- Domicílio do autor | Onde a pessoa mora
+- Lugar do fato | Onde o problema ocorreu
+- Situação da coisa | Onde está o bem
+- Distrito Federal | Sempre possível
+c seta | Competência delegada | Juiz estadual no lugar | Benefício do INSS, se a comarca fica a mais de 70 km de cidade com vara federal; O recurso vai para o TRF | Lei nº 5.010, art. 15
+c predio | Ação contra Estado | No próprio território | O autor usa o foro do seu domicílio só se ele ficar dentro daquele Estado. | STF, ADIs 5.492 e 5.737
+! balanca | <b>Quem decide se há interesse federal é o juiz federal</b> (Súmula 150 do STJ).
+p Autarquia segue a regra da União | A escolha de foro também vale contra o INSS (Tema 374 do STF).
+p Acidente do trabalho contra o INSS | Vai para a Justiça estadual, até em grau de recurso.
+p União sai, processo volta | Excluído o ente federal, os autos retornam ao juízo estadual.
+r Empresa pública federal: sim. // Economia mista: em regra, não.
+
+= processo-suspensao-e-extincao | petroleo | relogio | Processo Civil | Processo: começo, | pausa e fim | Formação, suspensão e extinção do processo
+s Quando o processo nasce, por que para e como termina
+a Processo Civil: processo e negócios processuais
+f Código de Processo Civil, arts. 240, 312 a 317, 485 a 488, no Planalto.
+@ 31/12/2026
+# Pressupostos processuais | 4
+- Juiz competente | E imparcial
+- Partes capazes | E bem representadas
+- Petição apta | Pedido e causa claros
+- Citação válida | Para atingir o réu
+t Por que o processo para | Motivo | Prazo
+- Acordo das partes | Até 6 meses
+- Depende de outra causa | Até 1 ano
+- Parto ou adoção, única advogada | 30 dias
+- Advogado único que se torna pai | 8 dias
+- Morte da parte | Até habilitar os sucessores
+t Como termina | Sem mérito | Com mérito
+- Petição indeferida | Pedido aceito ou rejeitado
+- Falta de legitimidade ou interesse | Prescrição ou decadência
+- Abandono por mais de 30 dias | Acordo homologado
+- Desistência da ação | Renúncia ao direito
+c volta | Sem mérito | Pode tentar de novo | É preciso corrigir o defeito e pagar as custas e honorários. | Art. 486
+c nao | Perempção | Três abandonos | Quem abandona três vezes não pode propor de novo, mas ainda se defende com o direito. | Art. 486, § 3º
+! alerta | <b>Antes de extinguir por abandono,</b> o juiz intima a parte pessoalmente para agir em 5 dias.
+p Desistir não é renunciar | Desistência permite nova ação. Renúncia encerra o direito.
+p Depois da contestação | O autor só desiste se o réu concordar, e até a sentença.
+p Prescrição é mérito | Reconhecer prescrição resolve o mérito.
+r Desistência: volta. // Renúncia: não volta.
+
+= negocios-processuais-e-preclusao | roxo | aperto | Processo Civil | Acordos no processo | e preclusão | Negócios processuais, calendário e preclusão
+s O que as partes podem combinar e o que se perde com o tempo
+a Processo Civil: processo e negócios processuais
+f Código de Processo Civil, arts. 190, 191, 223, 278, 507 e 508, no Planalto. A divisão das preclusões é da doutrina.
+@ 31/12/2026
+> Para o acordo processual valer
+- Direito que admite acordo | A causa permite autocomposição
+- Partes plenamente capazes | Os dois lados
+- Sem abuso | Contrato de adesão pede cuidado
+- Sem vulnerabilidade manifesta | O juiz controla
+t O que se pode combinar | Exemplo | Serve para
+- Prazos diferentes | Ajustar o ritmo
+- Escolher o perito juntos | Confiar na prova
+- Dividir despesas de outro jeito | Facilitar o acordo
+- Calendário com o juiz | Dispensar novas intimações
+t Preclusão: perder a vez | Tipo | Como acontece
+- Temporal | Passou o prazo
+- Lógica | Fez algo incompatível com o ato
+- Consumativa | Já praticou o ato
+c cadeado | Coisa julgada | Mais forte | Preclusão vale dentro do processo. Coisa julgada material vale também fora dele. | Arts. 502 e 507
+c check | Justa causa | Prazo devolvido | Evento alheio à vontade que impediu o ato permite praticá-lo depois. | Art. 223
+! balanca | <b>O juiz não homologa por regra.</b> Ele controla a validade e só recusa nulidade, abuso em adesão ou vulnerabilidade manifesta (art. 190, parágrafo único).
+p Vulnerável pode negociar | O que se proíbe é valer o acordo contra quem está em manifesta desvantagem.
+p Calendário prende o juiz também | Só muda em casos excepcionais e com justificativa.
+p Matéria de ordem pública | Em regra, não preclui antes do trânsito em julgado.
+r Negociar, sim. // Abusar, não.
+
+= partes-ma-fe-e-honorarios | vinho | dinheiro | Processo Civil | Partes, má-fé | e honorários | Partes, deveres, má-fé e honorários
+s Quem pode estar em juízo, o que não pode fazer e quem paga a conta
+a Processo Civil: sujeitos do processo
+f Código de Processo Civil, arts. 70 a 97, com as Leis nº 14.365/2022 e nº 15.109/2025, no Planalto; Lei nº 13.876/2019; Tema 1.002 do STF; Temas 1.076 e 1.198 do STJ; Recomendação nº 159/2024 do CNJ.
+@ 31/12/2026
+# Três capacidades | 3
+- De ser parte | Ter direitos: até o espólio
+- Processual | Agir sozinho em juízo
+- Postulatória | Advogado, Defensoria e MP
+t Má-fé e atentado à Justiça | Má-fé (art. 81) | Ato atentatório (art. 77)
+- Mentir ou usar o processo para fim ilegal | Descumprir ordem ou mudar o bem em disputa
+- Multa acima de 1% e abaixo de 10% da causa | Multa de até 20% da causa
+- Vai para a outra parte | Vai para o Estado ou a União
+c dinheiro | Honorários | De 10% a 20% | Sobre condenação, proveito ou valor da causa; Contra a Fazenda, há faixas menores; Equidade só em valor irrisório, inestimável ou muito baixo | Art. 85
+c escudo | Defensoria vencedora | Recebe honorários | Até contra o ente que ela integra; O dinheiro vai só para equipar a Defensoria | Tema 1.002 do STF
+c alerta | Litigância abusiva | Sem fechar a porta | O juiz pode pedir, com motivo, prova do interesse e da autenticidade do pedido. | Tema 1.198 do STJ
+c pessoa | Perícia contra o INSS | Quem adianta | Em regra, o poder público; O autor só adianta se puder pagar | Lei nº 13.876
+! doc | <b>Dever de atualizar o cadastro:</b> as partes informam e mantêm seus dados para receber citações e intimações (art. 77, VII).
+p Multa não atinge defensor nem advogado | A responsabilidade deles é apurada pelo órgão próprio (art. 77, § 6º).
+p Muitos processos não é abuso | Quantidade, sozinha, não prova litigância abusiva.
+p Cobrança de honorários | Desde 2025, o advogado não adianta custas para cobrar os seus honorários.
+r Direito de ação, sim. // Abuso, não.
+
+= gratuidade-da-justica | verde | dinheiro | Processo Civil | Gratuidade | da justiça | Gratuidade da justiça
+s Quem tem direito, o que cobre e o que não pode ser exigido
+a Processo Civil: sujeitos do processo
+f Código de Processo Civil, arts. 98 a 102, no Planalto; Constituição, art. 5º, LXXIV; Tema 1.178 e Súmula 481 do STJ.
+@ 31/12/2026
+t Não confunda | Gratuidade da justiça | Assistência jurídica integral
+- Dispensa de adiantar despesas | Defesa e orientação sem custo
+- Quem decide é o juiz | Quem presta é a Defensoria
+- Pode ter advogado particular | Vale dentro e fora do processo
+t Quem pede | Pessoa | O que mostrar
+- Natural | Basta declarar: presume-se verdade
+- Jurídica | Precisa provar que não pode pagar
+- Estrangeira | Tem o mesmo direito
+c nao | Negar de cara | Proibido | O juiz não pode negar só por critério objetivo, como renda; Deve dizer a dúvida e dar chance de provar | Tema 1.178 do STJ
+c check | O que cobre | Quase tudo | Custas e perícia; Exame de DNA; Depósito para recorrer; Atos de cartório ligados ao processo | Art. 98, § 1º
+c relogio | Perdeu a causa? | Dívida suspensa | Só pode ser cobrada em 5 anos, se a situação melhorar. Depois, acaba. | Art. 98, § 3º
+> Recurso
+- Negou ou revogou | Agravo de instrumento
+- Decidiu na sentença | Apelação
+- Até o relator decidir | Não precisa pagar o preparo
+! alerta | <b>Multa processual não entra na gratuidade.</b> A pessoa paga ao final (art. 98, § 4º).
+p Pode ser parcial | O juiz pode reduzir ou parcelar despesas.
+p É pessoal | Não passa para o herdeiro nem para o litisconsorte sem novo pedido.
+p Má-fé custa caro | Revogado o benefício por má-fé, a multa vai até dez vezes o valor das despesas.
+r Pessoa natural declara. // Pessoa jurídica prova.
+
+= litisconsorcio-e-terceiros | terra | pessoas | Processo Civil | Litisconsórcio | e terceiros | Litisconsórcio e intervenção de terceiros
+s Mais de uma pessoa no mesmo lado e quem entra depois
+a Processo Civil: sujeitos do processo
+f Código de Processo Civil, arts. 113 a 138 e 229; Lei nº 9.469/1997, art. 5º, no Planalto.
+@ 31/12/2026
+t Litisconsórcio | Tipo | Ideia
+- Facultativo | As partes escolhem litigar juntas
+- Necessário | Todos têm de estar no processo
+- Simples | A decisão pode variar para cada um
+- Unitário | A decisão é igual para todos
+t Quem entra e por quê | Intervenção | Exemplo
+- Assistência | O sublocatário ajuda o locatário
+- Denunciação da lide | O réu chama a seguradora
+- Chamamento ao processo | O fiador chama o devedor
+- Desconsideração | O credor pede para atingir o sócio
+- Amicus curiae | Entidade ajuda com conhecimento
+c predio | Intervenção da União | Lei nº 9.469 | Basta reflexo econômico, mesmo indireto; Não precisa provar interesse jurídico; Se recorrer, passa a ser parte para mudar a competência | Art. 5º
+c alerta | Desconsideração | Incidente próprio | Suspende o processo; Prazo de 15 dias para se defender; Vale também na forma inversa | Arts. 133 a 137
+! pessoas | <b>Amicus curiae não recorre,</b> salvo embargos de declaração e a decisão que julga o IRDR (art. 138).
+p Necessário não é sempre unitário | Um trata da presença. O outro, do conteúdo da decisão.
+p Prazo em dobro entre litisconsortes | Só em autos físicos e com advogados de escritórios diferentes.
+p Denunciação não é obrigatória | Quem não denuncia pode cobrar depois, em outra ação.
+r Fiador chama. // Quem tem regresso denuncia.
+
+= juiz-ministerio-publico-e-auxiliares | azul | balanca | Processo Civil | Juiz, Ministério | Público e auxiliares | Juiz, Ministério Público e auxiliares da justiça
+s Poderes do juiz, casos de afastamento e quando o Ministério Público entra
+a Processo Civil: sujeitos do processo
+f Código de Processo Civil, arts. 139 a 184, no Planalto; Tema 1.137 do STJ; ADI 5.941 do STF.
+@ 31/12/2026
+t Afastar o juiz | Impedimento | Suspeição
+- Causa objetiva | Causa subjetiva
+- Foi advogado, perito ou testemunha na causa | Amigo íntimo ou inimigo
+- Parente até o 3º grau é parte ou advogado | Credor ou devedor da parte
+- Cabe até ação rescisória | Se ninguém alega, supera-se
+c escudo | Medidas atípicas | Com limites | Como reter passaporte ou CNH; Só depois das medidas comuns; Com motivo, contraditório e proporcionalidade | Tema 1.137 do STJ
+c alerta | O juiz responde | Só depois, em regresso | Se agir com dolo ou fraude; Se atrasar providência pedida, após 10 dias | Art. 143
+c pessoas | Demandas repetidas | Avisar quem pode agir | O juiz comunica o MP e a Defensoria para eventual ação coletiva. | Art. 139, X
+t Ministério Público fiscal da ordem jurídica | Intervém | Não basta
+- Interesse público ou social | Presença da Fazenda Pública
+- Interesse de incapaz | Ação de família só entre adultos
+- Conflito coletivo pela posse de terra | Interesse apenas econômico
+! relogio | <b>Prazo do MP:</b> 30 dias para intervir como fiscal e prazo em dobro para se manifestar nos autos (arts. 178 e 180).
+p Falta do MP | Só anula se ele não foi intimado e se houve prejuízo.
+p Foro íntimo | O juiz não precisa explicar o motivo.
+p Conciliador e mediador | Ficam 1 ano sem poder atuar para as partes atendidas.
+r Impedimento é fato. // Suspeição é vínculo.
+
+= defensoria-no-processo-civil | verde | escudo | Processo Civil | Defensoria Pública | no processo civil | Defensoria Pública no processo civil
+s Prazo em dobro, intimação pessoal, curadoria e defesa dos vulneráveis
+a Processo Civil: Defensoria Pública no processo
+f Código de Processo Civil, arts. 72, 185 a 187, 341, 455, 513 e 784; Lei Complementar nº 80/1994, art. 44, no Planalto; Súmula 196 do STJ; EDcl no REsp 1.712.163 do STJ.
+@ 31/12/2026
+t Prerrogativas | Regra | Detalhe
+- Prazo em dobro | Para todas as manifestações
+- Intimação pessoal | Por carga, remessa ou meio eletrônico
+- Sem procuração | Salvo poderes especiais
+- Defesa por negativa geral | Não precisa rebater cada fato
+- Testemunhas | A intimação é feita pelo juízo
+c pessoa | Curador especial | Função da Defensoria | Incapaz sem representante ou em conflito com ele; Réu preso revel; Réu revel citado por edital ou hora certa | Art. 72
+c escudo | Custos vulnerabilis | Guardiã dos vulneráveis | Atua em nome próprio, em favor de quem é vulnerável; Pode recorrer | Admitida pelo STJ
+c doc | Acordo referendado | Já é título executivo | Assinado com a Defensoria, pode ser executado direto, sem homologação. | Art. 784, IV
+c aperto | Parte assistida | Intimação pessoal dela | Quando o ato depende de informação que só a pessoa pode dar. | Art. 186, § 2º
+! check | <b>Também têm prazo em dobro:</b> escritórios de prática das faculdades de Direito e entidades conveniadas com a Defensoria.
+p Prazo próprio não dobra | Se a lei fixa prazo expresso para a Defensoria, ele é simples.
+p Curador não é amicus curiae | Ele defende uma parte. O amicus só contribui.
+p Revel na execução | Quem foi citado por edital ou hora certa também tem curador (Súmula 196 do STJ).
+r Prazo em dobro // e intimação pessoal.
+
+= atos-processuais-e-prazos | petroleo | relogio | Processo Civil | Atos e prazos | processuais | Atos processuais e prazos
+s Como contar o prazo sem errar o último dia
+a Processo Civil: atos processuais e prazos
+f Código de Processo Civil, arts. 188 a 235 e 1.003, com a Lei nº 14.939/2024; Lei nº 11.419/2006, no Planalto; Resolução nº 615/2025 do CNJ.
+@ 31/12/2026
+> Como contar pelo Diário eletrônico
+- Disponibilização | O texto aparece no Diário
+- Publicação | Primeiro dia útil seguinte
+- Começo do prazo | Primeiro dia útil depois da publicação
+- Fim | Só contam dias úteis
+t Prazos do dia a dia | Ato | Prazo
+- Contestar e recorrer | 15 dias
+- Embargos de declaração | 5 dias
+- Sem prazo na lei nem do juiz | 5 dias
+- Sentença do juiz | 30 dias, sem perda do dever
+c nao | Suspensão | 20/12 a 20/1 | Os prazos param, e não há audiência nem sessão. | Art. 220
+c alerta | Feriado local | Dá para corrigir | O recorrente prova ao recorrer; Se esquecer, o tribunal manda corrigir ou aceita o que já está nos autos | Art. 1.003, § 6º
+c nuvem | Processo eletrônico | Até 24 horas | O ato vale até o fim do último dia; Sistema fora do ar: prazo vai ao dia útil seguinte | Lei nº 11.419, art. 10
+c olho | Inteligência artificial | Só como apoio | A decisão continua sendo do juiz, com supervisão humana. | CNJ, Resolução nº 615
+! check | <b>Ato antes do prazo é válido.</b> Recorrer cedo não é recorrer fora do tempo (art. 218, § 4º).
+p Dia útil é só para prazo processual | Prazo de direito material, como prescrição, corre em dias corridos.
+p Prazo impróprio | O do juiz não gera preclusão. O da parte, sim.
+p Segredo de justiça | Família, alimentos e guarda correm em segredo.
+r Dia útil para o processo. // Dia corrido para o direito.
+
+= citacao-intimacao-e-nulidades | terra | doc | Processo Civil | Citação, intimação | e nulidades | Citação, intimações e nulidades
+s A citação agora é primeiro pela internet
+a Processo Civil: atos processuais e prazos
+f Código de Processo Civil, arts. 238 a 283 e 291 a 293, com a Lei nº 14.195/2021, no Planalto.
+@ 31/12/2026
+> Ordem da citação
+- Eletrônica | Preferência, em até 2 dias úteis
+- Sem confirmação em 3 dias úteis | Passa às outras formas
+- Correio ou oficial | Também no balcão do cartório
+- Edital | Só em último caso
+t Nem sempre é por correio ou internet | Caso | Por quê
+- Ação de estado, como divórcio | Citação pessoal
+- Citando incapaz | Proteção maior
+- Pessoa de direito público | Vai ao órgão de advocacia pública
+c olho | Hora certa | Suspeita de ocultação | Duas tentativas sem achar a pessoa; O oficial avisa família ou vizinho e volta no dia útil seguinte | Art. 252
+c doc | Edital | Local ignorado | Antes, o juiz busca o endereço em cadastros públicos; Revel tem curador especial | Arts. 256 e 257
+c alerta | Não confirmou sem motivo | Multa de até 5% | Vale para a citação eletrônica recebida e não confirmada. | Art. 246, § 1º-C
+t Nulidades | Regra | Significa
+- Sem prejuízo, sem nulidade | O ato que cumpriu o fim vale
+- Alegar logo | Na primeira vez em que falar
+- Quem causou não alega | Ninguém se beneficia do próprio erro
+! check | <b>Comparecer supre a falta de citação.</b> O prazo de defesa corre a partir daí (art. 239, § 1º).
+p Portaria pode receber | No condomínio, o funcionário da portaria recebe, salvo se declarar por escrito que a pessoa está ausente.
+p Mudou e não avisou | A intimação no endereço antigo é válida.
+p Valor da causa em alimentos | É a soma de 12 prestações mensais.
+r Primeiro a internet. // Edital, por último.
+
+= tutela-provisoria | vinho | relogio | Processo Civil | Tutela | provisória | Tutela provisória: urgência e evidência
+s Quando dá para receber antes da sentença
+a Processo Civil: tutela provisória
+f Código de Processo Civil, arts. 294 a 311, no Planalto.
+@ 31/12/2026
+t Os três tipos | Tipo | O que faz | Precisa de perigo?
+- Antecipada | Entrega logo o que se pede | Sim
+- Cautelar | Protege o resultado do processo | Sim
+- Evidência | Entrega porque o direito é claro | Não
+t Pedido antecedente | Antecipada | Cautelar
+- Aditar em 15 dias ou mais | Pedido principal em 30 dias
+- Pode ficar estável | Não estabiliza
+- Réu: audiência e depois defesa | Réu contesta em 5 dias
+> Estabilização da tutela antecipada
+- Concedida | Em pedido antecedente
+- Sem recurso | Fica estável, e o processo acaba
+- Até 2 anos | Dá para rever em outra ação
+- Depois | Não se revê mais, mas não é coisa julgada
+c check | Evidência | Quatro casos | Abuso de defesa; Tese repetitiva ou súmula vinculante com prova documental; Contrato de depósito; Prova do autor sem dúvida razoável do réu | Art. 311
+c dinheiro | Caução | Pobre pode ser dispensado | A garantia pode ser exigida, mas não de quem não pode oferecer. | Art. 300, § 1º
+! alerta | <b>Se perder no final,</b> quem usou a tutela de urgência responde pelo prejuízo que causou (art. 302).
+p Liminar na evidência | Só nos casos de tese firmada e de contrato de depósito.
+p Irreversível | Em regra impede a antecipação, mas os tribunais ponderam quando a vida ou a saúde está em risco.
+p Recurso para evitar a estabilização | A lei fala em recurso. No STJ há divergência se a contestação basta.
+r Urgência exige perigo. // Evidência, não.
+
+= tutela-contra-a-fazenda-e-saude | azul | escudo | Processo Civil | Liminar contra o | poder público | Tutela provisória contra a Fazenda e demandas de saúde
+s Limites da lei, suspensão de liminar e pedido de remédio
+a Processo Civil: tutela provisória
+f Leis nº 8.437/1992 e nº 9.494/1997; Código de Processo Civil, art. 1.059, no Planalto; ADI 4.296 e Temas 6, 793 e 1.234 do STF; Súmula 729 do STF.
+@ 31/12/2026
+t A lei restringe | Caso | Base
+- Liminar que esgota todo o objeto da ação | Lei nº 8.437, art. 1º, § 3º
+- Compensar tributo | Lei nº 8.437, art. 1º, § 5º. No mandado de segurança, o STF afastou a proibição
+- Folha de pagamento e aumento de servidor | Só após o trânsito: Lei nº 9.494, art. 2º-B
+c check | Benefício do INSS | Pode antecipar | A restrição não vale para causa previdenciária. | Súmula 729 do STF
+c nao | Suspensão de liminar | Vai ao presidente do tribunal | Pede o ente público ou o MP; Motivo: grave lesão à ordem, à saúde, à segurança ou à economia; Não examina quem tem razão | Lei nº 8.437, art. 4º
+t Remédio fora da lista do SUS: provar tudo | Requisito | Detalhe
+- Negativa administrativa | Pedir antes ao SUS
+- Falha na não incorporação | Ato ilegal, demora ou falta de pedido
+- Sem substituto na lista | Nenhum outro serve
+- Eficácia e segurança | Evidência científica de alto nível
+- Necessidade | Laudo médico fundamentado
+- Sem dinheiro | Não pode comprar
+c predio | Onde ajuizar | Conta pelo custo anual | A partir de 210 salários mínimos: Justiça Federal; Abaixo disso, em regra, Justiça estadual | Tema 1.234 do STF
+c aperto | Entes solidários | Juiz direciona | União, Estados e Municípios respondem juntos, e o juiz indica quem cumpre. | Tema 793 do STF
+! alerta | <b>Regra geral do Tema 6:</b> sem inclusão na lista do SUS, o juiz não manda fornecer. A concessão é exceção.
+p Fazenda sofre tutela, sim | Há limites, mas não proibição geral.
+p Remédio sem registro na Anvisa | Tem regra ainda mais dura (Tema 500 do STF).
+p Suspensão não é recurso | Ela não reforma a decisão. Só retira os efeitos.
+r Lista do SUS é a regra. // Fora dela, prova completa.
+
+= procedimento-comum | roxo | seta | Processo Civil | Procedimento | comum | Procedimento comum: da petição ao saneamento
+s O caminho completo, com os prazos de cada parada
+a Processo Civil: procedimento comum
+f Código de Processo Civil, arts. 318 a 368, no Planalto.
+@ 31/12/2026
+> O caminho
+- Petição inicial | Defeito? 15 dias para emendar
+- Audiência de conciliação | Réu citado 20 dias antes
+- Contestação | 15 dias
+- Saneamento | O juiz organiza a prova
+- Instrução e sentença | Audiência e decisão
+t Decidir cedo | Nome | Quando
+- Indeferir a inicial | Falta pedido, causa ou legitimidade
+- Improcedência liminar | Contraria súmula ou tese, ou há prescrição
+- Julgamento antecipado | Não precisa de mais prova
+- Julgamento parcial | Um dos pedidos já está pronto
+c aperto | Audiência | Só cai se os dois não quiserem | Ou se a causa não admite acordo; Falta sem motivo: multa de até 2% | Art. 334
+c doc | Contestação | Tudo de uma vez | Toda a defesa vem nela; Pode trazer reconvenção | Arts. 336 e 343
+c nao | Revelia | Presume os fatos | Não presume se há direito indisponível; Nem se outro réu contestou; Nem se o fato é inverossímil | Arts. 344 e 345
+t Mudar o pedido | Momento | Precisa do réu?
+- Até a citação | Não
+- Até o saneamento | Sim
+- Depois | Não muda mais
+! check | <b>Defensor público pode contestar por negativa geral</b> (art. 341, parágrafo único).
+p Julgou parte do mérito | O recurso é agravo de instrumento, e não apelação.
+p Saneamento fica estável | As partes têm 5 dias para pedir ajustes.
+p Revel entra quando quiser | Recebe o processo no ponto em que ele está.
+r Inicial, acordo, defesa, // prova e sentença.
+
+= provas-no-processo-civil | verde | olho | Processo Civil | Provas | no CPC | Provas no processo civil
+s Quem prova, quando o juiz muda isso e os principais meios
+a Processo Civil: provas
+f Código de Processo Civil, arts. 369 a 484, no Planalto; Constituição, art. 5º, LVI.
+@ 31/12/2026
+t Quem prova o quê | Parte | Prova
+- Autor | O fato que cria o direito
+- Réu | O fato que impede, muda ou extingue
+> Quando o juiz pode inverter o ônus
+- Motivo | Prova quase impossível para um, fácil para o outro
+- Decisão fundamentada | Explica por quê
+- Chance de provar | A parte pode cumprir o novo ônus
+- Limite | Sem criar prova impossível
+c relogio | Prova antecipada | Antes da ação | A prova pode sumir; Ajuda a fazer acordo; Ajuda a decidir se vale processar | Art. 381
+c aperto | Prova emprestada | De outro processo | O juiz admite e dá o valor que achar adequado, com contraditório. | Art. 372
+c nao | Prova ilícita | Fora do processo | É inadmissível, assim como o que deriva dela, salvo fonte independente. | Constituição, art. 5º, LVI
+t Meios de prova | Meio | O que lembrar
+- Testemunha | Até 10, e 3 por fato
+- Perícia | O juiz não fica preso ao laudo
+- Confissão | Não se revoga, mas pode ser anulada por erro de fato ou coação
+- Inspeção | O juiz vai ver pessoalmente
+- Documento eletrônico | Vale, com autoria verificável
+! pessoa | <b>Causa previdenciária ou assistencial:</b> a perícia médica anda junto com a avaliação social. Olha-se a pessoa, e não só a doença.
+p Menor de 16 | É incapaz para testemunhar, mas o juiz pode ouvi-lo se for necessário.
+p Fato notório ou confessado | Não precisa de prova.
+p Livre convencimento | O juiz avalia livremente, mas tem de explicar (art. 371).
+r Autor prova o que cria. // Réu prova o que derruba.
+
+= sentenca-e-remessa-necessaria | terra | doc | Processo Civil | Sentença e remessa | necessária | Sentença, tutela específica e remessa necessária
+s O que a sentença precisa ter e quando ela sobe sem recurso
+a Processo Civil: sentença e coisa julgada
+f Código de Processo Civil, arts. 489 a 501, com a Lei nº 14.833/2024, no Planalto.
+@ 31/12/2026
+# Partes da sentença | 3
+- Relatório | O resumo do caso
+- Fundamentos | As razões
+- Dispositivo | A decisão
+t Sentença fora do pedido | Nome | Erro
+- Ultra petita | Deu mais do que se pediu
+- Extra petita | Deu coisa diferente
+- Citra petita | Esqueceu um pedido
+c chave | Tutela específica | A própria coisa | Fazer, não fazer ou entregar; O juiz pode usar outro meio com o mesmo resultado prático | Art. 497
+c dinheiro | Perdas e danos | Só em dois casos | O autor pede; Ou é impossível cumprir | Art. 499
+c check | Regra de 2024 | Chance de cumprir antes | Vício da coisa, defeito de obra, seguro e responsabilidade solidária ou subsidiária: primeiro se dá a chance de cumprir. | Art. 499, parágrafo único
+t Remessa necessária: dispensa por valor | Ente | Abaixo de
+- União | 1.000 salários mínimos
+- Estados, Distrito Federal e capitais | 500 salários mínimos
+- Demais Municípios | 100 salários mínimos
+! lampada | <b>Também não há remessa</b> se a sentença segue súmula de tribunal superior, repetitivo, IRDR, IAC ou orientação vinculante do próprio ente.
+p Inibir ilícito não exige dano | Basta mostrar o ilícito. Culpa e dano não importam (art. 497, parágrafo único).
+p Juiz corrige erro material | Pode corrigir de ofício, mesmo depois de publicar.
+p Autarquia federal | Segue o limite da União: 1.000 salários mínimos.
+r Primeiro a coisa. // Dinheiro, por último.
+
+= coisa-julgada | roxo | cadeado | Processo Civil | Coisa | julgada | Coisa julgada: limites e decisões do STF
+s O que fica imutável, para quem e quando pode ser revisto
+a Processo Civil: sentença e coisa julgada
+f Código de Processo Civil, arts. 502 a 508, 525 e 535, no Planalto; AR 2.876 e Temas 733, 881 e 885 do STF.
+@ 31/12/2026
+t O que faz coisa julgada | Faz | Não faz
+- O dispositivo | Os motivos
+- Questão principal | A verdade dos fatos
+- Questão prejudicial, se cumprir os requisitos | Prejudicial em caso de revelia
+c pessoas | Para quem vale | Só para as partes | Não prejudica terceiros. | Art. 506
+c nao | Eficácia preclusiva | O que podia ser dito | Depois do trânsito, argumentos esquecidos contam como rejeitados. | Art. 508
+c volta | Relação que continua | Pode rever | Mudou o fato ou o direito, cabe revisão. Exemplo: benefício por incapacidade. | Art. 505, I
+> Decisão do STF contra a lei usada na sentença
+- STF fixa o alcance | Caso a caso
+- Sem definição | Ação rescisória em 2 anos
+- Conta de quando? | Do trânsito da decisão do STF
+- Retroage | No máximo 5 anos antes da ação
+c balanca | Impugnação | Antes ou depois | O STF derrubou a exigência de que a sua decisão fosse anterior ao trânsito, salvo preclusão. | AR 2.876, de 2025
+c dinheiro | Tributo que se repete | Perde o efeito para a frente | Decisão do STF em ação direta ou repercussão geral interrompe os efeitos da coisa julgada. | Temas 881 e 885 do STF
+! alerta | <b>Não é automático:</b> em regra, a decisão do STF não desfaz sozinha a sentença antiga. É preciso recurso ou rescisória (Tema 733 do STF).
+p Texto do CPC ficou velho | O art. 525, § 14, e o art. 535, § 7º, foram declarados inconstitucionais em 2025.
+p Relativizar é exceção | Como no novo exame de DNA, quando antes não havia prova.
+p Formal e material | A formal vale no processo. A material, em qualquer outro.
+r Vale o dispositivo. // Motivo não transita.
+
+= cumprimento-de-sentenca | petroleo | dinheiro | Processo Civil | Cumprimento | de sentença | Liquidação e cumprimento de sentença
+s Do cálculo ao pagamento, com a regra dos alimentos
+a Processo Civil: cumprimento de sentença
+f Código de Processo Civil, arts. 139, 509 a 538, no Planalto; Lei nº 15.479/2026; Tema 1.137 do STJ.
+@ 31/12/2026
+> Pagar quantia
+- Pedido do credor | Com o cálculo
+- 15 dias | Para pagar
+- Não pagou | Multa de 10% e honorários de 10%
+- Mais 15 dias | Para impugnar, sem penhora
+- Penhora | E venda dos bens
+t Liquidar antes | Forma | Quando
+- Arbitramento | Precisa de perito
+- Procedimento comum | Precisa provar fato novo
+- Só conta | Não há liquidação: apresenta o cálculo
+t Alimentos: dois caminhos | Prisão | Penhora
+- Últimas 3 parcelas e as que vencerem | Qualquer parcela vencida
+- 3 dias para pagar ou justificar | 15 dias para pagar
+- De 1 a 3 meses, em regime fechado | Pode pegar salário
+c escudo | Provisório | Por conta e risco do credor | Se a sentença cair, ele repara o dano; Caução pode ser dispensada em crédito alimentar ou necessidade | Arts. 520 e 521
+c alerta | Multa diária | Pode mudar | O juiz aumenta, reduz ou exclui a multa que ainda vai vencer; O valor é do credor | Art. 537
+! relogio | <b>Pensão com débito automático:</b> a Lei nº 15.479/2026 criou a transferência mensal pelo banco, mas ela só passa a valer no fim de julho de 2027.
+p Fiador fora do processo | Não pode ser cobrado no cumprimento (art. 513, § 5º).
+p Representado pela Defensoria | O devedor é intimado por carta, e não pelo Diário.
+p Impugnar não suspende | Só com garantia, bons motivos e risco de dano grave.
+r 15 para pagar. // Mais 15 para se defender.
+
+= execucao-e-penhora | vinho | cofre | Processo Civil | Execução | e penhora | Execução, títulos e impenhorabilidade
+s O que é título executivo e o que não pode ser tomado
+a Processo Civil: execução
+f Código de Processo Civil, arts. 771 a 903, com a Lei nº 14.620/2023, no Planalto; Temas 1.230, 1.235 e 1.285 do STJ; Súmula 375 do STJ; Lei nº 14.711/2023.
+@ 31/12/2026
+t Título executivo | Judicial | Extrajudicial
+- Sentença | Cheque e nota promissória
+- Acordo homologado pelo juiz | Acordo referendado pela Defensoria
+- Sentença arbitral | Contrato com 2 testemunhas
+- Sentença estrangeira homologada | Certidão de dívida ativa
+t Impenhorável | Regra | Exceção
+- Salário, aposentadoria e benefício | Pensão alimentícia e o que passar de 50 salários mínimos
+- Até 40 salários mínimos guardados | Aplicação de alto risco e sobras de conta comum
+- Móveis e roupas comuns | Os de alto valor
+- Ferramentas de trabalho | Dívida da própria compra
+c alerta | Salário e dívida comum | Só em caso excepcional | Se nada mais funcionou e sem tirar o sustento digno. | Tema 1.230 do STJ
+c relogio | Bloqueio em conta | 5 dias para reagir | O devedor mostra que o valor é impenhorável; O juiz não reconhece sozinho a regra dos 40 salários | Art. 854 e Tema 1.235 do STJ
+c nao | Fraude à execução | Venda ineficaz | Depende de registro da penhora ou de má-fé de quem comprou. | Art. 792 e Súmula 375 do STJ
+c doc | Fora da Justiça | Cartório | Alienação fiduciária e hipoteca; Protesto de títulos e certidões | Lei nº 14.711/2023
+! check | <b>Contrato eletrônico</b> dispensa testemunhas quando um provedor de assinatura confere a integridade (art. 784, § 4º).
+p Fraude contra credores é outra coisa | Pede ação própria e anula o negócio. Está no Código Civil.
+p Menor onerosidade | O devedor que reclama tem de indicar outro meio eficaz.
+p Preço vil | Se o juiz não fixou preço mínimo, é vil o lance menor que 50% da avaliação.
+r Salário é protegido. // Pensão passa na frente.
+
+= defesa-do-executado-e-execucao-fiscal | azul | escudo | Processo Civil | Defesa do executado | e execução fiscal | Defesa do executado, prescrição intercorrente e execução fiscal
+s Embargos, exceção de pré-executividade e o tempo que apaga a dívida
+a Processo Civil: execução
+f Código de Processo Civil, arts. 914 a 925; Lei nº 6.830/1980, arts. 8º, 16 e 40, no Planalto; Súmulas 196, 314 e 393 e Tema 566 do STJ.
+@ 31/12/2026
+t Embargos à execução | CPC | Execução fiscal
+- 15 dias da citação | 30 dias da garantia
+- Não exige garantia | Em regra, exige garantia
+- Não suspendem, em regra | Seguem a mesma ideia
+c check | Pré-executividade | Defesa simples | Sem garantia; Matéria que o juiz conhece de ofício; Sem produzir prova nova | Súmula 393 do STJ
+c dinheiro | Parcelar | 30% e mais 6 vezes | Reconhece a dívida e deposita 30%; Renuncia aos embargos; Não vale no cumprimento de sentença | Art. 916
+> Prescrição intercorrente
+- Não acha devedor ou bens | O prazo começa na ciência disso
+- 1 ano | Prazo parado, uma única vez
+- Corre a prescrição | O tempo do direito cobrado
+- Juiz ouve as partes | E extingue, sem custo para elas
+c predio | Execução fiscal | Suspende por 1 ano | Depois correm 5 anos; A Fazenda é ouvida antes; A contagem começa sozinha | Lei nº 6.830, art. 40
+c escudo | Defensoria | Curadora especial | Executado citado por edital ou hora certa tem defesa, com legitimidade para embargar. | Súmula 196 do STJ
+! alerta | <b>Pobreza e garantia:</b> o STJ já admitiu embargos na execução fiscal sem garantia integral quando o devedor comprova que não tem bens.
+p Citação interrompe | Citar o devedor ou penhorar bens reinicia o prazo da prescrição.
+p Embargos são ação | Correm à parte e têm custas, salvo gratuidade.
+p Litisconsortes na execução | O prazo em dobro por advogados diferentes não vale para os embargos.
+r CPC: sem garantia. // Fiscal: com garantia.
+
+= fazenda-publica-em-juizo | terra | predio | Processo Civil | Fazenda Pública | em juízo | Fazenda Pública em juízo e precatórios
+s Prazos, RPV, precatório e as mudanças da EC nº 136/2025
+a Processo Civil: Fazenda Pública em juízo
+f Constituição, art. 100; Emendas nº 113/2021 e nº 136/2025; Código de Processo Civil, arts. 183, 496, 534, 535 e 910; Leis nº 10.259/2001, nº 9.469/1997 e nº 13.140/2015, no Planalto.
+@ 31/12/2026
+t Prerrogativas | Regra | Detalhe
+- Prazo em dobro | Conta da intimação pessoal
+- Impugnar a execução | 30 dias
+- Sem multa de 10% | Não paga em 15 dias: há fila
+- Remessa necessária | Conforme o valor
+> Ordem de pagamento
+- RPV | Até 60 salários mínimos, na União: 60 dias
+- Superpreferência | 60 anos, doença grave ou deficiência
+- Alimentares | Salário, benefício, indenização por morte
+- Os demais | Por ordem de apresentação
+c pessoa | Preferência | Até 3 vezes a RPV | Só para crédito alimentar; O resto fica na fila comum | Art. 100, § 2º
+c relogio | Data de corte | 1º de fevereiro | Apresentado até lá, paga-se até o fim do ano seguinte. | Art. 100, § 5º
+c grafico | Correção | IPCA mais 2% ao ano | Juros simples; Se passar da Selic, usa-se a Selic | EC nº 113, art. 3º
+c dinheiro | Estados e Municípios | Teto anual | De 1% a 5% da receita, conforme o tamanho da dívida atrasada. | Art. 100, § 23
+! aperto | <b>Acordo com a União:</b> a AGU pode autorizar acordos, e existe a transação por adesão, que vale para todos os casos iguais (Lei nº 13.140, art. 35).
+p Não fracionar | Não se divide o crédito para receber parte por RPV e parte por precatório.
+p Renunciar ao excedente | Permitido: quem quer RPV abre mão do que passa do limite.
+p Material antigo | O corte já foi 1º de julho e depois 2 de abril. Agora é 1º de fevereiro.
+r Até 60 salários: RPV. // Acima: precatório.
+
+= juizados-especiais | verde | predio | Processo Civil | Juizados | Especiais | Juizados Especiais cíveis, federais e da Fazenda
+s Três leis, dois limites de valor e um caminho próprio de recursos
+a Processo Civil: Juizados Especiais
+f Leis nº 9.099/1995, nº 10.259/2001 e nº 12.153/2009, no Planalto; Súmula 203 do STJ; Súmula 640 do STF.
+@ 31/12/2026
+t Compare os três | Regra | Estadual comum | Federal | Fazenda Pública
+- Limite em salários mínimos | 40 | 60 | 60
+- Réu | Particulares | União, autarquias e empresas públicas | Estados e Municípios
+- Escolha do autor | Opcional | Obrigatório onde existe | Obrigatório onde existe
+- Prazo em dobro | Não | Não | Não
+c nao | Fora do Juizado Federal | Por mais barato que seja | Mandado de segurança; Desapropriação e ação popular; Direitos coletivos; Imóvel da União; Demissão de servidor | Lei nº 10.259, art. 3º
+c pessoa | Sem advogado | No primeiro grau | No Federal, a parte pode ir sozinha ou indicar representante; No recurso, precisa de advogado
+c doc | Perícia | Exame técnico | Laudo até 5 dias antes da audiência; Em ação previdenciária, há quesitos das partes | Lei nº 10.259, art. 12
+> Recursos no Juizado Federal
+- Sentença | Recurso em 10 dias
+- Turma Recursal | Juízes de primeiro grau
+- TNU | Divergência em direito material
+- STF | Recurso extraordinário
+! dinheiro | <b>Pagamento:</b> RPV em 60 dias. Se não pagar, o juiz manda sequestrar o valor (Lei nº 10.259, art. 17).
+p Não cabe recurso especial | Contra decisão de Turma Recursal, nunca (Súmula 203 do STJ).
+p Não cabe ação rescisória | A Lei nº 9.099 proíbe expressamente.
+p Doze parcelas | Só vincendas: a soma de 12 não pode passar de 60 salários mínimos.
+r Juizado Federal: // 60 salários e competência absoluta.
+
+= conciliacao-mediacao-e-arbitragem | petroleo | aperto | Processo Civil | Conciliação, mediação | e arbitragem | Conciliação, mediação e arbitragem
+s Quem ajuda, quem decide e quando o acordo já vale como título
+a Processo Civil: conciliação e mediação
+f Código de Processo Civil, arts. 165 a 175 e 334; Leis nº 13.140/2015, nº 9.307/1996 e nº 9.099/1995, art. 22; Código de Defesa do Consumidor, art. 51, no Planalto; Resolução nº 125/2010 do CNJ.
+@ 31/12/2026
+t Três caminhos | Meio | O terceiro | Melhor para
+- Conciliação | Sugere soluções | Quem não se conhecia
+- Mediação | Ajuda a conversar | Quem tem vínculo: família
+- Arbitragem | Decide | Direito patrimonial disponível
+# Regras do mediador e do conciliador | 4
+- Sigilo | Nada pode ser usado no processo
+- Imparcial | Não toma lado
+- Sem pressão | Ninguém é forçado a acordo
+- 1 ano | Sem atender as partes depois
+c doc | Acordo extrajudicial | Já é título | O termo final da mediação com acordo é título executivo extrajudicial; Homologado, vira judicial | Lei nº 13.140, art. 20
+c nuvem | Por vídeo | Permitido | Mediação pela internet, se as partes concordarem; Conciliação não presencial no Juizado | Leis nº 13.140 e nº 9.099
+c balanca | Sentença arbitral | Sem recurso | É título judicial; Não passa por homologação; Ação de nulidade em 90 dias | Lei nº 9.307
+c nao | Contrato de adesão | Precisa de aceite destacado | Só vale se o aderente propõe ou concorda por escrito, com visto na cláusula; Contra o consumidor, a imposição é nula | Lei nº 9.307, art. 4º
+! escudo | <b>Defensoria:</b> resolver fora da Justiça é prioridade na sua lei, e o acordo que ela referenda é título executivo.
+p Direito indisponível pode ser mediado | Se admitir acordo. Nesse caso, vai ao juiz e o MP é ouvido.
+p Convite para mediar | Sem resposta em 30 dias, considera-se recusado.
+p Administração pode usar arbitragem | Sempre de direito e com publicidade.
+r Conciliador sugere. Mediador aproxima. // Árbitro decide.
+
+= procedimentos-especiais | roxo | doc | Processo Civil | Procedimentos | especiais | Procedimentos especiais
+s Uma linha para cada ação que o edital pede
+a Processo Civil: procedimentos especiais
+f Código de Processo Civil, arts. 539 a 598, 674 a 686 e 700 a 718, no Planalto; Súmulas 84 e 339 do STJ; Lei nº 6.015/1973, art. 216-A.
+@ 31/12/2026
+t Qual ação usar | Situação | Ação
+- O credor não recebe | Consignação em pagamento
+- Alguém cuida do meu dinheiro | Exigir contas
+- Tiraram ou ameaçam a posse | Possessória
+- Os limites dos terrenos são incertos | Demarcação
+- Penhoraram bem meu em processo alheio | Embargos de terceiro
+- Quero para mim o que autor e réu disputam | Oposição
+- Tenho prova escrita, mas sem título | Monitória
+- Os autos sumiram | Restauração de autos
+c dinheiro | Monitória | Prova escrita basta | Réu: 15 dias para pagar ou embargar; Pagou no prazo: sem custas e honorários de 5%; Cabe contra a Fazenda | Arts. 700 a 702
+c escudo | Embargos de terceiro | Até quando | No conhecimento, até o trânsito; Na execução, até 5 dias depois da venda e antes da carta | Art. 675
+c pessoas | Posse coletiva | Mediação antes | Mais de ano e dia: audiência antes da liminar; Defensoria é intimada se há pessoas pobres | Arts. 554 e 565
+c predio | Usucapião | Juiz ou cartório | No cartório, com ata notarial e advogado; Se negarem lá, a ação judicial continua possível | Lei nº 6.015, art. 216-A
+! check | <b>Compromisso de compra sem registro</b> já permite embargos de terceiro (Súmula 84 do STJ).
+p Bem público ocupado | O particular não tem posse contra o poder público, mas pode defendê-la contra outro particular.
+p Exigir contas tem duas fases | Primeiro o dever de prestar. Depois, o valor do saldo.
+p Oposição | Só até a sentença, e contra autor e réu juntos.
+r Prova escrita sem título: // monitória.
+
+= acoes-de-familia-e-jurisdicao-voluntaria | vinho | pessoas | Processo Civil | Família e jurisdição | voluntária | Ações de família e jurisdição voluntária
+s Acordo primeiro, atenção ao risco de violência e pedidos sem briga
+a Processo Civil: procedimentos especiais
+f Código de Processo Civil, arts. 693 a 699-A e 719 a 770, no Planalto; Código Civil, art. 1.783-A; Lei nº 6.858/1980.
+@ 31/12/2026
+> Ação de família
+- Citação pessoal | 15 dias antes da audiência
+- Sem cópia da petição | Evita aumentar a briga
+- Audiência de acordo | Quantas sessões forem úteis
+- Sem acordo | Segue o procedimento comum
+c alerta | Ação de guarda | Pergunta obrigatória | O juiz pergunta às partes e ao MP se há risco de violência; Prazo de 5 dias para provas ou indícios | Art. 699-A
+c pessoa | Criança ouvida | Com especialista | Se há suspeita de abuso ou alienação parental. | Art. 699
+c escudo | MP nas ações de família | Só em dois casos | Interesse de incapaz; Parte vítima de violência doméstica | Art. 698
+t Jurisdição voluntária | Pedido | Ponto-chave
+- Interdição e curatela | O juiz entrevista a pessoa e ouve perícia
+- Tomada de decisão apoiada | A própria pessoa pede, com 2 apoiadores
+- Alvará | Autorização para um ato específico
+- FGTS, PIS e saldos pequenos do falecido | Sem inventário, nos limites da lei
+- Divórcio e união estável consensuais | Também no cartório
+! check | <b>Na jurisdição voluntária</b> o juiz não fica preso à legalidade estrita: pode adotar a solução mais conveniente (art. 723, parágrafo único).
+p Alimentos têm lei própria | O capítulo das ações de família só completa.
+p Curatela tem prazo de defesa | A pessoa pode impugnar em 15 dias após a entrevista.
+p Dependente habilitado vem antes | Nos saldos do falecido, primeiro os dependentes na Previdência. Sem eles, os sucessores.
+r Família: conversar antes. // Violência: perguntar sempre.
+
+= mandado-de-seguranca-habeas-data-e-injuncao | azul | escudo | Processo Civil | Mandado de segurança, | habeas data e injunção | Mandado de segurança, habeas data e mandado de injunção
+s Três ações constitucionais, três problemas diferentes
+a Processo Civil: ações constitucionais individuais
+f Leis nº 12.016/2009, nº 9.507/1997 e nº 13.300/2016, no Planalto; ADI 4.296 do STF; Súmula 105 do STJ; Súmulas 266 e 269 do STF.
+@ 31/12/2026
+t Escolha o remédio | Ação | Problema
+- Mandado de segurança | Autoridade violou direito líquido e certo
+- Habeas data | Negaram acesso ou correção dos meus dados
+- Mandado de injunção | Falta norma para eu usar um direito
+c relogio | Mandado de segurança | 120 dias | Conta da ciência do ato; Prova documental já na petição; Sem honorários | Arts. 23 e 25
+c nao | Quando não cabe | Três casos | Recurso administrativo com efeito suspensivo; Decisão judicial da qual cabe recurso com efeito suspensivo; Decisão transitada em julgado | Art. 5º
+c check | Liminar | O STF liberou | Foi derrubada a proibição geral de liminar para compensar tributo, liberar mercadoria e pagar servidor. | ADI 4.296, de 2021
+c doc | Habeas data | Primeiro, pedir | Prova da recusa ou de 10 dias sem resposta para acesso; 15 dias para correção; É gratuito | Lei nº 9.507, art. 8º
+c lampada | Mandado de injunção | Duas etapas | O juiz dá prazo para a norma; Sem norma, fixa como o direito será usado | Lei nº 13.300, art. 8º
+> Mandado de segurança: caminho
+- Petição | Contra a autoridade coatora
+- Informações | 10 dias
+- Ministério Público | 10 dias
+- Sentença | Apelação e remessa necessária
+! alerta | <b>Direito líquido e certo</b> não é direito fácil. É aquele que se prova na hora, com documentos.
+p Não é ação de cobrança | O mandado de segurança não serve para cobrar valores antigos (Súmula 269 do STF).
+p Lei em tese | Não cabe mandado de segurança contra ela (Súmula 266 do STF).
+p Dados de outra pessoa | Habeas data serve, em regra, para informações do próprio autor.
+r Prova pronta: segurança. Meus dados: habeas data. // Falta de norma: injunção.
+
+= processos-nos-tribunais | terra | predio | Processo Civil | Processos | nos tribunais | Processos nos tribunais: relator, rescisória e reclamação
+s O que o relator faz sozinho e as ações que nascem no tribunal
+a Processo Civil: processos nos tribunais
+f Código de Processo Civil, arts. 929 a 993, com a Lei nº 15.484/2026, no Planalto.
+@ 31/12/2026
+t O relator sozinho | Pode | Quando
+- Não conhecer | Recurso inadmissível, após 5 dias para corrigir
+- Negar provimento | Recurso contra súmula ou tese
+- Dar provimento | Decisão contra súmula ou tese, ouvida a outra parte
+- Tutela provisória | Nos recursos e ações do tribunal
+c pessoas | Julgamento ampliado | Apelação não unânime | Chama novos julgadores até poder virar o resultado; Vale na rescisória que rescinde a sentença e no agravo que reforma mérito parcial | Art. 942
+c predio | Reserva de plenário | Lei inconstitucional | Só o plenário ou o órgão especial declara; Dispensa se já houver decisão deles ou do STF | Arts. 948 e 949
+c volta | Conflito de competência | Dois juízes, uma causa | Positivo: os dois querem; Negativo: nenhum quer; O relator indica quem decide o urgente | Arts. 951 a 957
+t Ação rescisória | Regra | Detalhe
+- Prazo | 2 anos do último trânsito em julgado
+- Prova nova | Conta da descoberta, com limite de 5 anos
+- Depósito | 5% da causa, salvo Fazenda, MP, Defensoria e gratuidade
+- Não suspende | Só com tutela provisória
+c escudo | Reclamação | Fazer respeitar | Competência do tribunal; Autoridade da decisão; Súmula vinculante, controle concentrado, IRDR e IAC | Art. 988
+! alerta | <b>Reclamação e repetitivos:</b> só depois de esgotar a instância ordinária e se a decisão desrespeitar claramente o precedente. Nunca depois do trânsito em julgado.
+p Querela nullitatis | Ataca sentença dada sem citação válida e não tem prazo.
+p Remessa necessária | Não usa o julgamento ampliado.
+p Rescisória não é recurso | É ação nova contra decisão já transitada.
+r Rescisória: 2 anos. // Sem citação: sem prazo.
+
+= precedentes-judiciais | roxo | livro | Processo Civil | Precedentes | judiciais | Precedentes judiciais, IRDR e IAC
+s O que o juiz deve seguir e como sair de um precedente
+a Processo Civil: precedentes
+f Código de Processo Civil, arts. 926 a 928, 947 e 976 a 987, com a Lei nº 15.484/2026; Lei nº 11.417/2006, no Planalto.
+@ 31/12/2026
+# Palavras-chave | 4
+- Ratio decidendi | A razão que vincula
+- Obiter dictum | Comentário que não vincula
+- Distinção | O caso é diferente
+- Superação | O precedente mudou
+t O que juízes e tribunais observam (art. 927) | Precedente | De quem
+- Controle concentrado | STF
+- Súmula vinculante | STF
+- IAC, IRDR e repetitivos | Tribunais, STJ e STF
+- Relevância da questão federal | STJ, desde setembro de 2026
+- Súmulas comuns e plenário | STF, STJ e o próprio tribunal
+t IRDR ou IAC? | IRDR | IAC
+- Muitos processos iguais | Sem repetição em muitos processos
+- Só questão de direito | Grande repercussão social
+- Suspende os processos | Não suspende em regra
+- Julga em 1 ano | Vincula juízes e turmas do tribunal
+c doc | Súmula vinculante | 2/3 do STF | Só matéria constitucional, após decisões repetidas; O Defensor Público-Geral Federal pode propor; Cabe reclamação | Lei nº 11.417
+c pessoas | Participação | Mais vozes | Amicus curiae; Audiência pública; Defensoria pode pedir IRDR e IAC | Arts. 947, 977 e 983
+! balanca | <b>Mudou o entendimento?</b> O tribunal explica com fundamento próprio e pode limitar os efeitos no tempo (art. 927, §§ 3º e 4º).
+p Não basta citar a súmula | O juiz mostra por que ela cabe no caso.
+p IRDR não cabe | Se tribunal superior já afetou o mesmo tema como repetitivo.
+p Desistir não encerra | A tese do IRDR é julgada mesmo se a parte desistir.
+r Muitos processos: IRDR. // Tema importante, sem repetição: IAC.
+
+= teoria-geral-dos-recursos | verde | volta | Processo Civil | Teoria geral | dos recursos | Teoria geral dos recursos
+s Regras que valem para todos os recursos
+a Processo Civil: teoria dos recursos
+f Código de Processo Civil, arts. 932, 994 a 1.008 e 1.013, no Planalto. Nomes dos princípios e dos efeitos conforme a doutrina.
+@ 31/12/2026
+# Princípios | 6
+- Taxatividade | Só os recursos da lei
+- Um por decisão | Cada decisão, um recurso
+- Fungibilidade | Erro desculpável se aproveita
+- Não piorar | Só o autor recorreu: não perde mais
+- Dialeticidade | Atacar os motivos da decisão
+- Duplo grau | Reexame por outro órgão
+t Admissibilidade | Requisito | Se faltar
+- Cabimento e interesse | Recurso não é conhecido
+- Prazo: 15 dias, em regra | Fora do prazo não tem conserto
+- Preparo insuficiente | 5 dias para completar
+- Preparo não pago | Paga em dobro
+- Falta de assinatura ou de documento | 5 dias para corrigir
+t Efeitos | Nome | O que faz
+- Devolutivo | Leva a matéria ao tribunal
+- Suspensivo | Segura a decisão
+- Translativo | Permite ver matéria de ordem pública
+- Substitutivo | A nova decisão toma o lugar da antiga
+c aperto | Recurso adesivo | Pega carona | Os dois perderam em parte; Prazo da resposta; Só em apelação, recurso especial e extraordinário | Art. 997
+c seta | Sucedâneos | Não são recursos | Reclamação; Ação rescisória; Mandado de segurança; Pedido de suspensão
+! check | <b>Dispensa de preparo:</b> Ministério Público, Fazenda Pública e quem tem isenção legal, como o beneficiário da gratuidade.
+p Desistir do recurso | Não depende da outra parte.
+p Conhecer e dar provimento | Conhecer é admitir. Dar provimento é concordar.
+p Se o principal cai | O adesivo cai junto.
+r Primeiro se conhece. // Depois se julga.
+
+= recursos-em-especie | petroleo | seta | Processo Civil | Recursos | em espécie | Recursos em espécie
+s Qual recurso cabe de cada decisão
+a Processo Civil: recursos em espécie
+f Código de Processo Civil, arts. 1.009 a 1.044; Lei nº 9.099/1995, arts. 41, 42 e 48, no Planalto; Temas 988 e 1.267 do STJ.
+@ 31/12/2026
+t Decisão e recurso | Decisão | Recurso | Prazo
+- Sentença | Apelação | 15 dias
+- Interlocutória da lista | Agravo de instrumento | 15 dias
+- Decisão do relator | Agravo interno | 15 dias
+- Omissa, obscura, contraditória ou com erro | Embargos de declaração | 5 dias
+- Negou mandado de segurança em tribunal | Recurso ordinário | 15 dias
+- Questão federal | Recurso especial, no STJ | 15 dias
+- Questão constitucional | Recurso extraordinário, no STF | 15 dias
+- Turmas do STJ ou do STF divergem | Embargos de divergência | 15 dias
+- Sentença do Juizado | Recurso inominado | 10 dias
+c doc | Agravo de instrumento | Lista com abertura | Cabe fora da lista se esperar a apelação tornar o julgamento inútil. | Tema 988 do STJ
+c nao | Apelação sem suspensão | Exemplos | Alimentos; Interdição; Confirma tutela provisória; Embargos do executado rejeitados | Art. 1.012, § 1º
+c check | Causa madura | O tribunal já julga | Se o processo está pronto, não volta ao juiz. | Art. 1.013, § 3º
+c alerta | Protelar custa | Multas | Embargos de declaração: até 2%, e até 10% na repetição; Agravo interno unânime: de 1% a 5% | Arts. 1.021 e 1.026
+! volta | <b>O juiz não barra a apelação.</b> Quem analisa a admissão é o tribunal. Se o juiz impedir, cabe reclamação (Tema 1.267 do STJ).
+p Fase de execução | Toda decisão interlocutória na liquidação, no cumprimento, na execução e no inventário admite agravo de instrumento.
+p Embargos de declaração interrompem | O prazo dos outros recursos começa de novo.
+p Fora da lista e sem urgência | A questão fica para a preliminar da apelação. Não preclui antes.
+r Sentença: apelação. // Relator: agravo interno.
+
+= recurso-especial-e-relevancia | vinho | balanca | Processo Civil | Recurso especial | e relevância | Recurso especial, relevância e repercussão geral
+s O novo filtro do STJ vale desde 3 de setembro de 2026
+a Processo Civil: recursos em espécie
+f Constituição, arts. 102 e 105, §§ 2º e 3º; Código de Processo Civil, arts. 1.029 a 1.042, com a Lei nº 15.484/2026, no Planalto; Emenda Regimental nº 55/2026 do STJ.
+@ 31/12/2026
+t Dois filtros parecidos | Repercussão geral | Relevância
+- Recurso extraordinário, no STF | Recurso especial, no STJ
+- Questão constitucional | Questão de lei federal
+- Recusa por 2/3 do STF | Recusa por 2/3 do órgão que julga
+- Desde 2007 | Desde setembro de 2026
+> Como pedir a relevância
+- Tópico próprio | Específico e fundamentado
+- Além das partes | Impacto econômico, político, social ou jurídico
+- Sem o tópico | O recurso é inadmitido
+- Aplicação | Acórdão publicado após a lei entrar em vigor
+# Relevância presumida (Constituição, art. 105, § 3º) | 5
+- Ação penal | Sempre
+- Improbidade | Sempre
+- Valor alto | Acima de 500 salários mínimos
+- Inelegibilidade | Se a ação puder gerar
+- Contra o STJ | Acórdão contraria jurisprudência dominante
+c relogio | Suspensão | 6 meses e mais 6 | O relator pode suspender processos iguais no país; Prorroga uma vez, se houver audiência pública ou terceiros | Art. 1.035-A, § 7º
+c doc | Repetitivos | Muitos recursos iguais | Escolhem-se 2 ou mais casos; Os demais esperam; Quem mostra que o caso é diferente segue | Arts. 1.036 e 1.037
+c volta | Recurso negado na origem | Qual agravo? | Falta de requisito: agravo ao tribunal superior; Aplicou tese firmada: agravo interno | Arts. 1.030 e 1.042
+! livro | <b>Virou precedente:</b> o acórdão no regime de relevância entra na lista do que juízes e tribunais devem observar (art. 927, III-A).
+p Relevância presumida dispensa análise, não o tópico | O recorrente deve indicar em qual hipótese está.
+p Reexame de prova | Continua proibido no recurso especial (Súmula 7 do STJ).
+p Os dois recursos juntos | O processo vai primeiro ao STJ.
+r STF: repercussão geral. // STJ: relevância.
+
+= processo-individual-e-coletivo | azul | pessoas | Processo Civil | Processo individual | e coletivo | Interação entre processo individual e coletivo
+s O que acontece com a ação da pessoa quando existe uma ação coletiva igual
+a Processo Civil: processo individual e coletivo
+f Código de Defesa do Consumidor, arts. 81, 103 e 104; Código de Processo Civil, arts. 139, 982 e 1.037, no Planalto; Temas 60 e 589 do STJ.
+@ 31/12/2026
+t A pessoa tem uma ação própria | Escolha | Resultado
+- Pede a suspensão em 30 dias | Aproveita a vitória coletiva
+- Continua sozinha | Fica com o resultado da própria ação
+- Não tem ação | Usa a vitória coletiva e só liquida
+> Como a suspensão funciona
+- Ciência | A pessoa sabe da ação coletiva nos autos
+- 30 dias | Para pedir a suspensão
+- Coletiva ganha | A pessoa executa a sua parte
+- Coletiva perde | A ação individual volta a andar
+t Três suspensões diferentes | Origem | Quem decide
+- Ação coletiva | A pessoa pede; o juiz também pode suspender
+- IRDR | O tribunal, no Estado ou na região
+- Repetitivo ou repercussão geral | STJ ou STF, no país
+c check | Não há litispendência | As duas convivem | A ação coletiva não impede a individual. | CDC, art. 104
+c escudo | Só para ajudar | Regra do processo coletivo | Derrota na coletiva não prejudica o direito individual de quem não entrou nela. | CDC, art. 103
+c alerta | Demandas de massa | O juiz avisa | Muitas ações iguais: comunica MP e Defensoria para avaliar ação coletiva. | CPC, art. 139, X
+! balanca | <b>O juiz pode suspender sem pedido:</b> o STJ admite parar as ações individuais à espera da coletiva sobre o mesmo grande conflito (Temas 60 e 589).
+p Mandado de segurança coletivo é diferente | A pessoa precisa desistir da sua ação, e não só suspender.
+p Conversão da individual em coletiva | Estava no projeto do CPC, mas foi vetada (art. 333).
+p Meu caso é diferente | A parte pode pedir para sair da suspensão, mostrando a distinção.
+r Suspendeu: aproveita. // Seguiu sozinho: assume o risco.
