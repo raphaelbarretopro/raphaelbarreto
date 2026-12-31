@@ -1,13 +1,13 @@
 {
- "total": 2412,
+ "total": 3139,
  "reais": 889,
- "ineditas": 1523,
+ "ineditas": 2250,
  "cargos": {
   "banco-central--inteligencia-de-dados": 365,
   "banco-central--seguranca-cibernetica": 215,
   "banco-central--tecnico": 288,
   "anpd--tecnologia-da-informacao": 801,
   "anpd--dados-e-regulacao": 641,
-  "dpu--defensor-publico-federal": 989
+  "dpu--defensor-publico-federal": 1716
  }
 }
