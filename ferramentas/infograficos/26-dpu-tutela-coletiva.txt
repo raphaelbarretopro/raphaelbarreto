@@ -1,0 +1,873 @@
+= tutela-coletiva-fundamentos | azul | pessoas | Tutela Coletiva | Por que uma | ação para muitos? | Fundamentos e princípios do processo coletivo
+s Um só processo protege quem, sozinho, talvez nunca chegasse ao juiz
+a Tutela Coletiva: fundamentos
+f Constituição, arts. 5º, XXXV, 127, 129, III, e 134; Leis nº 7.347/1985 e nº 8.078/1990, no Planalto. A lista de princípios segue o edital e a doutrina.
+@ 31/12/2026
+t Compare | Processo individual | Processo coletivo
+- Uma pessoa cuida do próprio direito | Um legitimado cuida do direito do grupo
+- A decisão vale entre as partes | A decisão pode valer para todos
+- Quem não tem meios desiste | O grupo tem quem fale por ele
+t Seis princípios | Princípio | Em palavras simples
+- Indisponibilidade relativa | Não se abandona a causa do grupo sem bom motivo
+- Máxima amplitude | Cabe qualquer tipo de ação útil
+- Primazia do mérito | Corrigir o defeito antes de extinguir
+- Adequada representação | Quem fala precisa defender bem o grupo
+- Divulgação e participação | O grupo deve saber e poder falar
+- Economia | Um processo no lugar de mil
+c balanca | Acesso à justiça | Causa pequena, dano enorme | Dez reais de cada consumidor não levam ninguém ao juiz. Somados, sim. | CF, art. 5º, XXXV
+c escudo | Grupos vulneráveis | Igualdade real | O processo coletivo ajuda a enfrentar desigualdades de renda, gênero e raça. | Não é só economia
+c livro | Integração | Leis que conversam | Falta regra em uma lei? Busca-se na outra. | Microssistema
+! lampada | <b>Indisponibilidade é relativa:</b> o legitimado pode desistir com fundamento. Se for sem motivo, outro assume a ação.
+p Coletivo não é litisconsórcio enorme | Não são mil autores. É um legitimado em nome do grupo.
+p Titular não é autor | O direito é do grupo. Quem ajuíza é o legitimado.
+p Primazia do mérito não salva tudo | Defeito que não se corrige ainda extingue o processo.
+r O direito é do grupo. // A voz é do legitimado.
+
+= microssistema-da-tutela-coletiva | verde | livro | Tutela Coletiva | O microssistema | coletivo | Microssistema de tutela coletiva
+s Não há um código. Há várias leis que se completam
+a Tutela Coletiva: microssistema
+f Leis nº 7.347/1985, art. 21; nº 8.078/1990, art. 90; nº 4.717/1965; nº 12.016/2009; nº 13.300/2016; nº 8.429/1992; nº 13.709/2018, arts. 22 e 42, § 3º; CPC, no Planalto.
+@ 31/12/2026
+c doc | Lei nº 7.347/1985 | Ação civil pública | Manda aplicar o CDC, no que couber. | Art. 21
+c escudo | Lei nº 8.078/1990 | CDC, Título III | Manda aplicar a Lei nº 7.347 e o CPC. | Art. 90
+t As outras leis | Lei | O que traz
+- Lei nº 4.717/1965 | Ação popular
+- Lei nº 12.016/2009 | Mandado de segurança coletivo
+- Lei nº 13.300/2016 | Mandado de injunção coletivo
+- Lei nº 8.429/1992 | Improbidade, com regras próprias
+- ECA, art. 208 a 224 | Criança e adolescente
+- Estatuto da Pessoa Idosa, art. 78 a 92 | Pessoa idosa
+- Leis nº 7.853/1989 e nº 13.146/2015 | Pessoa com deficiência
+- Estatuto da Igualdade Racial, art. 55 | População negra
+- LGPD, arts. 22 e 42 | Titular de dados
+> Qual regra usar?
+- 1 | A lei do caso
+- 2 | Lei nº 7.347 e CDC
+- 3 | Outras leis coletivas
+- 4 | CPC, se combinar
+! seta | <b>Os dois artigos formam o núcleo:</b> o art. 21 de uma lei e o art. 90 da outra mandam aplicar as duas juntas.
+p CDC não é só de consumidor | A parte processual vale para outros direitos coletivos.
+p O CPC vem por último | Entra onde o microssistema não resolve e não é contrariado.
+p Improbidade é parente distante | É repressiva e pessoal. Não substitui a ação civil pública.
+r Art. 21 e art. 90: // a porta de ida e a de volta.
+
+= direitos-difusos-coletivos-e-homogeneos | roxo | pessoas | Tutela Coletiva | Difuso, coletivo | ou homogêneo? | Direitos transindividuais e tipos de litígio
+s Pergunte quem é o grupo e o que une as pessoas
+a Tutela Coletiva: direitos transindividuais
+f Código de Defesa do Consumidor, art. 81, no Planalto; Tema 471 do STF; a divisão dos litígios é doutrina (Edilson Vitorelli).
+@ 31/12/2026
+t Os três tipos | Difuso | Coletivo | Homogêneo
+- Pessoas que não se identificam | Grupo, categoria ou classe | Pessoas identificáveis
+- Une um fato | Une uma relação jurídica | Une a origem comum
+- Não se divide | Não se divide | Pode ser dividido
+- Ar limpo | Regra ilegal da faculdade para os alunos | Cobrança indevida a cada cliente
+# Como descobrir | 3
+- Dá para dividir | É individual homogêneo
+- Não divide, e há vínculo jurídico | É coletivo
+- Não divide, e só o fato une | É difuso
+t Litígios coletivos (doutrina) | Tipo | Como é
+- Global | Atinge a todos de modo leve, como poluição distante
+- Local | Atinge um grupo com laços fortes, como uma aldeia
+- Irradiado | Atinge grupos diferentes, de formas diferentes, como uma barragem
+c alerta | Conflito interno | O grupo não pensa igual | Uns querem emprego, outros querem o rio limpo. É preciso ouvir os dois. | Comum no litígio irradiado
+c pessoa | Individual indisponível | Também se protege | O MP pode agir por uma só pessoa, como criança sem remédio. | Direito que não se abre mão
+c balanca | MP e direito disponível | Precisa de interesse social | Quando o conjunto afeta interesses sociais relevantes | STF, Tema 471
+! olho | <b>O mesmo fato pode gerar os três.</b> Um vazamento de óleo fere o ambiente, uma colônia de pesca e cada pescador.
+p É o pedido que classifica | Olhe o que se pede, e não só o fato.
+p Homogêneo é individual na essência | Só a defesa é coletiva.
+p Difuso não é sem dono | O titular é a coletividade.
+r Fato: difuso. Vínculo: coletivo. // Origem comum: homogêneo.
+
+= acao-civil-publica | terra | doc | Tutela Coletiva | Ação civil | pública | Ação civil pública: objeto, vedações e controle de políticas públicas
+s O que ela protege e o que a lei deixa de fora
+a Tutela Coletiva: ação civil pública
+f Lei nº 7.347/1985, arts. 1º, 3º, 11 e 13, no Planalto; Temas 698 e 850 do STF.
+@ 31/12/2026
+# O que protege (art. 1º) | 4
+- Ambiente e cidade | Meio ambiente e ordem urbanística
+- Consumo e economia | Consumidor e ordem econômica
+- Cultura e patrimônio | Bens históricos e patrimônio público
+- Dignidade | Grupos raciais, étnicos e religiosos
+t O que não cabe | Assunto | Cuidado
+- Tributo | Não discute cobrança de imposto
+- Contribuição ao INSS | É a contribuição, e não o benefício
+- FGTS e fundos parecidos | O MP pode defender direito social ligado ao FGTS (Tema 850)
+c dinheiro | O que se pede | Dinheiro, fazer ou não fazer | A lei diz "ou", mas o STJ admite somar os pedidos. | Art. 3º
+c balanca | Inconstitucionalidade | Só como argumento | Pode ser causa de pedir. Não pode ser o pedido principal, porque isso seria uma ação direta. | Controle incidental
+c alerta | Dano moral coletivo | Fere o grupo | Não exige provar a dor de cada um; Dano social é figura próxima, criada pela doutrina | Indenização vai para fundo
+t Políticas públicas (Tema 698) | Pergunta | Resposta
+- O juiz pode intervir? | Sim, na falta ou na falha grave do serviço
+- Como decide? | Em regra, aponta o fim e pede um plano
+- E a reserva do possível? | O poder público precisa provar. O mínimo existencial pesa contra ela
+! seta | <b>A lista é aberta:</b> cabe para qualquer outro interesse difuso ou coletivo (art. 1º, IV).
+p Benefício do INSS pode | A lei veda discutir contribuição. A revisão coletiva de benefício é aceita.
+p Convive com a ação popular | Uma não impede a outra (art. 1º).
+p Dano moral coletivo não é soma | É ofensa ao grupo, e não a adição de danos individuais.
+r Lista aberta, // com três portas fechadas.
+
+= legitimidade-na-acao-coletiva | petroleo | check | Tutela Coletiva | Quem pode | ajuizar? | Legitimidade ativa e passiva na ação coletiva
+s A lei escolhe quem fala. Nem todos provam o mesmo
+a Tutela Coletiva: legitimidade ativa
+f Lei nº 7.347/1985, art. 5º; CDC, art. 82; Constituição, arts. 8º, III, 129 e 232, no Planalto; Temas 471 e 823 do STF; Tema 1.408 do STJ (maio de 2026).
+@ 31/12/2026
+t Os legitimados | Quem | O que precisa mostrar
+- Ministério Público | Função institucional. No disponível, interesse social
+- Defensoria Pública | Que pode beneficiar pessoas necessitadas
+- União, Estados, DF e Municípios | Ligação com o interesse local, na prática
+- Autarquia, fundação e estatal | Ligação com a sua finalidade
+- Associação | Um ano de vida e finalidade ligada ao tema
+- Sindicato | Interesse da categoria
+- Comunidade indígena | Age em nome próprio (CF, art. 232)
+# Como é essa legitimidade | 3
+- Concorrente | Vários podem
+- Disjuntiva | Cada um age sozinho
+- Extraordinária | Defende direito de outro, em nome próprio
+c relogio | Um ano da associação | Pode ser dispensado | Se houver interesse social manifesto, pelo dano ou pelo bem protegido | Art. 5º, § 4º
+c predio | MP fora da autoria | Fiscal da ordem jurídica | Se não é autor, atua obrigatoriamente como fiscal. | Art. 5º, § 1º
+c nao | Limite do sindicato | Fundeb e Fundef | Não pode cobrar em ação civil pública diferenças da complementação. | STJ, Tema 1.408, de 2026
+! pessoas | <b>Réu:</b> qualquer um que cause o dano. Já a ação contra um grupo inteiro (coletiva passiva) não tem regra clara na lei e divide a doutrina.
+p Autônoma para conduzir | Parte da doutrina prefere esse nome ao de extraordinária.
+p MPs podem agir juntos | Federal, estadual e do Trabalho, em litisconsórcio (art. 5º, § 5º).
+p Um cidadão não ajuíza ação civil pública | Para ele existe a ação popular.
+r Associação prova um ano. // Defensoria prova necessitados.
+
+= associacoes-e-limites-da-sentenca | vinho | alerta | Tutela Coletiva | Associação: | quem ela alcança? | Associações, autorização e limites da sentença
+s O nome é um só, mas há duas formas de agir
+a Tutela Coletiva: legitimidade ativa
+f Constituição, art. 5º, XXI e LXX; Lei nº 9.494/1997, art. 2º-A, no Planalto; Temas 82, 499 e 1.119 do STF; Tema 948 do STJ; Súmula 629 do STF.
+@ 31/12/2026
+t Representa ou substitui? | Representação | Substituição
+- Ação comum, para os filiados | Ação civil pública ou mandado de segurança coletivo
+- Precisa de autorização expressa | Não precisa
+- Junta lista de filiados | Não junta
+- Vale para quem está na lista | Vale para o grupo
+c doc | Temas 82 e 499 do STF | Representação | Estatuto genérico não basta; Filiado até a data da ação; Com domicílio na área do juízo; Nome na lista | Ação de rito comum
+c check | Tema 948 do STJ | Substituição | Consumidor beneficiado executa a sentença mesmo sem ser filiado. | Ação civil pública
+c escudo | Tema 1.119 do STF | Mandado de segurança coletivo | Dispensa autorização, lista e prova de filiação anterior para cobrar atrasados. | Associação civil
+# Achou associação na questão? Veja a ação | 2
+- Ação comum | É representação: Temas 82 e 499
+- Ação coletiva | É substituição: Temas 948 e 1.119
+! alerta | <b>Contra o poder público, a petição da associação leva</b> a ata da assembleia e a lista de associados com endereço, na ação de representação (Lei nº 9.494, art. 2º-A).
+p Sindicato é diferente | Substitui a categoria toda, sem autorização (Tema 823).
+p Limite de território | O art. 2º-A continua sendo usado na representação. Na ação civil pública, o limite caiu (Tema 1.075).
+p Assembleia pode autorizar | A autorização não precisa ser de um em um.
+r Representou: lista. // Substituiu: grupo.
+
+= defensoria-publica-na-tutela-coletiva | verde | escudo | Tutela Coletiva | Defensoria na | tutela coletiva | Legitimidade da Defensoria e custos vulnerabilis
+s Pode ajuizar, pode entrar como guardiã e pode resolver sem processo
+a Tutela Coletiva: Defensoria Pública
+f Constituição, art. 134; Lei nº 7.347/1985, art. 5º, II; LC nº 80/1994, arts. 4º e 44, no Planalto; ADI 3.943 e Tema 607 do STF; Resolução CSDPU nº 183/2021.
+@ 31/12/2026
+c check | Legitimidade | ADI 3.943 e Tema 607 | Vale para direitos difusos e coletivos de que sejam titulares, em tese, pessoas necessitadas. | Não exige provar a pobreza de cada um
+c pessoas | Quem é necessitado | Mais que renda | Econômico: não pode pagar; Organizacional: grupo frágil para se defender | Leitura ampla do STF e do STJ
+c nao | Improbidade | Fora da lista | A ação de improbidade cabe ao MP e ao ente lesado. | ADIs 7.042 e 7.043
+t Três papéis | Papel | Quando
+- Autora | Ajuíza a ação coletiva
+- Guardiã dos vulneráveis | Entra em nome próprio, para levar a visão do grupo
+- Amiga da corte | Ajuda com informação em caso relevante
+t Sem processo | Instrumento | Para quê
+- PAJ coletivo | Reúne o caso do grupo dentro da DPU
+- Requisição | Pedir documento e informação ao poder público
+- Recomendação | Sugerir mudança antes da ação
+- Audiência pública | Ouvir o grupo (LC nº 80, art. 4º, XXII)
+- Ajustamento de conduta | Acordo que vira título executivo
+# Onde a DPU mais atua | 4
+- Renda | INSS, BPC e Bolsa Família
+- Saúde e moradia | SUS e programas habitacionais
+- Crédito | Fies, consignado e FGTS
+- Migração | Refúgio e documentos
+! predio | <b>Na DPU,</b> o Defensor Nacional e os Defensores Regionais de Direitos Humanos cuidam da atuação coletiva (Resolução nº 183/2021).
+p Guardiã não é fiscal da lei | Custos legis é o MP. Custos vulnerabilis defende um lado, o vulnerável.
+p Beneficiar rico não impede | Basta que haja necessitados entre os atingidos. Na execução individual, cada um mostra a sua condição.
+p Requisição vale | O STF manteve esse poder da Defensoria.
+r Autora, guardiã ou amiga: // três cadeiras, um mesmo lado.
+
+= competencia-na-acao-coletiva | terra | alvo | Tutela Coletiva | Onde ajuizar | a ação coletiva? | Competência, conexão e prevenção nas ações coletivas
+s O tamanho do dano escolhe o lugar
+a Tutela Coletiva: competência
+f Lei nº 7.347/1985, art. 2º; CDC, art. 93; Lei nº 10.259/2001, art. 3º, § 1º, I; Constituição, art. 109, no Planalto; Tema 1.075 do STF; Súmula 489 do STJ.
+@ 31/12/2026
+t Tamanho do dano | Dano | Onde
+- Local | No lugar do dano
+- Regional | Na capital do Estado
+- Nacional | Na capital do Estado ou no Distrito Federal
+t Regras próprias | Lei | Onde
+- Criança e adolescente | Local da ação ou da omissão
+- Pessoa idosa | Domicílio da pessoa idosa
+- Trabalho | Vara conforme o dano (OJ 130 da SDI-2)
+c predio | Justiça Federal | Quem está no processo? | União, autarquia ou empresa pública federal; Povos indígenas, em disputa coletiva | CF, art. 109, I e XI
+c nao | Juizado Federal | Não julga | Ação sobre direitos difusos, coletivos ou individuais homogêneos fica na vara comum. | Lei nº 10.259, art. 3º
+c seta | Ações iguais | Prevenção | O primeiro juízo competente que conheceu da causa nacional ou regional julga as conexas. | Tema 1.075, III
+# Duas ações coletivas parecidas | 2
+- Mesma causa ou mesmo pedido | Reúnem-se no juízo prevento
+- Uma federal e outra estadual | Reúnem-se na Justiça Federal
+! cadeado | <b>É competência absoluta,</b> mesmo sendo sobre lugar. A lei chama de funcional, e as partes não podem mudar.
+p Súmula 489 do STJ | Havendo continência, as ações se reúnem na Justiça Federal.
+p Coletiva e individual não litispendem | As duas podem correr ao mesmo tempo.
+p O sujeito que pede pode ser outro | Litispendência entre coletivas olha o grupo defendido, e não quem assina a petição.
+r Local: no lugar do dano. // Maior que isso: na capital.
+
+= inquerito-civil | azul | olho | Tutela Coletiva | Inquérito | civil | Inquérito civil, requisição e recomendação
+s Investigação do Ministério Público, antes da ação. Só dele, e nem sempre necessária
+a Tutela Coletiva: inquérito civil
+f Lei nº 7.347/1985, arts. 8º a 10, no Planalto; Resoluções CNMP nº 23/2007 e nº 164/2017.
+@ 31/12/2026
+> O caminho
+- 1 | Portaria abre
+- 2 | Documentos, perícia e depoimentos
+- 3 | Decisão do promotor ou procurador
+- 4 | Ação, acordo ou arquivamento
+t Como é | Característica | Quer dizer
+- Privativo | Só o MP preside
+- Facultativo | Dá para ajuizar sem ele
+- Público | Em regra. O sigilo é exceção
+- Sem sanção | Não condena ninguém
+c relogio | Prazos | Resolução nº 23 | Inquérito: 1 ano, que pode ser prorrogado; Procedimento preparatório: 90 dias, prorrogáveis uma vez | CNMP
+c doc | Requisição | É ordem | Prazo de no mínimo 10 dias úteis; Recusar dado indispensável à ação pode ser crime | Arts. 8º e 10
+c lampada | Recomendação | É conselho | Não obriga, mas avisa. Quem ignora perde a desculpa de que não sabia. | Resolução nº 164
+> Arquivar (art. 9º)
+- 1 | O membro fundamenta
+- 2 | Envia em 3 dias
+- 3 | O órgão superior revisa
+- 4 | Confirma ou indica outro membro
+! alerta | <b>Enquanto o órgão superior não decide,</b> as associações podem apresentar razões e documentos (art. 9º, § 2º).
+p Defensoria não preside inquérito civil | Ela usa os próprios procedimentos, como o PAJ.
+p A prova vale, mas não é absoluta | Serve ao processo e pode ser contestada pelo réu.
+p Arquivar não impede os outros | Outro legitimado pode ajuizar a ação.
+r Requisição obriga. // Recomendação orienta.
+
+= termo-de-ajustamento-de-conduta | vinho | aperto | Tutela Coletiva | Termo de | ajustamento | Compromisso de ajustamento de conduta
+s Acordo sobre como cumprir a lei, e não sobre se vai cumprir
+a Tutela Coletiva: termo de ajustamento de conduta
+f Lei nº 7.347/1985, art. 5º, § 6º; Decreto-Lei nº 4.657/1942, art. 26; Lei nº 13.140/2015, arts. 32 a 34, no Planalto; Resolução CNMP nº 179/2017.
+@ 31/12/2026
+t Quem pode tomar o compromisso? | Pode | Não pode
+- Ministério Público | Associação
+- Defensoria Pública | Sindicato
+- União, Estados e Municípios | Partido político
+- Autarquia, como o Ibama | Empresa privada
+t O que se negocia | Dá para combinar | Não dá para combinar
+- Prazo | Abrir mão do direito do grupo
+- Lugar | Aceitar que o dano continue
+- Modo de cumprir | Perdoar a reparação
+c doc | Força | Título extrajudicial | Descumpriu? Vai direto para a execução. | Não precisa de juiz
+c pessoas | Atingidos | Devem ser ouvidos | Quem sofreu o dano ajuda a definir a reparação. | Boa prática e legitimidade
+c seta | Revisão | Pode mudar | Se os fatos mudarem ou o acordo não proteger o grupo | Com fundamento
+t Acordos vizinhos | Acordo | Para quê
+- LINDB, art. 26 | Autoridade resolve dúvida ou irregularidade, com parecer jurídico e publicação
+- Câmaras da Lei nº 13.140 | Resolver conflito com o poder público. Aderir é facultativo
+! check | <b>Se for homologado pelo juiz,</b> vira título judicial. Sem homologação, já é título extrajudicial.
+p Não impede outra ação | Outro legitimado pode ir ao juiz se o acordo for insuficiente.
+p Assinar não é confessar | O compromisso não exige admitir culpa.
+p Procedimento administrativo suspende a prescrição | Regra da Lei nº 13.140, art. 34.
+r Negocia-se o como. // Nunca o direito.
+
+= acordo-de-nao-persecucao-civil | petroleo | balanca | Tutela Coletiva | Acordo na | improbidade | Acordo de não persecução civil
+s Só fecha com o dano pago e o juiz de acordo
+a Tutela Coletiva: termo de ajustamento de conduta; Tutela Coletiva: improbidade e processo coletivo
+f Lei nº 8.429/1992, art. 17-B, no Planalto; ADIs 7.042 e 7.043 do STF.
+@ 31/12/2026
+# O mínimo do acordo | 2
+- Ressarcir | O dano inteiro
+- Devolver | A vantagem indevida, ao ente lesado
+> O que precisa acontecer
+- 1 | Ouvir o ente lesado
+- 2 | Órgão superior do MP aprova, se antes da ação
+- 3 | Juiz homologa, sempre
+c relogio | Aprovação interna | 60 dias | É o prazo do órgão do MP que revisa arquivamentos. | Só antes da ação
+c pessoa | O que pesa | O caso e a pessoa | Personalidade; Gravidade; Repercussão social; Vantagem de resolver logo | Art. 17-B, § 2º
+c nao | Descumpriu | 5 anos sem novo acordo | O prazo conta de quando o MP sabe do descumprimento. | Art. 17-B, § 7º
+t Não confunda | Ajustamento de conduta | Não persecução civil
+- Corrige a conduta | Evita ou encerra ação de improbidade
+- Não precisa de juiz | Precisa de homologação
+- Órgãos públicos legitimados | MP e ente lesado
+! seta | <b>Pode ser feito a qualquer hora:</b> na investigação, durante a ação e até na execução da condenação (art. 17-B, § 4º).
+p O ente lesado também negocia | A lei só cita o MP. O STF devolveu a legitimidade à pessoa jurídica interessada.
+p Defensor do investigado participa | A negociação envolve o acusado e seu defensor.
+p Ouvir não é pedir licença | O ente lesado opina. A lei fala em oitiva.
+r Pagou, devolveu e o juiz aprovou: // aí há acordo.
+
+= consensualidade-e-participacao-coletiva | roxo | aperto | Tutela Coletiva | Acordo e | participação | Mediação coletiva, audiência pública e acordos no processo
+s Quem negocia não é dono do direito. Por isso o grupo precisa ser ouvido
+a Tutela Coletiva: consensualidade e participação
+f Lei nº 13.140/2015, art. 33, parágrafo único; CPC, arts. 138, 190 e 487; LC nº 80/1994, art. 4º, XXII, no Planalto; ADPF 165 do STF.
+@ 31/12/2026
+t Ferramentas de participação | Ferramenta | Como é
+- Audiência pública | Debate oral, aberto
+- Consulta pública | Contribuições por escrito
+- Consulta prévia | Direito de povos indígenas e tradicionais, com regra própria
+- Reunião com o grupo | Perto do território, em linguagem simples
+c predio | Serviço público | Mediação coletiva | A Advocacia Pública pode abrir mediação sobre serviço público. | Lei nº 13.140, art. 33
+c doc | Negócio processual | Pode, com limite | O legitimado combina prazos e provas; Não pode piorar a defesa do grupo | CPC, art. 190
+c balanca | Planos econômicos | ADPF 165 | O STF aceitou acordo coletivo feito também por associações. | Bancos e poupadores
+> Homologar um acordo coletivo
+- 1 | Divulgar ao grupo
+- 2 | Ouvir MP e interessados
+- 3 | Receber oposições
+- 4 | Juiz avalia se é justo
+- 5 | Homologa ou devolve
+# O que o juiz confere | 4
+- Representação | Quem assinou fala pelo grupo?
+- Equilíbrio | O grupo cedeu demais?
+- Clareza | Dá para entender e cobrar?
+- Fiscalização | Quem acompanha?
+! pessoas | <b>Quem discorda pode se opor.</b> No direito individual homogêneo, o acordo não deve tirar da pessoa o caminho próprio sem que ela aceite.
+p Audiência pública não é consulta prévia | Uma não substitui a outra.
+p Homologar não é carimbar | O juiz controla o conteúdo.
+p Legitimado não renuncia | Ele não é o titular do direito.
+r Sem ouvir o grupo, // o acordo nasce fraco.
+
+= procedimento-da-acao-coletiva | terra | seta | Tutela Coletiva | A ação | passo a passo | Procedimento, liminar, provas e custas
+s O rito é o do CPC, com desvios importantes
+a Tutela Coletiva: procedimento
+f Lei nº 7.347/1985, arts. 5º, 11, 12, 14 e 17 a 19; CDC, arts. 84, 87 e 94; Lei nº 8.437/1992, arts. 2º e 4º, no Planalto; Súmula 618 do STJ.
+@ 31/12/2026
+t O que muda | Tema | No processo coletivo
+- Pedido | Lido de forma ampla, com boa-fé
+- Liminar contra o poder público | Ouvir antes, em 72 horas, quando cabível
+- Multa da liminar | Só se cobra depois do trânsito, mas conta desde o descumprimento
+- Recurso | Sem efeito suspensivo automático. O juiz pode dar
+- Direito individual homogêneo | Edital chama os interessados
+c dinheiro | Custas | Ninguém adianta | Custas, perícia e honorários; O autor só paga se houver má-fé | Art. 18
+c alerta | Má-fé da associação | Décuplo das custas | Ela e os diretores respondem juntos, com honorários e perdas e danos. | Art. 17
+c olho | Prova | Pode inverter | No dano ambiental, o ônus pode passar ao réu. | Súmula 618 do STJ
+> Associação desistiu sem motivo?
+- 1 | O processo não acaba
+- 2 | O juiz chama o MP e os outros
+- 3 | Um deles assume
+c nao | Suspensão de liminar | Presidente do tribunal | Pedida pelo ente público ou MP, por grave lesão à ordem, à saúde, à segurança ou à economia | Não julga quem tem razão
+c pessoas | Terceiros | Amigo da corte | Traz a voz de quem conhece o tema. Já a assistência do indivíduo é mais restrita. | CPC, art. 138
+c doc | Fazer ou não fazer | Tutela específica | O juiz busca o resultado prático: multa, interdição, remoção | CDC, art. 84
+! relogio | <b>No mandado de segurança coletivo, as 72 horas caíram</b> (ADI 4.296). Na ação civil pública, o art. 2º da Lei nº 8.437 segue no texto, e o STJ o afasta em casos urgentes.
+p MP não paga honorários | Só se houver má-fé comprovada.
+p Perito não trabalha de graça | O autor não adianta, mas alguém paga. É tema cheio de decisões do STJ.
+p Desistência com motivo é aceita | A lei fala em desistência infundada.
+r O autor não adianta custas. // A má-fé custa dez vezes.
+
+= prescricao-e-remessa-na-tutela-coletiva | vinho | relogio | Tutela Coletiva | Prescrição | e reexame | Prescrição, imprescritibilidade e remessa necessária
+s Cinco anos é a regra. Algumas causas não têm prazo
+a Tutela Coletiva: procedimento
+f Lei nº 4.717/1965, arts. 19 e 21; Lei nº 7.853/1989, art. 4º, no Planalto; Temas 897, 899, 999 e 1.194 do STF; Temas 515 e 877 do STJ.
+@ 31/12/2026
+t Tem prazo? | Pretensão | Resposta
+- Ação popular | 5 anos
+- Ação civil pública | 5 anos, por analogia, para o STJ
+- Reparar dano ambiental | Não prescreve (Tema 999)
+- Executar reparação ambiental | Não prescreve, nem durante a execução (Tema 1.194)
+- Ressarcir por improbidade dolosa | Não prescreve (Tema 897)
+- Ressarcir por decisão de Tribunal de Contas | Prescreve (Tema 899)
+- Executar a sentença coletiva | 5 anos do trânsito (Temas 515 e 877 do STJ)
+c predio | Reexame invertido | Ação popular | Vai ao tribunal quando o autor perde ou o processo acaba sem mérito. | Lei nº 4.717, art. 19
+c pessoas | Pessoa com deficiência | Mesma regra | O reexame protege o grupo, e não o réu. | Lei nº 7.853, art. 4º, § 1º
+c doc | Ação civil pública | Por analogia | O STJ aplica a regra da ação popular. Não a usa para direitos individuais homogêneos. | Microssistema
+! seta | <b>Compare com o CPC:</b> lá, a remessa protege a Fazenda que perdeu. Aqui, protege a coletividade.
+p A ação coletiva ajuda o indivíduo | A citação na coletiva interrompe o prazo da ação individual, para o STJ.
+p Dano ambiental é o meio ambiente | Dano da pessoa, como a casa rachada, segue prazo próprio.
+p Direito não prescreve, pretensão sim | O que se perde é o poder de exigir.
+r Ambiente e improbidade dolosa: // sem prazo para reparar.
+
+= coisa-julgada-coletiva | azul | cadeado | Tutela Coletiva | Coisa julgada | coletiva | Coisa julgada, transporte in utilibus e limite territorial
+s Ganhou, ajuda muitos. Perdeu, não derruba o indivíduo
+a Tutela Coletiva: coisa julgada
+f CDC, arts. 103 e 104; Lei nº 7.347/1985, art. 16, no Planalto; Tema 1.075 do STF; Tema 1.309 do STJ.
+@ 31/12/2026
+t O resultado muda tudo | Direito | Se ganhar | Se perder | Se faltar prova
+- Difuso | Vale para todos | Impede nova coletiva | Pode tentar de novo
+- Coletivo | Vale para o grupo | Impede nova coletiva | Pode tentar de novo
+- Homogêneo | Vale para as vítimas | Só atinge quem entrou no processo | Só atinge quem entrou no processo
+# Dois nomes difíceis | 2
+- Secundum eventum probationis | Depende da prova: sem prova, tenta de novo com prova nova
+- Secundum eventum litis | Depende do resultado: só passa ao indivíduo se for bom
+c seta | In utilibus | Só para ajudar | A pessoa pega a sentença coletiva e vai direto apurar o que lhe cabe. | CDC, art. 103, § 3º
+c predio | Território | Sem fronteira | O STF derrubou o limite ao território do juiz. | Tema 1.075
+c relogio | Já tenho ação | 30 dias | Peça a suspensão depois de saber da coletiva. Senão, não aproveita. | CDC, art. 104
+! alerta | <b>O texto do art. 16 no Planalto ainda traz o limite territorial.</b> Essa redação foi declarada inconstitucional.
+p Perdeu com prova suficiente | Nenhum legitimado repete a ação difusa. O indivíduo ainda pode buscar o seu dano.
+p Prova nova precisa existir | Não basta trocar o autor.
+p Herdeiros de quem morreu antes da ação | Em causa de servidor, não aproveitam, salvo se a sentença os incluir (STJ, Tema 1.309).
+r A coletiva abre portas. // Não fecha a do indivíduo.
+
+= liquidacao-e-execucao-coletiva | verde | dinheiro | Tutela Coletiva | Da sentença | ao dinheiro | Liquidação, execução e fundos na tutela coletiva
+s A sentença diz que há dever de pagar. Falta dizer a quem e quanto
+a Tutela Coletiva: liquidação e execução
+f CDC, arts. 95 a 100; Lei nº 7.347/1985, arts. 13 e 15, no Planalto; Temas 480, 877, 948, 1.169 e 1.253 do STJ; Temas 45 e 1.270 do STF.
+@ 31/12/2026
+> Direito individual homogêneo
+- 1 | Sentença genérica
+- 2 | A pessoa prova que é vítima e o valor
+- 3 | Execução individual ou coletiva
+- 4 | Sobrou? Vai para o fundo
+t Dúvidas comuns | Pergunta | Resposta
+- Onde executo? | No meu domicílio ou onde correu a ação (Tema 480)
+- Preciso ser filiado? | Não, na ação civil pública (Tema 948)
+- Qual o prazo? | 5 anos do trânsito da coletiva (Tema 877)
+- Preciso liquidar antes? | Não, se bastar conta simples. O juiz avalia (Tema 1.169, de 2026)
+- A execução do sindicato prescreveu | Ainda posso executar a minha (Tema 1.253)
+c relogio | Reparação fluida | Depois de 1 ano | Poucos se habilitaram; Os legitimados cobram o resto; O valor vai para o fundo | CDC, art. 100
+c cofre | Fundo de Direitos Difusos | Reconstituir o bem | Recebe a indenização de direito difuso e coletivo. | Lei nº 7.347, art. 13
+c pessoas | Quem recebe primeiro | A vítima | O crédito individual vem antes do valor do fundo. | CDC, art. 99
+t Contra a Fazenda | Obrigação | Como
+- Pagar | Precatório ou pequeno valor
+- Fazer | Cumpre sem precatório, até de forma provisória (STF, Tema 45)
+! relogio | <b>Em aberto no STF:</b> se o MP pode liquidar direito individual homogêneo disponível (Tema 1.270). Sem tese em 31/12/2026.
+p Associação parou por 60 dias | O MP deve executar, e os outros podem (Lei nº 7.347, art. 15).
+p Sentença rescindida | Quem já executava não paga honorários (STJ, Tema 1.399, de 2026).
+p Fundos especiais | Criança, pessoa idosa e igualdade racial têm destino próprio.
+r Primeiro a vítima. // O resto vai ao fundo.
+
+= acao-popular | roxo | pessoa | Tutela Coletiva | Ação | popular | Ação popular: cidadão, ato lesivo e sentença
+s O cidadão como fiscal do poder público
+a Tutela Coletiva: ação popular
+f Constituição, art. 5º, LXXIII; Lei nº 4.717/1965, no Planalto; Súmula 365 do STF.
+@ 31/12/2026
+# O que protege | 4
+- Patrimônio público | Dinheiro e bens
+- Moralidade | Conduta honesta na Administração
+- Meio ambiente | Natureza
+- Cultura | Patrimônio histórico e cultural
+t Quem é quem | Pessoa | Papel
+- Cidadão | Autor. Prova com título de eleitor
+- Autoridade, beneficiário e ente | Réus
+- Ministério Público | Acompanha, apressa a prova e não pode defender o ato
+- Outro cidadão | Pode entrar ao lado do autor
+c seta | O ente lesado | Escolhe o lado | Contesta; Fica calado; Ou passa para o lado do autor | Art. 6º, § 3º
+c dinheiro | Custas | Isento | O autor não paga custas nem sucumbência, salvo má-fé. | CF, art. 5º, LXXIII
+c relogio | Prazo | 5 anos | Para ajuizar a ação | Art. 21
+> O autor desistiu?
+- 1 | O juiz publica editais
+- 2 | 90 dias para outro cidadão ou o MP
+- 3 | Alguém assume e segue
+> E na execução?
+- 1 | 60 dias da condenação em segundo grau
+- 2 | Autor parado
+- 3 | MP executa nos 30 dias seguintes
+! predio | <b>Começa na primeira instância,</b> em regra, mesmo contra o Presidente da República. Não há foro especial por função.
+p Pessoa jurídica não ajuíza | Súmula 365 do STF. Nem associação, nem partido.
+p O MP não começa a ação | Mas pode assumir, recorrer e executar.
+p Lesão à moralidade basta | O STF não exige prova de prejuízo em dinheiro em todos os casos.
+r Título de eleitor na mão, // ato lesivo no processo.
+
+= mandado-de-seguranca-coletivo | petroleo | escudo | Tutela Coletiva | Mandado de segurança | coletivo | Mandado de segurança coletivo
+s Direito líquido e certo de um grupo, sem autorização de cada um
+a Tutela Coletiva: mandado de segurança coletivo
+f Constituição, art. 5º, LXX; Lei nº 12.016/2009, arts. 21 e 22, no Planalto; ADI 4.296 e Tema 1.119 do STF; Súmulas 629 e 630 do STF.
+@ 31/12/2026
+t Quem pode (art. 21) | Quem | Exigência
+- Partido político | Ter representação no Congresso
+- Sindicato e entidade de classe | Ligação com a finalidade
+- Associação | Um ano de funcionamento e ligação com a finalidade
+c check | Autorização | Dispensa | Nem lista, nem prova de filiação anterior para cobrar atrasados | Súmula 629 e Tema 1.119
+c pessoas | Parte da categoria | Pode | O interesse não precisa ser de todos os membros. | Súmula 630
+c nao | Ouvir antes em 72 horas | Inconstitucional | O juiz pode dar a liminar sem ouvir o ente público. | ADI 4.296
+t Direitos protegidos | Tipo | Está na lei?
+- Coletivo | Sim
+- Individual homogêneo | Sim
+- Difuso | Não está. Parte da doutrina admite
+t Impetrei sozinho. E agora? | Ação coletiva comum | Mandado de segurança coletivo
+- Peço a suspensão | Preciso desistir
+- 30 dias da ciência | 30 dias da ciência
+! relogio | <b>O prazo é o mesmo do individual:</b> 120 dias da ciência do ato.
+p Desistir é diferente de suspender | É a pegadinha preferida entre o CDC e a Lei nº 12.016.
+p Um ano vale para a associação | A leitura mais comum não exige esse prazo do sindicato.
+p MP e Defensoria | Não estão no art. 21. A legitimidade deles vem de outras normas e gera debate.
+r CDC: suspende. // Mandado de segurança: desiste.
+
+= mandado-de-injuncao-coletivo | terra | doc | Tutela Coletiva | Mandado de injunção | coletivo | Mandado de injunção coletivo
+s Quando falta a lei que tornaria o direito possível
+a Tutela Coletiva: mandado de injunção coletivo
+f Constituição, art. 5º, LXXI; Lei nº 13.300/2016, arts. 8º, 9º, 12 e 13, no Planalto.
+@ 31/12/2026
+t Quem pode (art. 12) | Quem | Para quê
+- Ministério Público | Ordem jurídica, democracia e interesses sociais
+- Partido no Congresso | Direitos ligados à finalidade partidária
+- Sindicato, entidade de classe e associação | Direitos dos membros. A associação precisa de um ano
+- Defensoria Pública | Direitos humanos e direitos dos necessitados
+> O que o juiz faz (art. 8º)
+- 1 | Reconhece a demora
+- 2 | Dá prazo para editar a norma
+- 3 | Se não vier, define como exercer o direito
+c pessoas | Alcance | O grupo | A decisão vale para a coletividade substituída. | Art. 13
+c seta | Pode ir além | Todos | Se for próprio do direito ou indispensável para exercê-lo | Art. 9º, § 1º
+c relogio | Até quando | Até vir a norma | A lei nova vale dali em diante, salvo se for melhor para o beneficiado. | Arts. 9º e 11
+t Compare | Mandado de segurança coletivo | Mandado de injunção coletivo
+- Há um ato ilegal | Falta uma norma
+- Defensoria fora do texto | Defensoria está no texto
+- Ação individual: desistir em 30 dias | Ação individual: desistir em 30 dias
+! check | <b>O prazo para legislar pode ser dispensado</b> se o responsável já descumpriu prazo dado em outro mandado de injunção.
+p Não serve para lei ruim | Se a norma existe e é injusta, o caminho é outro. Falta parcial de norma, sim, permite.
+p Posição concretista intermediária | Primeiro dá prazo. Depois o juiz resolve.
+p Autorização dos membros | Também é dispensada.
+r Falta norma? // Injunção. Há ato ilegal? Segurança.
+
+= improbidade-e-acao-civil-publica | vinho | balanca | Tutela Coletiva | Improbidade não é | ação civil pública | Improbidade administrativa e processo coletivo
+s Uma pune a pessoa. A outra protege o grupo
+a Tutela Coletiva: improbidade e processo coletivo
+f Lei nº 8.429/1992, arts. 17, 17-B e 17-D, no Planalto; ADIs 7.042, 7.043, 7.156 e 7.236 do STF (as duas últimas julgadas em 01/07/2026); Tema 1.199 do STF.
+@ 31/12/2026
+t Compare | Improbidade | Ação civil pública
+- Reprime e pune | Previne e repara
+- Sanção pessoal | Proteção do bem coletivo
+- Exige dolo | Não exige, em regra
+- MP e ente lesado | Todos os legitimados do art. 5º
+- Não controla política pública | Controla política pública
+c predio | ADIs 7.156 e 7.236 | Julho de 2026 | A ação de improbidade é repressiva e não pode ser usada no lugar da ação civil pública. | Interpretação do art. 17-D
+c pessoas | Quem ajuíza | MP ou ente lesado | Cada um pode agir sozinho. | ADIs 7.042 e 7.043
+c dinheiro | Só ressarcir? | Pode ser outra ação | O patrimônio público também se protege pela Lei nº 7.347. | Art. 1º, VIII
+> Conversão (art. 17, § 16)
+- 1 | O juiz vê ilegalidade
+- 2 | Faltam requisitos para punir
+- 3 | Decide com fundamento
+- 4 | Vira ação civil pública
+! seta | <b>Da decisão que converte cabe agravo de instrumento</b> (art. 17, § 17).
+p Defensoria não ajuíza improbidade | Ela pode propor ação civil pública, mas não essa.
+p Política pública ruim não é improbidade | O controle é por ação civil pública.
+p Sem dolo, sem improbidade | É o Tema 1.199. O dever de reparar pode continuar por outra via.
+r Punir a pessoa: improbidade. // Proteger o grupo: ação civil pública.
+
+= tutela-coletiva-do-consumidor-e-dados | azul | nuvem | Tutela Coletiva | Consumidor e dados | em massa | Tutela coletiva do consumidor e do titular de dados
+s Banco, plano, aplicativo e vazamento: um problema, milhares de pessoas
+a Tutela Coletiva: consumidor e titular de dados
+f CDC, arts. 54-A a 54-G, 91 a 100 e 104-A a 104-C; Lei nº 13.709/2018, arts. 22, 42 e 48, no Planalto; Súmulas 297 e 601 do STJ.
+@ 31/12/2026
+t Onde aparece | Assunto | O que se pede
+- Consignado não contratado | Parar descontos e devolver
+- Tarifa bancária ilegal | Devolver e proibir
+- Financiamento da casa | Rever cláusula para todos
+- Serviço público ruim | Corrigir e indenizar
+- Propaganda de crédito fácil | Tirar do ar e fazer contrapropaganda
+> Ação do art. 91
+- 1 | Legitimado ajuíza
+- 2 | Edital avisa os interessados
+- 3 | Sentença genérica
+- 4 | Cada vítima prova o seu dano
+c alerta | Superendividamento | Prevenir em grupo | Combater assédio a idoso e vulnerável; Exigir informação clara; Cuidar da publicidade, inclusive de apostas | CDC, arts. 54-A a 54-G
+c aperto | Dívidas | Conciliação em bloco | O devedor reúne os credores em uma audiência e propõe plano de até 5 anos. | Arts. 104-A a 104-C
+c cadeado | Vazamento de dados | LGPD | A defesa pode ser coletiva; O dano coletivo também se repara; O incidente grave é comunicado à ANPD e às pessoas | Arts. 22, 42 e 48
+! pessoas | <b>O MP pode defender o consumidor em massa,</b> até em serviço público (Súmula 601 do STJ).
+p Repactuar é ato de cada pessoa | O bloco é de credores. O pedido é do devedor.
+p Banco segue o CDC | Súmula 297 do STJ.
+p Vazou, indenizou? | Para dado comum, o STJ tem exigido prova do dano individual. No coletivo, olha-se a gravidade para o grupo.
+r Um desconto pequeno, // milhares de vítimas: ação coletiva.
+
+= tutela-coletiva-criancas-idosos-deficiencia | verde | pessoas | Tutela Coletiva | Leis que protegem | grupos | Crianças, pessoas idosas, com deficiência e população negra
+s Cada estatuto tem o seu foro, o seu fundo e o seu detalhe
+a Tutela Coletiva: crianças, idosos e pessoas com deficiência
+f ECA, arts. 208 a 224; Estatuto da Pessoa Idosa, arts. 78 a 92; Leis nº 7.853/1989, arts. 3º a 7º, nº 13.146/2015 e nº 12.288/2010, art. 55; Lei nº 7.347/1985, art. 13, § 2º, no Planalto.
+@ 31/12/2026
+t Compare | Criança | Pessoa idosa | Pessoa com deficiência
+- Foro da ação ou omissão | Foro do domicílio da pessoa idosa | Regra geral
+- Multa vai ao fundo municipal da criança | Fundo da Pessoa Idosa ou da assistência social | Regra geral
+- MP, entes públicos e associações | Os mesmos, mais a OAB | Inclui a Defensoria no texto
+c livro | ECA | Escola, saúde e creche | Ação pela falta ou pela oferta irregular do serviço | Art. 208
+c pessoa | Pessoa idosa | Até por uma só | O MP pode defender direito individual indisponível. | Arts. 74 e 81
+c escudo | Pessoa com deficiência | Reexame protege | Se o grupo perde, o processo vai ao tribunal. | Lei nº 7.853, art. 4º
+c balanca | População negra | Igualdade racial | Usa a ação civil pública. A indenização por discriminação étnica financia a promoção da igualdade. | Leis nº 12.288 e nº 7.347
+! check | <b>A Defensoria não aparece na lista do ECA nem na do Estatuto da Pessoa Idosa,</b> mas pode agir: a Lei nº 7.347 e a LC nº 80 completam o sistema.
+p Competência absoluta | A do ECA e a da pessoa idosa não se mudam por acordo das partes.
+p Justiça Federal continua federal | As duas leis ressalvam essa competência.
+p OAB tem lugar próprio | Está na lista do Estatuto da Pessoa Idosa.
+r Criança: onde falhou. // Pessoa idosa: onde mora.
+
+= tutela-coletiva-de-territorios-tradicionais | terra | chave | Tutela Coletiva | Territórios | tradicionais | Terras indígenas e quilombolas na tutela coletiva
+s O que o STF decidiu e o que ainda está em disputa
+a Tutela Coletiva: povos indígenas e quilombolas
+f Constituição, arts. 109, XI, 231 e 232; ADCT, art. 68; Decreto nº 4.887/2003; Lei nº 14.701/2023, no Planalto; Tema 1.031 e ADC 87 do STF; ADI 3.239.
+@ 31/12/2026
+> Marco temporal, em ordem
+- 2023 | STF rejeita (Tema 1.031)
+- 2023 | Congresso aprova a Lei nº 14.701
+- 12/2025 | Senado aprova a PEC 48
+- 12/2025 | STF derruba esse trecho da lei (ADC 87)
+- 12/2026 | Recursos vão ao plenário presencial
+t Tema 1.031 em três ideias | Ideia | Quer dizer
+- Demarcar declara | O direito já existia
+- Posse indígena não é a civil | Inclui cultura, ambiente e reprodução do povo
+- Data de 1988 não importa | O direito não depende dela
+t Quilombolas | Passo | Quem
+- Autodefinição | A própria comunidade
+- Certidão | Fundação Cultural Palmares
+- Identificar, demarcar e titular | Incra
+- Título | Coletivo, sem venda nem penhora
+c predio | Justiça Federal | Disputa sobre direitos indígenas | Vale para a causa coletiva. | CF, art. 109, XI
+c pessoas | No processo | Povo, MPF e Funai | A comunidade ajuíza em nome próprio; O MP intervém em todos os atos | CF, art. 232
+c livro | Olhar intercultural | Entender o povo | Intérprete; Laudo antropológico; Respeito aos costumes | O juiz não presume a própria cultura
+! relogio | <b>Confira antes da prova:</b> a PEC 48 está na Câmara, e o STF ainda julga recursos contra a decisão de 2025.
+p Parte da Lei nº 14.701 continua valendo | O STF derrubou o marco temporal, e não a lei inteira.
+p Decreto quilombola é válido | O STF decidiu na ADI 3.239.
+p Funai não substitui o povo | A tutela antiga acabou com a Constituição.
+r O direito vem antes. // A demarcação só confirma.
+
+= consulta-previa-livre-e-informada | petroleo | aperto | Tutela Coletiva | Consulta | prévia | Consulta prévia, livre e informada
+s Antes da obra e da lei, o Estado precisa ouvir o povo
+a Tutela Coletiva: povos indígenas e quilombolas
+f Convenção nº 169 da OIT, arts. 1º, 6º, 7º, 15 e 16, no Decreto nº 10.088/2019, no Planalto.
+@ 31/12/2026
+# Quatro palavras | 4
+- Prévia | Antes de decidir
+- Livre | Sem pressão
+- Informada | Com dados claros, na língua do povo
+- De boa-fé | Para buscar acordo de verdade
+t Perguntas básicas | Pergunta | Resposta
+- Quem consulta? | O Estado, e não a empresa
+- Quem é consultado? | Indígenas, quilombolas e povos tradicionais
+- Quando? | Lei, obra ou plano que os afete diretamente
+- Por quem falam? | Por suas instituições representativas
+c doc | Protocolo comunitário | O povo diz como | Ele define quem fala, onde e em quanto tempo. | O Estado deve respeitar
+c alerta | Sem consulta | Ato pode cair | A licença e a obra podem ser suspensas ou anuladas. | Tema comum em ação civil pública
+c seta | Remoção | Só em último caso | Exige consentimento livre e informado, em regra, e direito de voltar | Convenção, art. 16
+t Não confunda | Audiência pública | Consulta prévia
+- Aberta a qualquer pessoa | Dirigida ao povo afetado
+- Um encontro | Um processo de diálogo
+- Ouve opiniões | Busca acordo ou consentimento
+! pessoas | <b>Quilombolas também têm o direito.</b> A Convenção fala em povos tribais, com cultura e organização próprias.
+p Consulta depois da licença não serve | Deixou de ser prévia.
+p Empresa pode ajudar, não substituir | O dever é do Estado.
+p Discordar conta | O não do povo pesa. Se ele impede sempre a obra é ponto debatido.
+r Prévia, livre e informada. // Faltou uma, falhou.
+
+= tutela-coletiva-de-outros-grupos-vulneraveis | roxo | escudo | Tutela Coletiva | Rua, migração | e discriminação | Tutela coletiva de outros grupos vulneráveis
+s Quem quase nunca aparece no processo individual
+a Tutela Coletiva: outros grupos vulneráveis
+f Decreto nº 7.053/2009; Leis nº 14.821/2024 e nº 13.445/2017, art. 4º, no Planalto; ADPFs 973 e 976 e ADO 26 do STF.
+@ 31/12/2026
+t Grupo por grupo | Grupo | O que uma ação coletiva pede
+- Situação de rua | Abrigo, documentos e fim da remoção à força
+- Migrantes e refugiados | Documento, abrigo e atendimento sem discriminação
+- Resgatados do trabalho escravo | Verbas, reparação e acolhimento
+- Vítimas de tráfico de pessoas | Proteção, sigilo e retorno seguro
+- Mulheres | Rede de proteção e atendimento
+- LGBTQIA+ | Nome social, saúde e combate à violência
+t O que já existe | Base | O que diz
+- ADPF 976 | Estados e Municípios seguem o Decreto nº 7.053, mesmo sem adesão formal
+- Lei nº 14.821/2024 | Trabalho, renda, qualificação e escolaridade para quem está na rua
+- Lei nº 13.445, art. 4º, IX | Assistência jurídica gratuita ao migrante que não pode pagar
+- ADPF 973 (dezembro de 2025) | Reconhece o racismo estrutural e manda adotar medidas
+- ADO 26 | Homofobia e transfobia são tratadas como racismo, até haver lei
+! lampada | <b>As marcas se somam.</b> A mulher negra e migrante sofre de um jeito próprio, e isso ajuda a montar a prova.
+p Rua não é ausência de cidadania | A pessoa pode receber benefício sem comprovar endereço fixo.
+p Dano coletivo e individual convivem | O resgatado recebe o dele, e o grupo pode receber reparação.
+p ADPF 976 e 973 não são iguais | Na 976, houve reconhecimento cautelar do estado de coisas. Na 973, não.
+r Quem é invisível sozinho // aparece no coletivo.
+
+= acao-coletiva-no-ambiente-de-trabalho | vinho | empresa | Tutela Coletiva | Trabalho seguro | e livre | Ambiente de trabalho, trabalho escravo e destino da indenização
+s O que o MPT e os sindicatos levam à Justiça do Trabalho
+a Tutela Coletiva: Justiça do Trabalho
+f Constituição, arts. 7º, 8º, III, 114 e 200, VIII; LC nº 75/1993, art. 83; Lei nº 7.347/1985, art. 13, no Planalto; ADPF 944 do STF; Súmula 736 do STF.
+@ 31/12/2026
+t Assunto e pedido | Assunto | Pedido típico
+- Ambiente inseguro | Corrigir máquina, calor e jornada
+- Trabalho escravo | Parar, pagar e indenizar o grupo
+- Trabalho infantil | Afastar e oferecer aprendizagem
+- Discriminação | Mudar a seleção e a promoção
+- Assédio organizacional | Acabar com a política de humilhação
+c predio | MPT | Autor mais comum | Defende interesse coletivo e indisponível. | LC nº 75, art. 83, III
+c pessoas | Sindicato | Substitui a categoria | Sem autorização de cada um | STF, Tema 823
+c alvo | Competência | Vara do Trabalho | Ação sobre segurança, higiene e saúde do trabalho | Súmula 736 do STF
+t Para onde vai o dinheiro (ADPF 944) | Destino | Quando
+- Fundo de Direitos Difusos | Regra
+- Fundo de Amparo ao Trabalhador | Regra
+- Comunidade atingida | Exceção, com motivo claro e controle
+! doc | <b>Vale também para acordos do MPT.</b> A decisão do STF é cautelar, confirmada pelo Plenário em 16/10/2025, com acórdão publicado em julho de 2026.
+p Não é dissídio coletivo | Aqui se cumpre a lei. No dissídio, cria-se norma.
+p Dano moral coletivo não vai ao trabalhador | O valor vai ao fundo. O dano de cada um é pedido à parte.
+p Servidor estatutário | A Súmula 736 olha o tema, o ambiente de trabalho. O alcance para estatutários é discutido.
+r O grupo protege a vida. // O fundo refaz o dano.
+
+= conduzir-um-processo-estrutural | azul | grafico | Tutela Coletiva | Conduzir um | processo estrutural | Como funciona o processo estrutural
+s Não há lei própria. Há técnica, decisões do STF e atos do CNJ
+a Tutela Coletiva: processos estruturais
+f CPC, arts. 6º, 69, 139, 190 e 536; Recomendação CNJ nº 163/2025; Tema 698 e ADPFs 347, 635, 709, 760 e 976 do STF. PL nº 3/2025 em tramitação no Senado.
+@ 31/12/2026
+> Do problema ao fim
+- 1 | Diagnóstico
+- 2 | Decisão que fixa a meta
+- 3 | Plano com prazos e indicadores
+- 4 | Novas decisões, em cascata
+- 5 | Fiscalização
+- 6 | Encerramento
+t Técnica e utilidade | Técnica | Para quê
+- Flexibilidade | Adaptar o rito e o pedido ao que surgir
+- Decisões em cascata | Uma decisão principal gera outras menores
+- Audiência pública | Ouvir quem vive o problema
+- Cooperação entre juízos | Somar ações espalhadas
+- Entidade de acompanhamento | Conferir o cumprimento
+t O STF já fez | Caso | Assunto
+- ADPF 347 | Prisões
+- ADPF 635 | Operações policiais no Rio de Janeiro
+- ADPF 709 | Saúde e território indígenas
+- ADPF 760 | Desmatamento na Amazônia
+- ADPF 976 | População em situação de rua
+c check | Quando termina | A instituição voltou a funcionar | Metas cumpridas; Risco baixo de recaída; Acompanhamento sem o juiz | Não é quando sai a sentença
+c doc | CNJ | Recomendação nº 163 | Ajuda a reconhecer e conduzir esses casos. | Uma política nova foi votada no fim de 2026: confira
+c lampada | Sem lei | PL nº 3/2025 | O projeto quer criar regras. Ainda não é lei. | Situação em 31/12/2026
+! alerta | <b>Pedido pode evoluir.</b> O problema muda no caminho, e a decisão acompanha, com contraditório.
+p Nem toda causa coletiva é estrutural | Parar uma poluição pode ser simples.
+p Estrutural pode nascer de ação individual | O caso de uma pessoa pode revelar a falha geral.
+p O juiz não governa | Ele cobra resultado e fiscaliza.
+r Menos ordem única. // Mais plano, prazo e fiscalização.
+
+= tutela-coletiva-em-desastres | terra | alerta | Tutela Coletiva | Desastres e | atingidos | Desastres, barragens, reparação e justiça climática
+s Do socorro à reparação, com o atingido na mesa
+a Tutela Coletiva: desastres
+f Leis nº 14.755/2023, arts. 1º a 8º, e nº 12.608/2012, no Planalto; Petição 13.157 (acordo de Mariana), ADPF 708 e Tema 999 do STF.
+@ 31/12/2026
+> As etapas
+- 1 | Socorro e abrigo
+- 2 | Cadastro dos atingidos
+- 3 | Assessoria técnica
+- 4 | Negociação coletiva
+- 5 | Reparação e fiscalização
+t Direitos dos atingidos por barragens | Direito | Detalhe
+- Reparação | Repor, indenizar ou compensar
+- Reassentamento | Coletivo, com prioridade
+- Assessoria técnica independente | Escolhida pela comunidade e paga pela empresa
+- Auxílio emergencial | Até recompor a vida
+- Escolha informada | Entre as formas de reparar
+c predio | Órgão colegiado | MP e Defensoria | São convidados permanentes, com voz. | Lei nº 14.755, art. 8º
+c aperto | Mariana | Novo acordo, 2024 | O STF homologou em 06/11/2024; Povos tradicionais têm consulta própria | Cada pessoa decide se adere
+c grafico | Chuvas no Sul, 2024 | Evento extremo | Moradia, renda, documentos e crédito viraram causas de massa. | Rio Grande do Sul
+t Quem está desabrigado? | Desabrigado | Desalojado
+- Saiu de casa e precisa de abrigo público | Saiu de casa, mas tem para onde ir
+! nuvem | <b>Justiça climática:</b> quem menos polui costuma sofrer mais. Na ADPF 708, o STF tratou o Fundo Clima como dever do Estado.
+p Cadastro não pode excluir | Pescador, posseiro e trabalhador informal também são atingidos.
+p Acordo coletivo não apaga tudo | É preciso ler o que cada pessoa deu por quitado.
+p Reparar o ambiente não prescreve | O dano de cada pessoa tem prazo.
+r Sem o atingido, // a reparação sai errada.
+
+= tutela-coletiva-e-casos-repetitivos | verde | grafico | Tutela Coletiva | Ação coletiva | ou repetitivo? | Tutela coletiva e julgamento de casos repetitivos
+s Dois remédios para o mesmo problema: muita gente com a mesma causa
+a Tutela Coletiva: casos repetitivos
+f CPC, arts. 138, 139, X, 927, 947, 976 a 987 e 1.036 a 1.041, no Planalto; Temas 60 e 589 do STJ.
+@ 31/12/2026
+t Compare | Ação coletiva | Casos repetitivos
+- Um legitimado pede pelo grupo | Um caso serve de modelo
+- Decide o conflito do grupo | Fixa a tese de direito
+- Só passa ao indivíduo se ajudar | Vale para o bem e para o mal
+- Pode discutir fatos | Só questão de direito, no IRDR
+t Três incidentes | Nome | Quando
+- IRDR | Processos repetidos e risco à igualdade
+- IAC | Questão importante, sem repetição
+- Recursos repetitivos | Muitos recursos iguais no STJ ou no STF
+c doc | Dever do juiz | Avisar | Viu muitas ações iguais? Comunica MP, Defensoria e outros legitimados. | CPC, art. 139, X
+c escudo | Defensoria | Entra no debate | Como parte, amiga da corte ou guardiã dos vulneráveis | Leva a voz do grupo
+c relogio | Suspensão | Durante o IRDR | Param os processos iguais, individuais e coletivos, na área do tribunal | CPC, art. 982
+> Participar do precedente
+- 1 | Achar o tema afetado
+- 2 | Pedir ingresso
+- 3 | Mostrar o impacto no grupo
+- 4 | Falar na audiência ou no julgamento
+! alerta | <b>O repetitivo pode prejudicar quem não foi ouvido.</b> Por isso a participação dos grupos importa tanto.
+p A ação coletiva também recebe a tese | O precedente se aplica a ela.
+p Desistir não encerra o IRDR | O MP assume a titularidade.
+p Suspender a ação individual | O STJ aceita parar ações individuais à espera da coletiva (Temas 60 e 589).
+r A coletiva decide o conflito. // O repetitivo decide a tese.
+
+= tutela-coletiva-e-sistema-interamericano | petroleo | predio | Tutela Coletiva | Do processo local | à Corte | Tutela coletiva e sistema interamericano
+s O tratado entra na ação daqui. A decisão de lá precisa ser cumprida aqui
+a Tutela Coletiva: sistema interamericano
+f Convenção Americana (Decreto nº 678/1992), arts. 1º, 2º, 44, 63 e 68, no Planalto; Resoluções CNJ nº 364/2021 e nº 544/2024; Corte Interamericana, caso Comunidades Quilombolas de Alcântara.
+@ 31/12/2026
+c balanca | Controle de convencionalidade | Lei contra tratado | O juiz compara a lei com a Convenção e com o que a Corte decidiu. | Todo juiz pode fazer
+c doc | Na petição | Use as duas fontes | Constituição e tratado reforçam o mesmo pedido. | Causa de pedir
+c check | Cumprir aqui | Ação interna | A tutela coletiva pode cobrar do Estado o que a Corte mandou. | Convenção, art. 68
+t Urgência | Medida cautelar | Medida provisória
+- Vem da Comissão | Vem da Corte
+- Está no regulamento | Está na Convenção (art. 63, 2)
+- Risco grave e urgente | Extrema gravidade e urgência
+> Caso Alcântara
+- 1 | Base espacial em terra quilombola
+- 2 | Comunidades vão à Comissão
+- 3 | A Corte condena o Brasil
+- 4 | Título, consulta e indenização coletiva
+t Detalhe do caso | Ponto | Dado
+- Comunidades | 171, no Maranhão
+- Sentença | De 21/11/2024, notificada em 13/03/2025
+- Lição | Propriedade coletiva e consulta prévia
+! predio | <b>O CNJ acompanha o cumprimento</b> por uma unidade própria, criada em 2021, e estimula unidades nos tribunais.
+p Não precisa de homologação do STJ | A Corte Interamericana não é tribunal estrangeiro. É internacional.
+p A Defensoria pode peticionar à Comissão | Qualquer pessoa ou grupo pode.
+p Recomendação não é sentença | A da Comissão pesa. A da Corte obriga.
+r O tratado entra na petição. // A sentença entra na execução.
+
+= conflitos-fundiarios-coletivos | vinho | chave | Tutela Coletiva | Ocupação e | despejo coletivo | Conflitos fundiários coletivos
+s Antes da força, visita, mediação e plano
+a Tutela Coletiva: conflitos fundiários
+f CPC, arts. 554 e 565; Lei nº 13.465/2017, art. 14; Lei nº 10.257/2001, art. 10, no Planalto; Resolução CNJ nº 510/2023; ADPF 828 do STF.
+@ 31/12/2026
+> O que deve acontecer
+- 1 | Citar e avisar todos
+- 2 | Chamar MP e Defensoria
+- 3 | Visita da comissão
+- 4 | Mediação
+- 5 | Plano para sair, se for o caso
+t No CPC | Situação | Regra
+- Muitos ocupantes | Citação pessoal de quem for achado e edital para os demais
+- Ocupação com mais de ano e dia | Mediação antes da liminar, em até 30 dias
+- Liminar parada há 1 ano | Nova audiência de mediação
+- Pessoas pobres | Intimar a Defensoria
+c pessoas | Comissão de Soluções Fundiárias | Resolução nº 510 | Visita o local; Faz mediação; Ajuda a planejar a desocupação | Não decide a causa
+c predio | ADPF 828 | Transição | Depois da suspensão na pandemia, o STF mandou criar as comissões e retomar aos poucos. | Tribunais de Justiça e TRFs
+c escudo | Remoção digna | Mínimo | Aviso antes; Destino para as famílias; Não separar crianças; Proteger escola e saúde | Proporcionalidade
+t Ações pela moradia | Caminho | Para quê
+- Usucapião coletiva | Área urbana ocupada há mais de 5 anos, sem oposição
+- Reurb | Regularizar o bairro. A Defensoria pode pedir
+- Ação civil pública | Cobrar política de moradia
+! alerta | <b>Imóvel público não se usucape.</b> Mas o morador pode ter outros direitos, como a concessão de uso para moradia.
+p Defensoria não é só curadora | Ela atua pelo grupo vulnerável, mesmo com advogado no processo.
+p Comissão não julga | Ela apoia o juiz da causa.
+p Função social pesa | O dono também precisa cumprir a dele.
+r Despejo coletivo // não começa pela polícia.
+
+= tutela-coletiva-da-saude | roxo | aperto | Tutela Coletiva | Saúde: | um ou todos? | Ações coletivas e estruturais em saúde
+s Remédio para uma pessoa ou solução para a fila inteira
+a Tutela Coletiva: direito à saúde
+f Constituição, art. 196, no Planalto; Temas 6, 698, 793 e 1.234 e Súmulas Vinculantes 60 e 61 do STF; ADI 7.265; Tema 766 do STJ.
+@ 31/12/2026
+t Qual caminho? | Problema | Melhor resposta
+- Uma pessoa sem remédio | Ação individual
+- Remédio que falta em todo o Estado | Ação coletiva
+- Hospital que não funciona há anos | Processo estrutural
+- Plano que nega o mesmo exame a muitos | Ação coletiva contra a operadora
+t Remédio fora da lista do SUS | Custo por ano | Justiça
+- 210 salários mínimos ou mais | Federal, com a União
+- Menos que isso | Estadual, em regra
+t O que os tribunais decidiram | Decisão | Em poucas palavras
+- Súmula Vinculante 60 | Seguir os acordos homologados no Tema 1.234
+- Súmula Vinculante 61 | Remédio fora da lista: só com os requisitos do Tema 6
+- Tema 793 | União, Estado e Município respondem juntos. O juiz indica quem cumpre
+- Tema 698 | Na falta grave do serviço, o juiz aponta o resultado e pede um plano
+- ADI 7.265 | Plano pode ter de cobrir fora do rol da ANS, com critérios técnicos
+- Tema 766 do STJ | O MP pode agir até por um só paciente
+! relogio | <b>Atualizado em fevereiro de 2026:</b> o STF homologou acordo sobre remédios contra o câncer e mudou parte do Tema 1.234.
+p Remédio na lista e em falta | É descumprimento da política. Não precisa provar os requisitos do Tema 6.
+p Ação coletiva não fura fila | Ela corrige a fila para todos.
+p 210 é por ano de tratamento | Não é o valor da causa somado de vários pacientes.
+r Um caso: remédio. // Muitos casos: política pública.
+
+= sujeito-coletivo-intercultural | verde | pessoas | Tutela Coletiva | O povo como | parte no processo | Sujeito coletivo intercultural
+s Quem fala pelo povo é o próprio povo, do seu jeito
+a Tutela Coletiva: sujeito coletivo intercultural
+f Constituição, arts. 215, 216, 231 e 232; Convenção nº 169 da OIT (Decreto nº 10.088/2019); Decreto nº 6.040/2007, no Planalto; Resoluções CNJ nº 454/2022 e nº 599/2024.
+@ 31/12/2026
+t Quem pode estar em juízo | Sujeito | Base
+- Comunidade e povo indígena | CF, art. 232, em nome próprio
+- Organização indígena | CF, art. 232
+- Comunidade quilombola | ADCT, art. 68, e Convenção nº 169
+- Outros povos tradicionais | Convenção nº 169 e Decreto nº 6.040
+c check | Sem registro em cartório | O povo já existe | Não precisa virar associação para ir ao juiz. | Forma própria de organização
+c pessoa | Quem representa | Escolha do povo | Cacique, conselho, assembleia: vale o costume. | Convenção, art. 6º
+c livro | Autodeclaração | Identidade | A consciência do próprio povo é o critério principal. | Convenção, art. 1º
+t Processo adaptado | Medida | Para quê
+- Intérprete | Entender e ser entendido
+- Perícia antropológica | Mostrar o modo de vida
+- Ato no território | Chegar até o povo
+- Prazo compatível | Respeitar a decisão coletiva
+# Erros a evitar | 3
+- Falar pelo povo | Sem ouvi-lo
+- Exigir CNPJ | Como condição
+- Tratar todos iguais | Cada povo é um
+! predio | <b>O CNJ tem regras próprias:</b> Resolução nº 454/2022 para povos indígenas e nº 599/2024 para quilombolas.
+p MPF e Funai não substituem o povo | Eles atuam junto. A comunidade é parte.
+p Defensoria não precisa ser chamada pelo MP | Ela atua por atribuição própria.
+p Indígena na cidade continua indígena | Morar fora da aldeia não apaga a identidade.
+r Não é representar o outro. // É abrir espaço para ele falar.
