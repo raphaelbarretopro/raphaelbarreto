@@ -1,0 +1,263 @@
+= agentes-de-ia-e-seguranca | roxo | chave | Inteligência artificial | Agentes de IA | com segurança | Agentes de IA: autorização, rastro e limites
+s Quando a IA deixa de responder e passa a agir
+a Agentes de IA e segurança
+f OWASP Top 10 para aplicações com LLM (2025), em palavras próprias, e conceitos consagrados da área.
+@ ~31/12/2026
+c doc | Assistente | Responde | Gera texto. Quem age é a pessoa.
+c chave | Agente | Age | Planeja, usa ferramentas e muda o mundo de fora. | Envia, compra, apaga
+> O ciclo de um agente
+- Objetivo | Recebe a tarefa
+- Plano | Divide em passos
+- Ferramenta | Chama um sistema
+- Observação | Lê o resultado
+- Decisão | Continua, para ou pergunta
+! alerta | <b>Injeção de instruções:</b> um texto lido pelo agente, em página ou e-mail, tenta <b>dar ordens</b> a ele.
+t Direta ou indireta? | | Direta | Indireta
+- Quem escreve | O próprio usuário | Um terceiro
+- Onde está | Na conversa | No arquivo, site ou e-mail lido
+- Risco | Burlar as regras | Agir contra o usuário
+# Quatro travas | 4
+- Privilégio mínimo | Só o acesso da tarefa
+- Aprovação humana | Antes do irreversível
+- Registro | Quem, o quê, quando
+- Isolamento | Testar em ambiente separado
+t Níveis de autonomia | Nível | Quem decide
+- Sugere | A pessoa faz
+- Pede licença | A pessoa aprova cada ação
+- Age e avisa | A pessoa revisa depois
+- Age sozinho | Só em tarefa de baixo risco
+c olho | Rastreabilidade | Dá para refazer o caminho | Pedido; Dado consultado; Ferramenta usada; Resultado
+c escudo | Autorização | Com a conta de quem? | O agente não pode mais do que a pessoa que pediu. | Credencial própria e curta
+p Regra no texto não basta | Pedir ao modelo que não faça é fraco. O limite tem de estar no sistema.
+p Quem responde? | A organização que usa o agente. A ferramenta não assume a culpa.
+p Excesso de poder | É dar função, permissão ou autonomia além do necessário.
+r Texto lido é dado. // Não é ordem.
+
+= limites-do-uso-de-escores | roxo | grafico | Inteligência artificial | Escores | e seus limites | Limites do uso de escores
+s Um número ajuda a decidir, mas não decide sozinho
+a Limites do uso de escores
+f LGPD (Lei nº 13.709/2018), arts. 6º, IX, e 20, no Planalto, e conceitos consagrados da área.
+@ 31/12/2026
+c grafico | Escore | Um número que ordena | Estima a chance de algo acontecer. | Crédito, fraude, risco
+c alvo | Limiar | Onde se corta | Acima dele, uma decisão. Abaixo, outra. | Quem escolhe é a pessoa
+! alerta | Escore de <b>0,8</b> só quer dizer <b>80% de chance</b> se o modelo estiver <b>calibrado</b>.
+t O efeito do limiar | Se o limiar | Falso positivo | Falso negativo
+- Sobe | Diminui | Aumenta
+- Desce | Aumenta | Diminui
+> Da nota à decisão
+- Dado | Qualidade e origem
+- Modelo | Calcula o escore
+- Limiar | Custo de cada erro
+- Pessoa | Olha o caso
+- Revisão | O titular pode pedir
+t Por que o número engana | Limite | O que acontece
+- Dado antigo | O mundo mudou e o modelo não
+- Variável substituta | O CEP faz o papel da renda ou da raça
+- Causa e efeito | O escore mostra associação, não causa
+- Evento raro | Mesmo bom modelo gera muito alarme falso
+- Outro público | Treinado em um grupo, usado em outro
+# Exemplo com evento raro | 4
+- 10 mil casos | Só 100 são fraude
+- Acha 90 | Sensibilidade de 90%
+- Marca 495 honestos | 5% de alarme falso
+- Acerto do alerta | 90 em 585, perto de 15%
+c balanca | Direito à revisão | LGPD, art. 20 | Vale para decisão só automatizada que afete interesses. | Inclusive perfil de crédito
+c olho | Boa prática | Antes de usar | Medir por grupo; Explicar o critério; Rever com o tempo; Registrar a decisão
+p Ordenar bem não é acertar a chance | Um modelo pode separar bem os grupos e errar a probabilidade.
+p Tirar a cor do cadastro resolve? | Não. Outras variáveis podem revelar a mesma informação.
+p Limiar não é técnico apenas | Ele reflete qual erro custa mais. É escolha de quem decide.
+r O escore informa. // A pessoa responde.
+
+= dados-abertos | verde | nuvem | Ciência de dados | Dados | abertos | Dados abertos
+s Publicar de um jeito que qualquer um possa usar
+a Dados abertos
+f Decreto nº 8.777/2016 e Leis nº 12.527/2011 e nº 14.129/2021, no Planalto, e conceitos consagrados da área.
+@ 31/12/2026
+! nuvem | Dado aberto é <b>acessível ao público</b>, em meio digital, <b>lido por máquina</b> e com licença que permite <b>usar e compartilhar</b>.
+# O que não pode faltar | 4
+- Completo | Sem esconder parte
+- Atual | Publicado a tempo
+- Processável | A máquina lê
+- Livre | Sem cadastro e sem dono
+t Aberto de verdade? | Formato | Máquina lê bem? | Aberto?
+- PDF escaneado | Não | Não é o ideal
+- Planilha em formato próprio | Sim | Depende de programa
+- CSV, JSON e XML | Sim | Sim
+> As cinco estrelas dos dados abertos
+- 1 estrela | Na internet, com licença aberta
+- 2 estrelas | Estruturado
+- 3 estrelas | Formato aberto
+- 4 estrelas | Com endereço próprio (URI)
+- 5 estrelas | Ligado a outros dados
+c doc | Plano de Dados Abertos | Cada órgão tem o seu | Diz o que vai abrir, quando e quem cuida. | Decreto nº 8.777
+c predio | Coordenação | CGU, pela INDA | Infraestrutura Nacional de Dados Abertos. | Portal: dados.gov.br
+t Aberto, público ou pessoal? | Tipo | A ideia
+- Dado público | Do poder público, acessível em regra
+- Dado aberto | Público e pronto para reutilizar
+- Dado pessoal | Protegido pela LGPD, mesmo no órgão público
+- Dado sigiloso | Fora da publicação
+c cadeado | Antes de publicar | Proteja as pessoas | Tirar identificação; Avaliar o risco de juntar bases; Agrupar os números
+c check | Para que serve | Valor | Controle social; Pesquisa; Novos serviços; Gestão melhor
+p Transparência não é dado aberto | Mostrar na tela já é transparência. Aberto exige formato e licença para reutilizar.
+p Anonimizar não é só tirar o nome | Data, bairro e profissão juntos podem apontar a pessoa.
+p API ajuda, não substitui | A API entrega consulta. O arquivo completo também importa.
+r Público é poder ver. // Aberto é poder usar.
+
+= geoprocessamento | verde | alvo | Ciência de dados | Geoprocessamento | na prática | Geoprocessamento
+s Dado com endereço no mapa
+a Geoprocessamento
+f C
+@ 31/12/2026
+t Vetor ou matriz? | | Vetorial | Matricial (raster)
+- Feito de | Pontos, linhas e polígonos | Grade de células
+- Bom para | Limites, ruas e lotes | Imagem, relevo e temperatura
+- Detalhe depende | Da precisão das coordenadas | Do tamanho da célula
+- Exemplo de arquivo | Shapefile, GeoJSON | GeoTIFF
+# As formas do vetor | 3
+- Ponto | Uma escola
+- Linha | Um rio
+- Polígono | Um município
+c predio | SIG | O sistema | Guarda, cruza e mostra dados no espaço. | QGIS, ArcGIS
+c nuvem | Sensoriamento remoto | A fonte | Coleta a distância, por satélite, avião ou drone.
+c alvo | GNSS | A posição | Satélites que dão a coordenada. | GPS, Galileo
+! alvo | O sistema de referência oficial do Brasil é o <b>SIRGAS 2000</b>. Misturar sistemas <b>desloca</b> o mapa.
+t Latitude, longitude ou UTM? | | Geográficas | UTM
+- Unidade | Graus | Metros
+- Cobre | O globo todo | Fusos de 6 graus
+- Bom para | Localizar | Medir distância e área
+t Perguntas que o mapa responde | Operação | Pergunta
+- Buffer | O que está a até 500 metros?
+- Interseção | Onde as áreas se cruzam?
+- Junção espacial | Em qual bairro cai este ponto?
+- Densidade | Onde há mais casos?
+> Do dado ao mapa
+- Coletar | GPS, imagem ou cadastro
+- Georreferenciar | Dar coordenada
+- Padronizar | Mesmo sistema de referência
+- Analisar | Cruzar camadas
+- Publicar | Mapa ou serviço
+c grafico | Escala | 1:10.000 | 1 cm no mapa são 100 m no terreno. | Denominador menor, mais detalhe
+c cadeado | Privacidade | Local revela a pessoa | Trajeto mostra casa, trabalho e rotina. | Agrupe antes de publicar
+p Escala maior mostra mais? | Mostra mais detalhe e menos área. 1:1.000 é maior que 1:100.000.
+p Geocodificar | É transformar endereço em coordenada.
+p Ampliar a imagem não cria detalhe | O limite é o tamanho da célula na captura.
+r Vetor desenha. // Matriz fotografa.
+
+= fundamentos-de-microeconomia | verde | grafico | Economia | Microeconomia | essencial | Fundamentos de microeconomia
+s Oferta, demanda e elasticidade sem susto
+a Fundamentos de microeconomia
+f C
+@ 31/12/2026
+c pessoa | Demanda | Quem compra | Preço sobe, quantidade procurada cai.
+c empresa | Oferta | Quem vende | Preço sobe, quantidade oferecida sobe.
+t Sobre a curva ou a curva toda? | O que mudou | Efeito
+- O preço do próprio produto | Anda sobre a curva
+- Renda, gosto, preço de outro bem | Desloca a demanda
+- Custo, tecnologia, imposto | Desloca a oferta
+# Tipos de bem | 4
+- Normal | Renda sobe, compra mais
+- Inferior | Renda sobe, compra menos
+- Substituto | Um no lugar do outro
+- Complementar | Um junto do outro
+t Elasticidade-preço da demanda | Valor, sem o sinal | Nome | Se o preço sobe, a receita
+- Maior que 1 | Elástica | Cai
+- Igual a 1 | Unitária | Não muda
+- Menor que 1 | Inelástica | Sobe
+> Conta rápida
+- Preço | Sobe 10%
+- Quantidade | Cai 20%
+- Divisão | 20 por 10
+- Resultado | 2: demanda elástica
+c lampada | Custo de oportunidade | O que se deixou | O valor da melhor alternativa que você não escolheu.
+c alvo | Na margem | Mais um | Compara o ganho e o custo da próxima unidade.
+t Preço fixado pelo governo | | Preço máximo | Preço mínimo
+- Só tem efeito se | Fica abaixo do equilíbrio | Fica acima do equilíbrio
+- Resultado | Falta produto | Sobra produto
+t Custos da empresa | Custo | O que é
+- Fixo | Não muda com a produção
+- Variável | Acompanha a produção
+- Marginal | De mais uma unidade
+- Médio | O total dividido pela quantidade
+! balanca | O <b>imposto</b> pesa mais sobre quem é <b>menos sensível</b> ao preço, seja comprador ou vendedor.
+p Demanda não é quantidade demandada | A demanda é a curva. A quantidade é um ponto nela.
+p Custo já gasto | O custo irrecuperável não deve pesar na decisão de agora.
+p Excedente | O do consumidor é o que ele pagaria menos o que pagou. O do produtor é o que recebeu menos o que aceitaria.
+r Preço anda na curva. // O resto move a curva.
+
+= estruturas-de-mercado | verde | empresa | Economia | Estruturas | de mercado | Estruturas de mercado
+s Quantos vendem, quem manda no preço e onde entra o regulador
+a Estruturas de mercado
+f Lei nº 12.529/2011, art. 36, no Planalto, e conceitos consagrados da área.
+@ 31/12/2026
+t As quatro estruturas | Estrutura | Vendedores | Produto | Poder no preço
+- Concorrência perfeita | Muitos | Igual | Nenhum
+- Concorrência monopolística | Muitos | Diferente | Pequeno
+- Oligopólio | Poucos | Igual ou diferente | Depende dos rivais
+- Monopólio | Um | Sem substituto próximo | Grande
+# Exemplos | 4
+- Perfeita | Grãos, de forma aproximada
+- Monopolística | Restaurantes
+- Oligopólio | Telefonia
+- Monopólio | Rede de água
+c empresa | Monopólio natural | Um custa menos que dois | O custo médio cai com a escala. | Redes de água e energia
+c pessoa | Monopsônio | Um só comprador | O poder está em quem compra.
+t Onde a empresa maximiza o lucro? | Estrutura | Regra | Preço
+- Concorrência perfeita | Receita marginal igual ao custo marginal | Igual ao custo marginal
+- Monopólio | Receita marginal igual ao custo marginal | Acima do custo marginal
+! alerta | <b>Cartel</b> é acordo entre concorrentes para combinar preço, dividir mercado ou reduzir oferta. É <b>infração</b> à ordem econômica.
+t Barreiras de entrada | Barreira | Exemplo
+- Escala | Precisa ser grande para ter custo baixo
+- Legal | Patente ou concessão
+- Recurso | Controle de um insumo
+- Rede | Quanto mais usuários, mais valor
+c nuvem | Plataformas digitais | Efeito de rede | Mais usuários atraem mais usuários; Dados viram vantagem; O serviço pode ser gratuito
+c balanca | Quem cuida | Papéis diferentes | Cade: concorrência; Agência: regras do setor; ANPD: dados pessoais
+> O teste do poder de mercado
+- Delimitar | Qual produto e qual região?
+- Medir | Quanto cada um tem?
+- Barreiras | É fácil entrar?
+- Efeito | Há prejuízo à concorrência?
+p Ser grande é ilegal? | Não. A infração é abusar da posição dominante.
+p Monopolística não é monopólio | Tem muitos vendedores, cada um com produto um pouco diferente.
+p Oligopólio pode ter preço igual | Seguir o rival não prova cartel. É preciso acordo ou conduta coordenada.
+r Muitos vendem, o preço manda. // Um só vende, ele manda.
+
+= funcoes-economicas-do-governo | verde | predio | Economia | Funções econômicas | do governo | Funções econômicas do governo
+s Alocar, distribuir e estabilizar
+a Funções econômicas do governo
+f Constituição Federal, art. 174, no Planalto, e conceitos consagrados da área.
+@ 31/12/2026
+c predio | Alocativa | Oferecer | Bens que o mercado não oferece ou oferece pouco. | Iluminação, defesa
+c pessoas | Distributiva | Repartir | Reduzir a desigualdade de renda. | Transferência de renda
+c grafico | Estabilizadora | Equilibrar | Emprego, preços e crescimento. | Juros e gasto público
+! lampada | A classificação das <b>três funções</b> é de Richard <b>Musgrave</b>. Uma mesma política pode cumprir mais de uma.
+t Qual é a função? | Medida | Função principal
+- Construir uma praça | Alocativa
+- Imposto de renda progressivo | Distributiva
+- Baixar juros na recessão | Estabilizadora
+- Obras para gerar emprego na crise | Estabilizadora
+- Benefício a famílias pobres | Distributiva
+t Fiscal ou monetária? | | Fiscal | Monetária
+- Ferramenta | Gasto e tributo | Juros e moeda
+- Quem conduz | Governo e Congresso | Banco Central
+- Para aquecer | Gastar mais ou tributar menos | Baixar os juros
+- Para esfriar | Gastar menos ou tributar mais | Subir os juros
+# E a função reguladora? | 3
+- Regras | Corrigem falhas
+- Fiscalização | Garante o cumprimento
+- Incentivo | Muda a escolha
+t Tributo e renda | Tipo | Quem ganha mais paga
+- Progressivo | Proporção maior
+- Proporcional | A mesma proporção
+- Regressivo | Proporção menor
+> Bem público, passo a passo
+- Todos usam | Não dá para excluir
+- Uso não esgota | Um não tira do outro
+- Carona | Muitos não querem pagar
+- Governo | Oferece e cobra por tributo
+c olho | Bem meritório | Mercado oferece, governo reforça | Todos ganham quando mais gente usa. | Educação, vacina
+c alerta | Conflito | Uma função contra outra | Combater a inflação pode custar empregos no curto prazo.
+p Saúde é bem público puro? | Não. Dá para excluir e há disputa. É bem meritório ou semipúblico.
+p Oferecer não é produzir | O governo pode pagar e deixar a empresa executar.
+p Imposto sobre consumo | Tende a ser regressivo, porque pesa mais na renda de quem ganha menos.
+r Alocar é oferecer. Distribuir é repartir. // Estabilizar é equilibrar.

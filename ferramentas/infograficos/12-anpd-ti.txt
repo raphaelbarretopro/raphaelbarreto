@@ -1,0 +1,1064 @@
+= iso-27001-e-27002 | azul | escudo | Segurança da informação | ISO 27001 | e 27002 | ISO/IEC 27001 e 27002
+s Uma diz o que cumprir, a outra explica como fazer
+a ISO 27001 e 27002
+f ABNT NBR ISO/IEC 27001:2022 e 27002:2022, estrutura e conceitos, em palavras próprias.
+@ ~31/12/2026
+t Qual é qual? | | ISO 27001 | ISO 27002
+- Papel | Requisitos do sistema de gestão | Orientação sobre os controles
+- Linguagem | Deve | Convém
+- Certifica a empresa? | Sim | Não
+! escudo | <b>SGSI</b> é o Sistema de Gestão da Segurança da Informação. Ele cuida do risco de forma <b>contínua</b>.
+> Os requisitos da 27001, cláusulas 4 a 10
+- 4. Contexto | Escopo e partes
+- 5. Liderança | Política e papéis
+- 6. Plano | Riscos e objetivos
+- 7. Apoio | Recursos e pessoas
+- 8. Operação | Pôr em prática
+- 9. Avaliação | Auditoria e análise
+- 10. Melhoria | Corrigir e evoluir
+# Os 93 controles, em quatro temas | 4
+- 37 organizacionais | Políticas, fornecedores
+- 8 de pessoas | Contratação, treinamento
+- 14 físicos | Entrada, equipamento
+- 34 tecnológicos | Acesso, cópia, registro
+c doc | Declaração de Aplicabilidade | Quais controles? | Lista os controles necessários, com o motivo de incluir ou excluir.
+c alvo | Tratamento do risco | O que fazer? | Modificar; Evitar; Compartilhar; Aceitar
+t A família em volta | Norma | Assunto
+- ISO/IEC 27005 | Gestão de riscos de segurança
+- ISO/IEC 27701 | Privacidade
+- ISO/IEC 27017 e 27018 | Nuvem e dados pessoais na nuvem
+p Precisa usar os 93? | Não. A empresa escolhe conforme o risco e justifica as exclusões.
+p Eram 114 | A edição de 2013 tinha 114 controles em 14 seções. A de 2022 tem 93 em 4 temas.
+p Certificado não é garantia | Prova que há gestão do risco, não que a empresa nunca será atacada.
+r 27001 exige. // 27002 orienta.
+
+= cis-controls-e-nist-csf | azul | alvo | Segurança da informação | CIS Controls | e NIST CSF | CIS Controls e NIST CSF
+s Duas formas de organizar a defesa, uma mais prática, outra mais ampla
+a CIS Controls e NIST CSF
+f NIST Cybersecurity Framework 2.0 (2024) e CIS Critical Security Controls v8.1 (2024), em palavras próprias.
+@ ~31/12/2026
+t Lado a lado | | CIS Controls v8.1 | NIST CSF 2.0
+- O que é | Lista de ações com prioridade | Estrutura de resultados
+- Tamanho | 18 controles e 153 medidas | 6 funções, 22 categorias
+- Diz como fazer? | Sim, em detalhe | Não, aponta aonde chegar
+- Serve para | Começar pelo essencial | Conversar com a direção
+# As seis funções do NIST CSF 2.0 | 3
+- Governar | Estratégia, papéis e política
+- Identificar | O que existe e qual o risco
+- Proteger | Salvaguardas
+- Detectar | Achar o ataque
+- Responder | Agir no incidente
+- Recuperar | Voltar ao normal
+! lampada | <b>Governar</b> é a novidade da versão 2.0. Ela orienta as outras cinco.
+> Grupos de implementação do CIS
+- IG1 | 56 medidas básicas, para todos
+- IG2 | Mais 74, para quem tem mais risco
+- IG3 | Mais 23, para dado sensível e ataque avançado
+c alvo | Perfis do NIST | Onde estou e aonde vou | Compara o perfil atual com o desejado. | A diferença vira plano
+c grafico | Níveis do NIST | De 1 a 4 | Parcial; Risco informado; Repetível; Adaptável
+# Primeiros controles do CIS | 3
+- 1. Ativos | Inventário de equipamentos
+- 2. Programas | Inventário de software
+- 3. Dados | Proteção de dados
+p São cinco ou seis funções? | Na versão 1.1 eram cinco. Na 2.0, de 2024, são seis.
+p Nível não é maturidade | O NIST descreve o rigor da gestão de risco. Nem todos precisam do nível 4.
+p Só para infraestrutura crítica? | Não mais. A versão 2.0 vale para qualquer organização.
+r NIST mostra aonde chegar. // CIS mostra por onde começar.
+
+= biometria | azul | pessoa | Segurança da informação | Biometria | o corpo como senha | Biometria: tipos, erros e cuidados
+s Algo que você é, com vantagens e um grande cuidado
+a Biometria
+f LGPD (Lei nº 13.709/2018), arts. 5º, II, e 11, e conceitos consagrados da área.
+@ 31/12/2026
+c pessoa | Fisiológica | O corpo | Digital; Rosto; Íris; Veias da mão
+c letra | Comportamental | O jeito | Voz; Assinatura; Ritmo de digitação; Modo de andar
+> Do dedo ao acesso
+- Captura | O sensor lê
+- Extração | Separa as características
+- Modelo | Guarda uma representação
+- Comparação | Calcula a semelhança
+- Decisão | Aceita ou recusa pelo limiar
+t Verificar ou identificar? | | Verificação | Identificação
+- Pergunta | Você é quem diz ser? | Quem é você?
+- Comparação | Um para um | Um para muitos
+- Exemplo | Desbloquear o celular | Procurar em um banco de rostos
+t Os dois erros | Sigla | O que houve | Efeito
+- FAR | Aceitou um impostor | Falha de segurança
+- FRR | Recusou a pessoa certa | Incômodo
+- EER | Ponto em que FAR e FRR se igualam | Quanto menor, melhor
+! cadeado | Dado biométrico ligado a uma pessoa é <b>dado sensível</b> na LGPD. Pede hipótese do art. 11.
+# Como proteger | 4
+- Prova de vida | Barra foto e máscara
+- Modelo cifrado | Não guardar a imagem
+- No aparelho | Sem base central
+- Outro fator | Senha ou token
+p Vazou, não troca | Senha se muda. Digital, não. Por isso o modelo precisa de proteção forte.
+p Limiar mais rígido | Baixa o FAR e sobe o FRR. Um melhora, o outro piora.
+p Biometria com digital e rosto | São dois do mesmo tipo de fator. Não formam autenticação multifator.
+r FAR deixa entrar o errado. // FRR deixa fora o certo.
+
+= osint-e-esteganografia | azul | olho | Segurança da informação | OSINT | e esteganografia | OSINT e esteganografia
+s Achar o que está à vista e esconder o que ninguém deve notar
+a OSINT e esteganografia
+f C
+@ 31/12/2026
+c olho | OSINT | Fonte aberta | Inteligência feita com informação disponível ao público, obtida de forma legal.
+c cadeado | Esteganografia | Esconder a existência | Oculta uma mensagem dentro de outro arquivo comum.
+> O ciclo da inteligência
+- Direção | O que preciso saber?
+- Coleta | Buscar nas fontes
+- Processamento | Organizar
+- Análise | Dar sentido
+- Difusão | Entregar a quem decide
+# Fontes de OSINT | 4
+- Sites e notícias | E diários oficiais
+- Redes sociais | Perfis abertos
+- Registros | Domínio, IP e certificados
+- Metadados | Autor, data, local
+t Esconder ou embaralhar? | | Esteganografia | Criptografia
+- Esconde | Que a mensagem existe | O conteúdo da mensagem
+- Quem olha vê | Um arquivo comum | Um texto ilegível
+- Se for descoberta | O conteúdo fica exposto | Ainda precisa da chave
+t Técnicas e contra-ataque | Termo | O que é
+- LSB | Troca o bit menos significativo de cada ponto da imagem
+- Portador | O arquivo que carrega a mensagem
+- Esteganálise | Procura sinais de mensagem escondida
+- Marca-d'água | Identifica o dono ou a origem
+! lampada | Dá para <b>somar as duas</b>: primeiro cifra, depois esconde.
+p Público não é sem regra | Dado pessoal em fonte aberta continua protegido pela LGPD.
+p OSINT não é invasão | Usar senha vazada ou furar bloqueio não é fonte aberta.
+p Compressão atrapalha | Salvar de novo em JPEG pode destruir a mensagem escondida por LSB.
+r Criptografia protege o texto. // Esteganografia esconde que ele existe.
+
+= evidencias-digitais-e-recuperacao | azul | doc | Forense digital | Evidência digital | e recuperação de dados | Evidências digitais, cadeia de custódia e recuperação de dados
+s Colher sem estragar, guardar sem perder o rastro
+a Evidências digitais e cadeia de custódia; Recuperação de dados
+f Código de Processo Penal, arts. 158-A a 158-F, no Planalto, e conceitos consagrados da área.
+@ 31/12/2026
+! doc | <b>Cadeia de custódia:</b> o registro de todo o caminho do vestígio, da descoberta ao <b>descarte</b> (CPP, art. 158-A).
+> O trabalho da perícia
+- Preservar | Isolar o aparelho
+- Coletar | Copiar bit a bit
+- Conferir | Calcular o hash
+- Examinar | Trabalhar na cópia
+- Relatar | Escrever o laudo
+t Ordem de volatilidade: o que some primeiro | Ordem | Onde está
+- 1 | Registradores e memória cache
+- 2 | Memória RAM, processos e conexões
+- 3 | Arquivos temporários
+- 4 | Disco
+- 5 | Registros remotos e cópias de segurança
+c cadeado | Bloqueador de escrita | Lê sem alterar | Impede gravação no disco original durante a cópia.
+c chave | Hash | A impressão digital | Hash igual indica conteúdo igual. | SHA-256
+# Onde o dado apagado ainda está | 4
+- Espaço livre | Ainda não reescrito
+- Folga do bloco | Sobra no fim do arquivo
+- Diário do sistema | Registros de mudança
+- Cópias | Lixeira e versões antigas
+t Recuperação de dados | Técnica | Como age
+- Pelo sistema de arquivos | Usa a tabela que ainda aponta para o arquivo
+- File carving | Procura início e fim do arquivo, sem a tabela
+p Ligar ou desligar? | Desligar perde a RAM. Se a memória importa, colete antes.
+p SSD é diferente | O comando TRIM pode limpar os blocos apagados e impedir a recuperação.
+p Formatação rápida | Recria a estrutura do sistema. Os dados podem continuar no disco.
+r Primeiro o que some mais rápido. // Sempre na cópia, nunca no original.
+
+= firewall-ids-ips-e-vpn | azul | escudo | Segurança de redes | Firewall, IDS, IPS | e VPN | Firewall, IDS, IPS, IPsec e VPN
+s Quem filtra, quem avisa, quem bloqueia e quem cria o túnel
+a Firewall, IDS e IPS; IPsec e VPN
+f RFC 4301, 4302 e 4303 (IPsec), em palavras próprias, e conceitos consagrados da área.
+@ ~31/12/2026
+c escudo | Firewall | Filtra | Aplica regras de quem passa.
+c olho | IDS | Avisa | Vê o ataque e gera alerta.
+c nao | IPS | Bloqueia | Fica no caminho e barra.
+t Tipos de firewall | Tipo | O que olha
+- Filtro de pacotes | Endereço, porta e protocolo
+- Com estado | A conexão inteira
+- Proxy | O conteúdo da aplicação, no lugar do cliente
+- Nova geração (NGFW) | Aplicação, usuário e ameaça
+- WAF | Só tráfego web, contra ataques à aplicação
+t Como o IDS descobre? | | Assinatura | Anomalia
+- Compara com | Ataques conhecidos | O comportamento normal
+- Ponto fraco | Não vê ataque novo | Mais alarme falso
+# IPsec: as peças | 4
+- AH | Autentica, não cifra
+- ESP | Cifra e autentica
+- IKE | Negocia as chaves
+- SA | O acordo de segurança
+t Os dois modos do IPsec | | Transporte | Túnel
+- Protege | O conteúdo do pacote | O pacote inteiro
+- Uso comum | Máquina a máquina | Rede a rede
+! cadeado | <b>VPN</b> cria um túnel por rede pública. O túnel só dá sigilo se houver <b>criptografia</b>.
+p IDS não bloqueia | Ele fica ao lado e avisa. O IPS fica no caminho do tráfego.
+p AH não dá sigilo | Garante integridade e autenticidade. Confidencialidade é com o ESP.
+p Firewall não vê tudo | O que não passa por ele, como um ataque interno na mesma rede, ele não barra.
+r IDS detecta. // IPS impede.
+
+= seguranca-do-email-e-do-dns | azul | aperto | Segurança de redes | E-mail e DNS | mais seguros | Segurança do e-mail e do DNS
+s SPF, DKIM, DMARC e DNSSEC sem confusão
+a Segurança do e-mail e do DNS
+f RFC 7208 (SPF), 6376 (DKIM), 7489 (DMARC) e 4033 (DNSSEC), em palavras próprias.
+@ ~31/12/2026
+c predio | SPF | Quem pode enviar | Lista os servidores autorizados pelo domínio.
+c chave | DKIM | Veio inteiro? | Assina a mensagem com a chave do domínio.
+c alvo | DMARC | E se falhar? | Diz o que fazer e pede relatórios.
+> A conferência de uma mensagem
+- Chega | O servidor recebe o e-mail
+- SPF | Confere o IP de origem
+- DKIM | Confere a assinatura
+- DMARC | Compara com o domínio do remetente
+- Destino | Entrega, separa ou recusa
+# As três políticas do DMARC | 3
+- none | Só observa e relata
+- quarantine | Trata como suspeita
+- reject | Recusa
+t Proteção do DNS | | DNSSEC | DoT e DoH
+- Garante | Origem e integridade da resposta | Sigilo da consulta
+- Como | Assinatura digital | Túnel TLS
+- Porta | A mesma do DNS, 53 | 853 (DoT) e 443 (DoH)
+t O que cifra a mensagem? | Tecnologia | Protege
+- TLS entre servidores | O caminho
+- S/MIME e PGP | O conteúdo, de ponta a ponta
+! nao | <b>DNSSEC não cifra.</b> Quem observa a rede ainda vê o nome consultado.
+p Onde ficam SPF, DKIM e DMARC? | Em registros TXT no DNS do domínio.
+p DKIM não esconde o texto | Assinar é provar origem e integridade. O conteúdo continua legível.
+p Um só não basta | O SPF pode falhar no encaminhamento. O DMARC aprova se SPF ou DKIM passar e combinar com o domínio.
+r SPF confere o servidor. // DKIM confere a mensagem.
+
+= seguranca-de-redes-sem-fio | azul | nuvem | Segurança de redes | Wi-Fi | seguro | Segurança de redes sem fio
+s De WEP a WPA3: o que mudou e o que ainda dá errado
+a Segurança de redes sem fio
+f C
+@ 31/12/2026
+t A evolução | Padrão | Cifra | Situação
+- WEP | RC4, com vetor de 24 bits | Quebrado
+- WPA | RC4 com TKIP | Obsoleto
+- WPA2 | AES com CCMP | Aceitável
+- WPA3 | AES, com SAE | O mais seguro
+t Pessoal ou empresarial? | | Pessoal | Empresarial
+- Entrada | Uma senha para todos | Cada um com a sua conta
+- Tecnologia | PSK ou SAE | 802.1X com servidor RADIUS
+- Se alguém sai | Trocar a senha de todos | Desativar só a conta
+c check | O que o WPA3 trouxe | Mais resistência | Troca SAE no lugar da PSK; Proteção contra dicionário fora da rede; Sigilo das conversas passadas; Quadros de gestão protegidos
+c alerta | Ataques comuns | O que evitar | Ponto de acesso gêmeo; Desautenticação forçada; Adivinhar o PIN do WPS; Reinstalar chave (KRACK)
+# Boas práticas | 4
+- WPA3 | Ou WPA2 com AES
+- Desligar o WPS | E atualizar o roteador
+- Rede de visitante | Separada
+- Senha longa | E a do roteador trocada
+! nuvem | Em rede <b>aberta</b>, o ar é de todos: qualquer um por perto pode captar. Use HTTPS e VPN.
+p Esconder o nome da rede | Não protege. O SSID aparece quando os aparelhos se conectam.
+p Filtro de MAC | É fraco. O endereço MAC pode ser copiado.
+p TKIP não é AES | TKIP foi remendo sobre o RC4. O CCMP usa AES.
+r WEP e WPA, aposente. // WPA3, prefira.
+
+= ataques-a-redes-e-analise-de-trafego | azul | alerta | Segurança de redes | Ataques a redes | e análise de tráfego | Ataques a redes e análise de tráfego
+s Como o ataque aparece e o que se enxerga nos pacotes
+a Ataques a redes; Análise de tráfego
+f C
+@ 31/12/2026
+t Os ataques | Ataque | O que faz | Defesa
+- DDoS | Muitas máquinas esgotam o alvo | Filtro e rede de distribuição
+- SYN flood | Abre conexões TCP e não conclui | SYN cookies
+- ARP spoofing | Associa o MAC do invasor ao IP de outro | Inspeção ARP no switch
+- Envenenamento de DNS | Coloca resposta falsa no cache | DNSSEC
+- Homem no meio | Fica entre os dois lados | TLS com certificado válido
+- IP spoofing | Falsifica o endereço de origem | Filtro na borda
+c alerta | DoS | Uma origem | Um atacante derruba o serviço.
+c pessoas | DDoS | Muitas origens | Uma rede de robôs ataca junto. | Botnet
+# Três famílias de DDoS | 3
+- Volume | Enche o link
+- Protocolo | Esgota conexões
+- Aplicação | Parece usuário comum
+c olho | Sniffer | Captura pacotes | A placa em modo promíscuo lê o que passa. | Wireshark, tcpdump
+c grafico | Fluxo | Resumo da conversa | Quem falou com quem, quando e quanto. | NetFlow
+t O que a captura revela? | Tráfego | O que dá para ver
+- HTTP, FTP, Telnet | Tudo, inclusive senha
+- HTTPS | Endereços, tamanho e horário, não o conteúdo
+! olho | Em rede com <b>switch</b>, cada porta recebe só o seu tráfego. Para analisar, usa-se <b>espelhamento de porta</b>.
+p Amplificação | O atacante falsifica o IP da vítima e faz um servidor responder muito mais do que recebeu.
+p Sniffer não é ataque em si | É ferramenta de diagnóstico. O uso sem autorização é que é o problema.
+p Cifra não esconde tudo | Metadados, como destino e volume, continuam visíveis.
+r DoS é um contra um. // DDoS é uma multidão.
+
+= ataques-a-aplicacoes-web | azul | alerta | Segurança de aplicações | Ataques | a aplicações web | Ataques a aplicações web
+s SQL injection, XSS, CSRF e companhia: quem é enganado em cada um
+a Ataques a aplicações web
+f OWASP Top 10 e guias de prevenção da OWASP, em palavras próprias.
+@ ~31/12/2026
+t Quem o ataque engana? | Ataque | Enganado | O que acontece
+- SQL injection | O banco de dados | Texto do usuário vira comando
+- XSS | O navegador da vítima | Script do invasor roda na página
+- CSRF | O site, usando a vítima | Pedido feito sem a pessoa querer
+- SSRF | O servidor | Ele acessa endereço interno
+- IDOR | A autorização | Troca o número e vê dado alheio
+# Os três tipos de XSS | 3
+- Armazenado | Fica gravado no site
+- Refletido | Volta na resposta do link
+- Baseado em DOM | Acontece só no navegador
+t A defesa certa | Ataque | Defesa principal
+- SQL injection | Consulta parametrizada
+- XSS | Codificar a saída e usar CSP
+- CSRF | Token por pedido e cookie SameSite
+- SSRF | Lista de destinos permitidos
+- IDOR | Conferir a permissão no servidor
+! escudo | <b>Nunca confie na entrada.</b> Valide no servidor: o que roda no navegador o invasor pode mudar.
+c cadeado | Cookies de sessão | Três travas | HttpOnly: script não lê; Secure: só em HTTPS; SameSite: limita envio de outro site
+c nao | Força bruta | Muitas tentativas | Limite de tentativas; Bloqueio temporário; Segundo fator
+# Outros nomes que caem | 4
+- Path traversal | Sai da pasta com ../
+- Injeção de comando | Executa no sistema
+- Sequestro de sessão | Rouba o cookie
+- Clickjacking | Clique em botão oculto
+p XSS ou CSRF? | O XSS executa script na página. O CSRF aproveita a sessão aberta da vítima.
+p HTTPS não impede injeção | Ele protege o caminho. A falha está na aplicação.
+p WAF ajuda, não corrige | Ele filtra o ataque. O conserto é no código.
+r Entrada se valida. // Saída se codifica.
+
+= algoritmos-e-modos-de-cifra | roxo | cadeado | Criptografia | Algoritmos | e modos de cifra | Algoritmos e modos de cifra
+s AES, RSA, curvas elípticas e por que o ECB é um erro
+a Algoritmos e modos de cifra
+f NIST FIPS 197, 203, 204 e 205 e SP 800-38A e 800-38D, em palavras próprias.
+@ ~31/12/2026
+t Simétrica ou assimétrica? | | Simétrica | Assimétrica
+- Chaves | A mesma para os dois | Um par: pública e privada
+- Velocidade | Rápida | Lenta
+- Uso | Cifrar muitos dados | Trocar chave e assinar
+- Exemplos | AES, ChaCha20 | RSA, curvas elípticas
+t Os algoritmos em números | Algoritmo | Números | Situação
+- DES | Chave de 56 bits | Quebrado
+- 3DES | Três vezes o DES | Aposentado
+- AES | Bloco de 128, chave de 128, 192 ou 256 bits | Padrão atual
+- RSA | Chave de 2.048 bits ou mais | Em uso
+- Curva elíptica | 256 bits, força próxima do RSA de 3.072 | Em uso
+t Modos de operação | Modo | Como funciona | Atenção
+- ECB | Cada bloco sozinho | Bloco igual gera cifra igual
+- CBC | Mistura com o bloco anterior | Precisa de vetor aleatório
+- CTR | Cifra um contador | Vira fluxo e permite paralelo
+- GCM | Contador com autenticação | Nunca repetir o nonce
+! cadeado | O <b>GCM</b> cifra <b>e</b> confere a integridade. É criptografia autenticada.
+c grafico | Em que o RSA se apoia | Fatorar é difícil | Achar os primos de um número enorme leva tempo demais.
+c lampada | Pós-quântica | Novos padrões do NIST | ML-KEM para chave; ML-DSA e SLH-DSA para assinatura
+p Bloco do AES é sempre 128 | O que muda é a chave: 128, 192 ou 256. As rodadas são 10, 12 e 14.
+p Maior não é mais seguro | 256 bits em curva elíptica valem mais do que 1.024 bits em RSA.
+p Bloco ou fluxo? | AES é de bloco. RC4 e ChaCha20 são de fluxo.
+r Simétrica para o volume. // Assimétrica para a chave.
+
+= troca-de-chaves-e-protocolo-signal | roxo | chave | Criptografia | Troca de chaves | e Protocolo Signal | Troca de chaves, Diffie-Hellman e Protocolo Signal
+s Combinar um segredo na frente de todo mundo
+a Troca de chaves e Protocolo Signal
+f Especificações públicas do Protocolo Signal (X3DH, PQXDH e Double Ratchet) e RFC 8446 (TLS 1.3), em palavras próprias.
+@ ~31/12/2026
+> Diffie-Hellman, em cinco passos
+- Público | Combinam números que todos podem ver
+- Segredo | Cada um escolhe o seu
+- Conta | Cada um calcula um valor
+- Troca | Enviam só o resultado
+- Chave | Os dois chegam ao mesmo segredo
+! alerta | O Diffie-Hellman puro <b>não prova quem está do outro lado</b>. Sem autenticação, cabe um homem no meio.
+c chave | Efêmera | Uma chave por sessão | Usada e jogada fora. | DHE, ECDHE
+c volta | Sigilo futuro | Protege o passado | Roubar a chave de hoje não abre as conversas de ontem.
+t As peças do Signal | Peça | Papel
+- X3DH, hoje PQXDH | Combina a primeira chave, mesmo com o outro desconectado
+- Pré-chaves | Chaves públicas deixadas no servidor
+- Double Ratchet | Troca a chave a cada mensagem
+- AES e HMAC | Cifram e conferem a mensagem
+# O que o Double Ratchet garante | 3
+- Passado | Mensagens antigas seguras
+- Futuro | Recupera-se após um vazamento
+- Cada mensagem | Uma chave própria
+t Ponta a ponta ou em trânsito? | | Ponta a ponta | Em trânsito
+- Quem lê | Só as pontas | Também o servidor
+- Exemplo | Signal, WhatsApp | HTTPS, até o site
+c pessoas | Número de segurança | Confira o contato | Comparar o código com a pessoa afasta o homem no meio.
+c olho | O que ainda aparece | Metadados | Quem falou, com quem e quando pode ficar visível ao serviço.
+p Diffie-Hellman não cifra | Ele combina a chave. Quem cifra é um algoritmo simétrico.
+p TLS 1.3 exige efêmera | A troca com RSA fixo saiu. Restaram trocas com sigilo futuro.
+p Cópia na nuvem | A conversa cifrada pode virar cópia sem a mesma proteção.
+r Diffie-Hellman combina. // O Signal renova.
+
+= certificacao-digital-e-icp-brasil | roxo | doc | Criptografia | Certificação | digital | Certificação digital, assinatura e ICP-Brasil
+s Quem garante que a chave pública é mesmo de quem diz ser
+a Certificação digital
+f Medida Provisória nº 2.200-2/2001 e Lei nº 14.063/2020, art. 4º, no Planalto, e conceitos do padrão X.509.
+@ 31/12/2026
+> A hierarquia da ICP-Brasil
+- Comitê Gestor | Define as normas
+- AC-Raiz | O ITI, no topo
+- AC | Emite certificados
+- AR | Confere a identidade do titular
+- Titular | Usa o certificado
+t O que há no certificado? | Tem | Não tem
+- Nome do titular | Chave privada
+- Chave pública | Senha
+- Validade e número de série | Documentos do titular
+- Assinatura da AC | Sigilo: ele é público
+t Assinar ou cifrar? | | Assinar | Cifrar
+- Quem envia usa | A própria chave privada | A chave pública do outro
+- Quem recebe usa | A chave pública de quem enviou | A própria chave privada
+- Garante | Autoria e integridade | Sigilo
+# Três assinaturas da Lei nº 14.063 | 3
+- Simples | Identifica quem assina
+- Avançada | Certificado fora da ICP-Brasil ou outro meio de prova
+- Qualificada | Certificado ICP-Brasil
+c nao | Revogação | Antes do prazo | A chave vazou ou o dado mudou. | Consulta por LCR ou OCSP
+c cofre | Onde fica a chave | Arquivo ou mídia | A1: em arquivo, até 1 ano; A3: em cartão ou token, prazo maior
+! lampada | Assina-se o <b>hash</b> do documento. Mudou uma vírgula, a conferência falha.
+p AR não emite | A Autoridade de Registro confere a pessoa. Quem emite é a AC.
+p Assinatura não dá sigilo | O documento assinado continua legível.
+p Assinatura digitalizada | A foto da assinatura no papel não é assinatura digital.
+r Privada assina. // Pública confere.
+
+= funcoes-hash | roxo | alvo | Criptografia | Funções | hash | Funções hash
+s Um resumo de tamanho fixo que muda por completo a cada alteração
+a Funções hash
+f NIST FIPS 180-4 e FIPS 202, em palavras próprias, e conceitos consagrados da área.
+@ ~31/12/2026
+# O que se espera de um bom hash | 4
+- Mesma entrada | Mesmo resultado
+- Tamanho fixo | Para qualquer arquivo
+- Sem volta | Não se recupera a entrada
+- Avalanche | Um bit muda quase tudo
+t As três resistências | Nome | Deve ser difícil
+- Pré-imagem | Partir do hash e achar a entrada
+- Segunda pré-imagem | Dada uma entrada, achar outra com o mesmo hash
+- Colisão | Achar duas entradas quaisquer com o mesmo hash
+t Quem usar? | Algoritmo | Tamanho | Situação
+- MD5 | 128 bits | Quebrado
+- SHA-1 | 160 bits | Quebrado
+- SHA-256 | 256 bits | Seguro
+- SHA-3 | 224 a 512 bits | Seguro, com outro desenho
+t Hash, HMAC e assinatura | | Hash | HMAC | Assinatura
+- Usa chave? | Não | Sim, secreta e comum | Sim, par de chaves
+- Integridade | Sim | Sim | Sim
+- Autenticidade | Não | Sim | Sim
+- Não repúdio | Não | Não | Sim
+c cofre | Guardar senha | Precisa ser lento | Use função própria, com sal único por senha. | Argon2, bcrypt, scrypt
+c alerta | Sal | Um valor aleatório | Faz senhas iguais terem hashes diferentes. | Não precisa ser secreto
+! lampada | <b>Colisão sempre existe</b>, porque há mais entradas do que resumos. O seguro é ela ser <b>inviável de achar</b>.
+p Hash não é criptografia | Não há chave nem volta. Não se descriptografa um hash.
+p SHA-256 para senha? | Sozinho não serve: é rápido demais e facilita a tentativa em massa.
+p Hash junto do arquivo | Se o invasor troca os dois, você não percebe. O hash precisa vir de fonte confiável.
+r Hash confere. // Não esconde.
+
+= ataques-criptograficos | roxo | alerta | Criptografia | Ataques | criptográficos | Ataques criptográficos e criptoanálise
+s Quebrar a conta, a chave ou quem a usa
+a Ataques criptográficos
+f C
+@ 31/12/2026
+t O que o atacante tem na mão? | Modelo | Ele conhece
+- Só texto cifrado | Apenas as mensagens cifradas
+- Texto claro conhecido | Alguns pares de claro e cifrado
+- Texto claro escolhido | Escolhe o que será cifrado
+- Texto cifrado escolhido | Escolhe o que será decifrado
+c chave | Contra a chave | Tentar todas | Força bruta; Dicionário; Tabela pronta
+c grafico | Contra a conta | Achar um padrão | Análise de frequência; Criptoanálise linear; Criptoanálise diferencial
+c relogio | Contra o aparelho | Canal lateral | Tempo; Consumo de energia; Som e calor
+# Ataques com nome | 4
+- Aniversário | Procura colisão em hash
+- Repetição | Reenvia mensagem válida
+- Rebaixamento | Força versão antiga
+- Oráculo de preenchimento | Usa a mensagem de erro
+t A defesa | Contra | Use
+- Força bruta | Chave maior e limite de tentativas
+- Tabela pronta | Sal único
+- Repetição | Nonce, número de sequência ou horário
+- Rebaixamento | Desligar versões antigas
+- Canal lateral | Código de tempo constante
+! lampada | <b>Princípio de Kerckhoffs:</b> a segurança fica na <b>chave</b>. O algoritmo pode ser público.
+t E o computador quântico? | Algoritmo | Efeito
+- Shor | Quebra RSA, Diffie-Hellman e curvas elípticas
+- Grover | Corta pela metade a força da chave simétrica
+p Aniversário e o tamanho | Achar colisão em hash de n bits custa perto de 2 elevado a n/2, não a n.
+p AES cai com o quântico? | Não do mesmo jeito que o RSA. Chave de 256 bits mantém boa margem.
+p Segredo do algoritmo | Esconder o método não é defesa confiável.
+r A conta costuma ser forte. // O uso é que falha.
+
+= blockchain-e-dlt | roxo | banco | Criptografia | Blockchain | e DLT | Blockchain e registros distribuídos
+s Um livro-razão copiado em muitos lugares e difícil de mudar
+a Blockchain e DLT
+f C
+@ 31/12/2026
+c banco | DLT | A família | Registro distribuído entre vários participantes.
+c cadeado | Blockchain | Um tipo de DLT | Registros em blocos, ligados pelo hash do anterior.
+> Da transação ao bloco
+- Assina | O dono usa a chave privada
+- Espalha | A rede recebe
+- Valida | Os nós conferem as regras
+- Consenso | Escolhe-se o próximo bloco
+- Liga | O bloco leva o hash do anterior
+t Quem decide o próximo bloco? | Consenso | Como | Ponto fraco
+- Prova de trabalho | Quem resolve o cálculo | Gasta muita energia
+- Prova de participação | Quem deposita moedas | Peso de quem tem mais
+- Votação (BFT) | Nós conhecidos votam | Menos participantes
+t Quem pode participar? | | Pública | Permissionada
+- Entrada | Qualquer um | Só autorizados
+- Exemplo | Bitcoin, Ethereum | Consórcio de empresas
+- Velocidade | Menor | Maior
+# Peças que caem | 4
+- Árvore de Merkle | Resume as transações
+- Nonce | Número variado na mineração
+- Contrato inteligente | Código que executa a regra
+- Oráculo | Traz dado de fora
+! balanca | <b>Atenção à LGPD:</b> apagar é difícil em registro imutável. Prefira guardar o dado pessoal <b>fora da cadeia</b>.
+p Toda DLT é blockchain? | Não. Toda blockchain é DLT, mas há DLT sem blocos.
+p Pseudônimo não é anônimo | O endereço não mostra o nome, mas pode levar à pessoa.
+p Imutável não é verdadeiro | A rede guarda o que recebeu. Dado errado na entrada fica errado.
+r Mudou um bloco, quebrou a corrente. // E todos percebem.
+
+= tipos-de-malware | vinho | alerta | Código malicioso | Tipos | de malware | Tipos de malware
+s Como entra, como se espalha e o que quer
+a Tipos de malware
+f Cartilha de Segurança para Internet, do CERT.br, em palavras próprias, e conceitos consagrados da área.
+@ ~31/12/2026
+t Os três que mais se confundem | | Vírus | Worm | Trojan
+- Precisa de hospedeiro? | Sim | Não | Não, ele se disfarça
+- Espalha-se sozinho? | Não, depende de execução | Sim, pela rede | Não
+- Como entra | Arquivo infectado | Falha ou senha fraca | A pessoa instala
+t Pelo que ele quer | Tipo | Objetivo
+- Ransomware | Bloquear ou cifrar os dados e pedir resgate
+- Spyware | Espionar
+- Keylogger | Registrar o que se digita
+- Adware | Mostrar propaganda
+- Bot | Obedecer a um comando remoto
+- Backdoor | Deixar a porta aberta para voltar
+- Rootkit | Esconder a presença do invasor
+- Bomba lógica | Agir quando a condição acontece
+# Como se esconde | 4
+- Polimórfico | Muda a cifra a cada cópia
+- Metamórfico | Reescreve o próprio código
+- Sem arquivo | Vive na memória
+- Empacotado | Código comprimido
+! alerta | <b>Dupla extorsão:</b> o ransomware moderno também <b>copia</b> os dados e ameaça publicar.
+c check | Prevenir | Antes | Atualizar tudo; Privilégio mínimo; Cópia fora da rede; Desconfiar de anexo
+c escudo | Reagir | Depois | Isolar a máquina; Preservar evidência; Avisar a equipe; Restaurar cópia limpa
+p Ransomware e LGPD | Se há dado pessoal e risco relevante, é incidente a comunicar à ANPD e ao titular.
+p Rootkit não é a entrada | Ele esconde o invasor que já entrou.
+p Um só rótulo? | O mesmo código pode ser trojan na entrada e ransomware no objetivo.
+r Vírus precisa de você. // Worm anda sozinho.
+
+= analise-de-malware-e-engenharia-reversa | vinho | olho | Código malicioso | Análise de malware | e engenharia reversa | Análise de malware e engenharia reversa
+s Entender o código malicioso sem ser pego por ele
+a Análise de malware; Engenharia reversa
+f C
+@ 31/12/2026
+t Estática ou dinâmica? | | Estática | Dinâmica
+- O malware roda? | Não | Sim, em ambiente isolado
+- Mostra | O que o código pode fazer | O que ele fez
+- Ponto fraco | Código ofuscado atrapalha | Pode não revelar tudo
+- Exemplo | Hash, textos, código | Rede, arquivos, processos
+> Do arquivo ao relatório
+- Isolar | Máquina virtual sem rede real
+- Identificar | Hash e tipo de arquivo
+- Olhar parado | Textos, funções, empacotador
+- Executar | Observar o comportamento
+- Aprofundar | Ler o código
+- Relatar | Indicadores e regras
+c letra | Desmontador | Vira assembly | Traduz o código de máquina em instruções.
+c doc | Descompilador | Tenta voltar ao alto nível | Gera algo parecido com C, sem os nomes originais.
+c alvo | Depurador | Passo a passo | Pausa, olha a memória e muda valores.
+# Truques do malware | 4
+- Empacotar | Esconde o código
+- Ofuscar | Dificulta a leitura
+- Detectar máquina virtual | E não agir
+- Atrapalhar o depurador | Mede o tempo
+t O que sai da análise? | Produto | Serve para
+- Indicador de comprometimento | Procurar hash, IP e domínio na rede
+- Regra YARA | Achar arquivos com o mesmo padrão
+- Técnica do ATT&CK | Descrever o comportamento
+! lampada | <b>Sandbox</b> é o ambiente isolado que executa o arquivo e registra o que ele faz.
+p Hash muda fácil | Um bit alterado gera outro hash. O comportamento é mais difícil de trocar.
+p Não fez nada na sandbox | Não prova que é limpo. Ele pode ter percebido o ambiente.
+p Descompilar não devolve o original | Comentários e, em geral, nomes se perdem na compilação.
+r Estática lê. // Dinâmica observa.
+
+= sqlite-e-bancos-embarcados | verde | banco | Bancos de dados | SQLite | e bancos embarcados | SQLite e bancos embarcados
+s Um banco inteiro dentro de um arquivo
+a SQLite e bancos embarcados
+f Documentação oficial do SQLite, em palavras próprias.
+@ ~31/12/2026
+t Embarcado ou servidor? | | SQLite | PostgreSQL, MySQL
+- Onde roda | Dentro do aplicativo | Em um processo próprio
+- Instalação | Nenhuma | Servidor e usuários
+- Dados | Um arquivo | Vários arquivos
+- Escrita ao mesmo tempo | Um por vez | Muitos
+# O que ele tem | 4
+- Transação | Com ACID
+- SQL | Junção, visão e gatilho
+- Leve | Sem configuração
+- Portátil | O mesmo arquivo em todo sistema
+c check | Bom para | Uso local | Aplicativo de celular; Navegador; Aparelho conectado; Protótipo e teste
+c nao | Evite para | Muita escrita junta | Sistema com muitos gravando; Arquivo em pasta de rede; Controle de usuário no banco
+t Os cinco tipos de armazenamento | Tipo | Guarda
+- NULL | Ausência de valor
+- INTEGER | Número inteiro
+- REAL | Número com casas decimais
+- TEXT | Texto
+- BLOB | Dados binários
+! lampada | A tipagem é <b>flexível</b>: o tipo pertence ao <b>valor</b>, não à coluna. Dá para exigir rigor com tabelas STRICT.
+c doc | Modo WAL | Diário à parte | Leitura e escrita convivem melhor.
+c olho | Na perícia | Fonte rica | Registros apagados podem restar nas páginas livres e no WAL.
+p Tem tipo de data? | Não. Data vira texto, número real ou inteiro.
+p Chave estrangeira | Existe, mas por padrão vem desligada. É preciso ativar em cada conexão.
+p Não tem usuário e senha | Quem lê o arquivo lê os dados. A versão comum não cifra.
+r Sem servidor e em um arquivo. // Mas com ACID.
+
+= desenvolvimento-web | azul | nuvem | Desenvolvimento | Desenvolvimento | web | Desenvolvimento web
+s Do clique à resposta: quem faz o quê
+a Desenvolvimento web
+f RFC 9110 (HTTP), em palavras próprias, e conceitos consagrados da área.
+@ ~31/12/2026
+c doc | HTML | A estrutura | Título, texto, link e formulário.
+c letra | CSS | A aparência | Cor, espaço e posição.
+c seta | JavaScript | A ação | Reage ao clique e busca dados.
+> O caminho de uma página
+- Endereço | O navegador lê a URL
+- DNS | Descobre o IP
+- Pedido | Envia o HTTP
+- Servidor | Processa e consulta o banco
+- Resposta | O navegador monta a tela
+t Métodos HTTP | Método | Uso | Repetir dá no mesmo?
+- GET | Ler | Sim
+- POST | Criar ou processar | Não
+- PUT | Substituir por inteiro | Sim
+- PATCH | Mudar uma parte | Não é garantido
+- DELETE | Apagar | Sim
+# Família dos códigos | 4
+- 2xx | Deu certo
+- 3xx | Vá para outro lugar
+- 4xx | Erro do pedido
+- 5xx | Erro do servidor
+t Onde a tela é montada? | | No servidor (SSR) | No navegador (SPA)
+- Primeira tela | Mais rápida | Mais lenta
+- Navegar depois | Pede nova página | Troca só um pedaço
+t Guardar no navegador | Onde | Vai em cada pedido? | Dura
+- Cookie | Sim, para o site dele | Até vencer
+- localStorage | Não | Até apagar
+- sessionStorage | Não | Até fechar a aba
+! lampada | <b>401</b> é falta de autenticação: quem é você? <b>403</b> é falta de permissão: você não pode.
+p HTML não é linguagem de programação | É de marcação. Quem programa a página é o JavaScript.
+p HTTP não guarda estado | Cada pedido é novo. Cookie e token é que mantêm a sessão.
+p Validar só na tela | Não basta. A validação do servidor é a que protege.
+r HTML estrutura, CSS veste. // JavaScript faz agir.
+
+= linguagens-de-programacao | azul | letra | Desenvolvimento | C, Java, C#, JavaScript | e Python | Linguagens de programação: C, Java, C#, JavaScript e Python
+s Tipagem, memória e execução, lado a lado
+a Linguagens de programação; Java e C#
+f C
+@ 31/12/2026
+t As cinco, lado a lado | Linguagem | Tipagem | Como roda | Memória
+- C | Estática, fraca | Compilada para a máquina | Manual
+- Java | Estática, forte | Bytecode na JVM | Coletor de lixo
+- C# | Estática, forte | Código intermediário no .NET | Coletor de lixo
+- JavaScript | Dinâmica, fraca | No motor do navegador ou no Node.js | Coletor de lixo
+- Python | Dinâmica, forte | Bytecode interpretado | Contagem de referências e coletor
+c check | Estática | Tipo antes de rodar | O compilador confere.
+c volta | Dinâmica | Tipo durante a execução | A variável pode mudar de tipo.
+c escudo | Forte | Não mistura calado | Somar texto e número dá erro.
+c alerta | Fraca | Converte sozinha | O resultado pode surpreender.
+t O mesmo pedaço em cada uma | Linguagem | Mostrar na tela
+- C | printf("Oi");
+- Java | System.out.println("Oi");
+- C# | Console.WriteLine("Oi");
+- JavaScript | console.log("Oi");
+- Python | print("Oi")
+t Java ou C#? | | Java | C#
+- Plataforma | JVM | CLR, do .NET
+- Herança de classe | Uma só, com extends | Uma só, com dois-pontos
+- Acesso a atributo | Métodos get e set | Propriedades
+# Paradigmas | 4
+- Procedural | C
+- Orientado a objetos | Java e C#
+- Baseado em protótipos | JavaScript
+- Vários | Python
+! alerta | Em C, <b>ponteiro</b> e memória ficam por sua conta. Daí vêm o <b>estouro de buffer</b> e o vazamento de memória.
+p Java não é JavaScript | Parecem no nome. Têm regras, execução e usos diferentes.
+p Dinâmica não é fraca | Python é dinâmica e forte: não soma texto com número.
+p == no JavaScript | O == converte os tipos. O === compara valor e tipo.
+r Estática ou dinâmica é quando. // Forte ou fraca é quanto.
+
+= orientacao-a-objetos | azul | empresa | Desenvolvimento | Orientação | a objetos | Orientação a objetos
+s Os quatro pilares e as relações entre classes
+a Orientação a objetos
+f C
+@ 31/12/2026
+c doc | Classe | O molde | Define atributos e métodos. | Carro
+c empresa | Objeto | O que foi criado | Tem valores próprios. | O carro azul da Ana
+# Os quatro pilares | 4
+- Abstração | Só o que importa
+- Encapsulamento | Protege o interior
+- Herança | Aproveita do pai
+- Polimorfismo | Mesma chamada, outra ação
+t Sobrecarga ou sobrescrita? | | Sobrecarga | Sobrescrita
+- Onde | Na mesma classe | Na classe filha
+- Assinatura | Parâmetros diferentes | A mesma
+- Decidida | Na compilação | Na execução
+t Classe abstrata ou interface? | | Classe abstrata | Interface
+- Ideia | É um tipo de | Sabe fazer
+- Quantas por classe | Uma | Várias
+- Cria objeto direto? | Não | Não
+t Relações entre objetos | Relação | A ideia | Exemplo
+- Herança | É um | Cachorro é um animal
+- Associação | Usa | Aluno e professor
+- Agregação | Tem, e a parte vive sem o todo | Time e jogador
+- Composição | Tem, e a parte acaba com o todo | Pedido e item do pedido
+# Quem enxerga? | 3
+- public | Todos
+- protected | A classe e as filhas
+- private | Só a própria classe
+! lampada | <b>SOLID:</b> responsabilidade única, aberto e fechado, substituição de Liskov, segregação de interfaces e inversão de dependência.
+p Protected no Java | Também alcança as classes do mesmo pacote.
+p Encapsular não é só private | É controlar o acesso e proteger as regras do objeto.
+p Herança ou composição? | Se a frase é um não faz sentido, prefira a composição.
+r Sobrecarga muda os parâmetros. // Sobrescrita muda o comportamento.
+
+= compiladores-e-interpretadores | azul | seta | Desenvolvimento | Compiladores | e interpretadores | Compiladores e interpretadores
+s Do texto que você escreve ao que a máquina executa
+a Compiladores e interpretadores
+f C
+@ 31/12/2026
+t Três jeitos de executar | | Compilador | Interpretador | Híbrido
+- Traduz | Tudo antes | Enquanto executa | Antes, para um código intermediário
+- Resultado | Executável | Nenhum executável | Bytecode
+- Exemplo | C, Go | Shell | Java, C#
+> As fases do compilador
+- Léxica | Separa em palavras
+- Sintática | Confere a gramática
+- Semântica | Confere o sentido
+- Intermediário | Gera código neutro
+- Otimização | Deixa mais rápido
+- Geração | Código da máquina
+t Em que fase aparece o erro? | Erro | Fase
+- Símbolo que não existe na linguagem | Léxica
+- Parêntese que não fecha | Sintática
+- Somar tipos que não combinam | Semântica
+- Dividir por zero com dado do usuário | Só na execução
+c lampada | JIT | Compila na hora | Transforma em código de máquina os trechos mais usados. | JVM, .NET, V8
+c relogio | AOT | Compila antes | Abre mais rápido, sem compilar na execução. | Go, Rust, C
+# Quem ajuda o compilador | 4
+- Pré-processador | Trata as diretivas
+- Montador | Assembly em código de máquina
+- Ligador | Junta as partes
+- Carregador | Põe na memória
+t O que cada fase entrega | Fase | Produto
+- Léxica | Sequência de tokens
+- Sintática | Árvore sintática
+- Semântica | Árvore com tipos conferidos
+! lampada | A <b>tabela de símbolos</b> guarda nomes, tipos e escopo. Todas as fases consultam.
+p Linguagem não é compilada por natureza | Isso depende da implementação. O Python comum compila para bytecode e interpreta.
+p Biblioteca estática ou dinâmica | A estática entra no executável. A dinâmica é ligada ao carregar ou executar.
+p Ponto e vírgula esquecido | É erro sintático, não léxico.
+r Léxico vê a palavra. Sintático vê a frase. // Semântico vê o sentido.
+
+= sistemas-operacionais | terra | empresa | Sistemas operacionais | Sistemas | operacionais | Sistemas operacionais: núcleo, processos e memória
+s Quem divide a máquina entre os programas
+a Sistemas operacionais
+f C
+@ 31/12/2026
+c chave | Modo núcleo | Acesso total | Fala direto com o equipamento.
+c pessoa | Modo usuário | Acesso limitado | Pede ao núcleo por chamada de sistema.
+t Tipos de núcleo | Tipo | Como é | Exemplo
+- Monolítico | Os serviços rodam no núcleo | Linux
+- Micronúcleo | Só o essencial no núcleo | Minix, QNX
+- Híbrido | Mistura os dois | Windows, macOS
+t Processo ou thread? | | Processo | Thread
+- Memória | Própria | Dividida com as irmãs
+- Criar | Mais caro | Mais barato
+- Se falhar | Em regra, só ele cai | Pode derrubar o processo
+> Estados de um processo
+- Novo | Foi criado
+- Pronto | Espera a vez
+- Executando | Usa o processador
+- Bloqueado | Espera um dado
+- Encerrado | Terminou
+t Quem usa o processador agora? | Algoritmo | Regra | Problema
+- FIFO | Ordem de chegada | Tarefa longa segura a fila
+- Menor primeiro | A mais curta | A longa pode nunca rodar
+- Round robin | Um tempo para cada | Troca demais se o tempo é curto
+- Prioridade | A mais importante | Pode deixar outra esperando
+# Impasse: só com as quatro juntas | 4
+- Exclusão mútua | Um por vez
+- Posse e espera | Segura e pede mais
+- Sem tomar à força | Só o dono solta
+- Espera circular | Um aguarda o outro
+c banco | Memória virtual | Parece maior | Usa o disco quando a RAM falta. | Paginação
+c alerta | Thrashing | Só troca página | O sistema gasta o tempo no disco e quase não trabalha.
+! lampada | <b>Falta de página</b> não é erro do programa: é o sistema buscando no disco uma parte que não está na RAM.
+p Paginação ou segmentação | Página tem tamanho fixo. Segmento varia.
+p Bloqueado não volta direto | Ele vai para pronto e espera a vez de novo.
+p Linux é modular | Carrega módulos, mas o núcleo continua monolítico.
+r Processo tem casa própria. // Threads dividem a casa.
+
+= sistemas-de-arquivos | terra | cofre | Sistemas operacionais | Sistemas | de arquivos | Sistemas de arquivos
+s Como o disco sabe onde está cada arquivo
+a Sistemas de arquivos
+f C
+@ 31/12/2026
+t Os mais cobrados | Sistema | Onde | Destaque
+- FAT32 | Pen drive e cartão | Arquivo de até 4 GB, sem permissões
+- exFAT | Pen drive e cartão | Arquivo grande, sem diário
+- NTFS | Windows | Diário, permissões, cifra e compressão
+- ext4 | Linux | Diário e inodes
+- APFS | Apple | Cópias instantâneas e cifra
+c doc | Inode | A ficha do arquivo | Dono, permissões, datas e onde estão os blocos. | O nome fica no diretório
+c banco | MFT | A tabela do NTFS | Um registro para cada arquivo. | Arquivo bem pequeno cabe nela
+t Permissões do Linux | Número | Letras | Pode
+- 7 | rwx | Ler, gravar e executar
+- 6 | rw- | Ler e gravar
+- 5 | r-x | Ler e executar
+- 4 | r-- | Só ler
+! chave | <b>chmod 755:</b> o dono pode tudo. O <b>grupo</b> e os <b>outros</b> leem e executam.
+c relogio | Diário (journaling) | Anota antes | Depois de uma queda, o sistema se recupera mais rápido.
+c alerta | Fragmentação | Pedaços espalhados | No disco rígido, deixa a leitura lenta. | No SSD, quase não importa
+t Link simbólico ou físico? | | Simbólico | Físico
+- Aponta para | O caminho | O mesmo inode
+- Se apagar o original | Quebra | Continua funcionando
+- Entre partições | Pode | Não pode
+# Medidas do disco | 3
+- Setor | A menor parte física
+- Bloco ou cluster | Grupo de setores
+- Partição | Fatia do disco
+p Apagar não limpa | O sistema marca o espaço como livre. O conteúdo fica até ser reescrito.
+p Executar em diretório | Em pasta, o x permite entrar. O r permite listar.
+p Diário não é cópia de segurança | Ele protege a estrutura, não recupera o que você apagou.
+r Ler é 4, gravar é 2. // Executar é 1.
+
+= android-e-ios | terra | pessoa | Sistemas operacionais | Android | e iOS | Android e iOS
+s Arquitetura, proteção e o que a perícia encontra
+a Android e iOS
+f C
+@ 31/12/2026
+t Lado a lado | | Android | iOS
+- Núcleo | Linux | XNU, do Darwin
+- Aplicativos em | Kotlin e Java | Swift e Objective-C
+- Pacote | APK, e AAB na loja | IPA
+- Código do sistema | Aberto na base (AOSP) | Fechado na maior parte
+- Quebrar a proteção | Root | Jailbreak
+> As camadas do Android, de baixo para cima
+- Núcleo Linux | Processos e memória
+- Abstração | Conversa com o equipamento
+- ART e bibliotecas | Executam o aplicativo
+- Framework | Serviços do sistema
+- Aplicativos | O que você usa
+# Proteções nos dois | 4
+- Sandbox | Cada aplicativo no seu canto
+- Permissão | Pede na hora do uso
+- Assinatura | Pacote assinado
+- Inicialização verificada | Só sistema íntegro
+c cadeado | Cifra por arquivo | Antes e depois do desbloqueio | Até a primeira senha, a maior parte dos dados segue cifrada.
+c chave | Chip de segurança | Guarda as chaves | Separado do processador principal. | Secure Enclave, StrongBox
+t Extração na perícia | Tipo | O que traz
+- Manual | O que se vê na tela
+- Lógica | Arquivos que o sistema entrega
+- Sistema de arquivos | Pastas dos aplicativos e bancos
+- Física | Cópia da memória inteira
+! olho | Muitos aplicativos guardam os dados em <b>SQLite</b>. É ali que a perícia costuma procurar.
+c doc | Componentes do Android | Quatro | Activity: tela; Service: segundo plano; Receiver: avisos; Provider: dados
+c alerta | Risco maior | Fora da loja | Aplicativo de origem desconhecida; Permissão de acessibilidade abusiva; Aparelho sem atualização
+p ART ou Dalvik? | O ART substituiu a Dalvik a partir do Android 5.
+p Root não é falha do aplicativo | É obter controle total do sistema, e enfraquece a proteção.
+p Isolar o aparelho | Sem modo avião ou bolsa que barre o sinal, os dados podem ser apagados a distância.
+r Um aplicativo não vê o outro. // Só com permissão.
+
+= redes-topologias-e-equipamentos | roxo | nuvem | Redes de computadores | Topologias | e equipamentos | Redes: topologias, comutação e equipamentos
+s O desenho da rede e quem trabalha nela
+a Redes de computadores; Equipamentos de rede
+f C
+@ 31/12/2026
+t Topologias | Forma | Como é | Se falhar
+- Estrela | Todos ligados a um centro | Cai o centro, cai tudo
+- Barramento | Um cabo comum | Rompeu o cabo, a rede para
+- Anel | Cada um ligado ao próximo | Uma quebra pode parar tudo
+- Malha | Vários caminhos | Resiste melhor
+t Comutação | | Circuitos | Pacotes
+- Caminho | Reservado durante a chamada | Escolhido por pacote
+- Uso do link | Fica preso, mesmo calado | Dividido
+- Atraso | Constante | Varia
+- Exemplo | Telefonia antiga | Internet
+# Tamanho da rede | 4
+- PAN | Em volta da pessoa
+- LAN | Casa ou prédio
+- MAN | Cidade
+- WAN | País e mundo
+t Os equipamentos | Equipamento | O que faz | Domínios
+- Hub | Repete para todos | Uma colisão, um broadcast
+- Switch | Entrega pela tabela MAC | Uma colisão por porta
+- Roteador | Liga redes pelo IP | Separa o broadcast
+- Ponto de acesso | Leva a rede ao ar | Meio dividido
+- Gateway | Traduz entre redes diferentes | Pode ir até a camada 7
+- Modem | Adapta o sinal ao meio | Liga à operadora
+c empresa | VLAN | Uma rede dentro da outra | Separa grupos no mesmo switch. | Padrão 802.1Q
+c volta | Spanning Tree | Evita laço | Desliga caminhos repetidos entre switches. | STP
+! lampada | <b>Física e lógica</b> podem ser diferentes: com hub, os cabos formam uma estrela, mas a rede age como barramento.
+p Switch não barra broadcast | Ele repete na mesma VLAN. Quem separa é o roteador ou a VLAN.
+p Uma VLAN fala com outra? | Só com roteamento, por roteador ou switch de camada 3.
+p Switch com destino desconhecido | Envia a todas as portas, menos à de origem.
+r Hub fala com todos. // Switch fala com quem precisa.
+
+= redes-sem-fio-e-moveis | roxo | nuvem | Redes de computadores | Redes sem fio | e móveis | Redes sem fio e móveis
+s Do Wi-Fi 4 ao 7, do 2G ao 5G
+a Redes sem fio e móveis
+f C
+@ 31/12/2026
+t Os padrões Wi-Fi | Nome | Padrão 802.11 | Faixas | Velocidade máxima teórica
+- Wi-Fi 4 | n | 2,4 e 5 GHz | 600 Mbps
+- Wi-Fi 5 | ac | 5 GHz | 6,9 Gbps
+- Wi-Fi 6 e 6E | ax | 2,4 e 5 GHz, e 6 GHz no 6E | 9,6 Gbps
+- Wi-Fi 7 | be | 2,4, 5 e 6 GHz | 46 Gbps
+c nuvem | 2,4 GHz | Vai mais longe | Passa melhor por paredes, com mais interferência. | Canais 1, 6 e 11
+c seta | 5 e 6 GHz | Mais velocidade | Alcance menor e mais canais livres.
+t As gerações do celular | Geração | Marca
+- 2G | Voz digital e SMS
+- 3G | Internet móvel
+- 4G | Tudo por IP, com LTE
+- 5G | Mais velocidade, menos atraso e muitos aparelhos
+# Três usos do 5G | 3
+- Banda larga | Vídeo e dados
+- Baixa latência | Resposta imediata
+- Muitas coisas | Sensores em massa
+t CSMA/CA ou CSMA/CD? | | CA | CD
+- Onde | Wi-Fi | Ethernet antiga, com hub
+- O que faz | Evita a colisão | Detecta e tenta de novo
+# Palavras que caem | 4
+- SSID | Nome da rede
+- BSSID | Endereço do ponto de acesso
+- MIMO | Várias antenas
+- OFDMA | Divide o canal entre usuários
+! lampada | <b>Terminal escondido:</b> dois aparelhos não se ouvem e falam juntos. O <b>RTS/CTS</b> ajuda a evitar.
+c pessoas | Infraestrutura | Com ponto de acesso | Tudo passa por ele.
+c aperto | Ad hoc | Direto | Aparelho fala com aparelho.
+p Wi-Fi não detecta colisão | O rádio não escuta bem enquanto fala. Por isso evita, em vez de detectar.
+p Velocidade do padrão | É a máxima teórica. Na prática, chega bem menos.
+p Bluetooth e Wi-Fi | Os dois usam 2,4 GHz, mas o Bluetooth é para curta distância.
+r Frequência baixa vai longe. // Frequência alta vai rápido.
+
+= protocolos-de-rede | roxo | seta | Redes de computadores | Protocolos | de rede | Protocolos de rede e portas
+s Quem faz o quê e por qual porta
+a Protocolos de rede
+f Registro de portas da IANA e conceitos consagrados da área.
+@ ~31/12/2026
+t As portas que mais caem | Protocolo | Porta | Transporte
+- FTP | 20 e 21 | TCP
+- SSH | 22 | TCP
+- Telnet | 23 | TCP
+- SMTP | 25, e 587 para envio | TCP
+- DNS | 53 | UDP e TCP
+- DHCP | 67 e 68 | UDP
+- HTTP e HTTPS | 80 e 443 | TCP, e UDP no HTTP/3
+- POP3 e IMAP | 110 e 143 | TCP
+- SNMP | 161 e 162 | UDP
+- RDP | 3389 | TCP e UDP
+> TCP: abrir a conexão em três passos
+- SYN | Quero falar
+- SYN-ACK | Pode falar
+- ACK | Então vamos
+> DHCP: pegar um endereço
+- Discover | Alguém tem IP?
+- Offer | Tenho este
+- Request | Quero esse
+- Ack | É seu
+t IPv4 ou IPv6? | | IPv4 | IPv6
+- Tamanho | 32 bits | 128 bits
+- Escrita | Decimal com pontos | Hexadecimal com dois-pontos
+- Broadcast | Tem | Não tem, usa multicast
+# Ajudantes da rede | 4
+- ARP | Do IP para o MAC
+- ICMP | Erros e testes, como o ping
+- NAT | Troca o endereço privado
+- BGP | Rotas entre redes da internet
+c doc | POP3 | Baixa | Em geral tira do servidor.
+c nuvem | IMAP | Sincroniza | A mensagem fica no servidor.
+! lampada | <b>Endereços privados do IPv4:</b> 10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16.
+p DNS usa só UDP? | Não. Usa TCP na transferência de zona e em respostas grandes.
+p SMTP envia, não busca | Para ler a caixa, use POP3 ou IMAP.
+p Ping não usa porta | O ICMP não tem porta. Porta é da camada de transporte.
+r SMTP envia. // IMAP sincroniza.
+
+= rede-tor | roxo | cadeado | Redes de computadores | Rede Tor | em camadas | Rede Tor
+s Como esconder quem fala com quem
+a Rede Tor
+f Documentação pública do Tor Project, em palavras próprias.
+@ ~31/12/2026
+> O caminho de um pedido
+- Você | Cifra em camadas
+- Guarda | Sabe quem você é
+- Meio | Só passa adiante
+- Saída | Fala com o site
+- Site | Vê o IP da saída
+t Quem sabe o quê? | Nó | Vê seu IP? | Vê o destino?
+- Guarda | Sim | Não
+- Meio | Não | Não
+- Saída | Não | Sim
+c cadeado | Roteamento cebola | Uma camada por nó | Cada nó tira a sua e só conhece os vizinhos.
+c nuvem | Serviço .onion | Sem nó de saída | Esconde também o local do servidor. | Cifra até o serviço
+t Tor ou VPN? | | Tor | VPN
+- Confiança | Dividida em três nós | Toda no provedor
+- Velocidade | Menor | Maior
+- Protege | O tráfego do aplicativo que usa o Tor | Em geral, todo o aparelho
+# Os limites | 4
+- Saída lê | O que não tem HTTPS
+- Correlação | Quem vê as duas pontas
+- Pessoa | Fazer login identifica
+- Navegador | Falha ou configuração
+t Surface, deep e dark | Camada | O que é
+- Surface web | O que o buscador acha
+- Deep web | O que não é indexado, como o seu e-mail
+- Dark web | Pede programa próprio, como o Tor
+! olho | O provedor de internet <b>vê que você usa o Tor</b>, mas não o site visitado. As <b>pontes</b> ajudam a disfarçar esse uso.
+c check | Usos legítimos | Proteção | Jornalistas e fontes; Fugir de censura; Privacidade
+c alerta | Investigação | Continua possível | Erro do usuário; Registro do servidor; Ordem judicial e perícia
+p Tor é ilegal? | Usar não é crime no Brasil. O crime depende do que se faz.
+p Deep web não é dark web | Quase tudo na deep web é comum, como banco e e-mail.
+p Tor não cifra tudo até o fim | Da saída ao site comum, só o HTTPS protege o conteúdo.
+r A guarda conhece você. // A saída conhece o destino.
+
+= itil-4 | petroleo | aperto | Governança de TI | ITIL 4 | na prática | ITIL 4
+s Gestão de serviços que cria valor junto com o cliente
+a ITIL
+f Conceitos públicos da ITIL 4, em palavras próprias. ITIL é marca da PeopleCert.
+@ ~31/12/2026
+! aperto | <b>Serviço</b> permite criar valor <b>em conjunto</b>: ajuda o cliente a chegar ao resultado sem assumir certos custos e riscos.
+# Sistema de Valor de Serviço: cinco partes | 5
+- Princípios | Como pensar
+- Governança | Quem dirige
+- Cadeia de valor | O que fazer
+- Práticas | Com que recursos
+- Melhoria | Sempre
+# As quatro dimensões | 4
+- Pessoas | E organizações
+- Informação | E tecnologia
+- Parceiros | E fornecedores
+- Fluxos de valor | E processos
+> As seis atividades da cadeia de valor
+- Planejar | Direção
+- Melhorar | Evoluir
+- Engajar | Ouvir
+- Desenhar e fazer a transição | Novo serviço
+- Obter e construir | Componentes
+- Entregar e dar suporte | No dia a dia
+t Incidente, problema ou requisição? | Termo | O que é | Objetivo
+- Incidente | Interrupção ou queda de qualidade | Voltar rápido
+- Problema | A causa, conhecida ou não | Evitar que volte
+- Erro conhecido | Problema analisado e não resolvido | Conviver com solução de contorno
+- Requisição | Pedido normal do usuário | Atender
+- Mudança | Alterar algo que afeta o serviço | Controlar o risco
+# Os sete princípios | 4
+- Foco no valor | Para quem usa
+- Comece de onde está | Aproveite
+- Avance em ciclos | Com retorno
+- Colabore | E dê visibilidade
+- Pense no todo | Não só na sua parte
+- Mantenha simples | E prático
+- Otimize e automatize | Nessa ordem
+t As 34 práticas | Grupo | Quantas
+- Gestão geral | 14
+- Gestão de serviços | 17
+- Gestão técnica | 3
+t Tipos de mudança | Tipo | Como é aprovada
+- Padrão | Já autorizada, risco baixo
+- Normal | Avaliada antes
+- Emergencial | O mais rápido possível
+p Processo ou prática? | Na versão 4 são práticas: juntam pessoas, processos, tecnologia e parceiros.
+p Cadeia não é sequência fixa | As atividades se combinam de várias formas em cada fluxo.
+p Resolver incidente não é achar a causa | Pode bastar uma solução de contorno. A causa é da gestão de problemas.
+r Incidente apaga o fogo. // Problema acha a causa.

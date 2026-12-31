@@ -1,0 +1,894 @@
+= redacao-oficial | terra | letra | Língua Portuguesa | Redação | oficial | Redação oficial
+s Manual de Redação da Presidência da República, 3ª edição
+a Redação oficial
+f Manual de Redação da Presidência da República, 3ª edição (2018), e Decreto nº 9.758/2019, no Planalto.
+@ 31/12/2026
+# O texto oficial precisa ser | 4
+- Claro e preciso | Uma leitura só
+- Objetivo e conciso | Só o necessário
+- Coeso e coerente | Ideias ligadas
+- Impessoal e formal | Norma-padrão
+! doc | O <b>padrão ofício</b> é um só: aviso e memorando deram lugar ao <b>ofício</b>.
+> As partes do ofício, na ordem
+- Cabeçalho | Brasão e nome do órgão
+- Identificação | Tipo, número e sigla
+- Local e data | Dia sem zero à esquerda
+- Destinatário e assunto | Assunto em negrito
+- Texto e fecho | Numera com 3 parágrafos ou mais
+- Assinatura | Nome e cargo
+t Qual fecho usar? | Quem recebe | Fecho
+- Autoridade superior, inclusive o Presidente | Respeitosamente,
+- Mesma hierarquia, inferior ou os demais casos | Atenciosamente,
+c pessoa | Tratamento | No Executivo federal, só senhor | Decreto nº 9.758: senhor ou senhora, seja qual for o cargo.
+c nao | Vedado ao agente federal | O mesmo decreto | Vossa Excelência e Vossa Senhoria; Doutor; Ilustríssimo e digníssimo
+p Doutor é título | É grau acadêmico, não forma de tratamento.
+p Manual e decreto | O Manual, de 2018, traz Vossa Excelência. O decreto, de 2019, vedou o uso com agente público federal.
+p Impessoal não é difícil | Formalidade não pede palavra rebuscada nem frase longa.
+r Para cima, respeitosamente. // Para os demais, atenciosamente.
+
+= processo-administrativo-federal | vinho | doc | Direito Administrativo | Processo | administrativo federal | Processo administrativo federal, competência e impedimento
+s Lei nº 9.784/1999: quem decide, quem não pode atuar e os prazos
+a Processo administrativo federal; Competência administrativa; Impedimento e suspeição
+f Lei nº 9.784/1999, arts. 11 a 21, 24, 41, 42, 44, 48, 49, 56 a 65, no Planalto.
+@ 31/12/2026
+t Delegar ou avocar? | | Delegação | Avocação
+- O que é | Passar parte da competência | Puxar a competência do inferior
+- Precisa de hierarquia? | Não | Sim
+- Como é | Revogável a qualquer tempo | Excepcional e temporária
+! nao | <b>Não se delega:</b> ato normativo, decisão de recurso e matéria de competência exclusiva (art. 13).
+c nao | Impedimento | Fato objetivo | Interesse na matéria; Foi perito, testemunha ou representante; Litiga com o interessado | Calar é falta grave
+c pessoas | Suspeição | Relação pessoal | Amizade íntima; Inimizade notória | Parentes até o 3º grau
+t Prazos que caem | O que fazer | Prazo
+- Praticar ato, se não houver outro prazo | 5 dias
+- Alegações finais | 10 dias
+- Emitir parecer | 15 dias
+- Decidir, depois da instrução | 30 dias, prorrogáveis por mais 30
+- Recorrer | 10 dias
+- Avisar de prova ou diligência | 3 dias úteis antes
+# O recurso | 4
+- Sem caução | Salvo exigência legal
+- Reconsideração | 5 dias, ou sobe
+- Até 3 instâncias | Salvo lei diversa
+- Sem efeito suspensivo | Em regra
+p Delegar a quem não é subordinado | Pode. A lei não exige hierarquia na delegação.
+p Recurso pode piorar | Pode agravar a situação, desde que o recorrente seja ouvido antes. A revisão não pode.
+p Quem pratica o ato delegado | A decisão é considerada do delegado, não de quem delegou.
+r Delegar é passar. // Avocar é puxar.
+
+= principios-administrativos | vinho | balanca | Direito Administrativo | Princípios | da Administração | Regime jurídico e princípios administrativos
+s O que dá poder ao Estado e o que limita esse poder
+a Regime jurídico e princípios administrativos
+f Constituição Federal, art. 37, e Lei nº 9.784/1999, art. 2º, no Planalto.
+@ 31/12/2026
+c escudo | Supremacia | Prerrogativas | O interesse público prevalece sobre o particular. | Desapropriar, fiscalizar
+c cadeado | Indisponibilidade | Sujeições | O agente não é dono do interesse que administra. | Licitar, fazer concurso
+# LIMPE: os expressos no art. 37 | 5
+- Legalidade | Só faz o que a lei permite
+- Impessoalidade | Sem favor nem perseguição
+- Moralidade | Honestidade e boa-fé
+- Publicidade | Transparência
+- Eficiência | Bom resultado
+t Princípios que não estão no caput | Princípio | A ideia
+- Razoabilidade e proporcionalidade | O meio na medida do fim
+- Autotutela | A Administração revê os próprios atos
+- Motivação | Dizer os fatos e o direito
+- Segurança jurídica | Não aplicar nova interpretação ao passado
+- Continuidade | O serviço público não para
+t De onde vem o Direito Administrativo | Fonte | Papel
+- Lei | Fonte principal
+- Jurisprudência | Decisões repetidas, súmulas
+- Doutrina e costume | Ajudam a interpretar
+! lampada | A <b>eficiência</b> foi a última a entrar, com a Emenda Constitucional nº 19, de 1998.
+p Legalidade muda de sentido | O particular faz o que a lei não proíbe. A Administração, o que a lei autoriza.
+p Publicidade tem exceção | Sigilo para a segurança da sociedade e do Estado e para a intimidade.
+p Não há princípio absoluto | No conflito, pondera-se. Nenhum vale sempre mais que o outro.
+r Supremacia dá poder. // Indisponibilidade dá limite.
+
+= extincao-e-decadencia-dos-atos | vinho | volta | Direito Administrativo | Extinção | dos atos | Extinção, convalidação e decadência dos atos administrativos
+s Anular, revogar, convalidar e o prazo de cinco anos
+a Extinção e decadência dos atos
+f Lei nº 9.784/1999, arts. 53 a 55, no Planalto, e Súmula 473 do STF.
+@ 31/12/2026
+t Anular ou revogar? | | Anulação | Revogação
+- Motivo | Ilegalidade | Conveniência e oportunidade
+- Atinge | Ato inválido | Ato válido
+- Quem faz | Administração ou Judiciário | Só a Administração
+- Efeito | Volta ao início (ex tunc) | Daqui em diante (ex nunc)
+# Outras formas de acabar | 4
+- Cassação | O beneficiário descumpriu as condições
+- Caducidade | Lei nova tornou o ato incompatível
+- Contraposição | Ato novo de efeito oposto
+- Renúncia | O beneficiário abre mão
+! relogio | Para anular ato que <b>favorece</b> o destinatário, a Administração tem <b>5 anos</b>, salvo comprovada <b>má-fé</b> (art. 54).
+> Como contar os cinco anos
+- Regra | Da data em que o ato foi praticado
+- Pagamento contínuo | Do primeiro pagamento
+- Medida contra o ato | Qualquer impugnação já vale como exercício do direito
+c check | Convalidar | Corrigir o defeito | Competência não exclusiva; Forma não essencial | Defeito sanável, sem lesão
+c nao | Não se revoga | Já produziu tudo | Ato vinculado; Ato consumado; Ato que gerou direito adquirido
+p Judiciário não revoga | Ele controla a legalidade. No exercício da própria função administrativa, revoga os atos dele.
+p Caducidade e cassação | Na cassação a culpa é do beneficiário. Na caducidade, foi a lei que mudou.
+p Decadência, não prescrição | O art. 54 trata da perda do direito de anular.
+r Ilegal se anula. // Inconveniente se revoga.
+
+= poderes-administrativos | vinho | chave | Direito Administrativo | Poderes | administrativos | Poderes administrativos e abuso de poder
+s Hierárquico, disciplinar, regulamentar e de polícia
+a Poderes administrativos
+f Constituição Federal, art. 84, IV; Código Tributário Nacional, art. 78, no Planalto, e conceitos da doutrina.
+@ 31/12/2026
+c pessoas | Hierárquico | Organiza por dentro | Dar ordens, fiscalizar, delegar e avocar.
+c alerta | Disciplinar | Pune quem tem vínculo | Servidor e contratado da Administração.
+c doc | Regulamentar | Detalha a lei | Decreto para a fiel execução da lei.
+c escudo | De polícia | Limita o particular | Restringe direitos em favor do interesse público.
+> O ciclo da polícia administrativa
+- Ordem | A norma que limita
+- Consentimento | Licença ou autorização
+- Fiscalização | A verificação
+- Sanção | A punição
+# Atributos do poder de polícia | 3
+- Discricionariedade | Em regra há escolha
+- Autoexecutoriedade | Age sem ordem judicial
+- Coercibilidade | Impõe o cumprimento
+t Abuso de poder tem duas formas | | Excesso | Desvio
+- O que falha | Competência | Finalidade
+- Exemplo | Aplicar pena que cabe ao superior | Remover servidor para punir
+t Licença ou autorização? | | Licença | Autorização
+- Natureza | Vinculada | Discricionária
+- Exemplo | Construir | Porte de arma
+p Multa não se executa sozinha | A aplicação é direta. A cobrança forçada depende do Judiciário.
+p Vínculo faz a diferença | Multa a contratado é poder disciplinar. Multa de trânsito é poder de polícia.
+p Omissão também é abuso | Deixar de agir quando a lei obriga pode configurar abuso de poder.
+r Excesso falha na competência. // Desvio falha na finalidade.
+
+= administracao-direta-e-indireta | vinho | predio | Direito Administrativo | Administração | direta e indireta | Administração direta e indireta
+s Quem é quem na estrutura do Estado
+a Administração direta e indireta
+f Constituição Federal, arts. 37, XIX e XX, e 109; Decreto-Lei nº 200/1967; Lei nº 13.303/2016, no Planalto.
+@ 31/12/2026
+c predio | Direta | Órgãos sem personalidade | União, estados, Distrito Federal e municípios. | Ministérios, secretarias
+c empresa | Indireta | Entidades com personalidade | Criadas para uma finalidade específica. | INSS, Correios, ANPD
+t As quatro entidades | Entidade | Personalidade | Nasce como | Faz o quê
+- Autarquia | Direito público | Criada por lei | Atividade típica do Estado
+- Fundação pública | Público ou privado | Lei cria ou autoriza | Área social
+- Empresa pública | Direito privado | Lei autoriza | Serviço público ou atividade econômica
+- Sociedade de economia mista | Direito privado | Lei autoriza | Serviço público ou atividade econômica
+t Estatais: a diferença | | Empresa pública | Economia mista
+- Capital | Todo público | Público e privado, com controle do Estado no voto
+- Forma | Qualquer uma | Só sociedade anônima
+- Foro, se federal | Justiça Federal | Justiça Estadual
+! predio | A <b>ANPD</b> é autarquia de <b>natureza especial</b>, vinculada ao Ministério da Justiça e Segurança Pública (LGPD, art. 55-A).
+# O que a autarquia tem | 4
+- Bens | Impenhoráveis
+- Dívidas | Pagas por precatório
+- Imposto | Imunidade recíproca
+- Pessoal | Por concurso
+p Vinculação não é subordinação | Entre ministério e autarquia há tutela, não hierarquia.
+p Órgão não é entidade | Órgão não tem personalidade jurídica. Entidade tem.
+p Subsidiária também precisa de lei | A autorização pode estar na própria lei que autorizou a estatal, segundo o STF.
+r Autarquia a lei cria. // Empresa estatal a lei autoriza.
+
+= controle-da-administracao | vinho | olho | Direito Administrativo | Controle | da Administração | Controle da Administração Pública
+s Quem fiscaliza, o que pode fazer e onde está o limite
+a Controle da Administração
+f Constituição Federal, arts. 5º, XXXV, 49, V e X, 70, 71 e 74, no Planalto; Súmula 473 do STF.
+@ 31/12/2026
+c predio | Administrativo | Dentro de casa | Revê os próprios atos. | Legalidade e mérito
+c pessoas | Legislativo | Político e financeiro | Congresso, com auxílio do TCU. | Contas e gastos
+c balanca | Judicial | Só se provocado | Examina a legalidade. | Não troca o mérito
+t O que faz o TCU (art. 71) | Tarefa | Detalhe
+- Contas do Presidente | Dá parecer prévio em 60 dias. Quem julga é o Congresso
+- Contas dos demais administradores | Julga
+- Admissão e aposentadoria | Aprecia a legalidade para registro
+- Ato ilegal não corrigido | Susta a execução
+- Contrato ilegal | Quem susta é o Congresso
+# Quando o controle acontece | 3
+- Prévio | Antes do ato
+- Concomitante | Durante a execução
+- Posterior | Depois de pronto
+t Ações para levar ao juiz | Ação | Serve para
+- Mandado de segurança | Direito líquido e certo, provado por documento
+- Ação popular | Cidadão contra ato lesivo ao patrimônio público
+- Habeas data | Conhecer ou corrigir dados próprios
+- Ação civil pública | Direitos difusos e coletivos
+! alerta | O controle interno que souber de irregularidade e não avisar o TCU responde de forma <b>solidária</b> (art. 74, § 1º).
+p O TCU não é do Judiciário | Ele auxilia o Congresso e decide na esfera administrativa.
+p Congresso susta, não revoga | Ele susta ato normativo do Executivo que exorbite o poder regulamentar (art. 49, V).
+p Precisa esgotar a via administrativa? | Em regra, não. A ameaça a direito já pode ir ao Judiciário.
+r A Administração revê tudo. // O juiz revê a legalidade.
+
+= lei-de-acesso-a-informacao | vinho | olho | Direito Administrativo | Lei de Acesso | à Informação | Lei de Acesso à Informação
+s Lei nº 12.527/2011: publicidade é a regra, sigilo é a exceção
+a Lei de Acesso à Informação
+f Lei nº 12.527/2011, arts. 3º, 8º, 10 a 16, 24, 27 e 31, no Planalto.
+@ 31/12/2026
+c nuvem | Transparência ativa | O órgão publica sozinho | Sem ninguém pedir, na internet. | Gastos, contratos
+c pessoa | Transparência passiva | O cidadão pede | Não precisa explicar o motivo. | Só identificação e pedido
+> Do pedido ao último recurso, no Executivo federal
+- Pedido | Resposta na hora ou em até 20 dias, mais 10 com justificativa
+- Recurso | 10 dias para recorrer ao superior, que decide em 5
+- CGU | Decide em 5 dias
+- Comissão Mista | Reavaliação de Informações
+t Os três graus de sigilo | Grau | Prazo máximo | Quem classifica
+- Ultrassecreta | 25 anos | Presidente, vice, ministros, comandantes militares e chefes de missão no exterior
+- Secreta | 15 anos | Os de cima e titulares de autarquias, fundações e estatais
+- Reservada | 5 anos | Os de cima e cargos de direção ou chefia
+! cadeado | <b>Informação pessoal</b> sobre intimidade, honra e imagem: acesso restrito por até <b>100 anos</b>, sem precisar de classificação (art. 31).
+# Regras que caem | 4
+- Gratuita | Só paga o custo da cópia
+- Parte sigilosa | Entrega o resto
+- Negou | Tem de dizer a razão
+- Prazo conta | Da produção
+p Motivo do pedido | O órgão não pode exigir. A identificação, sim.
+p O prazo não é prorrogável | A lei fala em prazo máximo por grau. Vencido, o acesso é automático.
+p LAI e LGPD convivem | Dado pessoal em órgão público segue as duas leis.
+r Vinte e cinco, quinze e cinco. // O prazo conta da produção.
+
+= papel-regulador-e-teorias-da-regulacao | verde | balanca | Regulação | Por que o Estado | regula? | Papel regulador do Estado e teorias da regulação
+s Do Estado que faz ao Estado que orienta e fiscaliza
+a Papel regulador do Estado; Teorias da regulação e falhas de governo
+f Constituição Federal, arts. 173 e 174, no Planalto, e conceitos consagrados da área.
+@ 31/12/2026
+t Duas formas de atuar na economia | | Direta | Indireta
+- O Estado | Produz | Regula, fiscaliza, incentiva e planeja
+- Base | Art. 173, como exceção | Art. 174
+- Exemplo | Empresa estatal | Agência reguladora
+c dinheiro | Regulação econômica | Preço, entrada e qualidade | Corrige o funcionamento do mercado. | Tarifa de energia
+c pessoas | Regulação social | Saúde, segurança, direitos | Protege as pessoas dos riscos. | Medicamentos, dados pessoais
+t As teorias | Teoria | A ideia central
+- Interesse público | A regulação corrige falhas de mercado
+- Captura | O regulado passa a influenciar o regulador
+- Econômica da regulação | A regulação é disputada por grupos organizados
+- Escolha pública | Políticos e burocratas também têm interesses próprios
+# Falhas de governo | 4
+- Captura | O regulador defende o setor
+- Informação incompleta | A empresa sabe mais
+- Busca de renda | Lobby por vantagem
+- Custo alto | A regra pesa mais do que ajuda
+! lampada | Falha de mercado <b>justifica pensar</b> em regular. Não garante que regular seja a melhor saída.
+p Para o setor público, é determinante | O planejamento é determinante para o setor público e indicativo para o privado (art. 174).
+p Captura não é só corrupção | Pode nascer do convívio, da informação e da troca de cargos entre setor e agência.
+p Regular não é prestar | O regulador define regras e fiscaliza. O serviço pode ser de empresa privada.
+r O mercado falha. // O governo também.
+
+= agencias-reguladoras-e-dirigentes | verde | predio | Regulação | Agências | reguladoras | Agências reguladoras e seus dirigentes
+s Autonomia, decisão colegiada e mandato: Leis nº 13.848/2019 e nº 9.986/2000
+a Lei das Agências Reguladoras; Agências reguladoras; Dirigentes das agências reguladoras
+f Leis nº 13.848/2019, arts. 2º a 14, e nº 9.986/2000, arts. 4º a 10, no Planalto.
+@ 31/12/2026
+! predio | São <b>12 agências</b> no art. 2º. A <b>ANPD</b> entrou com a Lei nº 15.352/2026.
+# O que torna a agência especial (art. 3º) | 4
+- Sem subordinação | Nem tutela nem hierarquia
+- Autonomia | Funcional, decisória, administrativa e financeira
+- Mandato | Com prazo certo
+- Estabilidade | Durante o mandato
+t Decisão transparente | O que | Regra
+- Votação | Maioria absoluta do colegiado
+- Pauta | 3 dias úteis antes
+- Gravação da reunião | Até 15 dias úteis depois
+- Consulta pública | 45 dias, no mínimo
+- Audiência pública | Aviso 5 dias úteis antes
+> Como se chega à diretoria
+- Indicação | Presidente da República
+- Aprovação | Senado Federal
+- Nomeação | Presidente da República
+- Mandato | 5 anos, em regra sem recondução
+- Quarentena | 6 meses, com remuneração
+c check | Perde o mandato | Só em três casos | Renúncia; Condenação transitada em julgado ou em processo disciplinar; Violar as proibições do art. 8º-B
+c nao | Não pode ser indicado | Art. 8º-A | Ministro ou secretário; Dirigente de partido ou parlamentar; Quem tem cargo em sindicato; Sócio de empresa do setor
+p Consulta ou audiência? | Consulta recebe contribuição escrita e é a regra para ato normativo. Audiência é oral e facultativa.
+p ANPD tem texto próprio | A LGPD fala em mandato de 4 anos para os diretores (art. 55-D). A regra geral das agências é de 5.
+p Controle existe | O externo é do Congresso, com auxílio do TCU (art. 14).
+r Autonomia para decidir. // Transparência para mostrar.
+
+= governanca-e-agenda-regulatoria | verde | alvo | Regulação | Governança | e agenda regulatória | Governança e agenda regulatória
+s Como a agência planeja o que vai regular
+a Governança regulatória; Agenda regulatória
+f Lei nº 13.848/2019, arts. 3º, § 3º, e 17 a 21, no Planalto, e conceitos consagrados da área.
+@ 31/12/2026
+t Três instrumentos encaixados | Instrumento | Período | Para quê
+- Plano estratégico | 4 anos | Objetivos, metas e resultados
+- Plano de gestão anual | 1 ano | Ações, metas e recursos
+- Agenda regulatória | A vigência que a agência fixar | Temas prioritários a regulamentar
+> Um puxa o outro
+- PPA | O plano estratégico é compatível com ele
+- Plano estratégico | Dá a direção
+- Agenda regulatória | Escolhe os temas
+- Plano de gestão anual | Reúne tudo no ano
+! alvo | A agenda <b>integra o plano de gestão anual</b> e é aprovada pela diretoria colegiada (art. 21).
+t Prazos do planejamento | O que | Prazo
+- Publicar o plano estratégico | 10 dias úteis da aprovação
+- Aprovar o plano de gestão | 10 dias úteis antes de começar
+- Avisar Senado, Câmara e TCU | 20 dias úteis da aprovação
+# Governança regulatória na prática | 4
+- Transparência | Decisão explicada
+- Participação | Consulta e audiência
+- Evidência | Dados antes da regra
+- Integridade | Riscos e controle interno
+c check | Agenda ajuda | Dá previsão | O setor sabe o que vem e se prepara.
+c olho | Agenda não é norma | É planejamento | Estar na agenda não cria obrigação para o regulado.
+p Agenda não é plano estratégico | Uma lista os temas. O outro define objetivos e metas por quatro anos.
+p Governança e gestão | Governança dirige, avalia e monitora. Gestão planeja, executa e controla.
+p Programa de integridade | É obrigatório para as agências (art. 3º, § 3º).
+r Estratégia por quatro anos. // Gestão a cada ano.
+
+= air-e-arr | verde | grafico | Regulação | AIR e ARR | antes e depois da regra | Análise de Impacto Regulatório e Avaliação de Resultado Regulatório
+s Decreto nº 10.411/2020 e Lei nº 13.848/2019
+a AIR e ARR
+f Decreto nº 10.411/2020, arts. 2º a 13, e Lei nº 13.848/2019, art. 6º, no Planalto.
+@ 31/12/2026
+t Qual é qual? | | AIR | ARR
+- Quando | Antes da norma | Depois da norma
+- Pergunta | Qual a melhor saída para o problema? | A regra funcionou?
+- Resultado | Relatório de AIR | Verificação dos efeitos
+> O caminho da AIR
+- Problema | Causas e extensão
+- Objetivos | O que se quer alcançar
+- Alternativas | Inclusive não fazer nada
+- Impactos | Custos e efeitos de cada uma
+- Comparação | Metodologia justificada
+- Relatório | Sugere a melhor opção
+c nao | Não se aplica | Art. 3º, § 2º | Ato interno; Efeito concreto; Execução orçamentária; Política cambial e monetária; Segurança nacional; Consolidação sem mudar o mérito
+c doc | Pode ser dispensada | Art. 4º, com decisão fundamentada | Urgência; Baixo impacto; Norma superior sem alternativa; Norma obsoleta; Redução de custos
+# Metodologias do art. 7º | 6
+- Multicritério | Vários critérios
+- Custo-benefício | Tudo em dinheiro
+- Custo-efetividade | Custo por resultado
+- Custo | Só os custos
+- Risco | Reduzir risco
+- Risco-risco | Troca de riscos
+! relogio | Dispensou por <b>urgência</b>? A norma passa por <b>ARR em 3 anos</b>, contados da entrada em vigor (art. 12).
+p Dispensa não é silêncio | Sem AIR, é preciso nota técnica ou documento equivalente.
+p A AIR não obriga | Ela subsidia a decisão. A diretoria se manifesta e pode decidir de outro jeito, com motivo.
+p Não agir também conta | A opção de não ação precisa aparecer entre as alternativas.
+r AIR olha para a frente. // ARR olha para trás.
+
+= estrategias-regulatorias-e-regulacao-responsiva | verde | seta | Regulação | Estratégias | e regulação responsiva | Estratégias regulatórias e regulação responsiva
+s Do diálogo à punição: a resposta acompanha a conduta
+a Estratégias regulatórias; Regulação responsiva
+f Resolução CD/ANPD nº 1/2021, arts. 15, 17, 28, 31 e 32, e conceitos consagrados da área.
+@ 31/12/2026
+t Jeitos de regular | Estratégia | Como funciona | Cuidado
+- Comando e controle | Regra, fiscalização e sanção | Rígida e cara de fiscalizar
+- Incentivos | Prêmio ou custo que muda a escolha | Difícil calibrar
+- Autorregulação | O setor cria as próprias regras | Interesse próprio
+- Corregulação | Setor e Estado juntos | Exige supervisão
+- Informação | Obriga a mostrar ao público | Depende de quem lê
+- Desempenho | Fixa a meta, não o caminho | Precisa medir bem
+! lampada | <b>Regulação responsiva</b>, de Ayres e Braithwaite: comece pela persuasão e <b>suba a pirâmide</b> só se não houver colaboração.
+> A escada, da base ao topo
+- Persuasão | Orientar e educar
+- Aviso | Pedir a correção
+- Sanção leve | Advertência
+- Sanção pesada | Multa
+- Incapacitação | Suspender ou proibir
+t Na fiscalização da ANPD | Atividade | O que faz | É sanção?
+- Monitoramento | Levanta informações | Não
+- Orientação | Guias, modelos e cursos | Não
+- Prevenção | Aviso, solicitação de regularização ou informe e plano de conformidade | Não
+- Repressão | Processo sancionador | Sim
+p Responsiva não é branda | O topo da pirâmide tem de existir. É ele que dá força à conversa.
+p Descumpriu a medida preventiva | Vira agravante no processo sancionador (art. 32, § 2º).
+p Auto e corregulação | Na auto, o setor sozinho. Na co, o Estado participa e supervisiona.
+r Primeiro a conversa. // Depois a sanção.
+
+= tecnologia-na-regulacao | verde | nuvem | Regulação | Tecnologia | na regulação | Uso de tecnologia na atividade regulatória
+s Regular a tecnologia e usar a tecnologia para regular
+a Tecnologia na regulação
+f C
+@ 31/12/2026
+t Siglas que confundem | Termo | Quem usa | Para quê
+- RegTech | A empresa regulada | Cumprir as regras com menos custo
+- SupTech | O regulador | Supervisionar e fiscalizar melhor
+- GovTech | O governo | Serviço público melhor
+c escudo | Sandbox regulatório | Teste com limites | A empresa testa a inovação por tempo certo, com supervisão. | Regras adaptadas
+c lampada | Regulação experimental | Aprender antes | A regra nasce provisória e é avaliada. | Revisão programada
+# O que o regulador faz com dados | 4
+- Prioriza | Fiscaliza onde há mais risco
+- Detecta | Acha padrão fora do normal
+- Lê em massa | Classifica reclamações
+- Mostra | Publica painéis
+t Os riscos do próprio uso | Risco | Como cuidar
+- Viés | Testar resultados por grupo
+- Falta de explicação | Registrar critérios
+- Dado ruim | Conferir qualidade e origem
+- Excesso de confiança | Decisão com revisão humana
+! relogio | <b>Problema do ritmo:</b> a tecnologia muda mais depressa que a norma. Por isso crescem as regras por <b>princípio</b> e por <b>resultado</b>.
+# Neutralidade tecnológica | 3
+- A regra mira | O efeito e o risco
+- Não escolhe | Uma marca ou técnica
+- Envelhece menos | Vale para o que ainda virá
+p Sandbox não é isenção total | Há prazo, limites, supervisão e proteção de quem participa.
+p RegTech ou SupTech? | Reg é do regulado. Sup é do supervisor.
+p Automatizar não transfere a culpa | O órgão continua responsável pela decisão.
+r RegTech ajuda a cumprir. // SupTech ajuda a fiscalizar.
+
+= lindb-e-decisao-publica | verde | balanca | Regulação | LINDB | e a decisão pública | LINDB: segurança jurídica nas decisões públicas
+s Decreto-Lei nº 4.657/1942, arts. 20 a 30, incluídos pela Lei nº 13.655/2018
+a LINDB
+f Decreto-Lei nº 4.657/1942 (LINDB), arts. 20 a 30, no Planalto.
+@ 31/12/2026
+! balanca | Vale para as esferas <b>administrativa</b>, <b>controladora</b> e <b>judicial</b>.
+t O que cada artigo pede | Artigo | A ideia
+- 20 | Valor abstrato só com as consequências práticas da decisão
+- 21 | Quem invalida diz as consequências jurídicas e administrativas
+- 22 | Considerar os obstáculos reais do gestor
+- 23 | Interpretação nova pode exigir regime de transição
+- 24 | Julgar pelas orientações gerais da época
+- 26 | Compromisso para eliminar irregularidade ou incerteza
+- 27 | Compensação por benefício indevido ou prejuízo anormal
+- 28 | Agente responde por dolo ou erro grosseiro
+- 29 | Consulta pública antes de ato normativo
+- 30 | Regulamentos, súmulas e respostas a consultas
+c aperto | Compromisso | Art. 26 | Ouve o órgão jurídico; Relevante interesse geral; Vale a partir da publicação | Sem perdão permanente
+c pessoa | Responsabilidade | Art. 28 | O agente responde pessoalmente por decisão ou opinião técnica. | Só dolo ou erro grosseiro
+# Na hora da sanção (art. 22, § 2º) | 4
+- Natureza e gravidade | Da infração
+- Danos | À Administração
+- Circunstâncias | Que agravam ou atenuam
+- Antecedentes | Do agente
+p Consulta pública é facultativa | O art. 29 diz que poderá haver. Nas agências, a Lei nº 13.848 obriga.
+p Mudou a orientação? | Não se invalida, por isso, situação plenamente constituída antes.
+p Súmula administrativa vincula | Vincula o órgão ou a entidade a que se destina, até ser revista.
+r Decidir é pensar no efeito. // Invalidar é dizer as consequências.
+
+= lei-da-liberdade-economica | verde | aperto | Regulação | Liberdade | Econômica | Lei da Liberdade Econômica
+s Lei nº 13.874/2019: o Estado intervém como exceção
+a Lei da Liberdade Econômica
+f Lei nº 13.874/2019, arts. 1º a 5º, no Planalto.
+@ 31/12/2026
+# Os quatro princípios (art. 2º) | 4
+- Liberdade | Garantia de quem exerce atividade econômica
+- Boa-fé | Do particular perante o poder público
+- Intervenção | Subsidiária e excepcional
+- Vulnerabilidade | Do particular perante o Estado
+t Direitos que caem (art. 3º) | Direito | Limite
+- Baixo risco sem ato de liberação | Só em propriedade privada, com fiscalização depois
+- Funcionar em qualquer dia e horário | Meio ambiente, vizinhança, contrato e leis do trabalho
+- Definir o preço | Em mercado não regulado
+- Aprovação tácita se o prazo passar | Salvo o que a lei veda
+- Documento digital vale como o físico | Conforme o regulamento
+c nao | Abuso do poder regulatório | Art. 4º: a regra não deve | Criar reserva de mercado; Barrar novos competidores; Exigir técnica desnecessária; Travar a inovação; Criar demanda artificial
+c check | Ao fiscalizar | Art. 4º-A | Tratamento justo e previsível; Critérios objetivos; Dupla visita em baixo ou médio risco
+! grafico | O <b>art. 5º</b> exige análise de impacto regulatório antes de norma federal de interesse geral.
+t Onde não se aplica | Tema | Regra
+- Direito tributário e financeiro | Fora, salvo o arquivo digital
+- Silêncio em tema tributário ou de marcas | Não gera aprovação tácita
+- Silêncio com gasto público | Não gera aprovação tácita
+p Baixo risco ainda é fiscalizado | A fiscalização vem depois, de ofício ou por denúncia.
+p A vulnerabilidade tem exceção | Pode ser afastada por má-fé, hipersuficiência ou reincidência.
+p Todo mercado? | Não. O preço livre vale para mercado não regulado e respeita concorrência e consumidor.
+r Liberdade é a regra. // Intervenção é a exceção.
+
+= direito-fundamental-e-principios-da-lgpd | petroleo | escudo | Proteção de dados | Direito fundamental | e princípios da LGPD | Proteção de dados como direito fundamental e princípios da LGPD
+s Da Constituição aos dez princípios do art. 6º
+a Proteção de dados como direito fundamental; Princípios da LGPD
+f Constituição Federal, arts. 5º, LXXIX, 21, XXVI, e 22, XXX, e LGPD, arts. 2º, 4º e 6º, no Planalto.
+@ 31/12/2026
+! escudo | A <b>Emenda nº 115/2022</b> pôs a proteção de dados pessoais no <b>art. 5º, LXXIX</b>, inclusive nos meios digitais.
+c cadeado | Privacidade | Deixar em paz | Impedir a invasão da vida privada.
+c chave | Proteção de dados | Ter controle | Saber e decidir como os seus dados são usados.
+t Os dez princípios | Princípio | Em uma frase
+- Finalidade | Propósito legítimo, específico e informado
+- Adequação | O uso combina com o que foi informado
+- Necessidade | Só o mínimo
+- Livre acesso | Consulta fácil e gratuita
+- Qualidade | Dado exato e atualizado
+- Transparência | Informação clara
+- Segurança | Proteger de acesso e de acidente
+- Prevenção | Agir antes do dano
+- Não discriminação | Nada de uso ilícito ou abusivo
+- Prestação de contas | Provar que cumpre
+t A quem compete? | Competência | Ente
+- Legislar sobre proteção de dados | União, de forma privativa
+- Organizar e fiscalizar | União
+# A LGPD não se aplica a | 4
+- Uso particular | Sem fim econômico
+- Jornalismo e arte | Fins exclusivos
+- Segurança pública | E defesa nacional
+- Investigação penal | Lei própria
+p Adequação ou necessidade? | Adequação é combinar com a finalidade. Necessidade é usar o mínimo.
+p Segurança ou prevenção? | Segurança são medidas de proteção. Prevenção é evitar o dano.
+p Fim acadêmico | Fica fora de parte da lei, mas os arts. 7º e 11 continuam valendo.
+r Finalidade diz para quê. // Necessidade diz quanto.
+
+= bases-legais-da-lgpd | petroleo | chave | Proteção de dados | Bases legais | da LGPD | Bases legais para tratar dados pessoais
+s Sem uma das hipóteses da lei, não pode tratar
+a Bases legais da LGPD
+f LGPD (Lei nº 13.709/2018), arts. 7º, 8º, 10 e 11, no Planalto.
+@ 31/12/2026
+t Comum e sensível, lado a lado | Hipótese | Dado comum (art. 7º) | Dado sensível (art. 11)
+- Consentimento | Sim | Sim, específico e destacado
+- Obrigação legal ou regulatória | Sim | Sim
+- Políticas públicas | Sim | Sim
+- Estudos por órgão de pesquisa | Sim | Sim
+- Exercício regular de direitos | Sim | Sim, inclusive em contrato
+- Proteção da vida | Sim | Sim
+- Tutela da saúde | Sim | Sim
+- Execução de contrato | Sim | Não
+- Legítimo interesse | Sim | Não
+- Proteção do crédito | Sim | Não
+- Prevenção à fraude na identificação | Não | Sim
+c check | Consentimento válido | Livre, informado, inequívoco | Por escrito em cláusula destacada, ou outro meio que prove a vontade. | Pode ser revogado, de graça
+c balanca | Legítimo interesse | Pede avaliação | Situação concreta; Só o dado necessário; Transparência | Direitos do titular podem prevalecer
+! lampada | <b>Não há hierarquia</b> entre as bases. O consentimento não vale mais do que as outras.
+# Atenção ao consentimento | 3
+- Genérico | É nulo
+- Prova | Cabe ao controlador
+- Compartilhar | Pede consentimento específico
+p Dado público não é livre | Valem a finalidade, a boa-fé e o interesse público que justificaram a publicação.
+p Dispensa não libera tudo | Sem consentimento, os princípios e os direitos continuam valendo.
+p Plano de saúde | É vedado usar dado de saúde para selecionar risco (art. 11, § 5º).
+r Contrato, legítimo interesse e crédito: // nunca para dado sensível.
+
+= direitos-dos-titulares | petroleo | pessoa | Proteção de dados | Direitos | do titular | Direitos dos titulares de dados pessoais
+s O que você pode pedir a quem trata os seus dados
+a Direitos dos titulares
+f LGPD (Lei nº 13.709/2018), arts. 9º e 18 a 22, no Planalto.
+@ 31/12/2026
+# Os nove direitos do art. 18 | 3
+- Confirmação | Vocês tratam os meus dados?
+- Acesso | Quero ver
+- Correção | Está errado ou velho
+- Anonimizar, bloquear ou eliminar | Dado desnecessário ou irregular
+- Portabilidade | Levar a outro fornecedor
+- Eliminação | Do que foi tratado com consentimento
+- Compartilhamento | Com quem dividiram?
+- Informação | O que ocorre se eu disser não?
+- Revogação | Retiro o consentimento
+t Confirmação e acesso | Formato | Prazo
+- Simplificado | Imediato
+- Declaração completa | Até 15 dias do requerimento
+> Se o pedido não for atendido
+- Pedido | Ao controlador, sem custo
+- Resposta | Atende ou explica o motivo
+- Petição | À ANPD ou à defesa do consumidor
+- Justiça | Ação individual ou coletiva
+! olho | <b>Decisão automatizada</b> que afete os seus interesses: você pode pedir <b>revisão</b> e os critérios usados (art. 20).
+c nao | Oposição | Art. 18, § 2º | O titular pode se opor ao tratamento sem consentimento se a lei for descumprida.
+c nuvem | Portabilidade | Tem limite | Não inclui dado já anonimizado e respeita segredo comercial. | Pedido expresso
+p Revisão por pessoa? | A LGPD garante a revisão, mas o texto não exige que seja feita por pessoa natural.
+p ANPD vem depois | Para a petição, o titular mostra que reclamou antes ao controlador (art. 55-J, V).
+p Eliminar nem sempre | O controlador pode guardar o dado nas hipóteses do art. 16, como obrigação legal.
+r Simplificado, na hora. // Completo, em quinze dias.
+
+= agentes-de-tratamento-e-encarregado | petroleo | pessoas | Proteção de dados | Agentes | e encarregado | Agentes de tratamento e encarregado
+s Quem decide, quem executa e quem faz a ponte
+a Agentes de tratamento e encarregado
+f LGPD, arts. 5º, 37 a 42, e Regulamento da Resolução CD/ANPD nº 18/2024.
+@ 31/12/2026
+c chave | Controlador | Decide | Define por que e como tratar os dados.
+c empresa | Operador | Executa | Trata os dados em nome do controlador.
+c pessoas | Encarregado | Faz a ponte | Liga controlador, titulares e ANPD.
+t Quem responde pelo dano? (art. 42) | Situação | Resultado
+- Operador descumpre a lei ou as instruções lícitas | Responde de forma solidária
+- Controladores diretamente envolvidos | Respondem de forma solidária
+- Quem pagou | Pode cobrar dos demais
+# O encarregado faz | 4
+- Titular | Recebe reclamações
+- ANPD | Recebe comunicações
+- Equipe | Orienta as práticas
+- Apoio | Ajuda com registro, relatório e incidente
+t Regras da Resolução nº 18/2024 | Tema | Regra
+- Quem pode ser | Pessoa natural, da casa ou de fora, ou pessoa jurídica
+- Indicação | Ato formal, escrito, datado e assinado
+- Órgão público | Publica no Diário Oficial
+- Operador | Indicar é facultativo e conta como boa prática
+- Diploma ou certificação | Não se exige
+- Atender mais de um agente | Pode, sem conflito de interesse
+! doc | Controlador <b>e</b> operador mantêm <b>registro das operações</b>, principalmente no legítimo interesse (art. 37).
+p Encarregado não é agente | Agentes de tratamento são só o controlador e o operador.
+p Ele responde pela empresa? | Não. A conformidade é do agente de tratamento (arts. 11 e 17 do Regulamento).
+p Pequeno porte dispensado | Pode não indicar encarregado, mas oferece um canal ao titular.
+r O controlador decide. // O operador obedece.
+
+= transferencia-internacional-de-dados | petroleo | nuvem | Proteção de dados | Dados que saem | do país | Transferência internacional de dados pessoais
+s LGPD, arts. 33 a 36, e Resolução CD/ANPD nº 19/2024
+a Transferência internacional de dados
+f LGPD (Lei nº 13.709/2018), arts. 33 a 36, e Regulamento da Resolução CD/ANPD nº 19/2024.
+@ 31/12/2026
+c empresa | Exportador | Envia | Agente de tratamento que transfere os dados.
+c nuvem | Importador | Recebe | Agente no exterior ou organismo internacional.
+t Os caminhos do art. 33 | Caminho | Como funciona
+- País adequado | A ANPD reconhece o grau de proteção
+- Cláusulas-padrão contratuais | Texto pronto da ANPD
+- Cláusulas específicas | Para uma transferência, com aprovação
+- Normas corporativas globais | Dentro do mesmo grupo
+- Selos, certificados e códigos | Regularmente emitidos
+- Consentimento | Específico e em destaque
+# Outras hipóteses | 4
+- Vida | Proteger a pessoa
+- Cooperação jurídica | Entre órgãos públicos
+- Política pública | Com publicidade
+- Lei, contrato ou processo | Art. 7º, II, V e VI
+> Três perguntas antes de enviar
+- Para quê? | Finalidade legítima e base legal dos arts. 7º ou 11
+- Por qual caminho? | Um dos mecanismos do art. 33
+- Quanto? | Só o mínimo necessário
+! doc | As <b>cláusulas-padrão</b> entram no contrato <b>por inteiro e sem alteração</b>.
+p Coleta direta não é transferência | Quando a empresa no exterior coleta do próprio titular, há coleta internacional.
+p Consentimento comum não basta | Tem de ser específico, em destaque e avisar que a operação é internacional.
+p Mecanismo não substitui base legal | São precisos os dois: a hipótese de tratamento e o caminho do art. 33.
+r Base legal para tratar. // Mecanismo para enviar.
+
+= fiscalizacao-e-sancoes-da-anpd | petroleo | alerta | Proteção de dados | Fiscalização | e sanções | Fiscalização e sanções da ANPD
+s LGPD, art. 52, e Resoluções CD/ANPD nº 1/2021 e nº 4/2023
+a Fiscalização e sanções da ANPD
+f LGPD, arts. 52 e 55-K; Resolução CD/ANPD nº 1/2021, arts. 15, 47 e 58; Resolução CD/ANPD nº 4/2023, arts. 8º a 13.
+@ 31/12/2026
+t As sanções do art. 52 | Sanção | Detalhe
+- Advertência | Com prazo para corrigir
+- Multa simples | Até 2% do faturamento no Brasil, limitada a R$ 50 milhões por infração
+- Multa diária | No mesmo limite total
+- Publicização | Depois de confirmada a infração
+- Bloqueio e eliminação | Dos dados da infração
+- Suspensão do banco ou da atividade | Até 6 meses, prorrogáveis por igual período
+- Proibição | Parcial ou total
+c check | Leve | O que sobra | Sem as hipóteses de média ou grave.
+c alerta | Média | Afeta de forma significativa | Atinge interesses e direitos do titular.
+c nao | Grave | Média e mais um fator | Larga escala, dado sensível, vantagem econômica. | Ou obstruir a fiscalização
+> O processo sancionador
+- Auto de infração | Abre o processo
+- Defesa | 10 dias úteis
+- Decisão | Primeira instância
+- Recurso | 10 dias úteis, ao Conselho Diretor
+# Parar a infração reduz a multa | 3
+- 75% | Antes do procedimento preparatório
+- 50% | Até abrir o processo sancionador
+- 30% | Até a decisão de primeira instância
+! predio | <b>Órgão público não paga multa</b> da LGPD. As outras sanções podem ser aplicadas (art. 52, § 3º).
+p Suspensão não é a primeira | Suspensão e proibição vêm só depois de outra sanção mais leve no mesmo caso, que não a advertência.
+p Para onde vai a multa | Fundo de Defesa de Direitos Difusos. No ECA Digital, o destino é outro.
+p Orientar não é punir | Medida de orientação ou de prevenção não é sanção.
+r Dois por cento do faturamento. // Teto de cinquenta milhões por infração.
+
+= lgpd-no-poder-publico | petroleo | predio | Proteção de dados | LGPD no | poder público | LGPD no poder público
+s Quando o órgão trata dados e quando pode compartilhar
+a LGPD no poder público
+f LGPD (Lei nº 13.709/2018), arts. 7º, III, 23 a 32 e 52, § 3º, no Planalto.
+@ 31/12/2026
+! predio | O tratamento atende à <b>finalidade pública</b>, busca o <b>interesse público</b> e cumpre as atribuições legais do serviço (art. 23).
+c olho | Informar | Em lugar fácil de achar | Previsão legal; Finalidade; Procedimentos e práticas | De preferência no site
+c pessoa | Indicar encarregado | Quando tratar dados | O ato sai no Diário Oficial. | Resolução nº 18/2024
+t Passar dados a empresa privada? | Situação (art. 26, § 1º) | Pode?
+- Regra geral | Não
+- Execução descentralizada que exija a transferência | Sim
+- Dado acessível ao público | Sim
+- Previsão legal, contrato ou convênio | Sim
+- Só para prevenir fraude ou proteger o titular | Sim
+t Quem segue qual regime? | Quem | Regime
+- Órgãos, autarquias e fundações públicas | Do poder público
+- Cartórios | O mesmo do poder público
+- Estatal que concorre no mercado | O das empresas privadas
+- Estatal que executa política pública | Do poder público, nessa atividade
+# Prazos vêm de outras leis | 3
+- LAI | Acesso à informação
+- Lei nº 9.784 | Processo administrativo
+- Habeas data | Lei nº 9.507
+> Se o órgão violar a lei
+- Informe | A ANPD aponta as medidas cabíveis
+- Relatório de impacto | A ANPD pode pedir a publicação
+- Sanção | Sem multa, com as demais do § 3º
+p Consentimento é exceção aqui | O órgão costuma usar a base de políticas públicas ou a obrigação legal.
+p Contrato precisa ser comunicado | Contratos e convênios do art. 26 são comunicados à ANPD.
+p Compartilhar entre órgãos | Pede finalidade específica de política pública e respeito aos princípios.
+r Finalidade pública sempre. // Multa, não.
+
+= eca-digital-principios-e-direitos | vinho | pessoas | Proteção digital | ECA Digital | princípios e direitos | ECA Digital: princípios e direitos de crianças e adolescentes
+s Lei nº 15.211/2025, a proteção que já vem ligada
+a ECA Digital: princípios e direitos
+f Lei nº 15.211/2025, arts. 3º a 6º; LGPD, art. 14; Constituição Federal, art. 227; ECA, art. 2º, no Planalto.
+@ 31/12/2026
+c pessoa | Criança | Até 12 anos incompletos | Precisa de mais apoio e proteção.
+c pessoas | Adolescente | De 12 a 18 anos | Autonomia que cresce com a idade.
+# As ideias que guiam a lei | 4
+- Proteção integral | Todos os direitos da pessoa
+- Prioridade absoluta | Vem antes, pela Constituição
+- Melhor interesse | Acima do interesse comercial
+- Autonomia progressiva | Conforme o desenvolvimento
+! balanca | Proteger é dever de <b>todos</b>: família, sociedade e Estado (CF, art. 227). A empresa também responde pelo que oferece.
+t Dados de crianças na LGPD (art. 14) | Regra | Detalhe
+- Sempre | No melhor interesse
+- Consentimento da criança | De um dos pais ou do responsável, específico e em destaque
+- Sem consentimento | Só para contatar os pais, uma vez e sem guardar, ou para proteger
+- Jogos e aplicativos | Não exigir dado além do necessário
+- Informação | Simples, clara e com recursos visuais, se for o caso
+c check | Direitos no ambiente digital | O que garantir | Privacidade e segurança; Informação e educação; Convivência e lazer; Liberdade de expressão
+c alerta | Contra o quê | Riscos | Exploração e abuso; Violência e intimidação; Conteúdo impróprio; Uso compulsivo
+p Consentimento não é a única base | A ANPD admite outras bases legais, desde que prevaleça o melhor interesse.
+p Autonomia não é abandono | Mais idade traz mais liberdade, com proteção até os 18 anos.
+p ECA Digital não revoga o ECA | As duas leis valem juntas, com a LGPD.
+r Melhor interesse primeiro. // Lucro, depois.
+
+= afericao-de-idade-e-supervisao-parental | vinho | olho | Proteção digital | Aferição de idade | e supervisão parental | Aferição de idade e supervisão parental
+s Lei nº 15.211/2025 e Decreto nº 12.880/2026
+a Aferição de idade e supervisão parental
+f Lei nº 15.211/2025, arts. 9º a 18 e 24, e Decreto nº 12.880/2026, arts. 21 a 30, no Planalto.
+@ 31/12/2026
+! nao | Em conteúdo proibido para menores de 18, <b>autodeclaração não vale</b>. É preciso verificar a idade <b>a cada acesso</b> (art. 9º).
+> O sinal de idade, passo a passo
+- Conta | A loja ou o sistema pede a idade ou a faixa etária
+- Aferição | Confirma por método confiável
+- Sinal | Envia só o necessário ao aplicativo
+- Ajuste | O aplicativo adapta a experiência
+t O que o sinal pode levar? | Informação | Pode?
+- Confirmação da idade mínima | Sim
+- Data de nascimento exata | Não
+- Identidade civil | Não
+- Dados de perfil do usuário | Não
+# Regras do Decreto nº 12.880 | 4
+- Proporcional | Ao risco do serviço
+- Mínima | Só o dado necessário
+- Sem rastro | Veda seguir a identidade
+- Contestável | O usuário pode corrigir
+c pessoas | Supervisão parental | Ferramenta para a família | Fácil de achar e de usar; Limite de tempo; Controle de compras e contatos | Arts. 16 a 18
+c nuvem | Lojas e sistemas | Pedem autorização | Os responsáveis autorizam o download de aplicativos. | Art. 12
+t Casos especiais do decreto | Situação | Regra
+- Sinal e aferição divergem | Vale a medida mais protetiva
+- Foto do documento | Eliminada na hora, depois de lida a idade
+- Jogo com caixa de recompensa | Verifica a idade, ou oferece versão sem a caixa
+p Dado da idade só para a idade | É vedado usar para outro fim, inclusive criar perfil.
+p Receber o sinal não isenta | O aplicativo continua responsável pela proteção.
+p Quem fornece o sinal | Loja de aplicativos e sistema operacional, de graça.
+r Confirmar a idade. // Sem guardar a identidade.
+
+= eca-digital-transparencia-e-sancoes | vinho | grafico | Proteção digital | ECA Digital | transparência e sanções | ECA Digital: transparência, prestação de contas e sanções
+s Lei nº 15.211/2025, arts. 27 a 36-A
+a ECA Digital: transparência e sanções
+f Lei nº 15.211/2025, arts. 27 a 31, 34, 35 e 36-A, no Planalto.
+@ 31/12/2026
+! doc | Mais de <b>1 milhão</b> de usuários crianças e adolescentes, com conexão no Brasil: relatório <b>a cada semestre</b>, em português (art. 31).
+# O relatório mostra | 4
+- Denúncias | Canais e quantidade
+- Moderação | Conteúdos e contas
+- Proteção | Medidas adotadas
+- Riscos | Como foram avaliados
+> Do aviso à retirada do conteúdo
+- Notificação | Vítima, responsáveis, Ministério Público ou entidade
+- Retirada | Sem esperar ordem judicial
+- Aviso | Ao autor da publicação, com o motivo
+- Contestação | O autor pode recorrer
+t As sanções (art. 35) | Sanção | Como é
+- Advertência | Até 30 dias para corrigir
+- Multa com faturamento | Até 10% do grupo no Brasil, no último exercício
+- Multa sem faturamento | R$ 10 a R$ 1.000 por usuário, até R$ 50 milhões por infração
+- Suspensão temporária | Decisão do Judiciário
+- Proibição das atividades | Decisão do Judiciário
+t Não confunda as duas multas | | LGPD | ECA Digital
+- Percentual máximo | 2% | 10%
+- Teto em dinheiro | R$ 50 milhões por infração | R$ 50 milhões, sem faturamento
+- Destino | Direitos Difusos | Fundo da Criança e do Adolescente, por 5 anos
+c predio | A ANPD | Adverte e multa | Também edita normas e fiscaliza em todo o país.
+c balanca | O Judiciário | Suspende e proíbe | São as medidas mais graves.
+p Empresa estrangeira | A filial ou o escritório no Brasil responde de forma solidária pela multa.
+p Relatório semestral, não anual | O anual é o de notificações da autorregulação dos provedores, no decreto do Marco Civil.
+p Exploração e abuso sexual | Além de remover, a empresa comunica às autoridades (art. 27).
+r Dois por cento na LGPD. // Dez no ECA Digital.
+
+= marco-civil-da-internet | azul | nuvem | Plataformas digitais | Marco Civil | da Internet | Marco Civil da Internet
+s Lei nº 12.965/2014: princípios, registros e sanções
+a Marco Civil da Internet
+f Lei nº 12.965/2014, arts. 3º, 7º, 9º a 15, 18 a 21, no Planalto.
+@ 31/12/2026
+# O tripé que mais cai | 3
+- Neutralidade | Tratar todos os pacotes de forma igual
+- Privacidade | Sigilo de dados e comunicações
+- Liberdade | De expressão, nos termos da Constituição
+t Guarda de registros | | Conexão | Aplicação
+- Quem guarda | Provedor de conexão | Empresa com fins econômicos
+- Prazo | 1 ano | 6 meses
+- Entrega | Com ordem judicial | Com ordem judicial
+! nao | O provedor de <b>conexão</b> não pode guardar os registros de acesso a <b>aplicações</b> (art. 14).
+c check | Neutralidade: exceções | Só duas | Requisito técnico indispensável; Serviço de emergência | Art. 9º
+c pessoa | Direitos do usuário | Art. 7º | Conexão mantida, salvo débito; Qualidade contratada; Exclusão dos dados ao final
+t Quem responde pelo que o usuário posta? | Provedor | No texto da lei
+- De conexão | Não responde (art. 18)
+- De aplicação | Se descumprir ordem judicial (art. 19)
+- De aplicação, cena íntima | Se ignorar o aviso da vítima (art. 21)
+! balanca | O <b>STF</b> declarou o <b>art. 19 parcialmente inconstitucional</b>. Hoje a ordem judicial prévia é exigida só em alguns casos.
+# Sanções do art. 12 | 4
+- Advertência | Com prazo
+- Multa | Até 10% do grupo no Brasil
+- Suspensão | Temporária
+- Proibição | Da atividade
+p Dados cadastrais | Autoridade administrativa com competência legal pode requisitar sem ordem judicial.
+p Guardar por mais tempo | Polícia, autoridade administrativa ou Ministério Público podem pedir. Para acessar, só com o juiz.
+p Lei brasileira vale | Basta que coleta, guarda ou tratamento ocorra em parte no Brasil (art. 11).
+r Conexão, um ano. // Aplicação, seis meses.
+
+= decretos-das-plataformas-digitais | azul | doc | Plataformas digitais | Decretos | das plataformas | Decretos nº 12.975 e nº 12.976, de 2026
+s Dever de cuidado, notificação e proteção das mulheres na internet
+a Decretos das plataformas digitais
+f Decretos nº 12.975/2026 (altera o Decreto nº 8.771/2016) e nº 12.976/2026, no Planalto.
+@ 31/12/2026
+t Os dois decretos | | Nº 12.975 | Nº 12.976
+- Tema | Deveres dos provedores de aplicações | Proteção de mulheres na internet
+- Como | Altera o decreto do Marco Civil | Decreto novo
+- Quem fiscaliza | ANPD | ANPD
+# Deveres gerais (art. 16-A) | 4
+- Sede no país | Com representante legal, pessoa jurídica
+- Canal de denúncia | Permanente e fácil
+- Redes artificiais | Impedir a distribuição ilícita
+- Segurança | E transparência
+! alerta | <b>Falha sistêmica:</b> não provar medidas adequadas contra a circulação de crimes graves. Conteúdo <b>isolado</b> não basta (art. 16-B).
+> Chegou uma notificação
+- Confirma | Avisa que recebeu
+- Avalia | Olha o contexto e a lei
+- Decide | Remove ou mantém
+- Explica | Dá o motivo e o meio de contestar
+t Prazos do Decreto nº 12.976 | Conteúdo | Prazo
+- Íntimo, sem autorização | Até 2 horas
+- Crime ou ilícito manifesto contra a mulher | 6 horas
+- Demais casos de violência contra a mulher | 24 horas
+- Decidir a contestação | 24 horas
+c dinheiro | Anúncio pago | Responsabilidade presumida | Não depende de notificação. Guarda os dados por 1 ano. | Afasta se agiu com diligência
+c nao | Inteligência artificial | Conteúdo íntimo vedado | Não pode gerar nem modificar conteúdo íntimo de terceiro. | Bloqueio do pedido
+p E-mail, mensagem privada e reunião fechada | Ficam fora do dever de cuidado e da notificação (art. 16-O).
+p A ANPD não manda tirar um post | É vedado notificar para moderar conteúdo de forma isolada (art. 16-I).
+p Honra segue outra regra | Crime contra a honra depende de ordem judicial para responsabilizar.
+r Íntimo, em duas horas. // Ilícito manifesto, em seis.
+
+= responsabilidade-das-plataformas | azul | balanca | Plataformas digitais | Responsabilidade | das plataformas | Responsabilidade das plataformas: o que o STF decidiu
+s Tema 987, com a redação final de junho de 2026
+a Responsabilidade das plataformas
+f STF, Tema 987 da repercussão geral, redação final da tese (17/06/2026), e Lei nº 12.965/2014, arts. 19 e 21.
+@ 31/12/2026
+! balanca | O <b>art. 19</b> do Marco Civil é <b>parcialmente inconstitucional</b>: exigir ordem judicial sempre não protege o bastante os direitos fundamentais.
+t Qual regra vale para cada caso? | Situação | O que gera a responsabilidade
+- Crime ou ato ilícito em geral | Não retirar depois da notificação
+- Conta denunciada como não autêntica | Não agir depois da notificação
+- Crime ou ilícito contra a honra | Descumprir ordem judicial
+- Anúncio pago ou rede artificial | Culpa presumida, mesmo sem aviso
+- Crimes graves em massa | Falha sistêmica
+- Marketplace | Código de Defesa do Consumidor
+# Crimes graves: lista fechada | 4
+- Antidemocráticos | E terrorismo
+- Suicídio e automutilação | Induzir ou ajudar
+- Discriminação | E crimes contra a mulher
+- Vulneráveis | Crimes sexuais e tráfico de pessoas
+c cadeado | Continua no art. 19 | Só com ordem judicial | E-mail; Mensagem privada; Reunião fechada; Quem não interfere no fluxo
+c volta | Conteúdo repetido | Ofensa já reconhecida | Cópia idêntica sai sem nova decisão judicial, depois de notificação.
+# Deveres adicionais | 4
+- Autorregulação | Notificação e devido processo
+- Relatório | Anual
+- Canal | Para usuário e não usuário
+- Representante | Pessoa jurídica no Brasil
+t Tempo | Marco | Regra
+- Efeito da decisão | Desde 05/08/2025, para a frente
+- Dever de cuidado | 60 dias para se adaptar
+p Não é responsabilidade objetiva | O item 11 da tese afasta. É preciso culpa, ainda que presumida.
+p A presunção admite prova contrária | O provedor escapa se provar ação diligente e em tempo razoável.
+p Subsidiária ou solidária? | O texto do art. 21 diz subsidiária. A tese fala em responsabilidade solidária.
+r Honra pede ordem judicial. // Outros ilícitos, em regra, basta o aviso.
+
+= anpd-competencias-e-estrutura | petroleo | predio | Proteção de dados | ANPD | competências e estrutura | ANPD: competências e estrutura
+s De autoridade a agência reguladora
+a ANPD: competências e estrutura
+f LGPD, arts. 55-A a 55-K, 58-A e 58-B; Lei nº 15.352/2026; Decreto nº 12.881/2026, Anexo I, arts. 1º e 2º, no Planalto.
+@ 31/12/2026
+! predio | <b>Agência Nacional de Proteção de Dados</b>: autarquia de natureza especial, vinculada ao Ministério da Justiça e Segurança Pública, com sede no Distrito Federal.
+> Como ela mudou
+- 2018 | Órgão da Presidência da República
+- 2022 | Autarquia de natureza especial
+- 2025 e 2026 | Agência reguladora: MP nº 1.317/2025, convertida na Lei nº 15.352/2026
+c pessoas | Conselho Diretor | Órgão máximo | Cinco diretores, com o Diretor-Presidente. | Senado aprova, Presidente nomeia
+c livro | Conselho Nacional | Consultivo | Propõe diretrizes e estudos sobre proteção de dados. | Sem remuneração
+# O que mais compõe a ANPD | 4
+- Corregedoria | Conduta interna
+- Ouvidoria | Voz do público
+- Procuradoria | Assessoria jurídica
+- Auditoria | Controle interno
+t O que compete à ANPD | Verbo | Exemplo
+- Regular | Editar normas, com consulta, audiência e AIR
+- Fiscalizar | Auditar, inclusive órgão público
+- Punir | Aplicar as sanções da LGPD com exclusividade
+- Interpretar | Dar a última palavra administrativa sobre a LGPD
+- Proteger | Zelar pelo ECA Digital
+- Facilitar | Regra mais simples para pequena empresa e startup
+t Três leis, um regulador | Norma | Papel
+- LGPD | Dados pessoais
+- ECA Digital | Crianças e adolescentes no ambiente digital
+- Decreto do Marco Civil | Deveres dos provedores de aplicações
+p O Conselho Nacional não decide | Ele é consultivo. Quem delibera é o Conselho Diretor.
+p Intervenção mínima | Ao impor condição a agente privado, a ANPD usa a menor intervenção necessária.
+p Autoridade ou Agência? | O nome mudou com a MP nº 1.317/2025, convertida em lei em 2026. A sigla continua ANPD.
+r Regula, fiscaliza e pune. // E escuta antes de decidir.
