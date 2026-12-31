@@ -1,0 +1,813 @@
+= direito-civil-constitucional | roxo | balanca | Direito Civil | Direito Civil | constitucional | Direito Civil constitucional
+s A Constituição também vale dentro de casa, no contrato e na família
+a Civil: direito civil constitucional
+f Constituição, arts. 1º, 3º, 5º, 226 e 227; Código Civil, arts. 187, 421 e 1.228, no Planalto; RE 201.819 do STF. Síntese nossa da doutrina.
+@ 31/12/2026
+# Os três princípios que orientam a leitura | 3
+- Dignidade | A pessoa vem antes do patrimônio
+- Solidariedade | Ninguém exerce direito contra todos
+- Igualdade material | Proteger mais quem tem menos poder
+t O que mudou na prática | Instituto | Leitura de hoje
+- Propriedade | Precisa cumprir função social
+- Contrato | Boa-fé e função social
+- Família | Várias formas, todas protegidas
+- Personalidade | Honra, imagem e dados
+c aperto | Eficácia horizontal | Entre particulares | O associado excluído tem direito de defesa. O direito fundamental vale também na relação privada. | STF, RE 201.819
+c livro | Diálogo das fontes | Somar, não excluir | Código Civil, CDC e estatutos se aplicam juntos, para proteger melhor a pessoa.
+c pessoas | Grupos vulneráveis | Tutela reforçada | Crianças e pessoas idosas; Mulheres e população negra; Indígenas e migrantes; Pessoas com deficiência
+! lampada | <b>Convencionalidade:</b> a lei civil também é comparada com os tratados de direitos humanos.
+p Eficácia vertical e horizontal | Vertical é contra o Estado. Horizontal é entre particulares.
+p Não acaba com a autonomia | A vontade continua livre, mas dentro dos limites da Constituição.
+p Vulnerável não é incapaz | Ter proteção maior não tira a capacidade civil de ninguém.
+r No Direito Civil, a pessoa // vem antes do patrimônio.
+
+= pessoa-natural | azul | pessoa | Direito Civil | Pessoa | natural | Pessoa natural
+s Quando começa, quem é capaz e como termina a personalidade
+a Civil: pessoa natural
+f Código Civil, arts. 2º a 9º, 22, 26, 37, 38 e 70 a 73; Lei nº 6.015/1973, arts. 46 e 50, no Planalto.
+@ 31/12/2026
+> Da vida à morte
+- Nascimento com vida | Começa a personalidade
+- Nascituro | A lei protege seus direitos desde a concepção
+- 18 anos | Capacidade plena
+- Morte | Fim da personalidade
+t Quem é incapaz hoje | Tipo | Quem | Como age
+- Absoluto | Só o menor de 16 anos | Representado
+- Relativo | De 16 a 18, ébrio habitual, viciado em tóxico, pródigo e quem não pode exprimir a vontade | Assistido
+c check | Emancipação | Aos 16 completos | Pelos pais, em escritura pública, sem juiz; Por sentença, se há tutor; Pelo trabalho, com economia própria | Também por casamento, cargo efetivo e grau superior
+c alerta | Morte presumida | Sem ausência | Morte muito provável em perigo de vida; Desaparecido na guerra, 2 anos após o fim | Art. 7º
+c relogio | Ausência | Três fases | Curadoria dos bens; Sucessão provisória; Sucessão definitiva, 10 anos depois | Arts. 22 a 39
+c predio | Domicílio | Sem residência fixa | Vale o lugar onde a pessoa for encontrada. | Art. 73
+! doc | <b>Registro tardio de nascimento:</b> pode ser feito no lugar onde a pessoa mora, com duas testemunhas (Lei nº 6.015, art. 46).
+p Deficiência não gera incapacidade | Só o menor de 16 é absolutamente incapaz desde 2015.
+p Comoriência | Se não dá para saber quem morreu primeiro, a lei presume mortes simultâneas.
+p Capacidade do indígena | O Código manda para lei especial, lida hoje conforme a Constituição.
+r Absolutamente incapaz: // só antes dos 16.
+
+= direitos-da-personalidade | vinho | escudo | Direito Civil | Direitos da | personalidade | Direitos da personalidade
+s Nome, corpo, imagem, honra, vida privada e dados
+a Civil: direitos da personalidade
+f Código Civil, arts. 11 a 21; Leis nº 6.015/1973, arts. 55 a 57, nº 9.263/1996, art. 10, e nº 9.434/1997, art. 9º, no Planalto; Temas 761 e 786 do STF; Súmulas 227 e 403 do STJ.
+@ 31/12/2026
+# Características | 4
+- Intransmissíveis | Não passam a outro
+- Irrenunciáveis | Não se abre mão
+- Ligados à pessoa | Protegem até depois da morte
+- Defesa dupla | Parar a ameaça e pedir perdas e danos
+t Mudar o nome no cartório, sem juiz | O quê | Regra
+- Prenome | Maior de 18, sem dar motivo, uma vez
+- Sobrenome | Incluir o da família, incluir ou tirar o do cônjuge
+- Prenome e gênero da pessoa trans | Basta a vontade, sem cirurgia nem laudo
+c pessoa | Corpo | Doar em vida | De graça e sem risco grave; Para parente até 4º grau ou cônjuge; Para outros, com ordem do juiz | Lei nº 9.434
+c check | Esterilização voluntária | 21 anos ou 2 filhos vivos | Espera de 60 dias entre o pedido e a cirurgia; Não precisa mais do aval do cônjuge | Lei nº 9.263
+c olho | Imagem | Uso comercial | Sem autorização, gera indenização mesmo sem provar prejuízo. | Súmula 403 do STJ
+c cadeado | Dados pessoais | Direito fundamental | Saúde, origem racial e biometria são dados sensíveis. | Constituição, art. 5º, LXXIX
+! nao | <b>Direito ao esquecimento</b> não existe como regra geral no Brasil. Abusos são julgados caso a caso (Tema 786 do STF).
+p Empresa sofre dano moral | Sim, a pessoa jurídica também (Súmula 227 do STJ).
+p Mudou o prenome e se arrependeu? | A segunda mudança já depende de sentença.
+p Corpo não se vende | A disposição é gratuita e não pode causar perda permanente, salvo exigência médica.
+r Personalidade não se vende, // não se cede, não se renuncia.
+
+= capacidade-curatela-e-tutela | petroleo | aperto | Direito Civil | Curatela, apoio | e tutela | Curatela, tomada de decisão apoiada e tutela
+s A pessoa com deficiência é capaz. O apoio vem na medida do necessário
+a Civil: capacidade da pessoa com deficiência; Civil: curatela e tutela
+f Lei nº 13.146/2015, arts. 6º, 84, 85 e 87; Código Civil, arts. 1.728 a 1.783-A; Código de Processo Civil, arts. 747 a 755, no Planalto.
+@ 31/12/2026
+t Três institutos diferentes | Instituto | Para quem | Como funciona
+- Decisão apoiada | Pessoa com deficiência que quer ajuda | Ela escolhe 2 ou mais apoiadores
+- Curatela | Adulto que não consegue exprimir a vontade | O juiz define os limites
+- Tutela | Menor sem pais ou com pais sem poder familiar | O tutor cuida e presta contas
+# Curatela: medida protetiva | 4
+- Extraordinária | Só quando é preciso
+- Proporcional | Ao caso concreto
+- Curta | O menor tempo possível
+- Patrimonial | Só bens e negócios
+c escudo | O que ela não alcança | Decisões da pessoa | Corpo e sexualidade; Casamento; Saúde e educação; Trabalho e voto | Lei nº 13.146, art. 85
+c pessoas | Quem pede | Interdição | Cônjuge ou companheiro; Parentes ou tutores; Representante do abrigo; Ministério Público | CPC, art. 747
+c doc | Contas | Todo ano | O curador da pessoa com deficiência presta contas ao juiz anualmente. | Art. 84, § 4º
+! nao | <b>Esterilização compulsória é proibida.</b> A pessoa com deficiência decide sobre filhos e família (art. 6º).
+p Decisão apoiada não tira capacidade | Quem decide continua sendo a pessoa. Os apoiadores ajudam.
+p Curatela pode ser compartilhada | O juiz pode nomear mais de um curador (art. 1.775-A).
+p Interditando tem defesa | Se não tiver advogado, o juiz nomeia curador especial.
+r Primeiro o apoio. // Curatela, só no limite.
+
+= pessoa-idosa-no-direito-civil | terra | pessoa | Direito Civil | Pessoa idosa: | bens e cuidado | Pessoa idosa no Direito Civil
+s Alimentos, moradia em instituição e defesa contra o abuso financeiro
+a Civil: proteção da pessoa idosa
+f Lei nº 10.741/2003, arts. 11, 12, 35, 43, 102 e 104; Código Civil, art. 1.641, no Planalto; Tema 1.236 do STF.
+@ 31/12/2026
+c dinheiro | Alimentos | Obrigação solidária | A pessoa idosa escolhe de qual filho cobrar, e cobra tudo dele. | Estatuto, art. 12
+c predio | Instituição de longa permanência | Contrato obrigatório | Prestação de serviço por escrito; Na filantrópica, a participação vai até 70% do benefício | Estatuto, art. 35
+t Violência patrimonial também é crime | Conduta | Pena
+- Ficar com o rendimento ou desviar bens | Reclusão, de 1 a 4 anos
+- Reter o cartão do benefício para cobrar dívida | Detenção, de 6 meses a 2 anos
+> O que fazer diante do abuso financeiro
+- Guardar provas | Extratos, contratos e mensagens
+- Suspender | Pedir o bloqueio do desconto
+- Proteger | Medidas do art. 43 do Estatuto
+- Reparar | Devolução e indenização
+! aperto | <b>Maior de 70 anos que casa:</b> a lei impõe a separação de bens, mas o casal pode afastar a regra em escritura pública (Tema 1.236 do STF).
+p Solidária só para a pessoa idosa | Na regra comum do Código Civil, cada parente paga na proporção do que tem.
+p Idade não tira capacidade | Curatela só existe se a pessoa não puder exprimir a vontade.
+p Idoso é a partir dos 60 | O limite de 70 anos vale para o regime de bens.
+r A pessoa idosa escolhe // de quem cobrar.
+
+= pessoa-juridica | azul | empresa | Direito Civil | Pessoa | jurídica | Pessoa jurídica
+s Tipos, autonomia do patrimônio e quando o juiz alcança os sócios
+a Civil: pessoa jurídica
+f Código Civil, arts. 40 a 69, no Planalto; Súmula 227 do STJ.
+@ 31/12/2026
+t Quem é quem | Público interno | Direito privado
+- União, Estados, Distrito Federal e Municípios | Associações e sociedades
+- Autarquias e associações públicas | Fundações
+- Demais entidades públicas criadas por lei | Organizações religiosas e partidos políticos
+t Associação e fundação | Associação | Fundação
+- União de pessoas | Conjunto de bens com um fim
+- Fim não econômico | Fins listados na lei, como saúde e cultura
+- Nasce do estatuto registrado | Nasce de escritura pública ou testamento
+c cadeado | Autonomia | Empresa não é o sócio | O patrimônio de um não se confunde com o do outro. | Art. 49-A
+c alerta | Desconsideração | Só com abuso | Desvio de finalidade: usar para lesar credor; Confusão patrimonial: misturar os bens | Art. 50
+c pessoa | Sociedade limitada unipessoal | Um sócio só | Não exige capital mínimo e separa os patrimônios.
+! doc | <b>Sem personalidade, mas com voz no processo:</b> condomínio, espólio, massa falida e herança jacente.
+p Falta de bens não basta | No Código Civil, a empresa sem dinheiro, sozinha, não autoriza a desconsideração.
+p Grupo econômico também não basta | É preciso provar o abuso.
+p Empresa pública é de direito privado | A Caixa e os Correios têm essa natureza, mesmo com capital público.
+r Sem abuso, // o sócio fica protegido.
+
+= bens-e-bem-de-familia | verde | predio | Direito Civil | Bens e bem | de família | Bens e bem de família
+s Classificação, bens públicos e a casa que não pode ser penhorada
+a Civil: bens
+f Código Civil, arts. 79 a 103 e 1.711; Lei nº 8.009/1990, arts. 1º a 5º, no Planalto; Tema 295 do STF; Súmulas 364, 449, 486 e 549 do STJ.
+@ 31/12/2026
+t Bens públicos | Tipo | Exemplo | Pode vender?
+- Uso comum do povo | Rua, praça, praia | Não, enquanto tiver esse uso
+- Uso especial | Prédio de repartição | Não, enquanto tiver esse uso
+- Dominical | Terreno sem uso público | Sim, na forma da lei
+c nao | Usucapião | Nunca de bem público | Nem mesmo do dominical. | Art. 102
+c predio | Casa da família | Impenhorável | Vale para casado, solteiro e viúvo; Alcança os móveis quitados; Vale se estiver alugada e a renda sustentar a família
+t Exceções que mais caem | Dívida | A casa pode ser penhorada?
+- Pensão alimentícia | Sim
+- Financiamento do próprio imóvel | Sim
+- IPTU e taxas do imóvel | Sim
+- Hipoteca dada pelo casal | Sim
+- Fiança em contrato de locação | Sim
+c doc | Bem de família voluntário | Por escritura ou testamento | Até um terço do patrimônio líquido. | Código Civil, art. 1.711
+p Vaga de garagem com matrícula própria | Pode ser penhorada (Súmula 449 do STJ).
+p Carro e obra de arte | Ficam fora da proteção.
+p Dívida com empregado doméstico | Essa exceção foi revogada em 2015. A casa voltou a ser protegida.
+r Casa protegida, // menos para pensão, IPTU e fiança.
+
+= negocio-juridico-e-invalidade | roxo | doc | Direito Civil | Negócio jurídico | e invalidade | Negócio jurídico: validade e nulidades
+s Existir, valer e produzir efeito são três degraus diferentes
+a Civil: fatos e negócio jurídico
+f Código Civil, arts. 104 a 137, 166 a 171, 178, 179, 186 a 188, no Planalto.
+@ 31/12/2026
+> A escada do negócio
+- Existe? | Partes, vontade, objeto e forma
+- Vale? | Agente capaz, objeto lícito, forma correta
+- Produz efeito? | Condição, termo ou encargo
+t Nulo ou anulável? | Nulo | Anulável
+- Interesse público | Interesse das partes
+- Não convalesce com o tempo | Pode ser confirmado
+- O juiz declara de ofício | Só quem tem interesse pede
+- Menor de 16, objeto ilícito, simulação | Relativamente incapaz, erro, dolo, coação
+c relogio | Condição | Futuro e incerto | Se é suspensiva, o direito ainda não foi adquirido. | Arts. 121 e 125
+c alvo | Termo | Futuro e certo | Suspende o exercício, mas o direito já existe. | Art. 131
+c aperto | Encargo | Um dever junto | Em regra, não suspende nada. | Art. 136
+! alerta | <b>Prazo para anular:</b> 4 anos nos vícios da vontade e nos atos de incapazes. Se a lei não fixar prazo, 2 anos (arts. 178 e 179).
+p Simulação é nulidade | Não é anulabilidade. Mas vale o que foi escondido, se for válido na substância e na forma.
+p Conversão | O negócio nulo pode virar outro, se tiver os requisitos dele (art. 170).
+p Abuso de direito | Exceder os limites da boa-fé ou do fim social é ato ilícito (art. 187).
+r Nulo não se cura. // Anulável, sim.
+
+= defeitos-do-negocio-juridico | vinho | alerta | Direito Civil | Defeitos do | negócio jurídico | Defeitos do negócio jurídico
+s Seis defeitos, um exemplo de cada e o prazo para anular
+a Civil: fatos e negócio jurídico
+f Código Civil, arts. 138 a 165, 171 e 178, no Planalto; Súmula 195 do STJ.
+@ 31/12/2026
+t Reconheça pelo exemplo | Defeito | O que acontece
+- Erro | A pessoa se engana sozinha: compra vidro achando que é cristal
+- Dolo | Alguém engana: o vendedor mente sobre o imóvel
+- Coação | Ameaça séria: assina por medo
+- Estado de perigo | Quer salvar a vida, e o outro sabe: hospital cobra valor absurdo
+- Lesão | Necessidade ou inexperiência: vende a casa por preço irrisório
+- Fraude contra credores | O devedor sem bens doa o que sobrou
+c olho | Estado de perigo | Exige que o outro saiba | Quem se aproveita conhece o risco de dano grave. | Art. 156
+c balanca | Lesão | Não exige | Basta a desproporção com necessidade ou inexperiência; Completar o preço evita a anulação | Art. 157
+c relogio | Prazo | 4 anos | Coação: conta de quando ela cessa; Os outros: contam da data do negócio | Art. 178
+! doc | <b>Fraude contra credores</b> se ataca com ação pauliana, e não em embargos de terceiro (Súmula 195 do STJ).
+p Doação do insolvente | Pode ser anulada mesmo que ele não soubesse que estava insolvente.
+p Fraude à execução é outra coisa | Ela acontece com processo em curso e está no CPC.
+p Todos são anuláveis | Nenhum desses seis defeitos torna o negócio nulo. A simulação, sim.
+r Perigo: o outro sabe. // Lesão: não precisa saber.
+
+= prescricao-e-decadencia | terra | relogio | Direito Civil | Prescrição | e decadência | Prescrição e decadência
+s Os prazos que mais caem, com a lei de dezembro de 2026
+a Civil: prescrição e decadência
+f Código Civil, arts. 189 a 211, com as Leis nº 15.040/2024 e nº 15.579/2026, no Planalto.
+@ 31/12/2026
+t Não confunda | Prescrição | Decadência
+- Perde a pretensão | Perde o próprio direito
+- As partes não mudam o prazo | A decadência pode ser combinada em contrato
+- Pode ser suspensa ou interrompida | Em regra, não para
+t Prazos do Código Civil | Caso | Prazo
+- Regra geral | 10 anos
+- Pensão alimentícia vencida | 2 anos
+- Reparação civil, aluguel, enriquecimento sem causa | 3 anos
+- Dívida líquida em documento e honorários | 5 anos
+- Crime sexual contra criança ou adolescente | 20 anos, a partir dos 18 da vítima
+c nao | Não corre contra | Absolutamente incapaz | Também para ausentes do país a serviço e militares em guerra. | Art. 198
+c pessoas | Não corre entre | Relações de família | Cônjuges, durante o casamento; Pais e filhos, durante o poder familiar; Tutor e tutelado | Art. 197
+c volta | Interrupção | Uma vez só | O prazo recomeça do zero. O despacho que ordena a citação é o exemplo clássico. | Art. 202
+! alerta | <b>Regra nova:</b> a Lei nº 15.579, de 9/12/2026, criou o prazo de 20 anos para a vítima de crime sexual na infância pedir indenização.
+p Pessoa com deficiência | Desde 2015, em regra a prescrição corre contra ela, porque deixou de ser absolutamente incapaz.
+p Seguro saiu do Código Civil | O prazo agora está na Lei nº 15.040/2024, a Lei do Contrato de Seguro.
+p Renúncia | Só vale depois que a prescrição se consumou.
+r Pretensão prescreve. // Direito decai.
+
+= prova-dos-fatos-juridicos | petroleo | olho | Direito Civil | Prova dos | fatos jurídicos | Prova dos fatos jurídicos
+s Como provar um negócio, do papel assinado ao print de conversa
+a Civil: prova dos fatos jurídicos
+f Código Civil, arts. 212 a 232; Código de Processo Civil, arts. 384, 411 e 422, no Planalto.
+@ 31/12/2026
+# Os cinco meios do Código Civil (art. 212) | 5
+- Confissão | Admitir o fato
+- Documento | Papel ou arquivo
+- Testemunha | Quem viu
+- Presunção | Dedução da lei ou do juiz
+- Perícia | Exame técnico
+t Quanto vale cada documento | Documento | Força
+- Escritura pública | Tem fé pública e faz prova plena
+- Contrato particular assinado | Prova a dívida entre as partes, de qualquer valor
+- Foto, áudio ou print | Prova, se a outra parte não contestar
+c doc | Ata notarial | O tabelião viu | Registra a existência de um fato; Serve para site, conversa e áudio; Evita a dúvida sobre o print | CPC, art. 384
+c pessoa | Exame de DNA recusado | Presunção | A recusa à perícia médica pode suprir a prova que se queria obter. | Arts. 231 e 232
+! lampada | <b>Testemunha vale para qualquer valor.</b> Ela completa a prova escrita (art. 227, parágrafo único).
+p Contrato particular e terceiros | Só vale contra terceiros depois do registro público.
+p Print contestado | Se a outra parte impugnar, é preciso apresentar a autenticação ou fazer perícia.
+p Recusar o DNA não é confessar | A presunção é relativa: o juiz avalia com as outras provas.
+r Print convence. // Ata notarial resiste.
+
+= obrigacoes-modalidades-e-pagamento | azul | aperto | Direito Civil | Obrigações: | tipos e pagamento | Obrigações: modalidades e pagamento
+s Solidariedade, troca de credor ou devedor e as formas de extinguir a dívida
+a Civil: obrigações
+f Código Civil, arts. 233 a 388, no Planalto.
+@ 31/12/2026
+t Dívida com vários devedores | Tipo | Quanto cada um deve
+- Divisível | Só a sua parte
+- Indivisível | Tudo, porque a coisa não se divide
+- Solidária | Tudo, porque a lei ou o contrato mandou
+c aperto | Solidariedade | Não se presume | Vem da lei ou da vontade das partes; Quem paga tudo cobra dos outros a parte de cada um | Arts. 265 e 283
+c seta | Cessão de crédito | Troca o credor | O devedor precisa ser notificado, mas não precisa concordar. | Art. 290
+c volta | Assunção de dívida | Troca o devedor | Exige consentimento expresso do credor. | Art. 299
+t Formas de extinguir além do pagamento | Nome | Ideia
+- Consignação | Depositar, porque o credor não recebe
+- Dação | Pagar com outra coisa, se o credor aceitar
+- Novação | Dívida nova no lugar da antiga
+- Compensação | Um deve ao outro, e as dívidas se abatem
+- Confusão | Credor e devedor viram a mesma pessoa
+- Remissão | O credor perdoa, e o devedor aceita
+p Escolha na alternativa | É do devedor, se o contrato não disser outra coisa.
+p Credor não é obrigado a aceitar outra coisa | Nem que ela valha mais (art. 313).
+p Alimentos não se compensam | O devedor não abate a pensão com outra dívida.
+r Trocar o credor: avisar. // Trocar o devedor: pedir.
+
+= inadimplemento-juros-e-clausula-penal | vinho | dinheiro | Direito Civil | Atraso, juros | e multa | Inadimplemento, juros legais e cláusula penal
+s O que o devedor paga quando não cumpre, já com a Lei nº 14.905/2024
+a Civil: obrigações
+f Código Civil, arts. 389 a 420, com a Lei nº 14.905/2024, no Planalto; Súmula 380 do STJ.
+@ 31/12/2026
+> A conta do atraso
+- Principal | O que se devia
+- Correção | IPCA, se nada foi combinado
+- Juros legais | Selic menos IPCA
+- Perdas e danos | O que perdeu e deixou de ganhar
+t Mora ou inadimplemento absoluto? | Situação | Efeito
+- Ainda dá para cumprir | Mora: paga com encargos
+- Não serve mais ao credor | Ele recusa e cobra perdas e danos
+c relogio | Quando começa a mora | Tem data? | Com data certa, começa no vencimento; Sem data, depende de aviso ao devedor | Art. 397
+c alerta | Cláusula penal | Tem teto | Não passa do valor da obrigação; O juiz deve reduzir se for excessiva ou se parte foi cumprida | Arts. 412 e 413
+c dinheiro | Arras ou sinal | Quem desiste perde | Quem deu perde o sinal; Quem recebeu devolve mais o equivalente | Arts. 418 e 420
+! grafico | <b>Taxa legal negativa vira zero.</b> Se a Selic ficar abaixo do IPCA no período, não há juros (art. 406, § 3º).
+p Não é mais 1% ao mês | O Código agora usa Selic menos IPCA quando o contrato não fixa juros.
+p Multa e prejuízo | Para exigir a cláusula penal não é preciso provar prejuízo.
+p Ação revisional não afasta a mora | Entrar na Justiça, sozinho, não basta (Súmula 380 do STJ).
+r Sem taxa no contrato: // Selic menos IPCA.
+
+= teoria-geral-dos-contratos | roxo | aperto | Direito Civil | Contratos: | regras gerais | Teoria geral dos contratos
+s Boa-fé, revisão, defeito escondido e fim do contrato
+a Civil: teoria geral dos contratos
+f Código Civil, arts. 421 a 480, no Planalto.
+@ 31/12/2026
+# Princípios | 4
+- Liberdade | Contratar ou não
+- Função social | Limite da liberdade
+- Boa-fé objetiva | Agir com lealdade
+- Intervenção mínima | Revisão é exceção
+t Defeito e perda da coisa | Vício redibitório | Evicção
+- Defeito oculto | Perde a coisa porque era de outro
+- Devolve ou pede abatimento | Recebe de volta o que pagou
+- 30 dias para móvel e 1 ano para imóvel | Vale até em compra em leilão
+c grafico | Onerosidade excessiva | Fato extraordinário | Contrato que dura no tempo; Prestação pesada demais; Vantagem extrema do outro; Fato imprevisível | Art. 478
+c nao | Contrato não cumprido | Você primeiro | Nos contratos com deveres dos dois lados, quem não cumpriu não pode cobrar o outro. | Art. 476
+c doc | Contrato de adesão | Dúvida ajuda quem adere | Cláusula ambígua se lê a favor do aderente; Renúncia antecipada a direito é nula | Arts. 423 e 424
+t Como o contrato acaba | Nome | Motivo
+- Distrato | Os dois querem
+- Resilição unilateral | Um quer e avisa, quando a lei permite
+- Resolução | Alguém não cumpriu ou ficou pesado demais
+p Distrato segue a forma do contrato | Se a lei exigiu escritura, o distrato também exige.
+p Contrato entre ausentes | Em regra, fecha quando a aceitação é enviada.
+p Paritário até prova em contrário | Contratos civis e empresariais se presumem equilibrados (art. 421-A).
+r Defeito oculto: // 30 dias para móvel, 1 ano para imóvel.
+
+= contratos-em-especie | verde | doc | Direito Civil | Contratos | em espécie | Contratos em espécie
+s Doação, locação, empréstimo, fiança e financiamento em uma página
+a Civil: contratos em espécie
+f Código Civil, arts. 481 a 839 e 853-A; Leis nº 8.245/1991, arts. 4º a 62, e nº 10.260/2001, no Planalto; Súmulas 214 e 332 do STJ.
+@ 31/12/2026
+t Reconheça o contrato | Contrato | Marca
+- Comodato | Empréstimo de graça de coisa que volta a mesma: um carro
+- Mútuo | Empréstimo de coisa que se gasta: dinheiro
+- Depósito | Guardar coisa móvel de outro
+- Mandato | Agir em nome de outro. A procuração é o instrumento
+- Doação | Dar por liberalidade
+c nao | Doação proibida | Dois casos nulos | Doar tudo sem reservar sustento; Doar mais do que poderia deixar em testamento | Arts. 548 e 549
+c pessoas | Venda a filho | Os outros concordam? | Sem o aval dos demais descendentes e do cônjuge, a venda é anulável. | Art. 496
+c predio | Locação urbana | Regras de ouro | Só uma garantia por contrato; O inquilino tem preferência na compra; Na separação do casal, segue com quem ficou no imóvel | Lei nº 8.245
+c escudo | Fiança | Por escrito | Sem o cônjuge, a garantia é ineficaz; O fiador não responde por aditamento que não aprovou | Súmulas 332 e 214 do STJ
+! livro | <b>Fies</b> é um fundo federal que financia curso superior pago (Lei nº 10.260/2001). As causas costumam envolver a Caixa, na Justiça Federal.
+p Locador não retoma antes do prazo | O inquilino pode sair, pagando multa proporcional.
+p Dívida de jogo | Não obriga a pagar. A exceção são as apostas permitidas por lei.
+p Doação verbal | Vale para bem móvel de pequeno valor entregue na hora.
+r Comodato volta a mesma coisa. // Mútuo volta outra igual.
+
+= contrato-de-seguro | azul | escudo | Direito Civil | Lei do Contrato | de Seguro | Contrato de seguro
+s A Lei nº 15.040/2024 vale desde dezembro de 2025 e tirou o seguro do Código Civil
+a Civil: contratos em espécie
+f Lei nº 15.040/2024, arts. 1º a 9º, 20, 21, 44, 66, 86, 115, 120, 126 e 127, no Planalto; Súmulas 609, 616 e 620 do STJ.
+@ 31/12/2026
+> Do sinistro ao pagamento
+- Avisar | O segurado comunica logo
+- Analisar | A seguradora tem até 30 dias
+- Decidir | Recusa só com motivo claro
+- Pagar | Indenização ou capital
+c relogio | Não respondeu em 30 dias? | Perde o direito de recusar | Conta da entrega de todos os documentos necessários. | Art. 86
+t Atrasou o prêmio | Parcela | Efeito
+- Única ou primeira | O contrato se resolve
+- As demais | Só suspende após aviso, com pelo menos 15 dias para pagar
+c doc | Questionário | Informar o que perguntam | Omissão de má-fé: perde a garantia; Omissão por descuido: há redução, não perda total | Art. 44
+t Prescrição | Quem cobra | Prazo
+- Segurado contra a seguradora | 1 ano, da recusa motivada
+- Beneficiário ou terceiro prejudicado | 3 anos, da ciência do fato
+! alerta | <b>Suicídio:</b> não há cobertura nos dois primeiros anos do seguro de vida. A lei proíbe recomeçar esse prazo na renovação.
+p Doença preexistente | Sem exame prévio e sem má-fé, a recusa é ilícita (Súmula 609 do STJ).
+p Cancelar sem avisar não pode | O segurado em atraso precisa ser notificado (Súmula 616 do STJ).
+p Material antigo cita o Código Civil | Os artigos 757 a 802 foram revogados.
+r Seguradora calada por 30 dias // não pode mais recusar.
+
+= moradia-financiada-e-alienacao-fiduciaria | terra | predio | Direito Civil | Moradia financiada | e atraso | Contratos de moradia e alienação fiduciária
+s O caminho entre a prestação atrasada e o leilão da casa
+a Civil: contratos imobiliários e moradia
+f Lei nº 9.514/1997, arts. 22 a 30; Leis nº 14.620/2023, arts. 8º a 10, nº 14.711/2023, art. 9º, nº 10.188/2001, art. 9º, e nº 8.004/1990, no Planalto; Tema 982 do STF; Súmula 308 do STJ.
+@ 31/12/2026
+> Alienação fiduciária: do atraso ao leilão
+- Intimação | O cartório dá 15 dias para pagar
+- Mais 30 dias | Na casa financiada, antes de averbar
+- Consolidação | O imóvel passa ao credor
+- Leilão | Em até 60 dias
+- Saída | Liminar, com 60 dias
+c dinheiro | Purgar a mora | Pagar o atrasado | Na moradia financiada, dá para salvar o contrato até a averbação da consolidação. | Art. 26-A
+c chave | Direito de preferência | Até o segundo leilão | Depois da consolidação, o devedor ainda pode comprar pelo valor da dívida e das despesas. | Art. 27, § 2º-B
+t Minha Casa, Minha Vida | Tema | Regra
+- Contrato e registro | Prioridade para o nome da mulher
+- Mulher chefe de família | Assina sem a outorga do cônjuge
+- Divórcio | Em regra, o imóvel fica com a mulher
+- Prioridade | Deficiência, pessoa idosa, criança e outros grupos
+c predio | Arrendamento residencial | PAR | Notificado e sem pagar, o arrendatário responde por esbulho, e cabe reintegração. | Lei nº 10.188, art. 9º
+c aperto | Contrato de gaveta | Risco | No SFH, a transferência pede a participação do banco. | Lei nº 8.004, art. 1º
+! balanca | <b>Leilão sem processo judicial é constitucional</b> (Tema 982 do STF). A discussão sobre abuso ainda pode ir ao juiz.
+p Hipoteca da construtora | Não atinge quem comprou o imóvel (Súmula 308 do STJ).
+p Segundo leilão | O credor pode aceitar lance menor que a dívida, mas de pelo menos metade da avaliação.
+p Hipoteca também tem via de cartório | A Lei nº 14.711/2023 permitiu a execução extrajudicial.
+r 15 dias, mais 30, // e só depois o leilão.
+
+= desistir-do-imovel-na-planta | petroleo | volta | Direito Civil | Desistir do | imóvel na planta | Distrato de imóvel na planta e de lote
+s Quanto o comprador recebe de volta e quando a culpa é da construtora
+a Civil: contratos em espécie
+f Leis nº 4.591/1964, arts. 35-A, 43-A e 67-A, e nº 6.766/1979, art. 32-A, com a Lei nº 13.786/2018, no Planalto; Súmula 543 do STJ.
+@ 31/12/2026
+t Quanto pode ser retido | Situação | Limite da multa
+- Apartamento na planta | Até 25% do que foi pago
+- Com patrimônio de afetação | Até 50% do que foi pago
+- Lote | Até 10% do valor atualizado do contrato
+c dinheiro | Também se desconta | Além da multa | Comissão de corretagem; Impostos e condomínio do período em que usou o imóvel; Taxa de uso
+c volta | Arrependimento | 7 dias | Compra em estande ou fora da sede: devolve tudo, até a corretagem. | Art. 67-A, § 10
+c relogio | Atraso na obra | Até 180 dias de tolerância | Só vale com cláusula clara e destacada; Passou disso, o comprador pode desfazer e receber tudo, com multa | Art. 43-A
+! doc | <b>Quadro-resumo:</b> o contrato precisa começar com preço, entrada, corretagem, índices e consequências do desfazimento.
+p Patrimônio de afetação | É o dinheiro da obra separado do patrimônio da construtora.
+p Culpa da construtora | A devolução é integral e imediata (Súmula 543 do STJ).
+p Contratos antigos | A Lei nº 13.786 é de dezembro de 2018. Antes dela, valem os critérios da Justiça.
+r Comprador desiste: perde parte. // Obra atrasa: recebe tudo.
+
+= responsabilidade-civil | vinho | alerta | Direito Civil | Responsabilidade | civil | Responsabilidade civil
+s Quem paga, quando a culpa importa e quais danos entram na conta
+a Civil: responsabilidade civil
+f Código Civil, arts. 186, 187, 876, 884 e 927 a 954, no Planalto; Súmulas 37, 385, 387 e 479 do STJ.
+@ 31/12/2026
+# Os quatro pressupostos | 4
+- Conduta | Fazer ou deixar de fazer
+- Culpa | Só na responsabilidade subjetiva
+- Nexo | A conduta causou o dano
+- Dano | Sem dano, não há o que reparar
+t Com culpa ou sem culpa? | Caso | Regra
+- Regra geral | Precisa de culpa
+- Atividade de risco | Sem culpa (art. 927, parágrafo único)
+- Pais, tutores, patrões e donos de hotel | Sem culpa, pelos atos dos outros
+- Dono de animal | Responde, salvo culpa da vítima ou força maior
+- Coisa que cai do prédio | Responde quem habita
+c dinheiro | Danos que se somam | Material, moral e estético | O material inclui o que perdeu e o que deixou de ganhar; O estético soma com o moral | Súmulas 37 e 387 do STJ
+c pessoa | Incapaz também paga | Depois dos responsáveis | Só se eles não puderem, com valor justo e sem tirar o necessário. | Art. 928
+c balanca | Civil e penal | Independentes | Se o juiz criminal decidiu que o fato não existiu ou quem foi o autor, isso não se rediscute. | Art. 935
+! grafico | <b>Culpa da vítima:</b> se for exclusiva, afasta o dever. Se for concorrente, reduz a indenização (art. 945).
+p Pai não cobra do filho | Quem paga pelo descendente incapaz não tem direito de regresso.
+p Nome já estava sujo | Nova inscrição irregular não gera dano moral, só o cancelamento (Súmula 385 do STJ).
+p Banco e golpe de terceiro | Fraude nas operações é risco do negócio (Súmula 479 do STJ).
+r Conduta, nexo e dano, sempre. // Culpa, nem sempre.
+
+= posse-e-conflitos-fundiarios | terra | chave | Direito Civil | Posse e | sua proteção | Posse
+s Possuidor, detentor, ações possessórias e despejo coletivo
+a Civil: posse
+f Código Civil, arts. 1.196 a 1.224; Código de Processo Civil, arts. 554 a 565, no Planalto; Resolução nº 510/2023 do CNJ; Súmula 619 do STJ.
+@ 31/12/2026
+t Qual ação usar | O que houve | Ação
+- Perdeu a posse (esbulho) | Reintegração
+- Está sendo perturbado (turbação) | Manutenção
+- Tem medo de perder (ameaça) | Interdito proibitório
+t Boa-fé e má-fé | Item | Boa-fé | Má-fé
+- Frutos colhidos | Fica com eles | Devolve
+- Benfeitoria necessária | Recebe e pode reter | Recebe, mas não retém
+- Benfeitoria útil | Recebe e pode reter | Não recebe
+- Benfeitoria de luxo | Retira, se não estragar | Não retira
+c pessoa | Detentor não é possuidor | Caseiro | Conserva a posse em nome de outro e segue ordens. | Art. 1.198
+c nao | Bem público ocupado | Mera detenção | Não há retenção nem indenização por benfeitoria. | Súmula 619 do STJ
+c pessoas | Conflito coletivo | Mediação primeiro | Ocupação com mais de ano e dia: audiência antes da liminar; Defensoria é intimada quando há pessoas pobres; Comissões fazem visita técnica | CPC, arts. 554 e 565
+! escudo | <b>Desforço imediato:</b> o possuidor pode se defender com a própria força, se agir logo e sem exagero (art. 1.210, § 1º).
+p Alegar propriedade não resolve | A ação possessória discute posse, e não quem é o dono.
+p Ações se trocam | Pedir manutenção no lugar de reintegração não anula o processo.
+p Mais de ano e dia | Muda o rito e a liminar, mas a ação continua sendo possessória.
+r Perdeu: reintegração. Perturbou: manutenção. // Ameaçou: interdito.
+
+= propriedade-e-usucapiao | verde | predio | Direito Civil | Propriedade | e usucapião | Propriedade e usucapião
+s Os prazos de cada usucapião e o que não se pode usucapir
+a Civil: propriedade e usucapião
+f Código Civil, arts. 1.228 a 1.248; Constituição, arts. 183, 191 e 231; ADCT, art. 68; Leis nº 10.257/2001, art. 10, e nº 6.015/1973, art. 216-A, no Planalto.
+@ 31/12/2026
+t Usucapião de imóvel | Tipo | Prazo | O que mais exige
+- Extraordinária | 15 anos | Nem título nem boa-fé
+- Extraordinária com moradia ou obra | 10 anos | Morar ou produzir
+- Ordinária | 10 anos | Justo título e boa-fé
+- Especial urbana | 5 anos | Até 250 m², moradia, sem outro imóvel
+- Especial rural | 5 anos | Até 50 hectares, moradia e trabalho
+- Familiar | 2 anos | Até 250 m², ex que abandonou o lar
+- Coletiva urbana | 5 anos | Núcleo informal, menos de 250 m² por possuidor
+c doc | No cartório | Com advogado | Ata notarial com o tempo de posse; Planta e memorial | Lei nº 6.015, art. 216-A
+c pessoas | Posse-trabalho | Mais de 5 anos | Muitas pessoas, em área extensa e de boa-fé, com obras relevantes. O juiz fixa indenização ao dono. | Art. 1.228, § 4º
+c escudo | Terras com regra própria | Fora da usucapião | Quilombo: propriedade definitiva e título do Estado; Terra indígena: bem da União, com posse permanente do povo
+! nao | <b>Imóvel público não se usucape</b>, nem o urbano nem o rural.
+p Sem registro, não é dono | O imóvel entre vivos só se transfere com o registro.
+p Usucapião familiar | Exige que o imóvel seja dividido com o ex que saiu de casa.
+p Prazo para, sim | As causas que impedem a prescrição também valem para a usucapião.
+r 15, 10, 5 e 2: // quanto mais social, mais curto.
+
+= vizinhanca-condominio-e-laje | azul | empresa | Direito Civil | Vizinhança, | condomínio e laje | Vizinhança, condomínio e direito de laje
+s Regras para quem divide parede, prédio ou telhado
+a Civil: propriedade e usucapião
+f Código Civil, arts. 1.277 a 1.313, 1.314 a 1.358-U e 1.510-A a 1.510-E, no Planalto; Tema 949 do STJ.
+@ 31/12/2026
+t Formas de dividir um imóvel | Forma | Ideia
+- Condomínio geral | Todos são donos de uma fração do todo
+- Edilício | Apartamento é de cada um, e o corredor é de todos
+- De lotes | Cada lote é de um dono, e as vias internas são comuns
+- Multipropriedade | Cada dono usa o imóvel em um período do ano
+c predio | Direito de laje | Casa em cima, matrícula própria | O dono da base cede a parte de cima ou de baixo; Cada um paga os seus tributos; O dono da laje não vira dono do solo | Art. 1.510-A
+c nao | Vizinhança | Três proteções | Segurança; Sossego; Saúde | Art. 1.277
+c dinheiro | Taxa de condomínio | Atrasou | Multa de até 2%; Juros do contrato ou os legais; Cobrança prescreve em 5 anos | Art. 1.336 e Tema 949 do STJ
+! alerta | <b>Morador que perturba sempre:</b> a assembleia pode aplicar multa bem maior, e quem compra a unidade responde pelos débitos do vendedor.
+p Vaga de garagem | Não pode ser vendida nem alugada a estranhos, salvo se a convenção autorizar.
+p Laje não é condomínio edilício | São direitos diferentes, mesmo no mesmo terreno.
+p Multipropriedade não acaba sozinha | Mesmo que uma pessoa compre todas as frações de tempo.
+r Laje tem dono, matrícula // e imposto próprios.
+
+= direitos-reais-sobre-coisa-alheia | roxo | chave | Direito Civil | Direitos reais | em coisa alheia | Direitos reais sobre coisa alheia
+s Usar, morar, construir ou garantir com o que é de outra pessoa
+a Civil: direitos reais sobre coisa alheia
+f Código Civil, arts. 1.225, 1.369 a 1.510 e 2.038; Lei nº 6.015/1973, art. 216-B, no Planalto; Súmula 239 do STJ.
+@ 31/12/2026
+t Usar o que é do outro | Direito | O que permite
+- Superfície | Construir ou plantar em terreno alheio, por tempo certo
+- Servidão | Um prédio serve ao outro: passagem
+- Usufruto | Usar e colher os frutos
+- Uso | Usar conforme a necessidade da família
+- Habitação | Só morar, sem alugar nem emprestar
+t Garantias reais | Garantia | Sobre o quê
+- Penhor | Em regra, coisa móvel
+- Hipoteca | Em regra, imóvel, que fica com o devedor
+- Anticrese | Imóvel entregue, e o credor recebe os frutos
+c doc | Promessa de compra | Pagou tudo e não recebeu a escritura? | Adjudicação compulsória na Justiça ou no cartório; Não depende do registro da promessa | Súmula 239 do STJ
+c predio | Viúvo ou viúva | Direito de habitação | Continua na casa da família, em qualquer regime de bens, se for o único imóvel residencial a inventariar. | Art. 1.831
+! nao | <b>Pacto comissório é nulo:</b> o credor não pode combinar que ficará com o bem se a dívida não for paga (art. 1.428).
+p Enfiteuse nova é proibida | As antigas continuam. Terrenos de marinha têm lei própria.
+p Usufruto acaba com a morte | Ele não passa aos herdeiros do usufrutuário.
+p Depois do vencimento, pode | O devedor pode entregar a coisa como pagamento.
+r Usufruto usa e colhe. // Habitação só mora.
+
+= regularizacao-fundiaria-e-registros | petroleo | doc | Direito Civil | Reurb e registro | de imóveis | Regularização fundiária e registros públicos
+s Como o morador de núcleo informal chega ao título
+a Civil: regularização fundiária e registros
+f Lei nº 13.465/2017, arts. 9º a 35; Lei nº 6.015/1973, arts. 167, 172 e 176; Lei nº 14.382/2022, no Planalto.
+@ 31/12/2026
+t Duas modalidades | Reurb-S | Reurb-E
+- Interesse social | Interesse específico
+- Baixa renda, na maioria | Os demais ocupantes
+- Registro sem custas nem emolumentos | Os interessados pagam
+t Dois títulos diferentes | Legitimação fundiária | Legitimação de posse
+- Dá a propriedade direto | Reconhece a posse
+- Área pública ou privada | Só área privada
+- Núcleo existente em 22/12/2016 | Vira propriedade 5 anos após o registro
+> O caminho da Reurb
+- Pedido | Morador, associação, Município ou Defensoria
+- Notificação | Donos e vizinhos têm 30 dias
+- Projeto | Ruas, lotes e infraestrutura
+- Registro | O cartório abre as matrículas
+c doc | Matrícula | A identidade do imóvel | Cada imóvel tem a sua; Registro: cria ou transfere direito; Averbação: anota mudanças
+c nuvem | Registro eletrônico | Serp | Sistema que liga os cartórios do país pela internet. | Lei nº 14.382
+p Legitimação fundiária é aquisição originária | O imóvel chega livre dos problemas do antigo dono.
+p Legitimação de posse em área pública | Não cabe.
+p Só escritura não basta | Sem o registro, o direito real não nasce.
+r Fundiária dá a propriedade. // De posse, só depois de 5 anos.
+
+= direito-das-familias-principios | vinho | pessoas | Direito Civil | Famílias: | princípios | Princípios do Direito das Famílias
+s Não existe um modelo único, e todas as formas têm proteção
+a Civil: princípios do direito das famílias
+f Constituição, arts. 226 a 230; Código Civil, arts. 1.511, 1.565 e 1.596, no Planalto; ADPF 132 e Tema 622 do STF. Síntese nossa da doutrina.
+@ 31/12/2026
+# Princípios | 6
+- Dignidade | A família existe para as pessoas
+- Igualdade | Entre cônjuges e entre filhos
+- Pluralidade | Muitas formas de família
+- Afetividade | O cuidado cria vínculo
+- Solidariedade | Um ampara o outro
+- Melhor interesse | A criança vem primeiro
+t Formas de família | Nome | Quem forma
+- Matrimonial | Casamento
+- Convivencial | União estável
+- Monoparental | Um dos pais e os filhos
+- Anaparental | Parentes sem os pais, como irmãos
+- Recomposta | Casal com filhos de outras uniões
+- Multiparental | Mais de um pai ou mais de uma mãe
+c balanca | Filhos iguais | Sem distinção | De casamento ou não, ou por adoção: os mesmos direitos. Rótulos são proibidos. | Constituição, art. 227, § 6º
+c pessoa | Gênero e raça | Olhar o cuidado | Trabalho doméstico não pago tem valor; Muitas casas são chefiadas por mulheres; O juiz deve ver essa desigualdade
+! escudo | <b>Paternidade responsável:</b> o planejamento familiar é livre, e o Estado deve dar meios, sem coagir (Constituição, art. 226, § 7º).
+p Família homoafetiva | É entidade familiar desde 2011, por decisão do STF.
+p Lista da Constituição é aberta | As formas citadas no art. 226 são exemplos.
+p Afeto não apaga o biológico | Os dois vínculos podem existir juntos (Tema 622 do STF).
+r Família não é forma. // É cuidado com direitos.
+
+= casamento-e-divorcio | azul | aperto | Direito Civil | Casamento | e divórcio | Casamento e divórcio
+s Quem pode casar, o que anula e como termina
+a Civil: casamento
+f Código Civil, arts. 1.511 a 1.582; Constituição, art. 226, § 6º, no Planalto; Tema 1.053 do STF; Resoluções nº 175/2013, nº 35/2007 e nº 571/2024 do CNJ.
+@ 31/12/2026
+t Impedimento ou causa suspensiva? | Impedimento | Causa suspensiva
+- Não podem casar | Não devem casar
+- Pais e filhos, irmãos, pessoa já casada | Viúvo com filho, antes de partilhar os bens
+- O casamento é nulo | Vale, com separação obrigatória de bens
+c nao | Idade mínima | 16 anos, sem exceção | De 16 a 18, com autorização dos pais. Antes disso, nunca, nem por gravidez. | Arts. 1.517 e 1.520
+c alerta | Anulável | Os casos comuns | Menor sem autorização; Erro essencial ou coação; Incapaz de consentir | Art. 1.550
+c check | Mesmo sexo | Direito garantido | O cartório não pode recusar o casamento nem a conversão da união estável. | CNJ, Resolução nº 175
+> Divórcio
+- Direto | Sem separação antes e sem prazo
+- Sem culpa | Ninguém precisa explicar o motivo
+- Sem partilha | Os bens podem ficar para depois
+- No cartório | Se houver acordo e advogado ou defensor
+! doc | <b>Casal com filho menor:</b> o divórcio em cartório é possível se guarda, visitas e alimentos já foram resolvidos na Justiça (CNJ, Resolução nº 571/2024).
+p Separação judicial acabou | Quem já estava separado mantém esse estado civil (Tema 1.053 do STF).
+p Pessoa com deficiência pode casar | Ela manifesta a vontade, por si ou por seu responsável ou curador.
+p Primos podem casar | O impedimento vai até o terceiro grau. Primo é parente de quarto grau.
+r Divórcio: sem prazo, // sem culpa e sem partilha prévia.
+
+= regimes-de-bens | verde | dinheiro | Direito Civil | Regimes | de bens | Regimes de bens
+s O que é de um, o que é dos dois e quando a lei escolhe pelo casal
+a Civil: casamento; Civil: união estável
+f Código Civil, arts. 1.639 a 1.688, no Planalto; Tema 1.236 do STF; Súmula 655 do STJ.
+@ 31/12/2026
+t Os regimes | Regime | O que se divide
+- Comunhão parcial | O que foi comprado durante o casamento
+- Comunhão universal | Quase tudo, de antes e de depois
+- Separação convencional | Nada
+- Participação final nos aquestos | No fim, metade do que o casal adquiriu pagando
+c check | Sem escolha? | Comunhão parcial | Vale também para a união estável sem contrato. | Arts. 1.640 e 1.725
+c nao | Fora da comunhão parcial | Fica de cada um | O que já tinha; Herança e doação; Bens de uso pessoal; Salário, enquanto rendimento | Art. 1.659
+c alerta | Separação obrigatória | A lei impõe | Maior de 70 anos; Quem casou com causa suspensiva; Quem precisou do juiz para casar | Art. 1.641
+c doc | Mudar o regime | Com o juiz | Pedido dos dois, com motivo, sem prejudicar terceiros. | Art. 1.639, § 2º
+! aperto | <b>Maior de 70 anos</b> pode afastar a separação obrigatória por escritura pública (Tema 1.236 do STF). Sem escritura, na união estável, divide-se o que foi comprado com esforço comum provado (Súmula 655 do STJ).
+p Pacto antenupcial | Exige escritura pública e só vale se houver casamento.
+p Vender imóvel sem o cônjuge | Só no regime da separação absoluta. Também vale para fiança e aval.
+p Prêmio de loteria | Entra na comunhão parcial, porque é fato eventual.
+r Herança não divide. // Loteria divide.
+
+= uniao-estavel | petroleo | pessoas | Direito Civil | União | estável | União estável
+s Sem papel também é família: requisitos, prova e efeitos
+a Civil: união estável
+f Código Civil, arts. 1.723 a 1.727; Lei nº 6.015/1973, arts. 70-A e 94-A, no Planalto; Temas 498, 526, 529 e 809 do STF.
+@ 31/12/2026
+# Os requisitos | 4
+- Pública | Os outros sabem
+- Contínua | Sem idas e vindas
+- Duradoura | A lei não fixa tempo
+- Objetivo de família | Vida em comum como família
+t Igual ou diferente do casamento? | Tema | União estável
+- Herança | Igual à do cônjuge
+- Bens, sem contrato | Comunhão parcial
+- Alimentos | Tem direito
+- Pensão por morte | Tem direito
+- Estado civil | Não muda sozinha
+c doc | Como provar | Vários meios | Escritura ou termo no cartório; Conta conjunta; Filhos em comum; Testemunhas
+c seta | Virar casamento | Direto no cartório | Sem autorização do juiz e sem cerimônia. | Lei nº 6.015, art. 70-A
+c nao | Duas uniões ao mesmo tempo | O STF não reconhece | A primeira impede a segunda, até para pensão. | Tema 529 do STF
+! check | <b>Casado, mas separado de fato,</b> pode ter união estável (art. 1.723, § 1º).
+p Morar junto não é obrigatório | A lei não pede o mesmo teto.
+p Namoro não é união estável | Falta a família já formada, e não só planejada.
+p Concubinato | É a relação de quem está impedido de casar. Não gera pensão por morte (Tema 526 do STF).
+r Pública, contínua, duradoura // e com intenção de família.
+
+= filiacao-e-adocao | roxo | pessoas | Direito Civil | Filiação | e adoção | Filiação, reconhecimento e adoção
+s Biológica, de afeto ou por adoção: todos os filhos são iguais
+a Civil: filiação e parentesco
+f Código Civil, arts. 1.591 a 1.617; Leis nº 8.560/1992 e nº 8.069/1990, arts. 19-A e 39 a 52, no Planalto; Tema 622 do STF; Súmulas 277 e 301 do STJ.
+@ 31/12/2026
+c doc | Reconhecer um filho | Irrevogável | No registro de nascimento; Por escritura ou escrito particular; Por testamento; Diante do juiz | Art. 1.609
+c olho | DNA recusado | Presume a paternidade | A presunção é relativa; Pai falecido ou sumido: exame em parentes | Lei nº 8.560
+c aperto | Pai de afeto e pai biológico | Podem ser os dois | Com todos os efeitos: nome, alimentos e herança. | Tema 622 do STF
+t Adoção | Tema | Regra
+- Quem adota | Maior de 18, com 16 anos a mais que o adotado
+- Quem não pode | Avós e irmãos do adotando
+- Adotado com mais de 12 anos | Precisa concordar
+- Estágio de convivência | Até 90 dias, em regra
+- Efeito | Irrevogável e com todos os direitos de filho
+c escudo | Entrega voluntária | Não é crime | A gestante que deseja entregar o filho é ouvida e encaminhada à Justiça da Infância, com sigilo. | ECA, art. 19-A
+! seta | <b>Adoção internacional</b> olha onde o adotante mora, e não a nacionalidade. Vem depois de esgotada a busca no Brasil.
+p Contar graus | Irmão é segundo grau. Tio e sobrinho, terceiro. Primo, quarto.
+p Filho maior | Só pode ser reconhecido se concordar.
+p Alimentos na investigação | São devidos desde a citação (Súmula 277 do STJ).
+r Filho é filho, // sem adjetivo.
+
+= poder-familiar-e-guarda | terra | escudo | Direito Civil | Poder familiar | e guarda | Poder familiar, guarda e convivência
+s Guarda compartilhada é a regra, menos quando há risco de violência
+a Civil: poder familiar e guarda
+f Código Civil, arts. 1.583 a 1.590 e 1.630 a 1.638; Lei nº 12.318/2010, arts. 2º a 6º, no Planalto.
+@ 31/12/2026
+t Guarda | Compartilhada | Unilateral
+- Os dois decidem juntos | Um decide, o outro supervisiona
+- Convivência equilibrada | Direito de visitas
+- É a regra, mesmo sem acordo | Exceção
+c nao | Quando não há compartilhada | Duas exceções | Um dos pais diz que não quer a guarda; Há elementos de risco de violência doméstica ou familiar | Art. 1.584, § 2º
+t Suspender ou perder o poder familiar | Suspensão | Perda
+- Abuso de autoridade ou ruína dos bens do filho | Castigo imoderado ou abandono
+- Condenação a mais de 2 anos de prisão | Feminicídio ou lesão grave contra o outro titular ou o filho
+- Pode ser temporária | Sempre por decisão do juiz
+c alerta | Alienação parental | Interferir para afastar | Falar mal do outro para a criança; Dificultar o contato; Esconder informações de saúde e escola | Lei nº 12.318, art. 2º
+c balanca | O que o juiz pode fazer | Da advertência à troca de guarda | Ampliar a convivência; Multa; Acompanhamento psicológico | Art. 6º
+! pessoas | <b>Avós também têm direito de convivência,</b> conforme o interesse da criança (art. 1.589, parágrafo único).
+p Suspender o poder familiar por alienação | Essa medida saiu da lei em 2022.
+p Guarda compartilhada não acaba com a pensão | Cada um contribui conforme o que pode.
+p Pobreza não tira o filho | A falta de recursos, sozinha, não autoriza a perda do poder familiar (ECA, art. 23).
+r Compartilhada é a regra. // Risco de violência é o limite.
+
+= alimentos | verde | dinheiro | Direito Civil | Pensão | alimentícia | Alimentos
+s Quem deve, quanto, até quando e o que acontece com quem não paga
+a Civil: alimentos
+f Código Civil, arts. 1.694 a 1.710; Lei nº 11.804/2008; Código de Processo Civil, art. 528, no Planalto; Decreto nº 9.176/2017; Súmulas 309, 358, 596 e 621 do STJ.
+@ 31/12/2026
+# A conta da pensão | 3
+- Necessidade | De quem pede
+- Possibilidade | De quem paga
+- Proporção | O justo entre os dois
+c pessoas | Quem deve primeiro | Ordem | Pais e filhos, um ao outro; Avós, só no que faltar; Depois, irmãos | Arts. 1.696 e 1.697
+c pessoa | Gravidez | Alimentos gravídicos | Bastam indícios da paternidade; Viram pensão do filho quando ele nasce | Lei nº 11.804
+> Não pagou? Rito da prisão
+- Intimação | 3 dias para pagar, provar ou justificar
+- Protesto | O nome vai a protesto
+- Prisão | De 1 a 3 meses, em regime fechado
+- Dívida | Continua existindo
+c alvo | Até quando | Os 18 não encerram sozinhos | O cancelamento depende de decisão do juiz, com defesa do filho. | Súmula 358 do STJ
+c seta | Pai ou mãe no exterior | Convenções internacionais | Autoridades centrais enviam e recebem os pedidos. A DPU atua para quem precisa. | Decreto nº 9.176
+! relogio | <b>Prisão só pela dívida recente:</b> as 3 parcelas antes da ação e as que vencerem no processo (Súmula 309 do STJ). O resto se cobra por penhora.
+p Não se renuncia | É a regra do art. 1.707. Entre ex-cônjuges, a Justiça tem aceitado a renúncia feita no divórcio.
+p Revisão volta à citação | O novo valor retroage, sem devolver o que já foi pago (Súmula 621 do STJ).
+p Avós não são segunda opção automática | Antes, prova-se que os pais não podem pagar tudo.
+r Quem precisa, quem pode // e quanto é justo.
+
+= subtracao-internacional-de-criancas | azul | seta | Direito Civil | Subtração internacional | de crianças | Subtração internacional de crianças: Convenção da Haia
+s Quando a criança deve voltar ao país onde morava e quando pode ficar
+a Civil: LINDB e conflito de normas
+f Decreto nº 3.413/2000 (Convenção da Haia de 1980), arts. 3º, 4º, 7º, 12, 13, 20 e 21, no Planalto; ADIs 4.245 e 7.686 do STF.
+@ 31/12/2026
+> Como funciona o pedido
+- Retirada ilícita | Violou o direito de guarda do país de origem
+- Autoridade Central | Recebe o pedido e tenta acordo
+- Justiça Federal | Decide o retorno
+- Retorno | Ao país da residência habitual
+# O que olhar primeiro | 3
+- Idade | A Convenção só vale até os 16 anos
+- Residência habitual | Onde a criança vivia antes
+- Tempo | Menos de 1 ano: retorno imediato
+t Quando o retorno pode ser negado | Exceção | Artigo
+- Passou 1 ano e a criança já se integrou | 12
+- Quem pede não exercia a guarda ou concordou | 13
+- Risco grave, físico ou psíquico | 13
+- A criança se opõe e tem maturidade | 13
+- Contraria direitos humanos fundamentais | 20
+c escudo | Violência doméstica | É risco grave | Vale mesmo que a vítima seja só a mãe; Bastam indícios objetivos e concretos | STF, ADIs 4.245 e 7.686
+c aperto | Defensoria | Dos dois lados | Pode defender quem trouxe a criança; Pode orientar quem pede a volta ou a visita
+! balanca | <b>Devolver não é decidir a guarda.</b> Quem julga a guarda é o país da residência habitual (art. 19).
+p Não é crime, aqui | A Convenção trata dos efeitos civis.
+p Guarda concedida no Brasil | Sozinha, não impede o retorno (art. 17).
+p Nacionalidade não decide | Ser brasileira não impede a volta da criança.
+r A regra é voltar. // O risco grave é a exceção.
+
+= sucessao-em-geral | terra | doc | Direito Civil | Herança: | regras gerais | Sucessão em geral
+s O que acontece no minuto da morte e quem pode ser excluído
+a Civil: sucessão em geral
+f Código Civil, arts. 1.784 a 1.828 e 1.961 a 1.965, no Planalto.
+@ 31/12/2026
+> Da morte à partilha
+- Morte | A herança já passa aos herdeiros
+- Aceitar | Expressa ou por atitude
+- Inventário | Reúne bens e dívidas
+- Partilha | Cada um recebe a sua parte
+c check | Aceitação | Tudo ou nada | Não se aceita só uma parte nem com condição. | Art. 1.808
+c nao | Renúncia | Forma solene | Escritura pública ou termo no processo. Não vale por conversa. | Art. 1.806
+t Quem fica de fora | Indignidade | Deserdação
+- Vem da lei | Vem do testamento
+- Atinge qualquer herdeiro ou legatário | Só herdeiro necessário
+- Matar ou tentar matar, caluniar, impedir testamento | Essas causas e outras, como desamparo na doença grave
+c alerta | Condenação penal definitiva | Exclusão imediata | Não precisa mais de outra ação civil. | Art. 1.815-A
+c predio | Sem herdeiros | Jacente e vacante | Um ano após o primeiro edital: vacante; 5 anos após a morte: vai para o Município ou o Distrito Federal | Arts. 1.819 a 1.822
+c nuvem | Herança digital | Sem lei própria | Contas com valor econômico tendem a entrar no inventário. Mensagens e vida privada geram debate.
+! dinheiro | <b>Dívida não passa do valor da herança.</b> O herdeiro não paga com o próprio dinheiro.
+p Filhos do indigno herdam | Como se ele tivesse morrido antes. Os do renunciante, em regra, não.
+p Lei aplicável | É a da data da morte, e não a do inventário.
+p Ceder a herança | Exige escritura pública.
+r Morreu, transmitiu. // O inventário só organiza.
+
+= sucessao-legitima | vinho | pessoas | Direito Civil | Quem herda | sem testamento | Sucessão legítima
+s A ordem da lei e a parte do cônjuge ou companheiro
+a Civil: sucessão legítima
+f Código Civil, arts. 1.829 a 1.856, no Planalto; Temas 498, 622 e 809 do STF.
+@ 31/12/2026
+> A ordem de chamada
+- 1º | Descendentes, com o cônjuge
+- 2º | Ascendentes, com o cônjuge
+- 3º | Cônjuge sozinho
+- 4º | Colaterais até o 4º grau
+t O viúvo herda com os filhos? | Regime | Herda?
+- Comunhão universal | Não
+- Separação obrigatória | Não
+- Comunhão parcial | Só dos bens particulares
+- Separação convencional | Sim
+t O viúvo com os pais do falecido | Quem está vivo | Parte do viúvo
+- Pai e mãe | Um terço
+- Só um deles, ou só avós | Metade
+c aperto | Companheiro | Igual ao cônjuge | O STF derrubou a regra que dava menos a ele. | Temas 498 e 809
+c balanca | Legítima | Metade é intocável | Descendentes, ascendentes e cônjuge são herdeiros necessários. | Arts. 1.845 e 1.846
+c seta | Representação | O neto no lugar do pai | Na linha reta, só para baixo; Entre colaterais, só filhos de irmãos | Arts. 1.851 a 1.853
+! check | <b>Quarta parte garantida:</b> o viúvo que é pai ou mãe de todos os filhos do falecido recebe pelo menos um quarto (art. 1.832).
+p Meação não é herança | A metade do casal sai antes. Só o resto se divide entre os herdeiros.
+p Mais de um pai ou mãe | O filho herda de todos (Tema 622 do STF).
+p Irmão não é herdeiro necessário | Um testamento pode deixá-lo sem nada.
+r Primeiro a meação, // depois a herança.
+
+= testamento-e-inventario | roxo | doc | Direito Civil | Testamento | e inventário | Testamento, inventário e partilha
+s Formas de testar, limites e o inventário no cartório
+a Civil: testamento e inventário
+f Código Civil, arts. 1.857 a 2.027; Código de Processo Civil, arts. 610 e 611, no Planalto; Resoluções nº 35/2007 e nº 571/2024 do CNJ.
+@ 31/12/2026
+t Testamentos comuns | Forma | Quem faz | Testemunhas
+- Público | O tabelião escreve | 2
+- Cerrado | O testador escreve, e o tabelião aprova | 2
+- Particular | O testador, à mão ou no computador | 3
+c pessoa | Quem pode testar | A partir dos 16 | É ato pessoal e pode ser mudado a qualquer tempo. | Arts. 1.858 e 1.860
+c nao | Limite | Metade disponível | Havendo herdeiro necessário, só metade é livre. O excesso é reduzido, e não anula tudo. | Arts. 1.846 e 1.967
+c doc | Codicilo | Pequenos desejos | Enterro, esmolas e objetos de pouco valor. Escrito, datado e assinado. | Art. 1.881
+t Inventário no cartório | Exigência | Detalhe
+- Todos de acordo | Se há briga, vai ao juiz
+- Advogado ou defensor público | Presença obrigatória
+- Herdeiro menor ou incapaz | Parte ideal em cada bem e aval do Ministério Público
+- Testamento | Pode, com autorização do juiz
+c volta | Colação | Trazer as doações | O filho que recebeu doação em vida informa o valor, para igualar as partes. | Art. 2.002
+! alerta | <b>Sonegar bens:</b> o herdeiro que esconde perde o direito sobre o que escondeu (art. 1.992).
+p Rompimento | Surgiu descendente que o testador não tinha ou não conhecia: o testamento cai inteiro.
+p Prazo do inventário | Deve começar em 2 meses da morte. O atraso pode gerar multa do imposto estadual.
+p Impugnar o testamento | São 5 anos, a partir do registro.
+r Metade é livre. // Metade é da família.
