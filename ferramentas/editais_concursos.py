@@ -4,7 +4,7 @@ Para um concurso novo: gere o JSON a partir do PDF oficial, preencha um dicioná
 import hashlib, json, os
 from html import escape as e
 
-from temas import assuntos_do_topico
+from temas import BANCAS, assuntos_do_topico
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 
@@ -198,10 +198,11 @@ def _disciplina(c, cargo, d, i, ias):
         <ul class="ed-l">{itens}</ul></details>"""
 
 def corpo_cargo(c, cargo):
+    assert c["banca"] in BANCAS, f"Banca {c['banca']} não está em BANCAS (temas.py)"
     ds = disciplinas(c, cargo); maior = max(d["q"] * _peso(cargo, d) for d in ds); ntop = sum(len(d["topicos"]) for d in ds)
     objetiva = sum(d["q"] * _peso(cargo, d) for d in ds); nq = sum(d["q"] for d in ds)
     todos = sorted({a for d in ds for t in d["topicos"] for a in t["a"]}); ias = {a: i for i, a in enumerate(todos)}
-    dados = dict(id=cargo["id"], url=f"{c['slug']}/{cargo['slug']}", a=todos, prova=c["prova"], corte=cargo["corte"], peso=cargo["peso"], objetiva=objetiva,
+    dados = dict(id=cargo["id"], url=f"{c['slug']}/{cargo['slug']}", banca=c["banca"], a=todos, prova=c["prova"], corte=cargo["corte"], peso=cargo["peso"], objetiva=objetiva,
                  d=[dict(n=d["nome"], q=d["q"], m=d["mod"]) for d in ds])
     vagas = "".join(f"<tr><td>{e(v[0])}</td><td>{v[1]}</td><td>{v[2]}</td><td>{v[3]}</td></tr>" for v in cargo["vagas"])
     ordem = sorted(ds, key=lambda d: -d["q"] * _peso(cargo, d))
@@ -240,10 +241,12 @@ def corpo_cargo(c, cargo):
         <ul class="ed-pts">{pontos}</ul></section>
 
       <section class="ed-sec" id="edital"><h2>Edital completo, com análise</h2><p>São {ntop} tópicos com o texto oficial do conteúdo programático. Abra uma disciplina, leia a análise e marque cada tópico estudado. Ao lado, o botão Resolver abre as questões daquele tópico. Conforme você responde, a barra do tópico, a da disciplina e a do edital vão enchendo.</p>
+        <div class="ed-banca"><p><b>Questões da banca: {c['banca']}</b><span>Só entram aqui provas reais da {c['banca']} e inéditas escritas no padrão dela.</span></p>
+          <div class="ed-origem" role="group" aria-label="Tipo de questão"><button type="button" data-o="" aria-pressed="true">Todas</button><button type="button" data-o="prova" aria-pressed="false">Provas reais</button><button type="button" data-o="inedita" aria-pressed="false">Inéditas</button></div></div>
         <div class="ed-filtro" role="group" aria-label="Mostrar tópicos"><button type="button" data-f="" aria-pressed="true">Todos</button><button type="button" data-f="falta" aria-pressed="false">Falta estudar</button><button type="button" data-f="revisar" aria-pressed="false">Revisar hoje</button><button type="button" data-f="fraco" aria-pressed="false">Errei mais</button></div>
         <p class="ed-vazio" hidden>Nenhum tópico neste filtro.</p>
         {blocos}
-        <p class="ed-nota">O banco cresce aos poucos. Questões novas aparecem sozinhas nos tópicos que cobram o assunto. A mesma questão pode valer para mais de um tópico, mas conta uma vez só no total.</p></section>
+        <p class="ed-nota">O banco cresce aos poucos. Questões novas da {c['banca']} aparecem sozinhas nos tópicos que cobram o assunto. A mesma questão pode valer para mais de um tópico, mas conta uma vez só no total.</p></section>
 
       <section class="ed-sec"><h2>{e(cargo['disc']['titulo'])}</h2><p>{cargo['disc']['texto']}</p><ol class="ed-ps">{''.join(f'<li>{e(x)}</li>' for x in cargo['disc']['passos'])}</ol></section>
 

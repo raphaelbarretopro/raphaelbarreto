@@ -14,7 +14,7 @@
   const curta = (d) => d.slice(8) + "/" + d.slice(5, 7), pct = (a, b) => b ? Math.round(a / b * 100) : 0;
   const pl = (n, um, varios) => `${n.toLocaleString("pt-BR")} ${n === 1 ? um : varios}`;
   const ler = () => { try { const x = JSON.parse(localStorage.getItem(CHAVE)); if (x && x.t && x.log) return x; } catch (e) {} return { t: {}, log: {} }; };
-  let E = ler(), filtro = "", banco = null, feitas = {}, falhou = false;
+  let E = ler(), filtro = "", origem = "", banco = null, feitas = {}, falhou = false;
   const salvar = () => { try { localStorage.setItem(CHAVE, JSON.stringify(E)); } catch (e) { if (!falhou) { falhou = true; toast && toast("Este navegador não deixou guardar seu progresso."); } } };
   const registrar = (i, n) => { const l = E.log[hoje()] = E.log[hoje()] || [0, 0, 0, 0]; l[i] = Math.max(0, l[i] + n); };
 
@@ -22,15 +22,21 @@
   const D = C.d.map((d, i) => ({ ...d, i, ts: T.filter(t => t.d === i), el: $(`.ed-d[data-d="${i}"]`), p: d.m === "e" ? C.peso : 1 }));
   const V = (id) => E.t[id] || {}, paraRevisar = (v) => !!(v.d && v.px && v.px <= hoje());
 
-  /* Liga o banco aos tópicos: questão -> assunto -> tópicos que cobram o assunto */
+  /* Liga o banco aos tópicos: questão -> banca do concurso -> assunto -> tópicos que cobram o assunto.
+     Questão de outra banca nunca entra, nem no placar nem nos indicadores. */
+  const ligar = () => {
+    const por = {}, dela = banco.filter(q => q.banca === C.banca);
+    $$(".ed-origem button").forEach(b => { const n = dela.filter(q => !b.dataset.o || q.origem === b.dataset.o).length; b.textContent = `${{ prova: "Provas reais", inedita: "Inéditas" }[b.dataset.o] || "Todas"} (${n})`; });
+    dela.filter(q => !origem || q.origem === origem).forEach(q => (por[q.assunto] = por[q.assunto] || []).push(q.id));
+    T.forEach(t => t.q = [...new Set(t.a.flatMap(x => por[x] || []))]);
+  };
   async function doBanco() {
     try {
       let f = {};
       try { f = JSON.parse(localStorage.getItem("rb_questoes")) || {}; } catch (e) {}
       const conta = window.CONTA.usuario(), [indice, h] = await Promise.all([banco || window.CONTA.rpc("questoes_indice"), conta ? window.CONTA.rpc("meu_historico") : null]);
       if (h) { f = {}; h.questoes.forEach(x => f[x.id] = { ok: x.ok }); }
-      const por = {}; indice.forEach(q => (por[q.assunto] = por[q.assunto] || []).push(q.id));
-      banco = indice; feitas = f; T.forEach(t => t.q = [...new Set(t.a.flatMap(x => por[x] || []))]);
+      banco = indice; feitas = f; ligar();
     } catch (e) { if (!banco) banco = false; }
     pintar();
   }
@@ -72,7 +78,7 @@
     painel.innerHTML = `<div class="ed-k">
       ${kpi(k.cobertura + "%", "do edital coberto", "Soma tópicos marcados e questões feitas")}
       ${kpi(`${k.feitos}/${k.n}`, "tópicos estudados", k.falta ? `${k.falta === 1 ? "Falta" : "Faltam"} ${k.falta}` : "Tudo estudado: agora é revisar")}
-      ${kpi(k.r ? pct(k.a, k.r) + "%" : "–", "de acerto", k.r ? `${pl(k.a, "certa", "certas")} e ${pl(k.r - k.a, "errada", "erradas")}, de ${pl(k.q, "questão", "questões")}` : k.q ? `${pl(k.q, "questão espera", "questões esperam")} por você` : "Resolva questões nos tópicos", k.r >= 10 ? cor(k.a / k.r, .8, .6) : "")}
+      ${kpi(k.r ? pct(k.a, k.r) + "%" : "–", `de acerto na ${esc(C.banca)}`, k.r ? `${pl(k.a, "certa", "certas")} e ${pl(k.r - k.a, "errada", "erradas")}, de ${pl(k.q, "questão", "questões")}` : k.q ? `${pl(k.q, "questão espera", "questões esperam")} por você` : "Resolva questões nos tópicos", k.r >= 10 ? cor(k.a / k.r, .8, .6) : "")}
       ${kpi(k.dias, k.dias === 1 ? "dia até a prova" : "dias até a prova", k.dias ? "Data provável: " + curta(C.prova) + "/" + C.prova.slice(0, 4) : "A data prevista já chegou")}
       ${kpi(k.semana, "tópicos nos últimos 7 dias", k.falta && k.dias ? `Ritmo necessário: ${k.precisa} por semana` : "Meta de teoria concluída", k.maduro && k.falta && k.dias ? cor(k.semana / k.precisa, 1, .6) : "")}
       ${kpi(k.rev.length, k.rev.length === 1 ? "revisão para hoje" : "revisões para hoje", "Cada tópico volta em 1, 7 e 30 dias", k.feitos ? (k.rev.length > 10 ? "ed-ruim" : k.rev.length ? "ed-med" : "ed-bom") : "")}
@@ -91,7 +97,7 @@
   function questoes(t) {
     const p = placar(t.q), falta = p.n - p.r;
     return `<div class="ed-q" title="${p.a} certas, ${p.r - p.a} erradas e ${falta} para fazer"><b>${p.a}/${p.n} certas</b><u aria-hidden="true"><i style="width:${p.a / p.n * 100}%"></i><i style="width:${(p.r - p.a) / p.n * 100}%"></i></u></div>
-      <a class="res" href="/questoes/?${new URLSearchParams({ temas: t.a.join("|"), painel: C.url, topico: t.id })}">${falta ? `Resolver ${falta}` : p.a < p.n ? "Refazer erros" : "Rever"}</a>`;
+      <a class="res" href="/questoes/?${new URLSearchParams({ banca: C.banca, ...(origem ? { origem } : {}), temas: t.a.join("|"), painel: C.url, topico: t.id })}">${falta ? `Resolver ${falta}` : p.a < p.n ? "Refazer erros" : "Rever"}</a>`;
   }
   function linha(t) {
     const v = V(t.id), c = $("input[type=checkbox]", t.li), rv = paraRevisar(v);
@@ -135,6 +141,7 @@
   document.addEventListener("click", (ev) => {
     const b = ev.target.closest("button, [data-abre]"); if (!b) return; const d = b.dataset, li = b.closest(".ed-t");
     if ("f" in d && b.closest(".ed-filtro")) { filtro = d.f; $$(".ed-filtro button").forEach(x => x.setAttribute("aria-pressed", String(x === b))); filtrar(); if (filtro) D.forEach(x => { if (!x.el.hidden) x.el.open = true; }); }
+    else if ("o" in d && b.closest(".ed-origem")) { origem = d.o; $$(".ed-origem button").forEach(x => x.setAttribute("aria-pressed", String(x === b))); if (banco) { ligar(); pintar(); } }
     else if (d.ir) {
       irPara(T.find(x => x.id === d.ir));
     }

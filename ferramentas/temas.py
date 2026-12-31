@@ -3,11 +3,17 @@
 Como funciona
 1. Cada questão tem UM assunto, que precisa estar neste catálogo (gera_carga.py recusa outro nome).
 2. Cada tópico de edital recebe, sozinho, todos os assuntos cujas palavras aparecem no texto oficial.
-3. Questão nova com assunto do catálogo entra na hora em todos os tópicos e concursos que cobram aquele assunto.
+3. Questão nova com assunto do catálogo entra na hora nos tópicos que cobram aquele assunto, em todos os concursos DA MESMA BANCA.
+   Vale para prova real da banca e para inédita escrita no padrão dela.
 4. Edital novo: rode gerar.py. Se algum tópico ficar sem assunto, o programa para e mostra qual; acrescente a palavra aqui.
 
 Formato: área -> { assunto: palavras (expressão regular, sem acento e em minúsculas) }. AREA_DA_DISCIPLINA diz onde procurar primeiro."""
 import re, unicodedata
+
+# Bancas aceitas e o formato das questões de cada uma. O nome liga a questão ao concurso: escreva sempre igual.
+# formatos: "ae" = múltipla escolha; "ce" = certo ou errado. ops = quantidade de alternativas.
+# Banca nova: confira o formato em uma prova real e inclua aqui antes de cadastrar questões.
+BANCAS = {"FGV": {"ae": 5}, "Cebraspe": {"ce": 2, "ae": 5}}
 
 TEMAS = {
  "portugues": {
@@ -125,5 +131,11 @@ def sugerir(texto, quantos=5):
     return [a for a in sorted(pontos, key=lambda a: -pontos[a]) if pontos[a]][:quantos]
 
 def conferir(questoes):
-    """Para a carga se houver questão com assunto fora do catálogo. Devolve a lista de problemas."""
-    return [f"{q['id']}: assunto “{q['assunto']}” não está no catálogo (temas.py). Sugestões: {', '.join(sugerir(q['assunto'] + ' ' + q['pergunta'])) or 'nenhuma'}" for q in questoes if q["assunto"] not in TODOS]
+    """Para a carga se houver assunto fora do catálogo, banca desconhecida ou formato que a banca não usa. Devolve a lista de problemas."""
+    r = []
+    for q in questoes:
+        b = BANCAS.get(q["banca"])
+        if b is None: r.append(f"{q['id']}: banca “{q['banca']}” não está em BANCAS (temas.py). Aceitas: {', '.join(BANCAS)}")
+        elif q["formato"] not in b: r.append(f"{q['id']}: a {q['banca']} não usa o formato “{q['formato']}”")
+        elif len(q["ops"]) != b[q["formato"]]: r.append(f"{q['id']}: a {q['banca']} usa {b[q['formato']]} alternativas neste formato, e a questão tem {len(q['ops'])}")
+    return r + [f"{q['id']}: assunto “{q['assunto']}” não está no catálogo (temas.py). Sugestões: {', '.join(sugerir(q['assunto'] + ' ' + q['pergunta'])) or 'nenhuma'}" for q in questoes if q["assunto"] not in TODOS]
