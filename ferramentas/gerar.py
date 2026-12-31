@@ -1071,8 +1071,9 @@ def pagina_questoes():
         <p><b>Cargo de TI:</b> bancos de dados e SQL, BI e ETL, engenharia de software e requisitos, processos de negócio e BPMN, governança com ITIL e COBIT, projetos e métodos ágeis, segurança da informação, inteligência artificial, redes e infraestrutura, estatística, LGPD e Marco Civil da Internet.</p>
         <p><b>Informática na prova:</b> golpes e malware, senhas e autenticação, noções de banco de dados e conceitos de inteligência artificial.</p>
         <p><b>Outras matérias:</b> português, inglês, raciocínio lógico, matemática financeira, ética, direito, administração, logística e orçamento.</p>
-        <p><b>Provas reais:</b> DATAPREV 2026 (FGV) e Banco Central 2024 e 2013 (Cebraspe) e 2009 (Cesgranrio).</p>
-        <p><b>Inéditas:</b> escritas no padrão da FGV, com base no edital do Banco Central 2026.</p></section>
+        <p><b>Direito:</b> as matérias de Defensor Público Federal, da DPU. As do Grupo II (penal, militar e eleitoral) têm só questões da prova de 2017 por enquanto.</p>
+        <p><b>Provas reais:</b> DATAPREV 2026 (FGV), Banco Central 2024 e 2013 (Cebraspe) e 2009 (Cesgranrio), DPU 2017, TCU 2026, Polícia Federal 2025, ANATEL 2024 e ANTT 2024 e 2025 (Cebraspe).</p>
+        <p><b>Inéditas:</b> escritas no padrão da banca de cada edital: Banco Central 2026 (FGV), ANPD 2026 e DPU 2026 (Cebraspe).</p></section>
       <section class="block"><h2>Como funciona a revisão</h2>
         <p>Errou uma questão? Ela volta no dia seguinte. Se você acertar na revisão, ela volta em 7 dias e depois em 30. Errou de novo, o ciclo recomeça.</p></section>
       <section class="block"><h2>Desatualizada ou anulada?</h2>

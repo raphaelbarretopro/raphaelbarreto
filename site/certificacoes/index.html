@@ -275,6 +275,8 @@ box-shadow:0 20px 50px -10px rgba(0,0,0,.7);transition:.35s var(--ease);max-widt
 .toast.show{opacity:1;transform:translate(-50%,0)}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .reveal.in{opacity:1;transform:none}
+@media (max-width:1120px){.topbar .brand-name{display:none}}
+@media (min-width:641px) and (max-width:960px){.topbar{gap:8px}.topbar .topnav{gap:0}.topbar .topnav a{padding:8px 9px}.topbar .nav-badge{display:none}.topbar .btn-glow{display:none}}
 @media (max-width:960px){
 .brand-name{display:none}
 .cards{grid-template-columns:repeat(2,1fr)}

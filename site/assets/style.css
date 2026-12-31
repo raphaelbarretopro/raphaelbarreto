@@ -289,6 +289,8 @@ legend{font-size:13.5px;font-weight:500;color:var(--ink2);margin-bottom:8px}
 .reveal.in{opacity:1;transform:none}
 
 /* ============ Responsivo ============ */
+@media (max-width:1120px){.topbar .brand-name{display:none}}
+@media (min-width:641px) and (max-width:960px){.topbar{gap:8px}.topbar .topnav{gap:0}.topbar .topnav a{padding:8px 9px}.topbar .nav-badge{display:none}.topbar .btn-glow{display:none}}
 @media (max-width:960px){
   .brand-name{display:none}
   .cards{grid-template-columns:repeat(2,1fr)}
