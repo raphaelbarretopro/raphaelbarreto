@@ -70,10 +70,11 @@
       d.f = 0; d.pr = d.ts.reduce((x, t) => { const p = placar(t.q); return x + (V(t.id).d ? 1 : p.r / Math.max(10, p.n)); }, 0) / d.ts.length;
       d.ts.forEach(t => { const v = V(t.id); if (v.d) d.f++; if (paraRevisar(v)) k.rev.push(t); });
       const ids = [...new Set(d.ts.flatMap(t => t.q))]; Object.assign(d, placar(ids), { n: d.n, tq: ids.length }); ids.forEach(i => uso.add(i));
-      // Taxa puxada para o chute (1 em 5) quando há poucas questões, para a estimativa não se empolgar
-      d.tx = (d.a + 1) / (d.r + 5);
+      // Taxa puxada para o chute quando há poucas questões, para a estimativa não se empolgar: 1 em 5 na múltipla escolha.
+      // Certo ou errado com desconto (C.ce): vale certas menos erradas, e o chute dá zero, como o item em branco
+      d.tx = C.ce ? (2 * d.a - d.r) / (d.r + 2) : (d.a + 1) / (d.r + 5);
       k.feitos += d.f; k.tot += d.q * d.p; k.cob += d.q * d.p * d.pr; k.est[d.m] += d.q * d.tx; if (d.r) k.comDados++;
-      d.ganho = d.q * d.p * (1 - (d.r ? d.tx : .2 + .4 * d.f / d.ts.length));
+      d.ganho = d.q * d.p * (1 - (d.r ? d.tx : (C.ce ? 0 : .2) + .4 * d.f / d.ts.length));
     });
     const geral = placar([...uso]); k.r = geral.r; k.a = geral.a; k.q = geral.n;
     k.cobertura = Math.round(k.cob / k.tot * 100); k.pontos = k.est.g + k.est.e * C.peso;
@@ -138,8 +139,8 @@
   function pintar() {
     const k = conta(), kpi = (v, t, s, c = "") => `<div class="${c}"><b>${v}</b><span>${t}</span><small>${s}</small></div>`, cor = (n, b, m) => n >= b ? "ed-bom" : n >= m ? "ed-med" : "ed-ruim";
     const m = missao(k), pior = D.filter(d => d.r >= 5).sort((a, b) => a.a / a.r - b.a / b.r)[0], ganhar = [...D].sort((a, b) => b.ganho - a.ganho).slice(0, 3);
-    const corte = (r, est, min, tot) => `<div class="ed-corte"><p><span>${r}</span><b>${Math.round(est)} de ${tot} (mínimo ${min})</b></p><div class="ed-trilho" aria-hidden="true"><i style="width:${Math.min(100, est / tot * 100)}%"></i><u style="left:${min / tot * 100}%"></u></div></div>`;
-    const qt = (x) => D.filter(d => d.m === x).reduce((a, d) => a + d.q, 0);
+    const corte = (r, est, min, tot) => `<div class="ed-corte"><p><span>${r}</span><b>${Math.round(est)} de ${tot} (mínimo ${min})</b></p><div class="ed-trilho" aria-hidden="true"><i style="width:${Math.max(0, Math.min(100, est / tot * 100))}%"></i><u style="left:${min / tot * 100}%"></u></div></div>`;
+    const qt = (x) => Math.round(D.filter(d => d.m === x).reduce((a, d) => a + d.q, 0)), rot = C.rot || { g: "Gerais", e: "Específicas" };
     painel.innerHTML = `<div class="ed-k">
       ${kpi(k.cobertura + "%", "do edital coberto", "Soma tópicos marcados e questões feitas")}
       ${kpi(`${k.feitos}/${k.n}`, "tópicos estudados", k.falta ? `${k.falta === 1 ? "Falta" : "Faltam"} ${k.falta}` : "Tudo estudado: agora é revisar")}
@@ -151,7 +152,7 @@
       ${kpi(k.comDados ? Math.round(k.pontos) : "–", `nota estimada, de ${C.objetiva}`, k.comDados ? `Com questões em ${k.comDados} de ${D.length} disciplinas` : "Aparece quando você resolver questões")}
     </div><div class="ed-2">
       ${blocoMissao(k, m)}
-      <div class="ed-b"><h3>Você passaria no corte?</h3>${k.comDados ? corte("Gerais", k.est.g, C.corte.g, qt("g")) + corte("Específicas", k.est.e, C.corte.e, qt("e")) + `<p>É uma estimativa, não uma previsão. Disciplina sem questões entra como chute: 1 acerto em 5.</p>` : "<p>Resolva as questões dos tópicos e veja aqui se você já alcança o mínimo em cada parte.</p>"}</div>
+      <div class="ed-b"><h3>Você passaria no corte?</h3>${k.comDados ? corte(rot.g, k.est.g, C.corte.g, qt("g")) + corte(rot.e, k.est.e, C.corte.e, qt("e")) + (C.corte.s ? corte("Soma das duas", k.pontos, C.corte.s, C.objetiva) : "") + `<p>É uma estimativa, não uma previsão. ${C.ce ? "Cada erro anula um acerto. Disciplina sem questões conta zero, como item em branco." : "Disciplina sem questões entra como chute: 1 acerto em 5."}</p>` : "<p>Resolva as questões dos tópicos e veja aqui se você já alcança o mínimo em cada parte.</p>"}</div>
       <div class="ed-b"><h3>Onde você ganha mais pontos</h3><ol>${ganhar.map((d, i) => `<li>${i + 1}. <a href="#d${d.i + 1}" data-abre="${d.i}">${esc(d.n)}</a></li>`).join("")}</ol></div>
       <div class="ed-b"><h3>O que pede atenção</h3><p>${pior && pior.a / pior.r < .7 ? `<b>${esc(pior.n)}</b> está com ${pct(pior.a, pior.r)}% de acerto. Volte à teoria e refaça questões.` : pior ? "Nenhuma disciplina com 5 questões ou mais está abaixo de 70%. Siga assim." : "Resolva pelo menos 5 questões de uma disciplina para ver seu ponto fraco."}</p></div>
     </div><div class="ed-dados"><span>${banco === false ? "Não consegui carregar as questões agora. Atualize a página para tentar de novo. " : ""}${naConta ? "Guardado na sua conta." : window.CONTA.ligado ? 'Guardado só neste navegador. <button type="button" data-entrar>Entrar para guardar na conta</button>' : "Guardado só neste navegador."}</span><button type="button" data-baixar>Baixar cópia</button><button type="button" data-trazer>Restaurar cópia</button><button type="button" data-zerar>Apagar tudo</button><input type="file" accept="application/json" hidden></div><div data-conf></div>`;
@@ -230,7 +231,7 @@
     const b = ev.target.closest("button, [data-abre]"); if (!b) return; const d = b.dataset, li = b.closest(".ed-t");
     if ("f" in d && b.closest(".ed-filtro")) { filtro = d.f; $$(".ed-filtro button").forEach(x => x.setAttribute("aria-pressed", String(x === b))); filtrar(); if (filtro) D.forEach(x => { if (!x.el.hidden) x.el.open = true; }); }
     else if ("o" in d && b.closest(".ed-origem")) { origem = d.o; $$(".ed-origem button").forEach(x => x.setAttribute("aria-pressed", String(x === b))); if (banco) { ligar(); pintar(); } }
-    else if ("mais" in d) { const k = conta(), m = E.m[C.id]; c = (E.c || {})[C.id], ja = new Set(m.l.map(x => x[0]));
+    else if ("mais" in d) { const k = conta(), m = E.m[C.id], c = (E.c || {})[C.id], ja = new Set(m.l.map(x => x[0]));
       m.l.push(...(c ? c.l.filter(x => !V(x[0]).d && !ja.has(x[0])).slice(0, 2).map(x => x[0]) : novos(metaDia(k), ja, new Set())).map(id => [id, "e"])); mudou(); }
     else if ("criar" in d) crono.abrir();
     else if ("refazer" in d) crono.refazer();

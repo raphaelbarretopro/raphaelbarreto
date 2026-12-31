@@ -1097,7 +1097,7 @@ def paginas_editais():
     urls = [pagina("/concursos/", "Editais de concurso analisados: TI e informática", "Edital completo explicado por cargo, com checklist, painel de progresso, acertos, erros e nota estimada. Para TI e informática. Grátis.", X.corpo_lista(), [])]
     for c in X.CONCURSOS:
         t = [(c["nome"], X.url(c))]
-        urls.append(pagina(X.url(c), f"Concurso {c['nome']} 2027: edital analisado para TI", f"Edital do {c['nome']} ({c['curto']}) analisado para Inteligência de Dados, Segurança Cibernética e Técnico: vagas, datas, pontos e o que estudar.", X.corpo_concurso(c), t, ["conta.js", "avisos.js", "contagem.js"]))
+        urls.append(pagina(X.url(c), f"Concurso {c['nome']} 2027: edital analisado para TI", f"Edital do {c['nome']} {'(' + c['curto'] + ') ' if c['curto'] != c['nome'] else ''}analisado para {c['seo_cargos']}: vagas, datas, pontos e o que estudar.", X.corpo_concurso(c), t, ["conta.js", "avisos.js", "contagem.js"]))
         for k in c["cargos"]:
             grava(f"assets/editais/{c['slug']}--{k['slug']}.json", json.dumps(X.dados_cargo(c, k), ensure_ascii=False, separators=(",", ":")))
             urls.append(pagina(X.url(c, k), f"{c['curto']} 2027, {k['curto']}: edital e o que estudar", f"Edital do {c['nome']} para {k['curto']}: conteúdo completo analisado, peso de cada matéria, nota de corte e painel para acompanhar seus estudos.",

@@ -132,6 +132,12 @@ BCB = dict(
   dict(quando="11/04/2027, 16h às 20h", texto="Prova discursiva de Auditor (data provável)", titulo="Prova discursiva de Auditor", ini="2027-04-11T16:00", fim="2027-04-11T20:00", cargos=["inteligencia", "ciber"], nota="Data provável, segundo o edital: confirme antes. Os portões fecham às 15h30. São 2 questões de até 30 linhas."),
   dict(quando="11/04/2027, 8h às 13h30", texto="Prova objetiva e redação de Técnico, no mesmo turno (data provável)", titulo="Prova objetiva e redação de Técnico", ini="2027-04-11T08:00", fim="2027-04-11T13:30", cargos=["tecnico"], nota="Data provável, segundo o edital: confirme antes. Os portões fecham às 7h30. Chegue às 6h30, com documento e caneta. São 80 questões e 1 redação."),
  ],
+ inscricoes="04/01 a 04/02/2027", local_prova="Ver o local no site da FGV, a partir de 05/04/2027", autor="do Banco Central, publicado pela FGV", vinculo="o Banco Central ou com a FGV",
+ nota_datas="A isenção vale para inscritos no CadÚnico com renda de até meio salário mínimo por pessoa e para doadores de medula óssea (item 5.1).", nota_vagas="11.10.1",
+ plano=("até 28/02", "de 01/03 a 28/03", "de 29/03 a 10/04"),
+ combina=[("Você gosta de dados, estatística e IA", 0, "Inteligência de Dados"), ("Você vem de infraestrutura, redes ou segurança", 1, "Segurança Cibernética"), ("Você tem nível médio ou prefere a área administrativa", 2, "Técnico")],
+ nota_combina="As provas de Auditor e de Técnico são na mesma manhã, 11/04/2027. Não dá para fazer as duas.", editais=[(0, "nº 01/2026 (Auditor)"), (2, "nº 02/2026 (Técnico)")],
+ seo_cargos="Inteligência de Dados, Segurança Cibernética e Técnico",
  fora="O edital de Auditor também tem os perfis Supervisão (37 vagas) e Política Econômica (10 vagas). Eles não têm disciplina de TI nem de informática, por isso não entraram nesta análise.",
  cargos=[
   dict(AUD, id="inteligencia", slug="inteligencia-de-dados", nome="Auditor: Inteligência de Dados", curto="Inteligência de Dados", tipo="ti", grupos=[("geral", "Conhecimentos gerais", "g"), ("inteligencia", "Conhecimentos específicos", "e")],
@@ -147,7 +153,7 @@ BCB = dict(
             ("O edital cita produtos pelo nome", "Entra ID, OpenShift, Active Directory, Windows 11, Red Hat, SonarQube e CodeQL. Conheça a função e a proteção de cada um."),
             ("Temas novos ocupam bastante espaço", "Computação quântica, segurança de IA e governança com o PPSI somam 15 dos 82 itens específicos. Muito material antigo não cobre isso."),
             ("Passar do corte não basta", "O mínimo é acertar 15 gerais e 30 específicas (10.11). Serão corrigidas até 50 discursivas de ampla concorrência para 10 vagas (3.1 e 11.10).")] + AUD_COMUM),
-  dict(id="tecnico", slug="tecnico", nome="Técnico: Suporte Técnico Administrativo", curto="Técnico", antes="Técnico", tipo="info", grupos=[("tecnico", "", "")],
+  dict(id="tecnico", slug="tecnico", gerais=4, corrige="Redações", nome="Técnico: Suporte Técnico Administrativo", curto="Técnico", antes="Técnico", tipo="info", grupos=[("tecnico", "", "")],
    edital="Edital nº 02/2026", pdf=PDF + "edital-tecnico_bcn-2026.pdf", escolaridade="Nível médio", salario="R$ 8.300,00", taxa="R$ 70,00", jornada="40 horas por semana",
    corte=dict(g=15, e=25), peso=1.2, extra="Redação (60)", total=150, vagas=[("Lotação nacional", 50, 31, 155)],
    fases=[("Prova objetiva e redação", "8h às 13h30", "80 questões e 1 redação, no mesmo turno"), ("Peso das questões", "1 e 1,2", "gerais valem 1 ponto; específicas valem 1,2"), ("Redação", "até 60 pontos", "de 20 a 30 linhas"), ("Vida pregressa", "eliminatória", "análise de documentos e antecedentes")],
@@ -162,9 +168,10 @@ BCB = dict(
             ("Passar do corte não basta", "O mínimo é acertar 15 gerais e 25 específicas (10.11). Serão corrigidas até 155 redações de ampla concorrência para 31 vagas (3.1 e 11.10)."),
             ("Relógio e lápis eliminam", "São proibidos na prova, junto com borracha, calculadora e boné (12.11 e 12.12). Treine a noção de tempo sem relógio.")]),
  ])
-CONCURSOS = [BCB]
+# Concurso com pronto=False só aparece na prévia (RASCUNHO=1 python3 ferramentas/gerar.py, sempre em uma cópia da pasta)
+RASCUNHO = bool(os.environ.get("RASCUNHO"))
+CONCURSOS = [c for c in (BCB,) if c.get("pronto", True) or RASCUNHO]
 EM_PREPARO = [dict(nome="ANPD", texto="Especialista em Regulação, com 5 vagas para TI. Inscrições até 25/01/2027.", link="https://www.cebraspe.org.br/concursos/anpd_26")]
-GERAIS_TEC = 4   # no Técnico, as quatro primeiras disciplinas são de conhecimentos gerais
 
 # Totais de questões, gravados por gera_carga.py (pasta privada). A página corrige com o número do momento
 CONTAGEM = json.load(open(os.path.join(AQUI, "contagem.json"), encoding="utf-8")) if os.path.exists(os.path.join(AQUI, "contagem.json")) else dict(total=0, reais=0, ineditas=0, cargos={})
@@ -176,16 +183,21 @@ def disciplinas(c, cargo):
     d = json.load(open(os.path.join(AQUI, "editais", c["arquivo"]), encoding="utf-8")); r = []
     for chave, _, mod in cargo["grupos"]:
         for i, x in enumerate(d[chave]):
-            m = mod or ("g" if i < GERAIS_TEC else "e")
-            an = A.get(x["nome"] + "/tec") if chave == "tecnico" and x["nome"] + "/tec" in A else A[x["nome"]]
-            r.append(dict(nome=x["nome"], q=x["q"], mod=m, an=an, topicos=[dict(t, id=_id(x["nome"], t)) for t in x["topicos"]]))
+            m = mod or ("g" if i < cargo["gerais"] else "e")
+            an = c["analise"][x["nome"]] if x["nome"] in c.get("analise", {}) else A.get(x["nome"] + "/tec") if chave == "tecnico" and x["nome"] + "/tec" in A else A[x["nome"]]
+            r.append(dict(nome=x["nome"], q=x.get("q"), mod=m, an=an, topicos=[dict(t, id=_id(x["nome"], t)) for t in x["topicos"]]))
     # Liga cada tópico aos assuntos do banco de questões. Sem ligação, a geração para: complete o catálogo em temas.py
     for x in r:
         for t in x["topicos"]:
             t["a"] = assuntos_do_topico(x["nome"], t["t"], t["p"])
             t["f"], t["r"] = refs_do_topico(t["t"], t["a"]), [(r["slug"], r["nome"]) for r in resumos_do_topico(t["t"], t["a"])]
+            if RASCUNHO: continue
             assert t["r"], f"Tópico sem infográfico (crie em ferramentas/infograficos/): {x['nome']} | {t['t'][:120]} | assuntos: {t['a']}"
             assert t["a"], f"Tópico sem assunto em temas.py: {x['nome']} | {t['t'][:120]}"
+    # Edital que não divide as questões por disciplina: a divisão abaixo é estimativa nossa, só para o cronograma e o painel. Metade igual para todas, metade pela quantidade de tópicos
+    for m, total in (cargo.get("itens") or {}).items():
+        g = [x for x in r if x["mod"] == m]; nt = sum(len(x["topicos"]) for x in g)
+        for x in g: x["q"] = round(total * (.5 / len(g) + .5 * len(x["topicos"]) / nt), 2)
     vistos = {}
     for x in r:
         for t in x["topicos"]:
@@ -208,13 +220,14 @@ def _ids(nome, indice, itens): return f' data-{nome}="{",".join(str(indice.setde
 
 def _disciplina(c, cargo, d, i, ias, ifo, ire):
     an, n, pts = d["an"], len(d["topicos"]), d["q"] * _peso(cargo, d)
+    conta = f"{n} tópicos" if cargo.get("itens") else f"{d['q']} questões · {num(pts)} pontos · {n} tópicos"
     itens, pai = "", None
     for t in d["topicos"]:
         if t["p"] != pai:
             pai = t["p"]
             if pai: itens += f'<li class="ed-sub">{e(pai)}</li>'
         itens += _topico(t, ias, ifo, ire)
-    return f"""<details class="ed-d" data-d="{i}" id="d{i + 1}"><summary><span class="ed-dn"><b>{e(d['nome'])}</b><small>{d['q']} questões · {num(pts)} pontos · {n} tópicos</small></span><span class="ed-dp" data-dp>0%</span><span class="ed-barra" aria-hidden="true"><i></i></span></summary>
+    return f"""<details class="ed-d" data-d="{i}" id="d{i + 1}"><summary><span class="ed-dn"><b>{e(d['nome'])}</b><small>{conta}</small></span><span class="ed-dp" data-dp>0%</span><span class="ed-barra" aria-hidden="true"><i></i></span></summary>
         <div class="ed-an"><p><b>O que a prova pede</b>{e(an['pede'])}</p><p><b>Por onde começar</b>{e(an['comece'])}</p><p><b>Cuidado</b>{e(an['cuidado'])}</p></div>
         <ul class="ed-l">{itens}</ul></details>"""
 
@@ -224,7 +237,7 @@ def link_agenda(c, d, pagina):
     prova = d["titulo"].startswith("Prova")
     nota = d["nota"] + (" Horário de Brasília." if "T" in d["ini"] else "") + f"\n\nPágina oficial: {c['oficial']}\nAnálise do edital e painel de estudos: https://raphaelbarreto.com.br{pagina}\n\nDatas do edital, conferidas em {c['conferido']}. Podem mudar por retificação."
     q = dict(action="TEMPLATE", text=f"{c['nome']}: {d['titulo']}", dates=junta(d["ini"]) + "/" + junta(d["fim"]), ctz="America/Sao_Paulo", details=nota)
-    if prova: q["location"] = "Ver o local no site da FGV, a partir de 05/04/2027"
+    if prova: q["location"] = c["local_prova"]
     return "https://calendar.google.com/calendar/render?" + urlencode(q)
 
 def bloco_datas(c, cargo=None):
@@ -236,25 +249,32 @@ def bloco_datas(c, cargo=None):
                   f'<a class="ag" href="{e(link_agenda(c, d, url(c, cargo) if cargo else url(c)))}" target="_blank" rel="noopener nofollow" aria-label="Adicionar ao Google Agenda: {e(d["titulo"])} (abre em outra aba)">'
                   '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>Google Agenda</a></li>')
     return f"""<section class="ed-sec" id="datas"><h2>Datas para não perder</h2><p>O botão abre o Google Agenda com tudo preenchido. Antes de salvar, mude a notificação para <b>1 dia antes</b>: o padrão do Google costuma ser de poucos minutos.</p><ul class="ed-datas">{itens}</ul>
-        <p class="ed-nota">Horários de Brasília: se o seu fuso é outro, o Google Agenda converte sozinho. A isenção vale para inscritos no CadÚnico com renda de até meio salário mínimo por pessoa e para doadores de medula óssea (item 5.1). Se o edital for retificado, o evento salvo não muda sozinho.</p></section>"""
+        <p class="ed-nota">Horários de Brasília: se o seu fuso é outro, o Google Agenda converte sozinho. {e(c["nota_datas"])} Se o edital for retificado, o evento salvo não muda sozinho.</p></section>"""
 
 def corpo_cargo(c, cargo):
     assert c["banca"] in BANCAS, f"Banca {c['banca']} não está em BANCAS (temas.py)"
     ds = disciplinas(c, cargo); maior = max(d["q"] * _peso(cargo, d) for d in ds); ntop = sum(len(d["topicos"]) for d in ds)
-    objetiva = sum(d["q"] * _peso(cargo, d) for d in ds); nq = sum(d["q"] for d in ds)
+    objetiva = round(sum(d["q"] * _peso(cargo, d) for d in ds), 1); nq = round(sum(d["q"] for d in ds)); itens, ce = cargo.get("itens"), cargo.get("ce")
     todos = sorted({a for d in ds for t in d["topicos"] for a in t["a"]}); ias = {a: i for i, a in enumerate(todos)}
     dados = dict(id=cargo["id"], url=f"{c['slug']}/{cargo['slug']}", nome=f"{c['curto']}, {cargo['curto']}", banca=c["banca"], orgao=c["orgao"], antes=cargo["antes"], a=todos, prova=c["prova"], corte=cargo["corte"], peso=cargo["peso"], objetiva=objetiva,
                  d=[dict(n=d["nome"], q=d["q"], m=d["mod"]) for d in ds])
+    if ce: dados.update(ce=1, rot=dict(g="Básicos", e="Específicos"))   # certo ou errado, com um erro anulando um acerto
     ifo, ire = {}, {}   # fontes e resumos da página: cada tópico guarda só os números
     vagas = "".join(f"<tr><td>{e(v[0])}</td><td>{v[1]}</td><td>{v[2]}</td><td>{v[3]}</td></tr>" for v in cargo["vagas"])
     ordem = sorted(ds, key=lambda d: -d["q"] * _peso(cargo, d))
     pontos = "".join(f'<li><a href="#d{ds.index(d) + 1}">{e(d["nome"])}</a><span class="ed-barra" aria-hidden="true"><i style="width:{d["q"] * _peso(cargo, d) / maior * 100:.0f}%"></i></span><b>{num(d["q"] * _peso(cargo, d))} pts</b></li>' for d in ordem)
     blocos = ""
-    for mod, rot in (("g", "Conhecimentos gerais"), ("e", "Conhecimentos específicos")):
+    for mod, rot in (("g", "Conhecimentos básicos" if ce else "Conhecimentos gerais"), ("e", "Conhecimentos específicos")):
         x = [(i, d) for i, d in enumerate(ds) if d["mod"] == mod]
-        blocos += f'<h3 class="ed-mod">{rot} <small>{sum(d["q"] for _, d in x)} questões, mínimo de {cargo["corte"][mod]} acertos</small></h3>' + "".join(_disciplina(c, cargo, d, i, ias, ifo, ire) for i, d in x)
+        minimo = f'{itens[mod]} itens, mínimo de {cargo["corte"][mod]} pontos' if itens else f'{sum(d["q"] for _, d in x)} questões, mínimo de {cargo["corte"][mod]} acertos'
+        blocos += f'<h3 class="ed-mod">{rot} <small>{minimo}</small></h3>' + "".join(_disciplina(c, cargo, d, i, ias, ifo, ire) for i, d in x)
     dados["f"] = [dict(n=n, u=u) for n, u, _ in ifo]; dados["r"] = [dict(s=s, n=n) for s, n in ire]
     nf, nr = sum(bool(t["f"]) for d in ds for t in d["topicos"]), sum(bool(t["r"]) for d in ds for t in d["topicos"])
+    if itens:   # pontos por parte da prova: por disciplina o edital não informa
+        pmax = max(p for _, p in cargo["partes"])
+        pontos = "".join(f'<li><span>{e(n)}</span><span class="ed-barra" aria-hidden="true"><i style="width:{p / pmax * 100:.0f}%"></i></span><b>{num(p)} pts</b></li>' for n, p in cargo["partes"])
+    onde = cargo["onde"] if itens else f"A nota final soma {cargo['total']} pontos: prova objetiva ({num(objetiva)}), {cargo['extra'][0].lower() + cargo['extra'][1:]}. Nas {nq} questões objetivas, os pontos se dividem assim:"
+    ant = f"""<li><b data-na>…</b><strong>Provas anteriores deste cargo</strong><span>Questões reais de {e(cargo['antes'])} do {e(c['nome'])}, feitas por outras bancas: {e(c['bancas_antes'])}.</span><a href="/questoes/?edital={c['slug']}/{cargo['slug']}&amp;orgao={c['orgao'].replace(' ', '+')}&amp;origem=prova">Resolver →</a></li>""" if cargo["antes"] else f"""<li><b data-na>…</b><strong>Provas anteriores deste cargo</strong><span>{e(c['sem_antes'])}</span></li>"""
     outros = "".join(f'<a class="olink" href="{url(c, k)}"><b>{e(k["nome"])}</b><span>Ver a análise →</span></a>' for k in c["cargos"] if k is not cargo)
     return f"""
   <main id="topo">
@@ -265,7 +285,7 @@ def corpo_cargo(c, cargo):
       <div class="ed-cont" id="edCont"><p class="tt"><b data-n>…</b><span>questões para estudar<br>{e(cargo['nome'])}</span></p>
         <span class="ed-barra" aria-hidden="true"><i></i></span><p data-fez>Contando as questões deste cargo…</p>
         <ul><li><b data-nb>…</b><strong>Concursos anteriores da {c['banca']}</strong><span>Questões reais da banca desta prova, nos assuntos deste edital.</span><a href="/questoes/?edital={c['slug']}/{cargo['slug']}&amp;banca={c['banca']}&amp;origem=prova">Resolver →</a></li>
-          <li><b data-na>…</b><strong>Provas anteriores deste cargo</strong><span>Questões reais de {e(cargo['antes'])} do {e(c['nome'])}, feitas por outras bancas: {e(c['bancas_antes'])}.</span><a href="/questoes/?edital={c['slug']}/{cargo['slug']}&amp;orgao={c['orgao'].replace(' ', '+')}&amp;origem=prova">Resolver →</a></li>
+          {ant}
           <li><b data-ni>…</b><strong>Criadas por nós</strong><span>Inéditas, com base na estrutura e no estilo que a {c['banca']} usa para cobrar cada tópico.</span><a href="/questoes/?edital={c['slug']}/{cargo['slug']}&amp;banca={c['banca']}&amp;origem=inedita">Resolver →</a></li></ul></div>
       <div class="cta-row"><a class="btn btn-primary" href="#cronograma">Criar meu cronograma</a><a class="btn btn-ghost" href="#painel">Abrir meu painel</a><a class="btn btn-ghost" href="#analise">Ler a análise</a></div>
     </section>
@@ -279,20 +299,20 @@ def corpo_cargo(c, cargo):
       <section id="analise" class="ed-sec"><h2>O edital em um minuto</h2>
         <dl class="ed-fatos">
           <div><dt>Salário inicial</dt><dd>{cargo['salario']}</dd></div><div><dt>Exige</dt><dd>{e(cargo['escolaridade'])}</dd></div>
-          <div><dt>Inscrições</dt><dd>04/01 a 04/02/2027</dd></div><div><dt>Taxa</dt><dd>{cargo['taxa']}</dd></div>
+          <div><dt>Inscrições</dt><dd>{c['inscricoes']}</dd></div><div><dt>Taxa</dt><dd>{cargo['taxa']}</dd></div>
           <div><dt>Prova</dt><dd>{c['prova_txt']}</dd></div><div><dt>Banca</dt><dd>{c['banca']}</dd></div>
         </dl>
         <div class="ed-fases">{''.join(f'<div><b>{e(a)}</b><span>{e(b)}</span><small>{e(t)}</small></div>' for a, b, t in cargo['fases'])}</div>
-        <div class="table-wrap"><table class="tbl"><thead><tr><th>Onde</th><th>Vagas</th><th>Ampla concorrência</th><th>{'Redações' if cargo['id'] == 'tecnico' else 'Discursivas'} corrigidas (ampla)</th></tr></thead><tbody>{vagas}</tbody></table></div>
-        <p class="ed-nota">As demais vagas são reservadas (pessoas com deficiência, pretas e pardas, indígenas e quilombolas), cada grupo com a sua lista de correção. O número corrigido pode aumentar por empate e pela regra de equilíbrio entre mulheres e homens (11.10.1).</p></section>
+        <div class="table-wrap"><table class="tbl"><thead><tr><th>Onde</th><th>Vagas</th><th>Ampla concorrência</th><th>{cargo.get('corrige', 'Discursivas')} corrigidas (ampla)</th></tr></thead><tbody>{vagas}</tbody></table></div>
+        <p class="ed-nota">As demais vagas são reservadas (pessoas com deficiência, pretas e pardas, indígenas e quilombolas), cada grupo com a sua lista de correção. O número corrigido pode aumentar por empate e pela regra de equilíbrio entre mulheres e homens ({c['nota_vagas']}).</p></section>
 
       {bloco_datas(c, cargo)}
 
       <section class="ed-sec"><h2>O que muda a sua estratégia</h2><p>Lemos o edital inteiro. Isto é o que costuma passar despercebido. Os números entre parênteses são os itens do edital.</p>
         <ol class="ed-ins">{''.join(f'<li><h3>{e(a)}</h3><p>{e(b)}</p></li>' for a, b in cargo['leitura'])}</ol></section>
 
-      <section class="ed-sec"><h2>Onde estão os pontos</h2><p>A nota final soma {cargo['total']} pontos: prova objetiva ({num(objetiva)}), {cargo['extra'][0].lower() + cargo['extra'][1:]}. Nas {nq} questões objetivas, os pontos se dividem assim:</p>
-        <ul class="ed-pts">{pontos}</ul></section>
+      <section class="ed-sec"><h2>Onde estão os pontos</h2><p>{onde}</p>
+        <ul class="ed-pts">{pontos}</ul>{f'<p class="ed-nota">{e(cargo["nota_pontos"])}</p>' if itens else ''}</section>
 
       <section class="ed-sec" id="edital"><h2>Edital completo, com análise</h2><p>São {ntop} tópicos com o texto oficial do conteúdo programático. Abra uma disciplina, leia a análise e marque cada tópico estudado. Conforme você responde às questões, a barra do tópico, a da disciplina e a do edital vão enchendo.</p>
         <ul class="ed-leg"><li><b>Resolver</b> abre as questões do tópico.</li><li><b>Ler na fonte</b> abre a lei ou o documento oficial. Está em {nf} tópicos, onde existe fonte aberta ou obra de referência.</li><li><b>Infográfico</b> abre o resumo visual do assunto. Está em todos os {nr} tópicos.</li></ul>
@@ -307,16 +327,16 @@ def corpo_cargo(c, cargo):
 
       <section class="ed-sec"><h2>Plano até a prova</h2>
         <ol class="ed-plano">
-          <li><b>1. Base, até 28/02</b><p>Estude primeiro as disciplinas com mais pontos. Teoria curta e questões no mesmo dia. Marque o tópico e deixe o painel agendar a revisão.</p></li>
-          <li><b>2. Questões, de 01/03 a 28/03</b><p>Inverta: comece pelas questões e volte à teoria só no que errou. Um simulado por semana, no horário da prova.</p></li>
-          <li><b>3. Reta final, de 29/03 a 10/04</b><p>Nada de matéria nova. Revise o que está em “Errei mais”, releia as leis e treine a escrita.</p></li>
+          <li><b>1. Base, {c['plano'][0]}</b><p>Estude primeiro as disciplinas com mais pontos. Teoria curta e questões no mesmo dia. Marque o tópico e deixe o painel agendar a revisão.</p></li>
+          <li><b>2. Questões, {c['plano'][1]}</b><p>Inverta: comece pelas questões e volte à teoria só no que errou. Um simulado por semana, no horário da prova.</p></li>
+          <li><b>3. Reta final, {c['plano'][2]}</b><p>Nada de matéria nova. Revise o que está em “Errei mais”, releia as leis e treine a escrita.</p></li>
         </ol><p class="ed-nota">É uma sugestão deste site, para quem começa agora. Ajuste ao seu tempo.</p></section>
 
       <section class="ed-sec"><h2>Compare com os outros cargos</h2><div class="ed-links">{outros}</div>
         <p class="ed-nota">Quando a mesma matéria aparece com o mesmo texto em outro cargo, o que você marcou aqui já aparece lá.</p></section>
 
       <section class="ed-sec ed-fonte"><h2>De onde vem</h2>
-        <p>Conteúdo programático: texto do <a href="{cargo['pdf']}" target="_blank" rel="noopener">{cargo['edital']}, do Banco Central, publicado pela FGV</a> em {c['publicado']}. Conferido em {c['conferido']}. A divisão em tópicos, a análise, o plano e os infográficos são deste site. As fontes de “Ler na fonte” foram escolhidas por nós: o edital não traz bibliografia.</p>
+        <p>Conteúdo programático: texto do <a href="{cargo['pdf']}" target="_blank" rel="noopener">{cargo['edital']}, {c['autor']}</a> em {c['publicado']}. Conferido em {c['conferido']}. A divisão em tópicos, a análise, o plano e os infográficos são deste site. As fontes de “Ler na fonte” foram escolhidas por nós: o edital não traz bibliografia.</p>
         <p>Editais podem ser retificados. Confirme na <a href="{c['oficial']}" target="_blank" rel="noopener">página oficial do concurso</a> antes de se inscrever. Nenhuma análise garante aprovação. Achou um erro? <a href="https://www.instagram.com/raphaelbarretopro/" target="_blank" rel="noopener">Fale comigo no Instagram</a>.</p></section>
     </div>
     <script type="application/json" id="edDados">{json.dumps(dados, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")}</script>
@@ -336,6 +356,7 @@ def corpo_concurso(c):
         cards += f"""<article class="card"><div class="card-top"><span class="tag">{info}</span></div><h3>{e(k['nome'])}</h3><p class="desc">{e(k['resumo'])}</p>
           <dl class="cc-dados"><div><dt>Vagas</dt><dd>{v}</dd></div><div><dt>Salário inicial</dt><dd>{k['salario']}</dd></div><div><dt>Exige</dt><dd>{e(k['escolaridade'])}</dd></div><div><dt>Tópicos no edital</dt><dd>{n}</dd></div></dl><p class="ed-qtd" data-cargo="{c['slug']}--{k['slug']}" data-banca="{c['banca']}"><b data-v>{CONTAGEM["cargos"].get(c["slug"] + "--" + k["slug"], 0)}</b> questões para treinar</p>
           <a class="btn btn-primary" href="{url(c, k)}">Ver análise e estudar →</a></article>"""
+    fontes = ("Editais " if len(c["editais"]) > 1 else "Edital ") + " e ".join(f'<a href="{c["cargos"][k]["pdf"]}" target="_blank" rel="noopener">{e(n)}</a>' for k, n in c["editais"])
     return f"""
   <main id="topo">
     <section class="hero hero-guide">
@@ -347,11 +368,9 @@ def corpo_concurso(c):
       <section class="ed-sec"><h2>Escolha o seu cargo</h2><div class="ed-cards">{cards}</div><p class="ed-nota">{e(c['fora'])}</p></section>
       {bloco_datas(c)}
       <section class="ed-sec"><h2>Qual cargo combina com você?</h2><ul class="ed-pq">
-        <li><b>Você gosta de dados, estatística e IA</b><a href="{url(c, c['cargos'][0])}">Inteligência de Dados</a></li>
-        <li><b>Você vem de infraestrutura, redes ou segurança</b><a href="{url(c, c['cargos'][1])}">Segurança Cibernética</a></li>
-        <li><b>Você tem nível médio ou prefere a área administrativa</b><a href="{url(c, c['cargos'][2])}">Técnico</a></li></ul>
-        <p class="ed-nota">As provas de Auditor e de Técnico são na mesma manhã, 11/04/2027. Não dá para fazer as duas.</p></section>
-      <section class="ed-sec ed-fonte"><h2>De onde vem</h2><p>Editais <a href="{c['cargos'][0]['pdf']}" target="_blank" rel="noopener">nº 01/2026 (Auditor)</a> e <a href="{c['cargos'][2]['pdf']}" target="_blank" rel="noopener">nº 02/2026 (Técnico)</a>, publicados em {c['publicado']} e conferidos em {c['conferido']}. Site independente, sem vínculo com o Banco Central ou com a FGV. Confirme tudo na <a href="{c['oficial']}" target="_blank" rel="noopener">página oficial</a>.</p></section>
+        {chr(10).join(f'{"        " if i else ""}<li><b>{e(a)}</b><a href="{url(c, c["cargos"][k])}">{e(n)}</a></li>' for i, (a, k, n) in enumerate(c['combina']))}</ul>
+        <p class="ed-nota">{e(c['nota_combina'])}</p></section>
+      <section class="ed-sec ed-fonte"><h2>De onde vem</h2><p>{fontes}, {'publicados' if len(c['editais']) > 1 else 'publicado'} em {c['publicado']} e {'conferidos' if len(c['editais']) > 1 else 'conferido'} em {c['conferido']}. Site independente, sem vínculo com {c['vinculo']}. Confirme tudo na <a href="{c['oficial']}" target="_blank" rel="noopener">página oficial</a>.</p></section>
     </div>
   </main>"""
 
