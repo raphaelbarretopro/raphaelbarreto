@@ -232,7 +232,7 @@ def bloco_datas(c, cargo=None):
         itens += (f'<li data-fim="{fim}"><b>{e(d["quando"])}</b><span>{e(d["texto"])}</span>'
                   f'<a class="ag" href="{e(link_agenda(c, d, url(c, cargo) if cargo else url(c)))}" target="_blank" rel="noopener nofollow" aria-label="Adicionar ao Google Agenda: {e(d["titulo"])} (abre em outra aba)">'
                   '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>Google Agenda</a></li>')
-    return f"""<section class="ed-sec" id="datas"><h2>Datas para não perder</h2><p>O botão abre o Google Agenda com tudo preenchido. Confira, escolha as notificações que quer receber e toque em Salvar.</p><ul class="ed-datas">{itens}</ul>
+    return f"""<section class="ed-sec" id="datas"><h2>Datas para não perder</h2><p>O botão abre o Google Agenda com tudo preenchido. Antes de salvar, mude a notificação para <b>1 dia antes</b>: o padrão do Google costuma ser de poucos minutos.</p><ul class="ed-datas">{itens}</ul>
         <p class="ed-nota">Horários de Brasília: se o seu fuso é outro, o Google Agenda converte sozinho. A isenção vale para inscritos no CadÚnico com renda de até meio salário mínimo por pessoa e para doadores de medula óssea (item 5.1). Se o edital for retificado, o evento salvo não muda sozinho.</p></section>"""
 
 def corpo_cargo(c, cargo):
