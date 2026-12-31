@@ -214,6 +214,8 @@ R = {
  "Certificação digital": ["2200"], "Funções hash": ["f180", "f202"], "Blockchain e DLT": ["n8202"], "Tipos de malware": ["cert", "n83"], "Análise de malware": ["n83"], "SQLite e bancos embarcados": ["sqlite"], "Dados abertos": ["8777"],
  "Agentes de IA e segurança": ["owaspia"], "Protocolos de rede": ["mdnhttp"], "Sistemas de arquivos": ["ntfs"], "Recuperação de dados": ["n86"], "Android e iOS": ["n124", "n101"], "Rede Tor": ["tor"],
 }
+from fontes_dpu import F_DPU, R_DPU
+F.update(F_DPU); R.update(R_DPU)
 T = [
  # ANPD: antes das regras gerais, porque algumas palavras se repetem
  (r"^jogos eletronicos, publicidade", [_a("15211", 20, "jogos, publicidade e redes, arts. 20 a 26"), "12880"]), (r"^prevencao de violacoes graves", [_a("15211", 27, "arts. 27 a 30"), "12880"]), (r"^tratamento de dados pessoais de criancas", [_a("13709", 14, "art. 14"), _a("15211", 7, "ECA Digital, arts. 7º e 26")]),

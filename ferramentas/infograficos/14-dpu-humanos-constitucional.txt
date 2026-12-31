@@ -1,0 +1,113 @@
+= bpc-beneficio-de-prestacao-continuada | verde | aperto | Previdência e assistência | BPC, | o benefício da LOAS | BPC: benefício de prestação continuada
+s Lei nº 8.742/1993: quem tem direito, como se conta a renda e o que derruba o benefício
+a Previdenciário: BPC, Bolsa Família e assistência
+f Lei nº 8.742/1993 (LOAS), arts. 20, 20-B, 21 e 26-A, no Planalto.
+@ 31/12/2026
+! dinheiro | <b>Um salário mínimo por mês</b> para quem não consegue se sustentar nem ser sustentado pela família. É assistência: <b>não exige contribuição</b>.
+c pessoa | Pessoa idosa | 65 anos ou mais | A mesma idade para homem e mulher. | Art. 20, caput
+c pessoas | Pessoa com deficiência | Qualquer idade | Impedimento de longo prazo: efeitos por <b>pelo menos 2 anos</b>. | Avaliação médica e social (§ 6º)
+c grafico | Renda da família | Até 1/4 do salário mínimo | Por pessoa. O regulamento pode ampliar <b>até 1/2</b>, conforme o caso. | Art. 20, §§ 3º e 11-A
+t Entra na conta da renda? | Valor recebido | Entra?
+- BPC de outro idoso ou pessoa com deficiência da família | Não
+- Benefício previdenciário de até 1 salário mínimo de idoso acima de 65 anos ou pessoa com deficiência | Não
+- Estágio supervisionado e aprendizagem | Não
+- Indenização por rompimento de barragem | Não
+- Os demais rendimentos de quem mora sob o mesmo teto | Em regra, sim
+c doc | Cadastros | CPF e CadÚnico | São exigidos para conceder, manter e revisar. | Art. 20, § 12
+c volta | Revisão | A cada 2 anos | Quem tem impedimento permanente fica livre da nova perícia, salvo suspeita de fraude ou erro. | Art. 21
+p Não é aposentadoria | O BPC não depende de contribuição e acaba com a morte do beneficiário.
+p Cabe mais de um na casa | Duas pessoas da mesma família podem receber, se cada uma cumprir os requisitos (§ 15).
+p Longo prazo não é para sempre | Bastam efeitos por 2 anos. A lei não exige deficiência permanente.
+r 65 anos ou deficiência. // Renda de até 1/4, em regra.
+
+= controle-concentrado-de-constitucionalidade | vinho | balanca | Direito Constitucional | ADI, ADC, | ADO e ADPF | Controle concentrado de constitucionalidade
+s As ações que vão direto ao STF: o que cada uma ataca e quantos votos exige
+a Constitucional: controle de constitucionalidade
+f Constituição, arts. 97, 102 e 103; Lei nº 9.868/1999, arts. 2º, 5º, 10, 11 e 22 a 28; Lei nº 9.882/1999, arts. 1º, 4º, 5º, 8º e 11, no Planalto.
+@ 31/12/2026
+t Qual ação usar? | Ação | Para quê | Contra o quê
+- ADI | Derrubar a norma | Lei ou ato normativo federal ou estadual
+- ADC | Confirmar que a norma é válida | Lei ou ato normativo só federal
+- ADO | Cobrar a norma que falta | Omissão que trava a Constituição
+- ADPF | Proteger preceito fundamental | Ato do poder público, até lei municipal ou anterior a 1988
+# Votos no STF | 4
+- 8 ministros | Presentes para julgar ADI e ADC
+- 6 votos | Para decidir o mérito
+- 6 votos | Para dar a cautelar na ADI
+- 8 votos | Para modular os efeitos (2/3)
+c pessoas | Quem pode propor | Lista do art. 103 | Presidente da República, governador e PGR; Mesas do Senado, da Câmara e das Assembleias; Conselho Federal da OAB; Partido com representação no Congresso; Confederação sindical e entidade de classe nacional
+c relogio | A partir de quando? | Regra e exceção | <b>Mérito:</b> volta ao início (ex tunc); <b>Cautelar:</b> dali em diante (ex nunc); O STF pode decidir diferente | Lei nº 9.868, arts. 11 e 27
+! alvo | <b>ADPF é a última opção.</b> Se houver outro meio eficaz de resolver a lesão, ela não é admitida (art. 4º, § 1º, da Lei nº 9.882).
+p Defensoria não propõe ADI | O Defensor Público-Geral Federal não está na lista do art. 103.
+p Não dá para desistir | Proposta a ação direta, não se admite desistência (art. 5º).
+p Difuso é outra coisa | Qualquer juiz pode afastar a lei no caso concreto. Nos tribunais, vale a reserva de plenário (art. 97).
+r ADI derruba, ADC confirma, // ADO cobra, ADPF completa.
+
+= garantias-e-prerrogativas-do-defensor | petroleo | escudo | Defensoria Pública | Garantias e | prerrogativas do defensor | Garantias e prerrogativas do Defensor Público Federal
+s Lei Complementar nº 80/1994: o que protege o cargo e o que ajuda no trabalho
+a Defensoria: garantias e prerrogativas
+f Lei Complementar nº 80/1994, arts. 3º, 4º-A, 43, 44 e 46, no Planalto.
+@ 31/12/2026
+# As 4 garantias (art. 43) | 4
+- Independência funcional | Decide como atuar no caso
+- Inamovibilidade | Não é mudado de lugar à força
+- Irredutibilidade | Os vencimentos não diminuem
+- Estabilidade | Protege a permanência no cargo
+c relogio | Prazo em dobro | Com intimação pessoal | Vale para todos os prazos, em qualquer processo e grau. | Art. 44, I
+c doc | Sem procuração | Representa sem mandato | Só precisa dela quando a lei exige poderes especiais. | Art. 44, XI
+c lampada | Requisição | Pede e o órgão atende | Exames, certidões, perícias, documentos e informações. | Art. 44, X
+c cadeado | Conversa reservada | Até com o preso incomunicável | Com entrada livre nos locais de prisão e internação. | Art. 44, VII
+t Pode ou não pode? | Situação | Resposta
+- Advogar fora da Defensoria | Não pode (art. 46, I)
+- Receber honorários pelo cargo | Não pode (art. 46, III)
+- Ser cotista ou acionista de empresa | Pode (art. 46, IV)
+- Deixar de propor ação sem cabimento | Pode, com aviso ao Defensor-Geral (art. 44, XII)
+! pessoa | <b>Direito do assistido:</b> se o defensor recusar o caso, ele pode pedir a revisão da decisão (art. 4º-A, III).
+p Estabilidade, não vitaliciedade | A lei do defensor fala em estabilidade. Vitalícios são juízes e membros do Ministério Público.
+p Princípio não é garantia | Unidade, indivisibilidade e independência funcional são princípios (art. 3º). A independência está nas duas listas.
+p Honorário existe, mas não é do defensor | A verba de sucumbência vai para fundos da própria Defensoria (art. 4º, XXI).
+r Garantia protege o cargo. // Prerrogativa ajuda o trabalho.
+
+= comissao-e-corte-interamericana | azul | predio | Direitos Humanos | Comissão ou | Corte Interamericana? | Comissão e Corte Interamericana de Direitos Humanos
+s Pacto de San José da Costa Rica: quem recebe a denúncia e quem julga
+a Direitos Humanos: sistemas global e interamericano
+f Convenção Americana sobre Direitos Humanos (Decreto nº 678/1992), arts. 34, 37, 44, 46, 52 e 61 a 68, no Planalto.
+@ 31/12/2026
+t Dois órgãos, dois papéis | | Comissão | Corte
+- O que faz | Recebe petições e recomenda | Julga e interpreta a Convenção
+- Composição | 7 membros | 7 juízes
+- Quem aciona | Pessoa, grupo ou entidade não governamental | Só Estado-Parte e a Comissão
+- Resultado | Relatório e recomendações | Sentença definitiva e inapelável
+> O caminho de um caso
+- Justiça do país | Esgotar os recursos internos
+- Petição | Em até 6 meses da decisão final
+- Comissão | Analisa e tenta solução amistosa
+- Corte | Recebe o caso da Comissão ou de um Estado
+- Sentença | O Estado se compromete a cumprir
+c alerta | Quando dá para pular a Justiça do país | Três exceções | Não há devido processo legal na lei interna; A vítima foi impedida de recorrer; A decisão demora sem justificativa | Art. 46, 2
+c relogio | Urgência na Corte | Medidas provisórias | Caso de extrema gravidade e urgência, para evitar dano irreparável. | Art. 63, 2
+! doc | <b>Opinião consultiva:</b> o Estado-Membro da OEA pode pedir que a Corte interprete a Convenção, mesmo sem um caso para julgar (art. 64).
+p Vítima não aciona a Corte | A pessoa vai à Comissão. À Corte, só o Estado-Parte e a Comissão levam casos.
+p Corte precisa de aceite | O Estado tem de reconhecer a competência da Corte para ser julgado por ela (art. 62).
+p Pedido de interpretação não é recurso | A sentença é inapelável. Em 90 dias, dá só para pedir que a Corte explique o sentido (art. 67).
+r Pessoa vai à Comissão. // Comissão ou Estado vai à Corte.
+
+= kelsen-hart-e-dworkin | roxo | livro | Filosofia do Direito | Kelsen, Hart | e Dworkin | Kelsen, Hart e Dworkin
+s Três respostas para a mesma pergunta: o que faz uma norma ser Direito?
+a Filosofia: Kelsen, Hart e Dworkin
+f Síntese nossa de Kelsen, “Teoria Pura do Direito”; Hart, “O Conceito de Direito”; Dworkin, “Levando os Direitos a Sério” e “O Império do Direito”.
+@ ~31/12/2026
+c predio | Kelsen | A norma vale pela norma de cima | Teoria pura: estuda o Direito sem misturar moral e política; No topo está a <b>norma fundamental</b>, pressuposta; A interpretação é uma <b>moldura</b> com várias saídas | Palavra-chave: validade
+c doc | Hart | O Direito é união de regras | Regras <b>primárias:</b> dizem o que fazer; Regras <b>secundárias:</b> dizem como criar, mudar e julgar as primárias; A linguagem tem <b>textura aberta</b> | Palavra-chave: regra de reconhecimento
+c balanca | Dworkin | O Direito também tem princípios | Critica o positivismo de Hart; O juiz busca a <b>resposta correta</b>; Decide como quem escreve um <b>romance em cadeia</b> | Palavra-chave: integridade
+t E no caso difícil, que a regra não resolve? | Autor | O que o juiz faz
+- Kelsen | Escolhe uma das saídas dentro da moldura
+- Hart | Usa discricionariedade, dentro de limites
+- Dworkin | Aplica princípios e procura a resposta correta
+# Regra ou princípio, para Dworkin | 2
+- Regra | Tudo ou nada: vale e se aplica, ou não vale
+- Princípio | Tem peso: cede em um caso sem perder a validade
+p Norma fundamental não é a Constituição | Para Kelsen, ela é pressuposta, não escrita. É o que dá validade à primeira Constituição.
+p Separar não é negar | O positivista não diz que a moral não existe. Diz que a validade do Direito não depende dela.
+p Hércules é de Dworkin | É o juiz ideal, que conhece todo o Direito e encontra a melhor resposta.
+r Kelsen valida, Hart reconhece, // Dworkin interpreta.
