@@ -1,10 +1,7 @@
 /* =====================================================================
-   EFEITOS: agentes, título animado, cursor, faixas, vitrine 3D, depoimentos,
+   EFEITOS: título animado, cursor, faixas, vitrine 3D, depoimentos,
    fluxo nas rotas e selos oficiais
    ===================================================================== */
-
-/* ---------- Enxame de agentes ---------- */
-#agentes{position:absolute;inset:0;opacity:.85}
 
 /* ---------- Topo ---------- */
 .avatar{width:132px;height:132px}
@@ -211,7 +208,7 @@
   .route-steps.graph,.path.graph{grid-template-columns:minmax(0,1fr);row-gap:18px;padding-left:30px}
 }
 @media (prefers-reduced-motion:reduce){
-  #agentes,.ghost-cursor{display:none}
+  .ghost-cursor{display:none}
   .kinetic .kw{opacity:1;transform:none;filter:none}
 }
 

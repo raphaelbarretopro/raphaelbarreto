@@ -231,17 +231,6 @@
       });
     });
   }
-  if (fine && !reduced) {
-    const bg = $(".bg");
-    addEventListener("pointermove", (e) => { bg.style.setProperty("--mx", e.clientX + "px"); bg.style.setProperty("--my", e.clientY + "px"); }, { passive: true });
-    $$(".magnetic").forEach(b => {
-      b.addEventListener("pointermove", (e) => {
-        const r = b.getBoundingClientRect();
-        b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .15}px,${(e.clientY - r.top - r.height / 2) * .25}px)`;
-      });
-      b.addEventListener("pointerleave", () => { b.style.transform = ""; });
-    });
-  }
 
   // Barra fixa no celular: aparece depois do topo, some no formulário
   const dock = $("#dock"), topo = $(".hero") || $(".cert-hero");

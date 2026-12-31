@@ -48,7 +48,6 @@ img{max-width:100%;display:block}
   mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%);
   -webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%);
   opacity:.55}
-.spot{position:absolute;inset:0;background:radial-gradient(600px circle at var(--mx,50%) var(--my,30%),rgba(120,150,255,.10),transparent 60%)}
 
 /* ============ Barras ============ */
 .demo-bar{position:relative;z-index:60;text-align:center;font-size:12.5px;padding:6px 12px;

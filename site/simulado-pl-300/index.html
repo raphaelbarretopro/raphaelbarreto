@@ -74,7 +74,6 @@ background-size:56px 56px;
 mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%);
 -webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 30%,transparent 75%);
 opacity:.55}
-.spot{position:absolute;inset:0;background:radial-gradient(600px circle at var(--mx,50%) var(--my,30%),rgba(120,150,255,.10),transparent 60%)}
 .demo-bar{position:relative;z-index:60;text-align:center;font-size:12.5px;padding:6px 12px;
 background:repeating-linear-gradient(45deg,#3a2a00,#3a2a00 10px,#4a3500 10px,#4a3500 20px);color:#ffd27a;font-weight:600}
 .topbar{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:16px;justify-content:space-between;
@@ -516,7 +515,6 @@ background:linear-gradient(135deg,var(--acc),var(--ms2));color:#fff;font:700 14p
 .sim-box:empty{min-height:363px}
 .sim-box.com-simulado:empty{min-height:420px}
 .ig[data-social]:empty{min-height:57px}
-#agentes{position:absolute;inset:0;opacity:.85}
 .avatar{width:132px;height:132px}
 .avatar img,.about-avatar img{object-position:50% 20%}
 .hero-quiz{font-size:14.5px;color:var(--ink2);text-decoration:underline;text-underline-offset:4px;margin-top:-8px}
@@ -699,7 +697,7 @@ background:linear-gradient(90deg,transparent,#9dbcff,#fff);box-shadow:0 0 10px #
 .route-steps.graph,.path.graph{grid-template-columns:minmax(0,1fr);row-gap:18px;padding-left:30px}
 }
 @media (prefers-reduced-motion:reduce){
-#agentes,.ghost-cursor{display:none}
+.ghost-cursor{display:none}
 .kinetic .kw{opacity:1;transform:none;filter:none}
 }
 .coupon-note{display:block;font-size:12.5px;color:#fcd34d;line-height:1.4}
@@ -1002,7 +1000,7 @@ fieldset.sq-parte legend{float:none;width:100%;display:contents}
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://raphaelbarreto.com.br/#raphael", "name": "Raphael Barreto", "url": "https://raphaelbarreto.com.br/sobre/", "image": "https://raphaelbarreto.com.br/assets/raphael.webp", "jobTitle": "Microsoft Certified Educator", "description": "Profissional de TI há 21 anos, instrutor no SENAI-RJ (FIRJAN), Microsoft Certified Educator e AWS Academy Educator.", "sameAs": ["https://www.udemy.com/user/raphael-barreto-de-oliveira-2/", "https://www.instagram.com/raphaelbarretopro/", "https://www.linkedin.com/in/raphaelbarretopro/", "https://www.youtube.com/@Raphaelbarretopro"]}, {"@type": "WebSite", "@id": "https://raphaelbarreto.com.br/#site", "name": "Raphael Barreto", "url": "https://raphaelbarreto.com.br/", "inLanguage": "pt-BR", "publisher": {"@id": "https://raphaelbarreto.com.br/#raphael"}}, {"@type": ["WebPage", "LearningResource"], "@id": "https://raphaelbarreto.com.br/simulado-pl-300/#simulado", "url": "https://raphaelbarreto.com.br/simulado-pl-300/", "name": "Simulado PL-300 grátis em português: 20 questões", "description": "Faça o simulado PL-300 grátis e online: 20 questões em português, em 5 formatos: resposta única, múltipla escolha, sim ou não, várias listas e arrastar e soltar. Resposta explicada e sem cadastro.", "inLanguage": "pt-BR", "learningResourceType": "Simulado", "isAccessibleForFree": true, "author": {"@id": "https://raphaelbarreto.com.br/#raphael"}, "isPartOf": {"@id": "https://raphaelbarreto.com.br/#site"}, "dateModified": "2026-12-30"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://raphaelbarreto.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Guia da PL-300", "item": "https://raphaelbarreto.com.br/certificacoes/pl-300/"}, {"@type": "ListItem", "position": 3, "name": "Simulado PL-300 grátis", "item": "https://raphaelbarreto.com.br/simulado-pl-300/"}]}]}</script>
 </head>
 <body>
-  <div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="grid"></div><canvas id="agentes"></canvas><div class="spot"></div></div>
+  <div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="grid"></div></div>
   <div class="demo-bar" id="demoBar" hidden>Modo demonstração · os cupons exibidos são exemplos</div>
   <header class="topbar">
     <a class="brand" href="/" aria-label="Início"><span class="brand-mark">RB</span><span class="brand-name">Raphael Barreto</span></a>
