@@ -8,7 +8,7 @@ RADAR = [
     dict(orgao="Banco Central", cargo="Auditor", banca="FGV", salario="R$ 20.000,00",
          abre="2027-01-04T16:00:00-03:00", fecha="2027-02-04T18:00:00-03:00", prova="11/04/2027",
          vagas="Inteligência de Dados: 38 vagas (26 em Brasília, 7 em São Paulo e 5 no Rio). Segurança Cibernética: 15 vagas em Brasília.",
-         requisito="Nível superior em qualquer área", link="https://conhecimento.fgv.br/concursos/bcb26"),
+         requisito="Nível superior em qualquer área", link="https://conhecimento.fgv.br/concursos/bcb26", analise="/concursos/banco-central/"),
     dict(orgao="ANPD", cargo="Especialista em Regulação, formação em TI", banca="Cebraspe", salario="R$ 17.726,42",
          abre="2026-12-28T10:00:00-03:00", fecha="2027-01-25T18:00:00-03:00", prova="18/04/2027",
          vagas="5 vagas imediatas para TI, com lotação em Brasília.",
@@ -39,7 +39,7 @@ def slide(c, i, n):
               <div><dt>Banca</dt><dd>{e(c['banca'])}</dd></div>
               <div><dt>Exige</dt><dd>{e(c['requisito'])}</dd></div>
             </dl>
-            <a class="btn btn-primary btn-block" href="{c['link']}" target="_blank" rel="noopener">Ver página oficial ↗</a>
+            {f'<a class="btn btn-primary btn-block" href="{c["analise"]}">Ver o edital analisado →</a><a class="rd-of" href="{c["link"]}" target="_blank" rel="noopener">Página oficial ↗</a>' if c.get('analise') else f'<a class="btn btn-primary btn-block" href="{c["link"]}" target="_blank" rel="noopener">Ver página oficial ↗</a>'}
           </div>
         </article>"""
 
@@ -51,7 +51,7 @@ ESTILO = """<style>
 .offer .rd-orgao{font-size:clamp(42px,6.4vw,72px);line-height:1.05;margin:18px 0 10px;padding-bottom:.06em}
 .rd-cargo{font:600 clamp(20px,2.6vw,27px)/1.25 var(--display);margin:0 0 10px}.rd-vagas{color:var(--ink2);margin:0 0 14px}
 .offer .price small{color:var(--ink2);font-size:14px}.offer .price{flex-wrap:wrap}
-.offer .cc-dados{margin:0 0 18px}.rd-falta{margin:0 0 10px;text-align:center;color:var(--ink2);font-size:14.5px}.countdown[hidden],.rd-falta[hidden]{display:none}
+.offer .cc-dados{margin:0 0 18px}.rd-of{display:block;margin-top:10px;text-align:center;font-size:14px;color:var(--ink2);text-decoration:underline;text-underline-offset:3px}.rd-falta{margin:0 0 10px;text-align:center;color:var(--ink2);font-size:14.5px}.countdown[hidden],.rd-falta[hidden]{display:none}
 .badge-hot.rd-aberta{color:#6ee7b7;background:rgba(52,211,153,.14);border-color:rgba(52,211,153,.45)}.badge-hot.rd-aberta i{background:#34d399;animation-name:rdv}
 .badge-hot.rd-breve{color:#a9c5ff;background:rgba(79,140,255,.14);border-color:rgba(79,140,255,.45)}.badge-hot.rd-breve i{background:#4f8cff;animation-name:rda}
 .badge-hot.rd-fim{color:var(--ink3);background:none;border-color:var(--line)}.badge-hot.rd-fim i{background:var(--ink3);animation:none}
@@ -187,7 +187,7 @@ RODAPE = """
   <footer class="footer">
     <div class="social" id="social"></div>
     <p>Site independente, sem vínculo com órgãos públicos ou bancas. O edital oficial sempre vale mais que o resumo desta página.</p>
-    <p><a href="/questoes/">Questões</a> · <a href="/certificacoes/">Certificações</a> · <a href="/certificacoes/#microsoft">Simulados</a> · <a href="/sobre/">Sobre</a> · <a href="/privacidade/">Privacidade</a></p>
+    <p><a href="/concursos/">Editais</a> · <a href="/questoes/">Questões</a> · <a href="/certificacoes/">Certificações</a> · <a href="/certificacoes/#microsoft">Simulados</a> · <a href="/sobre/">Sobre</a> · <a href="/privacidade/">Privacidade</a></p>
     <p>© <span id="ano"></span> Raphael Barreto</p>
   </footer>
   <div class="dock" id="dock"><a class="btn btn-primary btn-block" href="#alerta">Receber o Radar de concursos</a></div>

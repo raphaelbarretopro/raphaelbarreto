@@ -910,7 +910,7 @@ if(/^([a-z]{2,3}-[a-z]?\d{2,3}|cupons|quiz|microsoft|aws|guia50|depoimentos|obri
 .offer .rd-orgao{font-size:clamp(42px,6.4vw,72px);line-height:1.05;margin:18px 0 10px;padding-bottom:.06em}
 .rd-cargo{font:600 clamp(20px,2.6vw,27px)/1.25 var(--display);margin:0 0 10px}.rd-vagas{color:var(--ink2);margin:0 0 14px}
 .offer .price small{color:var(--ink2);font-size:14px}.offer .price{flex-wrap:wrap}
-.offer .cc-dados{margin:0 0 18px}.rd-falta{margin:0 0 10px;text-align:center;color:var(--ink2);font-size:14.5px}.countdown[hidden],.rd-falta[hidden]{display:none}
+.offer .cc-dados{margin:0 0 18px}.rd-of{display:block;margin-top:10px;text-align:center;font-size:14px;color:var(--ink2);text-decoration:underline;text-underline-offset:3px}.rd-falta{margin:0 0 10px;text-align:center;color:var(--ink2);font-size:14.5px}.countdown[hidden],.rd-falta[hidden]{display:none}
 .badge-hot.rd-aberta{color:#6ee7b7;background:rgba(52,211,153,.14);border-color:rgba(52,211,153,.45)}.badge-hot.rd-aberta i{background:#34d399;animation-name:rdv}
 .badge-hot.rd-breve{color:#a9c5ff;background:rgba(79,140,255,.14);border-color:rgba(79,140,255,.45)}.badge-hot.rd-breve i{background:#4f8cff;animation-name:rda}
 .badge-hot.rd-fim{color:var(--ink3);background:none;border-color:var(--line)}.badge-hot.rd-fim i{background:var(--ink3);animation:none}
@@ -936,6 +936,7 @@ if(/^([a-z]{2,3}-[a-z]?\d{2,3}|cupons|quiz|microsoft|aws|guia50|depoimentos|obri
     <a class="brand" href="/" aria-label="Início"><span class="brand-mark">RB</span><span class="brand-name">Raphael Barreto</span></a>
     <nav class="topnav" aria-label="Seções">
       <a href="/">Concursos</a>
+      <a href="/concursos/">Editais</a>
       <a href="/questoes/">Questões</a>
       <a href="/certificacoes/#microsoft">Simulados</a>
       <a href="/certificacoes/" class="nav-hot">Certificações <span class="nav-badge">49</span></a>
@@ -978,7 +979,7 @@ if(/^([a-z]{2,3}-[a-z]?\d{2,3}|cupons|quiz|microsoft|aws|guia50|depoimentos|obri
               <div><dt>Banca</dt><dd>FGV</dd></div>
               <div><dt>Exige</dt><dd>Nível superior em qualquer área</dd></div>
             </dl>
-            <a class="btn btn-primary btn-block" href="https://conhecimento.fgv.br/concursos/bcb26" target="_blank" rel="noopener">Ver página oficial ↗</a>
+            <a class="btn btn-primary btn-block" href="/concursos/banco-central/">Ver o edital analisado →</a><a class="rd-of" href="https://conhecimento.fgv.br/concursos/bcb26" target="_blank" rel="noopener">Página oficial ↗</a>
           </div>
         </article><article class="offer" aria-label="2 de 2: ANPD" data-abre="2026-12-28T10:00:00-03:00" data-fecha="2027-01-25T18:00:00-03:00">
           <div>
@@ -1093,7 +1094,7 @@ if(/^([a-z]{2,3}-[a-z]?\d{2,3}|cupons|quiz|microsoft|aws|guia50|depoimentos|obri
   <footer class="footer">
     <div class="social" id="social"></div>
     <p>Site independente, sem vínculo com órgãos públicos ou bancas. O edital oficial sempre vale mais que o resumo desta página.</p>
-    <p><a href="/questoes/">Questões</a> · <a href="/certificacoes/">Certificações</a> · <a href="/certificacoes/#microsoft">Simulados</a> · <a href="/sobre/">Sobre</a> · <a href="/privacidade/">Privacidade</a></p>
+    <p><a href="/concursos/">Editais</a> · <a href="/questoes/">Questões</a> · <a href="/certificacoes/">Certificações</a> · <a href="/certificacoes/#microsoft">Simulados</a> · <a href="/sobre/">Sobre</a> · <a href="/privacidade/">Privacidade</a></p>
     <p>© <span id="ano"></span> Raphael Barreto</p>
   </footer>
   <div class="dock" id="dock"><a class="btn btn-primary btn-block" href="#alerta">Receber o Radar de concursos</a></div>

@@ -6,6 +6,7 @@ Site estático (HTML + CSS + JS). A pasta `site/` é o que vai para o ar.
 | Página | Endereço | O que é |
 |---|---|---|
 | Início (link da bio) | `/` | Concursos de TI: Radar, trilhas, Método do Zero e cadastro. Textos em `ferramentas/concursos.py` |
+| Editais analisados | `/concursos/`, `/concursos/banco-central/` e uma página por cargo | Análise do edital, conteúdo oficial em checklist e painel de estudos. Textos em `ferramentas/editais_concursos.py`; conteúdo oficial em `ferramentas/editais/*.json`; painel em `site/assets/edital.js` (guarda no navegador, chave `rb_edital`) |
 | Certificações Microsoft | `/certificacoes/` | A página inicial antiga, inteira (cupons, simulados, quiz, depoimentos, alerta), com o guia das 49 certificações dentro dela. Texto fixo em `ferramentas/certificacoes_base.html` |
 | Página de cada certificação | `/certificacoes/az-104/` etc. | O que é, resumo do exame, para quem é, o que cai na prova (pesos oficiais), como se preparar, rota, links oficiais e caixa do simulado/cupom |
 

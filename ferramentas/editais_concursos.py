@@ -1,0 +1,309 @@
+"""Páginas de concurso: /concursos/, /concursos/<concurso>/ e uma página por cargo, com a análise do edital e o painel de estudos.
+O conteúdo programático é o texto oficial, em ferramentas/editais/<arquivo>.json. A análise (textos abaixo) é nossa.
+Para um concurso novo: gere o JSON a partir do PDF oficial, preencha um dicionário como BCB e inclua em CONCURSOS."""
+import hashlib, json, os
+from html import escape as e
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+RLM_BANCO = ["Argumentação", "Equivalências lógicas", "Negação de proposições", "Problemas lógicos", "Proposições compostas"]
+
+# Análise de cada disciplina: o que a prova pede, por onde começar e o erro comum. "banco" = assuntos do nosso banco de questões.
+A = {
+ "Língua Portuguesa": dict(pede="Interpretar textos e reconhecer o efeito de cada troca de palavra, pontuação ou ordem. A gramática aparece a serviço do sentido.",
+   comece="Interpretação e coesão (itens 1 e 4). Depois, pontuação, concordância, regência e crase. Deixe a reescrita (item 6) para o fim, porque ela junta tudo.",
+   cuidado="Estudar só regra decorada. O item 6 inteiro é sobre reescrever sem mudar o sentido."),
+ "Língua Inglesa": dict(pede="Só leitura. O edital não pede redação nem áudio, e a gramática entra apenas no que ajuda a entender o texto.",
+   comece="Ler um texto curto por dia sobre economia ou tecnologia, separando ideia principal, detalhe e conclusão que se pode tirar.",
+   cuidado="Traduzir palavra por palavra. O item 1.3 cobra o que está implícito, e o 1.4, a comparação entre dois textos."),
+ "Raciocínio Lógico Matemático": dict(pede="Lógica de proposições e problemas de situação, somados a uma revisão da matemática básica.",
+   comece="Conectivos, equivalências e negações. Em seguida, contagem, probabilidade e porcentagem.",
+   cuidado="Tentar cobrir a lista inteira por igual. Ela é longa para 6 questões: resolva exercícios de cada tipo e aprofunde só onde errar.", banco=RLM_BANCO),
+ "Legislação e Ética": dict(pede="Princípios da Administração, deveres do servidor e três leis: 8.429/1992, 12.846/2013 e 8.112/1990.",
+   comece="As três leis, no texto atualizado do site do Planalto. Os itens 1 a 4 ficam fáceis depois delas.",
+   cuidado="Usar material antigo da Lei de Improbidade. Ela mudou bastante em 2021, com a Lei nº 14.230, e hoje exige intenção (dolo)."),
+ "Fundamentos, arquitetura, modelagem e bancos de dados": dict(pede="A base de tudo: conceitos de dados, metadados, modelagem relacional e dimensional, bancos NoSQL e SQL.",
+   comece="Modelo entidade-relacionamento e normalização. Depois SQL com junções, agregação e funções de janela. Feche com fatos, dimensões e arquiteturas (data warehouse, data lake e lakehouse).",
+   cuidado="Saber SQL no trabalho e não treinar no papel. Atenção a valores nulos, à ordem de execução e à diferença entre WHERE e HAVING.",
+   banco=["SQL", "Modelagem de dados", "NoSQL", "Chave primária e estrangeira", "Dados estruturados"]),
+ "Programação e engenharia de software aplicada a dados": dict(pede="Lógica e algoritmos, Python, R, Git, testes, Docker e Kubernetes, em apenas 6 questões.",
+   comece="Lógica, estruturas de dados e Python com pandas. Depois Git, que é rápido de aprender.",
+   cuidado="Aprender R do zero antes do resto. Reconheça para que serve cada pacote citado e volte a ele se sobrar tempo."),
+ "Engenharia, integração e processamento de dados": dict(pede="Como o dado sai da origem e chega pronto: ETL e ELT, filas, Spark, observabilidade e nuvem.",
+   comece="ETL e ELT, processamento em lote e em tempo real. Depois Kafka, Airflow e Spark, sempre pela função de cada um.",
+   cuidado="Confundir as ferramentas. Airflow organiza a ordem das tarefas, Kafka transporta eventos e Spark processa grandes volumes.",
+   banco=["ETL e ELT", "Big Data"]),
+ "Probabilidade, estatística, econometria e inferência": dict(pede="A parte mais pesada do cargo: da estatística descritiva até inferência causal e valores extremos.",
+   comece="Descritiva, probabilidade e distribuições. Depois intervalo de confiança, teste de hipóteses e regressão. O restante só faz sentido com essa base.",
+   cuidado="Deixar para o fim. São 10 questões, sem calculadora (item 12.11), e parte da matéria leva semanas para firmar. O edital repete o bloco de probabilidade: marque uma vez e siga."),
+ "Análise, inteligência de negócios e visualização de dados": dict(pede="Analisar, escolher o gráfico certo, montar indicadores e conhecer Power BI com DAX.",
+   comece="Análise exploratória e escolha de gráficos. Depois modelagem e medidas no Power BI.",
+   cuidado="Achar que é só bom senso. Diferencie eficácia, eficiência e efetividade, e medida de coluna calculada.", banco=["Conceitos de BI"]),
+ "Aprendizado de máquina, ciência de dados e inteligência artificial": dict(pede="Dos modelos clássicos até LLM, RAG e agentes. É a lista mais extensa do cargo para 8 questões.",
+   comece="Tipos de aprendizado, treino e teste, sobreajuste e métricas. Só depois redes neurais, linguagem natural e IA generativa.",
+   cuidado="Pular as métricas para chegar logo na IA generativa. Precisão, revocação e F1 servem de base para o resto.",
+   banco=["Aprendizado de máquina", "Conceitos de IA", "LLM e RAG", "Métricas de modelos", "Limites da IA generativa", "Mineração de dados"]),
+ "Qualidade, governança, privacidade, segurança, ética e IA responsável": dict(pede="Qualidade de dados, papéis de governança, LGPD, segurança e uso responsável de IA.",
+   comece="LGPD no texto da lei. Depois dimensões da qualidade e papéis (data owner, data steward e custodiante).",
+   cuidado="Trocar anonimização por pseudonimização. Na segunda, a pessoa ainda pode ser identificada com uma informação adicional.",
+   banco=["LGPD", "Confidencialidade, integridade e disponibilidade", "Autenticação"]),
+ "Inteligência de decisão, setor público e contexto institucional": dict(pede="Transformar problema em pergunta, comparar cenários e avaliar políticas públicas, com gestão de projetos e de processos.",
+   comece="Projetos, processos e planejamento estratégico, que são conhecidos de quem trabalha com TI. Depois análise de cenários e otimização.",
+   cuidado="Desprezar por parecer teórica. É uma boa candidata a tema de discursiva, porque pede argumentação.",
+   banco=["BPM", "BPMN", "Conceitos de processos", "PDCA", "Reengenharia e melhoria", "Kanban", "Métodos ágeis", "Valor agregado"]),
+ "Gestão de ameaças, vulnerabilidades e riscos cibernéticos": dict(pede="O caminho completo do risco: identificar, classificar, tratar, medir e aceitar o que sobra.",
+   comece="Diferença entre ameaça, vulnerabilidade, impacto e risco. Depois as opções de tratamento e o risco residual.",
+   cuidado="Priorizar só pela gravidade técnica. O item 1.7 fala em riscos institucionais: conta também o impacto no negócio."),
+ "Defesa cibernética, inteligência de ameaças e resposta a incidentes": dict(pede="Como um centro de operações de segurança funciona e responde a um ataque.",
+   comece="Etapas da resposta a incidentes (item 2.10) e as siglas do item 2.8. Depois MITRE ATT&CK e inteligência de ameaças.",
+   cuidado="Misturar SIEM, SOAR, EDR, XDR e NDR. Faça uma tabela com o que cada um observa e o que ele faz.", banco=["SIEM, SOAR e EDR"]),
+ "Segurança de aplicações, desenvolvimento seguro e inteligência artificial": dict(pede="Segurança dentro do desenvolvimento e riscos próprios da IA. O edital cita SonarQube, GitHub Enterprise e CodeQL.",
+   comece="DevSecOps e análise estática (SAST). Depois as ameaças a sistemas de IA, como injeção de prompt e vazamento de dados.",
+   cuidado="Estudar só a teoria de desenvolvimento seguro. Quatro dos nove itens tratam de inteligência artificial."),
+ "Segurança de nuvem, contêineres e ambientes de orquestração": dict(pede="Responsabilidade compartilhada, identidade na nuvem, contêineres, Kubernetes e OpenShift.",
+   comece="Modelos de nuvem e quem responde por quê (item 4.5). Depois contêineres e Kubernetes: imagens, segredos e políticas de rede.",
+   cuidado="Achar que o provedor cuida de tudo. Dados, acessos e configuração costumam ficar com o cliente."),
+ "Segurança de redes, identidades e sistemas operacionais": dict(pede="A lista com mais itens do cargo: redes, Active Directory, Zero Trust, Windows e Red Hat.",
+   comece="Segmentação, firewall e proxy. Depois Active Directory e Zero Trust, que aparecem com detalhe no edital.",
+   cuidado="Estudar cada produto por inteiro. O foco é proteção: endurecimento (hardening), atualização, privilégio e auditoria."),
+ "Criptografia, proteção de chaves e gestão de acessos privilegiados": dict(pede="Criptografia pós-quântica, módulos HSM e gestão de acessos privilegiados (PAM).",
+   comece="Revise criptografia simétrica, assimétrica e hash, mesmo sem estarem listadas: a pós-quântica depende delas. Depois HSM e PAM.",
+   cuidado="Usar material tradicional de criptografia. Quatro dos onze itens são sobre computação quântica, tema ausente em muitas apostilas.", banco=["Autenticação"]),
+ "Arquitetura, planejamento e avaliação de controles de segurança": dict(pede="Escolher, medir e melhorar controles, e manter o negócio de pé quando algo falha.",
+   comece="Controles preventivos, detectivos e responsivos. Depois continuidade: BIA, RTO, RPO e backup.",
+   cuidado="Inverter RTO e RPO. RTO é o tempo para voltar; RPO é quanto de dado se aceita perder.", banco=["Backup e continuidade"]),
+ "Governança, normas e maturidade em privacidade e segurança da informação": dict(pede="O PPSI, programa do governo federal para privacidade e segurança, e as normas federais da área.",
+   comece="O material oficial do PPSI no portal gov.br. Ele responde sozinho a boa parte dos 7 itens.",
+   cuidado="Pular por ser desconhecido. São 6 questões em uma lista curta: cada item daqui vale mais do que a média."),
+ "Raciocínio Lógico Matemático/tec": dict(pede="Lógica e, principalmente, matemática financeira: 6 dos 12 itens tratam de juros, descontos, amortização e investimentos.",
+   comece="Lógica proposicional e porcentagem. Depois juros simples e compostos, SAC e Price.",
+   cuidado="Estudar só lógica. Metade da lista é financeira, e a prova não permite calculadora (item 12.11).", banco=RLM_BANCO),
+ "Letramento em Tecnologia": dict(pede="A informática desta prova. São três blocos: banco de dados, segurança da informação e inteligência artificial.",
+   comece="Segurança da informação, que é a mais próxima do dia a dia. Depois inteligência artificial e, por fim, banco de dados com SQL básico.",
+   cuidado="Estudar Windows, Word e Excel. Esses programas não aparecem no conteúdo programático deste edital.",
+   banco=["SQL", "Chave primária e estrangeira", "Modelagem de dados", "NoSQL", "Dados estruturados", "Autenticação", "Confidencialidade, integridade e disponibilidade", "Golpes e malware", "Backup e continuidade", "LGPD", "Conceitos de IA", "Aprendizado de máquina", "LLM e RAG", "Limites da IA generativa"]),
+ "Cidadania": dict(pede="Ética no serviço público e três normas: Decreto nº 1.171/1994, Lei nº 8.112/1990 e Lei nº 8.429/1992.",
+   comece="Código de Ética (Decreto 1.171), que é curto. Depois o regime disciplinar da Lei 8.112.",
+   cuidado="Estudar a Lei 8.112 duas vezes. Ela volta em Direito Administrativo: estude uma vez e marque nos dois lugares."),
+ "Noções de Direito Constitucional e Administrativo": dict(pede="Constituição na parte de direitos, servidores e Poderes, e a Lei nº 8.112/1990 quase inteira.",
+   comece="Lei 8.112, pelos artigos indicados no próprio edital. Depois os direitos fundamentais e a parte de Administração Pública da Constituição.",
+   cuidado="Ler a lei sem recorte. O edital diz quais artigos estudar: aproveite."),
+ "Gestão Pública": dict(pede="Estado e governo, organização, atendimento, comunicação, conflitos e governança.",
+   comece="Descentralização e desconcentração, governança e atendimento ao cidadão.",
+   cuidado="Trocar descentralização por desconcentração. Na primeira surge outra pessoa jurídica; na segunda, só a divisão interna.", banco=["Gestão de conflitos"]),
+ "Gestão de Pessoas": dict(pede="Modelos de administração e as rotinas de recursos humanos.",
+   comece="Os três modelos (patrimonialista, burocrático e nova gestão pública). Depois seleção, desempenho e treinamento.",
+   cuidado="Confundir recrutamento com seleção. Recrutar é atrair candidatos; selecionar é escolher."),
+ "Gestão Logística e Patrimonial": dict(pede="Compras, estoques, armazenagem, patrimônio e documentos.",
+   comece="Estoque de segurança, ponto de pedido e curva ABC. Depois compras e patrimônio.",
+   cuidado="Usar a lei antiga de licitações. A Lei nº 14.133/2021, citada em Orçamento, é a que vale hoje."),
+ "Gestão Orçamentária e Financeira": dict(pede="A lista mais longa do cargo: orçamento, execução da despesa, contratos, contabilidade pública e responsabilidade fiscal.",
+   comece="PPA, LDO e LOA. Depois empenho, liquidação e pagamento, e restos a pagar.",
+   cuidado="Tentar esgotar a lista. São 8 questões para mais de 60 tópicos: garanta o ciclo do orçamento e as fases da despesa primeiro."),
+ "Segurança Institucional": dict(pede="Riscos, continuidade, fraudes, inteligência e comportamento seguro. Um dos cinco itens é segurança da informação.",
+   comece="Segurança da informação, aproveitando o que você estudou em Letramento em Tecnologia. Depois riscos e continuidade.",
+   cuidado="Deixar para o fim. São 8 questões com peso 1,2 em só cinco itens, a melhor relação entre pontos e tópicos do cargo."),
+}
+
+OFICIAL = "https://conhecimento.fgv.br/concursos/bcb26"
+PDF = "https://conhecimento.fgv.br/sites/default/files/concursos/"
+AUD_COMUM = [
+ ("Errar não tira ponto", "O edital não prevê desconto por resposta errada (itens 10.1 e 10.3). Não deixe nenhuma questão em branco."),
+ ("A praça é definitiva", "Você escolhe a cidade da vaga na inscrição e concorre só ali. Não há aproveitamento em outra praça (3.8.4) nem pedido de remoção para outra praça durante o estágio probatório (3.8.3)."),
+ ("Experiência vale até 5 pontos, mas só depois da graduação", "É 1 ponto por ano completo na área do perfil (13.18 e 13.20.1). Comece já a pedir as declarações: a carteira de trabalho sozinha não basta (13.19)."),
+ ("Só o maior título acadêmico conta", "Doutorado vale 5, mestrado vale 3 e especialização vale 1. Eles não se somam entre si (13.10)."),
+ ("Relógio e lápis eliminam", "São proibidos na prova, junto com borracha, calculadora e boné (12.11 e 12.12). Treine a noção de tempo sem relógio."),
+]
+AUD_FASES = [("Prova objetiva", "8h às 13h", "90 questões de múltipla escolha, com 5 alternativas"), ("Prova discursiva", "16h às 20h", "2 questões de até 30 linhas, 20 pontos cada"), ("Títulos", "até 10 pontos", "só para quem passar na discursiva"), ("Vida pregressa e curso", "eliminatórios", "curso de 92 horas em 12 dias")]
+AUD_DISC = dict(titulo="A discursiva vale 40 dos 140 pontos", texto="São duas questões sobre conhecimentos especializados, e é preciso tirar pelo menos 10 pontos <b>em cada uma</b>. Uma questão ruim elimina, mesmo com a outra perfeita (11.9).",
+  passos=["A partir da quarta semana, escreva uma resposta de 30 linhas por semana, à mão e com caneta.", "Use uma estrutura fixa: conceito, aplicação ao caso, riscos e conclusão.", "Escolha temas das disciplinas com mais questões e peça que alguém leia.", "Fugir do assunto ou copiar o enunciado reduz a nota (11.7.2)."])
+AUD = dict(edital="Edital nº 01/2026", pdf=PDF + "edital-auditor_bcn-2026.pdf", escolaridade="Nível superior em qualquer área", salario="R$ 20.000,00", taxa="R$ 100,00", jornada="40 horas por semana",
+  corte=dict(g=15, e=30), peso=1, extra="Discursiva (40) e títulos (10)", total=140, fases=AUD_FASES, disc=AUD_DISC)
+
+BCB = dict(
+ slug="banco-central", nome="Banco Central", curto="Bacen", banca="FGV", arquivo="banco_central.json", oficial=OFICIAL, publicado="28/12/2026", conferido="30/12/2026",
+ abre="2027-01-04T16:00:00-03:00", fecha="2027-02-04T18:00:00-03:00", prova="2027-04-11", prova_txt="11/04/2027 (data provável)",
+ datas=[("04/01/2027, 16h", "Abrem as inscrições e os pedidos de isenção"), ("06/01/2027, 18h", "Termina o prazo para pedir isenção da taxa. São só três dias"), ("04/02/2027, 18h", "Encerram as inscrições"), ("05/02/2027", "Último dia para pagar a taxa (GRU)"), ("05/04/2027", "Divulgação dos locais de prova, a partir deste dia"), ("11/04/2027", "Prova objetiva e discursiva, no mesmo dia")],
+ fora="O edital de Auditor também tem os perfis Supervisão (37 vagas) e Política Econômica (10 vagas). Eles não têm disciplina de TI nem de informática, por isso não entraram nesta análise.",
+ cargos=[
+  dict(AUD, id="inteligencia", slug="inteligencia-de-dados", nome="Auditor: Inteligência de Dados", curto="Inteligência de Dados", tipo="ti", grupos=[("geral", "Conhecimentos gerais", "g"), ("inteligencia", "Conhecimentos específicos", "e")],
+   vagas=[("Brasília", 26, 16, 75), ("São Paulo", 7, 4, 20), ("Rio de Janeiro", 5, 3, 75)],
+   resumo="Para quem trabalha com dados, BI, estatística ou inteligência artificial. É o único perfil de TI com vagas fora de Brasília.",
+   leitura=[("Estatística decide mais do que programação", "Probabilidade e estatística têm 10 questões, contra 6 de programação. Quem vem do desenvolvimento precisa inverter a prioridade do dia a dia."),
+            ("No Rio, a discursiva pesa ainda mais", "Serão corrigidas até 75 discursivas de ampla concorrência para 3 vagas. Em Brasília são 75 para 16, e em São Paulo, 20 para 4 (3.1 e 11.10)."),
+            ("Passar do corte não basta", "O mínimo é acertar 15 gerais e 30 específicas (10.11). Só que a discursiva é corrigida apenas até o limite de cada praça, então mire bem acima.")] + AUD_COMUM),
+  dict(AUD, id="ciber", slug="seguranca-cibernetica", nome="Auditor: Segurança Cibernética", curto="Segurança Cibernética", tipo="ti", grupos=[("geral", "Conhecimentos gerais", "g"), ("ciber", "Conhecimentos específicos", "e")],
+   vagas=[("Brasília", 15, 10, 50)],
+   resumo="Para quem trabalha com segurança, infraestrutura, redes ou nuvem. Todas as vagas são em Brasília.",
+   leitura=[("Pontos bem divididos: não existe matéria descartável", "Seis disciplinas têm 8 questões e duas têm 6. Ir muito mal em uma delas pesa quase o mesmo que em qualquer outra."),
+            ("O edital cita produtos pelo nome", "Entra ID, OpenShift, Active Directory, Windows 11, Red Hat, SonarQube e CodeQL. Conheça a função e a proteção de cada um."),
+            ("Temas novos ocupam bastante espaço", "Computação quântica, segurança de IA e governança com o PPSI somam 15 dos 82 itens específicos. Muito material antigo não cobre isso."),
+            ("Passar do corte não basta", "O mínimo é acertar 15 gerais e 30 específicas (10.11). Serão corrigidas até 50 discursivas de ampla concorrência para 10 vagas (3.1 e 11.10).")] + AUD_COMUM),
+  dict(id="tecnico", slug="tecnico", nome="Técnico: Suporte Técnico Administrativo", curto="Técnico", tipo="info", grupos=[("tecnico", "", "")],
+   edital="Edital nº 02/2026", pdf=PDF + "edital-tecnico_bcn-2026.pdf", escolaridade="Nível médio", salario="R$ 8.300,00", taxa="R$ 70,00", jornada="40 horas por semana",
+   corte=dict(g=15, e=25), peso=1.2, extra="Redação (60)", total=150, vagas=[("Lotação nacional", 50, 31, 155)],
+   fases=[("Prova objetiva e redação", "8h às 13h30", "80 questões e 1 redação, no mesmo turno"), ("Peso das questões", "1 e 1,2", "gerais valem 1 ponto; específicas valem 1,2"), ("Redação", "até 60 pontos", "de 20 a 30 linhas"), ("Vida pregressa", "eliminatória", "análise de documentos e antecedentes")],
+   disc=dict(titulo="A redação vale 60 dos 150 pontos", texto="É 40% da nota em uma única folha. Abaixo de 30 pontos, você está eliminado (11.9). O tema sai do conteúdo programático do próprio cargo (11.7).",
+    passos=["Escreva uma redação de 20 a 30 linhas por semana desde o começo, à mão e com caneta.", "Conteúdo e organização valem 42 pontos; gramática vale 18 (11.6). Comece pelos argumentos.", "Cada erro de norma culta tira 1,2 ponto, e cada palavra mal escolhida tira 0,6.", "Na prova, reserve cerca de 1h15 para a redação. Sobram pouco mais de 3 minutos por questão."]),
+   resumo="Para quem tem nível médio e quer uma vaga federal. A informática tem 10 questões e se chama Letramento em Tecnologia.",
+   leitura=[("A redação é a maior prova do concurso", "Vale o mesmo que as 50 questões específicas juntas: 60 pontos. Quem deixa para treinar no fim perde a maior fatia da nota."),
+            ("A informática mudou de cara", "Não há Windows, Word nem Excel no conteúdo. São banco de dados, segurança da informação e inteligência artificial, em 10 das 30 questões gerais."),
+            ("Tecnologia ajuda em dois lugares", "Segurança da informação cai em Letramento em Tecnologia e volta em Segurança Institucional (item 5), onde cada questão vale 1,2."),
+            ("Você não escolhe a cidade", "A lotação pode ser em qualquer unidade do Banco Central, conforme a necessidade do serviço (3.8.1). O edital lista dez cidades no Anexo IV."),
+            ("Errar não tira ponto", "O edital não prevê desconto por resposta errada (10.1 e 10.3). Não deixe nenhuma questão em branco."),
+            ("Passar do corte não basta", "O mínimo é acertar 15 gerais e 25 específicas (10.11). Serão corrigidas até 155 redações de ampla concorrência para 31 vagas (3.1 e 11.10)."),
+            ("Relógio e lápis eliminam", "São proibidos na prova, junto com borracha, calculadora e boné (12.11 e 12.12). Treine a noção de tempo sem relógio.")]),
+ ])
+CONCURSOS = [BCB]
+EM_PREPARO = [dict(nome="ANPD", texto="Especialista em Regulação, com 5 vagas para TI. Inscrições até 25/01/2027.", link="https://www.cebraspe.org.br/concursos/anpd_26")]
+GERAIS_TEC = 4   # no Técnico, as quatro primeiras disciplinas são de conhecimentos gerais
+
+def _id(disciplina, t): return hashlib.md5((disciplina + "|" + t["p"] + "|" + t["t"]).encode()).hexdigest()[:8]
+
+def disciplinas(c, cargo):
+    """Disciplinas do cargo, com a análise e os tópicos. O id do tópico sai do texto: a mesma matéria em dois cargos conta uma vez só."""
+    d = json.load(open(os.path.join(AQUI, "editais", c["arquivo"]), encoding="utf-8")); r = []
+    for chave, _, mod in cargo["grupos"]:
+        for i, x in enumerate(d[chave]):
+            m = mod or ("g" if i < GERAIS_TEC else "e")
+            an = A.get(x["nome"] + "/tec") if chave == "tecnico" and x["nome"] + "/tec" in A else A[x["nome"]]
+            r.append(dict(nome=x["nome"], q=x["q"], mod=m, an=an, topicos=[dict(t, id=_id(x["nome"], t)) for t in x["topicos"]]))
+    vistos = {}
+    for x in r:
+        for t in x["topicos"]:
+            vistos[t["id"]] = vistos.get(t["id"], 0) + 1
+            if vistos[t["id"]] > 1: t["id"] += str(vistos[t["id"]])
+    return r
+
+# ---------------------------------------------------------------- páginas
+def num(x): return f"{x:g}".replace(".", ",")
+def url(c, cargo=None): return f"/concursos/{c['slug']}/" + (f"{cargo['slug']}/" if cargo else "")
+def _peso(cargo, d): return cargo["peso"] if d["mod"] == "e" else 1
+
+def _topico(t):
+    txt, forte = e(t["t"]), ""
+    cab, sep, resto = t["t"].partition(": ")
+    if sep and len(cab) < 90: forte, txt = f"<b>{e(cab)}:</b> ", e(resto)
+    return f"""<li class="ed-t" data-t="{t['id']}"><label><input type="checkbox"><span>{f'<i>{t["n"]}</i> ' if t['n'] else ''}{forte}{txt}</span></label><div class="ed-ac"></div></li>"""
+
+def _disciplina(c, cargo, d, i):
+    an, n, pts = d["an"], len(d["topicos"]), d["q"] * _peso(cargo, d)
+    itens, pai = "", None
+    for t in d["topicos"]:
+        if t["p"] != pai:
+            pai = t["p"]
+            if pai: itens += f'<li class="ed-sub">{e(pai)}</li>'
+        itens += _topico(t)
+    treino = "".join(f'<a href="/questoes/?assunto={e(a).replace(" ", "%20")}">{e(a)}</a>' for a in an.get("banco", []))
+    return f"""<details class="ed-d" data-d="{i}" id="d{i + 1}"><summary><span class="ed-dn"><b>{e(d['nome'])}</b><small>{d['q']} questões · {num(pts)} pontos · {n} tópicos</small></span><span class="ed-dp" data-dp>0%</span><span class="ed-barra" aria-hidden="true"><i></i></span></summary>
+        <div class="ed-an"><p><b>O que a prova pede</b>{e(an['pede'])}</p><p><b>Por onde começar</b>{e(an['comece'])}</p><p><b>Cuidado</b>{e(an['cuidado'])}</p></div>
+        {f'<div class="ed-tr"><b>Treine no site</b>{treino}</div>' if treino else ''}
+        <ul class="ed-l">{itens}</ul></details>"""
+
+def corpo_cargo(c, cargo):
+    ds = disciplinas(c, cargo); maior = max(d["q"] * _peso(cargo, d) for d in ds); ntop = sum(len(d["topicos"]) for d in ds)
+    objetiva = sum(d["q"] * _peso(cargo, d) for d in ds); nq = sum(d["q"] for d in ds)
+    dados = dict(id=cargo["id"], prova=c["prova"], corte=cargo["corte"], peso=cargo["peso"], objetiva=objetiva,
+                 d=[dict(n=d["nome"], q=d["q"], m=d["mod"], b=d["an"].get("banco", [])) for d in ds])
+    vagas = "".join(f"<tr><td>{e(v[0])}</td><td>{v[1]}</td><td>{v[2]}</td><td>{v[3]}</td></tr>" for v in cargo["vagas"])
+    ordem = sorted(ds, key=lambda d: -d["q"] * _peso(cargo, d))
+    pontos = "".join(f'<li><a href="#d{ds.index(d) + 1}">{e(d["nome"])}</a><span class="ed-barra" aria-hidden="true"><i style="width:{d["q"] * _peso(cargo, d) / maior * 100:.0f}%"></i></span><b>{num(d["q"] * _peso(cargo, d))} pts</b></li>' for d in ordem)
+    blocos = ""
+    for mod, rot in (("g", "Conhecimentos gerais"), ("e", "Conhecimentos específicos")):
+        x = [(i, d) for i, d in enumerate(ds) if d["mod"] == mod]
+        blocos += f'<h3 class="ed-mod">{rot} <small>{sum(d["q"] for _, d in x)} questões, mínimo de {cargo["corte"][mod]} acertos</small></h3>' + "".join(_disciplina(c, cargo, d, i) for i, d in x)
+    outros = "".join(f'<a class="olink" href="{url(c, k)}"><b>{e(k["nome"])}</b><span>Ver a análise →</span></a>' for k in c["cargos"] if k is not cargo)
+    return f"""
+  <main id="topo">
+    <section class="hero hero-guide">
+      <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a><span>/</span><a href="/concursos/">Editais</a><span>/</span><a href="{url(c)}">{e(c['nome'])}</a><span>/</span><b>{e(cargo['curto'])}</b></nav>
+      <h1>{e(c['nome'])}: <span class="grad">{e(cargo['curto'])}</span></h1>
+      <p class="lead">{e(cargo['resumo'])}</p>
+      <div class="cta-row"><a class="btn btn-primary" href="#painel">Abrir meu painel</a><a class="btn btn-ghost" href="#analise">Ler a análise</a></div>
+    </section>
+    <div class="ed-w">
+      <section id="painel" class="ed-cx" aria-label="Meu painel"><div class="ed-tit"><h2>Meu painel</h2><p>Marque o que estudou e registre suas questões. Os indicadores se atualizam na hora.</p></div>
+        <div id="edPainel"><p>Carregando seu painel…</p></div></section>
+
+      <section id="analise" class="ed-sec"><h2>O edital em um minuto</h2>
+        <dl class="ed-fatos">
+          <div><dt>Salário inicial</dt><dd>{cargo['salario']}</dd></div><div><dt>Exige</dt><dd>{e(cargo['escolaridade'])}</dd></div>
+          <div><dt>Inscrições</dt><dd>04/01 a 04/02/2027</dd></div><div><dt>Taxa</dt><dd>{cargo['taxa']}</dd></div>
+          <div><dt>Prova</dt><dd>{c['prova_txt']}</dd></div><div><dt>Banca</dt><dd>{c['banca']}</dd></div>
+        </dl>
+        <div class="ed-fases">{''.join(f'<div><b>{e(a)}</b><span>{e(b)}</span><small>{e(t)}</small></div>' for a, b, t in cargo['fases'])}</div>
+        <div class="table-wrap"><table class="tbl"><thead><tr><th>Onde</th><th>Vagas</th><th>Ampla concorrência</th><th>{'Redações' if cargo['id'] == 'tecnico' else 'Discursivas'} corrigidas (ampla)</th></tr></thead><tbody>{vagas}</tbody></table></div>
+        <p class="ed-nota">As demais vagas são reservadas (pessoas com deficiência, pretas e pardas, indígenas e quilombolas), cada grupo com a sua lista de correção. O número corrigido pode aumentar por empate e pela regra de equilíbrio entre mulheres e homens (11.10.1).</p></section>
+
+      <section class="ed-sec"><h2>O que muda a sua estratégia</h2><p>Lemos o edital inteiro. Isto é o que costuma passar despercebido. Os números entre parênteses são os itens do edital.</p>
+        <ol class="ed-ins">{''.join(f'<li><h3>{e(a)}</h3><p>{e(b)}</p></li>' for a, b in cargo['leitura'])}</ol></section>
+
+      <section class="ed-sec"><h2>Onde estão os pontos</h2><p>A nota final soma {cargo['total']} pontos: prova objetiva ({num(objetiva)}), {cargo['extra'][0].lower() + cargo['extra'][1:]}. Nas {nq} questões objetivas, os pontos se dividem assim:</p>
+        <ul class="ed-pts">{pontos}</ul></section>
+
+      <section class="ed-sec" id="edital"><h2>Edital completo, com análise</h2><p>São {ntop} tópicos com o texto oficial do conteúdo programático. Abra uma disciplina, leia a análise e marque cada tópico estudado.</p>
+        <div class="ed-filtro" role="group" aria-label="Mostrar tópicos"><button type="button" data-f="" aria-pressed="true">Todos</button><button type="button" data-f="falta" aria-pressed="false">Falta estudar</button><button type="button" data-f="revisar" aria-pressed="false">Revisar hoje</button><button type="button" data-f="fraco" aria-pressed="false">Errei mais</button></div>
+        <p class="ed-vazio" hidden>Nenhum tópico neste filtro.</p>
+        {blocos}</section>
+
+      <section class="ed-sec"><h2>{e(cargo['disc']['titulo'])}</h2><p>{cargo['disc']['texto']}</p><ol class="ed-ps">{''.join(f'<li>{e(x)}</li>' for x in cargo['disc']['passos'])}</ol></section>
+
+      <section class="ed-sec"><h2>Plano até a prova</h2>
+        <ol class="ed-plano">
+          <li><b>1. Base, até 28/02</b><p>Estude primeiro as disciplinas com mais pontos. Teoria curta e questões no mesmo dia. Marque o tópico e deixe o painel agendar a revisão.</p></li>
+          <li><b>2. Questões, de 01/03 a 28/03</b><p>Inverta: comece pelas questões e volte à teoria só no que errou. Um simulado por semana, no horário da prova.</p></li>
+          <li><b>3. Reta final, de 29/03 a 10/04</b><p>Nada de matéria nova. Revise o que está em “Errei mais”, releia as leis e treine a escrita.</p></li>
+        </ol><p class="ed-nota">É uma sugestão deste site, para quem começa agora. Ajuste ao seu tempo.</p></section>
+
+      <section class="ed-sec"><h2>Compare com os outros cargos</h2><div class="ed-links">{outros}</div>
+        <p class="ed-nota">Quando a mesma matéria aparece com o mesmo texto em outro cargo, o que você marcou aqui já aparece lá.</p></section>
+
+      <section class="ed-sec ed-fonte"><h2>De onde vem</h2>
+        <p>Conteúdo programático: texto do <a href="{cargo['pdf']}" target="_blank" rel="noopener">{cargo['edital']}, do Banco Central, publicado pela FGV</a> em {c['publicado']}. Conferido em {c['conferido']}. A divisão em tópicos, a análise e o plano são deste site.</p>
+        <p>Editais podem ser retificados. Confirme na <a href="{c['oficial']}" target="_blank" rel="noopener">página oficial do concurso</a> antes de se inscrever. Nenhuma análise garante aprovação. Achou um erro? <a href="https://www.instagram.com/raphaelbarretopro/" target="_blank" rel="noopener">Fale comigo no Instagram</a>.</p></section>
+    </div>
+    <script type="application/json" id="edDados">{json.dumps(dados, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")}</script>
+  </main>"""
+
+def corpo_concurso(c):
+    cards = ""
+    for k in c["cargos"]:
+        n = sum(len(d["topicos"]) for d in disciplinas(c, k)); v = sum(x[1] for x in k["vagas"])
+        info = "Área de TI" if k["tipo"] == "ti" else "Tem informática na prova"
+        cards += f"""<article class="card"><div class="card-top"><span class="tag">{info}</span></div><h3>{e(k['nome'])}</h3><p class="desc">{e(k['resumo'])}</p>
+          <dl class="cc-dados"><div><dt>Vagas</dt><dd>{v}</dd></div><div><dt>Salário inicial</dt><dd>{k['salario']}</dd></div><div><dt>Exige</dt><dd>{e(k['escolaridade'])}</dd></div><div><dt>Tópicos no edital</dt><dd>{n}</dd></div></dl>
+          <a class="btn btn-primary" href="{url(c, k)}">Ver análise e estudar →</a></article>"""
+    return f"""
+  <main id="topo">
+    <section class="hero hero-guide">
+      <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a><span>/</span><a href="/concursos/">Editais</a><span>/</span><b>{e(c['nome'])}</b></nav>
+      <h1>Concurso <span class="grad">{e(c['nome'])}</span></h1>
+      <p class="lead">Análise do edital para quem é de TI e para quem vai encarar a informática da prova. Escolha o cargo, leia a análise e acompanhe seu progresso.</p>
+    </section>
+    <div class="ed-w">
+      <section class="ed-sec"><h2>Escolha o seu cargo</h2><div class="ed-cards">{cards}</div><p class="ed-nota">{e(c['fora'])}</p></section>
+      <section class="ed-sec"><h2>Datas para não perder</h2><ul class="ed-datas">{''.join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in c['datas'])}</ul>
+        <p class="ed-nota">A isenção vale para inscritos no CadÚnico com renda de até meio salário mínimo por pessoa e para doadores de medula óssea (item 5.1).</p></section>
+      <section class="ed-sec"><h2>Qual cargo combina com você?</h2><ul class="ed-pq">
+        <li><b>Você gosta de dados, estatística e IA</b><a href="{url(c, c['cargos'][0])}">Inteligência de Dados</a></li>
+        <li><b>Você vem de infraestrutura, redes ou segurança</b><a href="{url(c, c['cargos'][1])}">Segurança Cibernética</a></li>
+        <li><b>Você tem nível médio ou prefere a área administrativa</b><a href="{url(c, c['cargos'][2])}">Técnico</a></li></ul>
+        <p class="ed-nota">As provas de Auditor e de Técnico são na mesma manhã, 11/04/2027. Não dá para fazer as duas.</p></section>
+      <section class="ed-sec ed-fonte"><h2>De onde vem</h2><p>Editais <a href="{c['cargos'][0]['pdf']}" target="_blank" rel="noopener">nº 01/2026 (Auditor)</a> e <a href="{c['cargos'][2]['pdf']}" target="_blank" rel="noopener">nº 02/2026 (Técnico)</a>, publicados em {c['publicado']} e conferidos em {c['conferido']}. Site independente, sem vínculo com o Banco Central ou com a FGV. Confirme tudo na <a href="{c['oficial']}" target="_blank" rel="noopener">página oficial</a>.</p></section>
+    </div>
+  </main>"""
+
+def corpo_lista():
+    prontos = "".join(f"""<article class="card"><div class="card-top"><span class="tag">Análise pronta</span></div><h3>{e(c['nome'])}</h3><p class="desc">{len(c['cargos'])} cargos analisados: {e(', '.join(k['curto'] for k in c['cargos']))}.</p><a class="btn btn-primary" href="{url(c)}">Abrir →</a></article>""" for c in CONCURSOS)
+    prontos += "".join(f"""<article class="card"><div class="card-top"><span class="tag soon">Em preparação</span></div><h3>{e(c['nome'])}</h3><p class="desc">{e(c['texto'])}</p><a class="btn btn-ghost" href="{c['link']}" target="_blank" rel="noopener">Página oficial ↗</a></article>""" for c in EM_PREPARO)
+    return f"""
+  <main id="topo">
+    <section class="hero hero-guide">
+      <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a><span>/</span><b>Editais</b></nav>
+      <h1>Editais <span class="grad">analisados</span></h1>
+      <p class="lead">O edital completo, explicado por cargo, com um painel para acompanhar o que você já estudou, o que falta e o que anda errando. Grátis.</p>
+    </section>
+    <div class="ed-w"><section class="ed-sec"><h2>Concursos</h2><div class="ed-cards">{prontos}</div></section>
+      <section class="ed-sec"><h2>O que você encontra em cada página</h2><ul class="ed-ps">
+        <li>O que muda a sua estratégia, com o número do item do edital.</li><li>Quantos pontos vale cada disciplina, por onde começar e o erro comum.</li>
+        <li>O conteúdo oficial na íntegra, tópico por tópico, para marcar.</li><li>Seu painel: cobertura do edital, acertos, erros, ritmo, revisões e nota estimada contra o corte.</li></ul></section></div>
+  </main>"""

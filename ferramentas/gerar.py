@@ -51,6 +51,7 @@ for _arq in sorted(_glob.glob(os.path.join(os.path.dirname(os.path.abspath(__fil
     DO_BANCO.add(_mod.CODIGO)
 from artigos import ARTIGOS
 import concursos
+import editais_concursos
 
 BASE = json.load(open(os.path.join(RAIZ, "ferramentas", "base_learn.json"), encoding="utf-8"))
 DOMINIO = "https://raphaelbarreto.com.br"
@@ -166,6 +167,7 @@ def head(titulo, desc, url, extra="", imagem="/assets/og/certificacoes.jpg"):
     <a class="brand" href="/" aria-label="Início"><span class="brand-mark">RB</span><span class="brand-name">Raphael Barreto</span></a>
     <nav class="topnav" aria-label="Seções">
       <a href="/">Concursos</a>
+      <a href="/concursos/">Editais</a>
       <a href="/questoes/">Questões</a>
       <a href="/certificacoes/#microsoft">Simulados</a>
       <a href="/certificacoes/" class="nav-hot">Certificações <span class="nav-badge">{len(CERTS)}</span></a>
@@ -1074,6 +1076,25 @@ def pagina_questoes():
     </div>
   </main>""" + _rodape_concurso(["conta.js", "questoes.js"])
 
+def paginas_editais():
+    """Lista de concursos, página de cada concurso e página de cada cargo. Textos e dados em editais_concursos.py."""
+    X = editais_concursos
+    est = lambda nome: "<style>" + open(os.path.join(SITE, "assets", nome), encoding="utf-8").read() + "</style>"
+    def pagina(caminho, titulo, desc, corpo, trilha, scripts=()):
+        bc = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": DOMINIO + u} for i, (n, u) in enumerate([("Início", "/"), ("Editais", "/concursos/")] + trilha)]}
+        ld = {"@type": "WebPage", "@id": f"{DOMINIO}{caminho}#pagina", "url": DOMINIO + caminho, "name": titulo, "description": desc, "inLanguage": "pt-BR", "isPartOf": {"@id": f"{DOMINIO}/#site"}}
+        h = _moldura_concurso(head(titulo, desc, caminho, est("edital.css") + "\n  " + ld_script(PESSOA, SITE_LD, ld, bc), imagem="/assets/og/concursos.jpg"))
+        grava(caminho.strip("/") + "/index.html", h + corpo + _rodape_concurso(list(scripts)))
+        return caminho
+    urls = [pagina("/concursos/", "Editais de concurso analisados: TI e informática", "Edital completo explicado por cargo, com checklist, painel de progresso, acertos, erros e nota estimada. Para TI e informática. Grátis.", X.corpo_lista(), [])]
+    for c in X.CONCURSOS:
+        t = [(c["nome"], X.url(c))]
+        urls.append(pagina(X.url(c), f"Concurso {c['nome']} 2027: edital analisado para TI", f"Edital do {c['nome']} ({c['curto']}) analisado para Inteligência de Dados, Segurança Cibernética e Técnico: vagas, datas, pontos e o que estudar.", X.corpo_concurso(c), t))
+        for k in c["cargos"]:
+            urls.append(pagina(X.url(c, k), f"{c['curto']} 2027, {k['curto']}: edital e o que estudar", f"Edital do {c['nome']} para {k['curto']}: conteúdo completo analisado, peso de cada matéria, nota de corte e painel para acompanhar seus estudos.",
+                               X.corpo_cargo(c, k), t + [(k["curto"], X.url(c, k))], ["conta.js", "edital.js"]))
+    return urls
+
 def pagina_conta():
     titulo, desc = "Meu desempenho nas questões", "Entre com o Google e acompanhe seu histórico nas questões de concurso."
     css = '<link rel="stylesheet" href="/assets/simulado.css">\n  <style>' + open(os.path.join(SITE, "assets", "questoes.css"), encoding="utf-8").read() + '</style>'
@@ -1161,8 +1182,9 @@ if __name__ == "__main__":
     grava("artigos/index.html", pagina_artigos())
     for a in ARTIGOS:
         grava(f"artigos/{a['slug']}/index.html", pagina_artigo(a))
+    editais = paginas_editais()
     hoje = date.today().isoformat()
-    urls = ["/", "/questoes/"] + ["/certificacoes/", "/artigos/", "/sobre/", "/privacidade/"] + [f"/artigos/{a['slug']}/" for a in ARTIGOS] + [f"/simulado-{cod.lower()}/" for cod in SIMULADOS_GRATIS] + [f"/certificacoes/{c['id']}/" for c in TODAS]
+    urls = ["/", "/questoes/"] + editais + ["/certificacoes/", "/artigos/", "/sobre/", "/privacidade/"] + [f"/artigos/{a['slug']}/" for a in ARTIGOS] + [f"/simulado-{cod.lower()}/" for cod in SIMULADOS_GRATIS] + [f"/certificacoes/{c['id']}/" for c in TODAS]
     grava("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
           "".join(f"  <url><loc>{DOMINIO}{u}</loc><lastmod>{hoje}</lastmod></url>\n" for u in urls) + "</urlset>\n")
     grava("robots.txt", "# raphaelbarreto.com.br\nUser-agent: *\nAllow: /\n\n# Parâmetros que só mudam a visão da mesma página\n"
