@@ -4,10 +4,11 @@ Para um concurso novo: gere o JSON a partir do PDF oficial, preencha um dicioná
 import hashlib, json, os
 from html import escape as e
 
-AQUI = os.path.dirname(os.path.abspath(__file__))
-RLM_BANCO = ["Argumentação", "Equivalências lógicas", "Negação de proposições", "Problemas lógicos", "Proposições compostas"]
+from temas import assuntos_do_topico
 
-# Análise de cada disciplina: o que a prova pede, por onde começar e o erro comum. "banco" = assuntos do nosso banco de questões.
+AQUI = os.path.dirname(os.path.abspath(__file__))
+
+# Análise de cada disciplina: o que a prova pede, por onde começar e o erro comum.
 A = {
  "Língua Portuguesa": dict(pede="Interpretar textos e reconhecer o efeito de cada troca de palavra, pontuação ou ordem. A gramática aparece a serviço do sentido.",
    comece="Interpretação e coesão (itens 1 e 4). Depois, pontuação, concordância, regência e crase. Deixe a reescrita (item 6) para o fim, porque ela junta tudo.",
@@ -17,45 +18,40 @@ A = {
    cuidado="Traduzir palavra por palavra. O item 1.3 cobra o que está implícito, e o 1.4, a comparação entre dois textos."),
  "Raciocínio Lógico Matemático": dict(pede="Lógica de proposições e problemas de situação, somados a uma revisão da matemática básica.",
    comece="Conectivos, equivalências e negações. Em seguida, contagem, probabilidade e porcentagem.",
-   cuidado="Tentar cobrir a lista inteira por igual. Ela é longa para 6 questões: resolva exercícios de cada tipo e aprofunde só onde errar.", banco=RLM_BANCO),
+   cuidado="Tentar cobrir a lista inteira por igual. Ela é longa para 6 questões: resolva exercícios de cada tipo e aprofunde só onde errar."),
  "Legislação e Ética": dict(pede="Princípios da Administração, deveres do servidor e três leis: 8.429/1992, 12.846/2013 e 8.112/1990.",
    comece="As três leis, no texto atualizado do site do Planalto. Os itens 1 a 4 ficam fáceis depois delas.",
    cuidado="Usar material antigo da Lei de Improbidade. Ela mudou bastante em 2021, com a Lei nº 14.230, e hoje exige intenção (dolo)."),
  "Fundamentos, arquitetura, modelagem e bancos de dados": dict(pede="A base de tudo: conceitos de dados, metadados, modelagem relacional e dimensional, bancos NoSQL e SQL.",
    comece="Modelo entidade-relacionamento e normalização. Depois SQL com junções, agregação e funções de janela. Feche com fatos, dimensões e arquiteturas (data warehouse, data lake e lakehouse).",
-   cuidado="Saber SQL no trabalho e não treinar no papel. Atenção a valores nulos, à ordem de execução e à diferença entre WHERE e HAVING.",
-   banco=["SQL", "Modelagem de dados", "NoSQL", "Chave primária e estrangeira", "Dados estruturados"]),
+   cuidado="Saber SQL no trabalho e não treinar no papel. Atenção a valores nulos, à ordem de execução e à diferença entre WHERE e HAVING."),
  "Programação e engenharia de software aplicada a dados": dict(pede="Lógica e algoritmos, Python, R, Git, testes, Docker e Kubernetes, em apenas 6 questões.",
    comece="Lógica, estruturas de dados e Python com pandas. Depois Git, que é rápido de aprender.",
    cuidado="Aprender R do zero antes do resto. Reconheça para que serve cada pacote citado e volte a ele se sobrar tempo."),
  "Engenharia, integração e processamento de dados": dict(pede="Como o dado sai da origem e chega pronto: ETL e ELT, filas, Spark, observabilidade e nuvem.",
    comece="ETL e ELT, processamento em lote e em tempo real. Depois Kafka, Airflow e Spark, sempre pela função de cada um.",
-   cuidado="Confundir as ferramentas. Airflow organiza a ordem das tarefas, Kafka transporta eventos e Spark processa grandes volumes.",
-   banco=["ETL e ELT", "Big Data"]),
+   cuidado="Confundir as ferramentas. Airflow organiza a ordem das tarefas, Kafka transporta eventos e Spark processa grandes volumes."),
  "Probabilidade, estatística, econometria e inferência": dict(pede="A parte mais pesada do cargo: da estatística descritiva até inferência causal e valores extremos.",
    comece="Descritiva, probabilidade e distribuições. Depois intervalo de confiança, teste de hipóteses e regressão. O restante só faz sentido com essa base.",
    cuidado="Deixar para o fim. São 10 questões, sem calculadora (item 12.11), e parte da matéria leva semanas para firmar. O edital repete o bloco de probabilidade: marque uma vez e siga."),
  "Análise, inteligência de negócios e visualização de dados": dict(pede="Analisar, escolher o gráfico certo, montar indicadores e conhecer Power BI com DAX.",
    comece="Análise exploratória e escolha de gráficos. Depois modelagem e medidas no Power BI.",
-   cuidado="Achar que é só bom senso. Diferencie eficácia, eficiência e efetividade, e medida de coluna calculada.", banco=["Conceitos de BI"]),
+   cuidado="Achar que é só bom senso. Diferencie eficácia, eficiência e efetividade, e medida de coluna calculada."),
  "Aprendizado de máquina, ciência de dados e inteligência artificial": dict(pede="Dos modelos clássicos até LLM, RAG e agentes. É a lista mais extensa do cargo para 8 questões.",
    comece="Tipos de aprendizado, treino e teste, sobreajuste e métricas. Só depois redes neurais, linguagem natural e IA generativa.",
-   cuidado="Pular as métricas para chegar logo na IA generativa. Precisão, revocação e F1 servem de base para o resto.",
-   banco=["Aprendizado de máquina", "Conceitos de IA", "LLM e RAG", "Métricas de modelos", "Limites da IA generativa", "Mineração de dados"]),
+   cuidado="Pular as métricas para chegar logo na IA generativa. Precisão, revocação e F1 servem de base para o resto."),
  "Qualidade, governança, privacidade, segurança, ética e IA responsável": dict(pede="Qualidade de dados, papéis de governança, LGPD, segurança e uso responsável de IA.",
    comece="LGPD no texto da lei. Depois dimensões da qualidade e papéis (data owner, data steward e custodiante).",
-   cuidado="Trocar anonimização por pseudonimização. Na segunda, a pessoa ainda pode ser identificada com uma informação adicional.",
-   banco=["LGPD", "Confidencialidade, integridade e disponibilidade", "Autenticação"]),
+   cuidado="Trocar anonimização por pseudonimização. Na segunda, a pessoa ainda pode ser identificada com uma informação adicional."),
  "Inteligência de decisão, setor público e contexto institucional": dict(pede="Transformar problema em pergunta, comparar cenários e avaliar políticas públicas, com gestão de projetos e de processos.",
    comece="Projetos, processos e planejamento estratégico, que são conhecidos de quem trabalha com TI. Depois análise de cenários e otimização.",
-   cuidado="Desprezar por parecer teórica. É uma boa candidata a tema de discursiva, porque pede argumentação.",
-   banco=["BPM", "BPMN", "Conceitos de processos", "PDCA", "Reengenharia e melhoria", "Kanban", "Métodos ágeis", "Valor agregado"]),
+   cuidado="Desprezar por parecer teórica. É uma boa candidata a tema de discursiva, porque pede argumentação."),
  "Gestão de ameaças, vulnerabilidades e riscos cibernéticos": dict(pede="O caminho completo do risco: identificar, classificar, tratar, medir e aceitar o que sobra.",
    comece="Diferença entre ameaça, vulnerabilidade, impacto e risco. Depois as opções de tratamento e o risco residual.",
    cuidado="Priorizar só pela gravidade técnica. O item 1.7 fala em riscos institucionais: conta também o impacto no negócio."),
  "Defesa cibernética, inteligência de ameaças e resposta a incidentes": dict(pede="Como um centro de operações de segurança funciona e responde a um ataque.",
    comece="Etapas da resposta a incidentes (item 2.10) e as siglas do item 2.8. Depois MITRE ATT&CK e inteligência de ameaças.",
-   cuidado="Misturar SIEM, SOAR, EDR, XDR e NDR. Faça uma tabela com o que cada um observa e o que ele faz.", banco=["SIEM, SOAR e EDR"]),
+   cuidado="Misturar SIEM, SOAR, EDR, XDR e NDR. Faça uma tabela com o que cada um observa e o que ele faz."),
  "Segurança de aplicações, desenvolvimento seguro e inteligência artificial": dict(pede="Segurança dentro do desenvolvimento e riscos próprios da IA. O edital cita SonarQube, GitHub Enterprise e CodeQL.",
    comece="DevSecOps e análise estática (SAST). Depois as ameaças a sistemas de IA, como injeção de prompt e vazamento de dados.",
    cuidado="Estudar só a teoria de desenvolvimento seguro. Quatro dos nove itens tratam de inteligência artificial."),
@@ -67,20 +63,19 @@ A = {
    cuidado="Estudar cada produto por inteiro. O foco é proteção: endurecimento (hardening), atualização, privilégio e auditoria."),
  "Criptografia, proteção de chaves e gestão de acessos privilegiados": dict(pede="Criptografia pós-quântica, módulos HSM e gestão de acessos privilegiados (PAM).",
    comece="Revise criptografia simétrica, assimétrica e hash, mesmo sem estarem listadas: a pós-quântica depende delas. Depois HSM e PAM.",
-   cuidado="Usar material tradicional de criptografia. Quatro dos onze itens são sobre computação quântica, tema ausente em muitas apostilas.", banco=["Autenticação"]),
+   cuidado="Usar material tradicional de criptografia. Quatro dos onze itens são sobre computação quântica, tema ausente em muitas apostilas."),
  "Arquitetura, planejamento e avaliação de controles de segurança": dict(pede="Escolher, medir e melhorar controles, e manter o negócio de pé quando algo falha.",
    comece="Controles preventivos, detectivos e responsivos. Depois continuidade: BIA, RTO, RPO e backup.",
-   cuidado="Inverter RTO e RPO. RTO é o tempo para voltar; RPO é quanto de dado se aceita perder.", banco=["Backup e continuidade"]),
+   cuidado="Inverter RTO e RPO. RTO é o tempo para voltar; RPO é quanto de dado se aceita perder."),
  "Governança, normas e maturidade em privacidade e segurança da informação": dict(pede="O PPSI, programa do governo federal para privacidade e segurança, e as normas federais da área.",
    comece="O material oficial do PPSI no portal gov.br. Ele responde sozinho a boa parte dos 7 itens.",
    cuidado="Pular por ser desconhecido. São 6 questões em uma lista curta: cada item daqui vale mais do que a média."),
  "Raciocínio Lógico Matemático/tec": dict(pede="Lógica e, principalmente, matemática financeira: 6 dos 12 itens tratam de juros, descontos, amortização e investimentos.",
    comece="Lógica proposicional e porcentagem. Depois juros simples e compostos, SAC e Price.",
-   cuidado="Estudar só lógica. Metade da lista é financeira, e a prova não permite calculadora (item 12.11).", banco=RLM_BANCO),
+   cuidado="Estudar só lógica. Metade da lista é financeira, e a prova não permite calculadora (item 12.11)."),
  "Letramento em Tecnologia": dict(pede="A informática desta prova. São três blocos: banco de dados, segurança da informação e inteligência artificial.",
    comece="Segurança da informação, que é a mais próxima do dia a dia. Depois inteligência artificial e, por fim, banco de dados com SQL básico.",
-   cuidado="Estudar Windows, Word e Excel. Esses programas não aparecem no conteúdo programático deste edital.",
-   banco=["SQL", "Chave primária e estrangeira", "Modelagem de dados", "NoSQL", "Dados estruturados", "Autenticação", "Confidencialidade, integridade e disponibilidade", "Golpes e malware", "Backup e continuidade", "LGPD", "Conceitos de IA", "Aprendizado de máquina", "LLM e RAG", "Limites da IA generativa"]),
+   cuidado="Estudar Windows, Word e Excel. Esses programas não aparecem no conteúdo programático deste edital."),
  "Cidadania": dict(pede="Ética no serviço público e três normas: Decreto nº 1.171/1994, Lei nº 8.112/1990 e Lei nº 8.429/1992.",
    comece="Código de Ética (Decreto 1.171), que é curto. Depois o regime disciplinar da Lei 8.112.",
    cuidado="Estudar a Lei 8.112 duas vezes. Ela volta em Direito Administrativo: estude uma vez e marque nos dois lugares."),
@@ -89,7 +84,7 @@ A = {
    cuidado="Ler a lei sem recorte. O edital diz quais artigos estudar: aproveite."),
  "Gestão Pública": dict(pede="Estado e governo, organização, atendimento, comunicação, conflitos e governança.",
    comece="Descentralização e desconcentração, governança e atendimento ao cidadão.",
-   cuidado="Trocar descentralização por desconcentração. Na primeira surge outra pessoa jurídica; na segunda, só a divisão interna.", banco=["Gestão de conflitos"]),
+   cuidado="Trocar descentralização por desconcentração. Na primeira surge outra pessoa jurídica; na segunda, só a divisão interna."),
  "Gestão de Pessoas": dict(pede="Modelos de administração e as rotinas de recursos humanos.",
    comece="Os três modelos (patrimonialista, burocrático e nova gestão pública). Depois seleção, desempenho e treinamento.",
    cuidado="Confundir recrutamento com seleção. Recrutar é atrair candidatos; selecionar é escolher."),
@@ -167,6 +162,11 @@ def disciplinas(c, cargo):
             m = mod or ("g" if i < GERAIS_TEC else "e")
             an = A.get(x["nome"] + "/tec") if chave == "tecnico" and x["nome"] + "/tec" in A else A[x["nome"]]
             r.append(dict(nome=x["nome"], q=x["q"], mod=m, an=an, topicos=[dict(t, id=_id(x["nome"], t)) for t in x["topicos"]]))
+    # Liga cada tópico aos assuntos do banco de questões. Sem ligação, a geração para: complete o catálogo em temas.py
+    for x in r:
+        for t in x["topicos"]:
+            t["a"] = assuntos_do_topico(x["nome"], t["t"], t["p"])
+            assert t["a"], f"Tópico sem assunto em temas.py: {x['nome']} | {t['t'][:120]}"
     vistos = {}
     for x in r:
         for t in x["topicos"]:
@@ -179,38 +179,37 @@ def num(x): return f"{x:g}".replace(".", ",")
 def url(c, cargo=None): return f"/concursos/{c['slug']}/" + (f"{cargo['slug']}/" if cargo else "")
 def _peso(cargo, d): return cargo["peso"] if d["mod"] == "e" else 1
 
-def _topico(t):
+def _topico(t, ias):
     txt, forte = e(t["t"]), ""
     cab, sep, resto = t["t"].partition(": ")
     if sep and len(cab) < 90: forte, txt = f"<b>{e(cab)}:</b> ", e(resto)
-    return f"""<li class="ed-t" data-t="{t['id']}"><label><input type="checkbox"><span>{f'<i>{t["n"]}</i> ' if t['n'] else ''}{forte}{txt}</span></label><div class="ed-ac"></div></li>"""
+    return f"""<li class="ed-t" data-t="{t['id']}" data-a="{','.join(str(ias[a]) for a in t['a'])}"><label><input type="checkbox"><span>{f'<i>{t["n"]}</i> ' if t['n'] else ''}{forte}{txt}</span></label><div class="ed-ac"></div></li>"""
 
-def _disciplina(c, cargo, d, i):
+def _disciplina(c, cargo, d, i, ias):
     an, n, pts = d["an"], len(d["topicos"]), d["q"] * _peso(cargo, d)
     itens, pai = "", None
     for t in d["topicos"]:
         if t["p"] != pai:
             pai = t["p"]
             if pai: itens += f'<li class="ed-sub">{e(pai)}</li>'
-        itens += _topico(t)
-    treino = "".join(f'<a href="/questoes/?assunto={e(a).replace(" ", "%20")}">{e(a)}</a>' for a in an.get("banco", []))
+        itens += _topico(t, ias)
     return f"""<details class="ed-d" data-d="{i}" id="d{i + 1}"><summary><span class="ed-dn"><b>{e(d['nome'])}</b><small>{d['q']} questões · {num(pts)} pontos · {n} tópicos</small></span><span class="ed-dp" data-dp>0%</span><span class="ed-barra" aria-hidden="true"><i></i></span></summary>
         <div class="ed-an"><p><b>O que a prova pede</b>{e(an['pede'])}</p><p><b>Por onde começar</b>{e(an['comece'])}</p><p><b>Cuidado</b>{e(an['cuidado'])}</p></div>
-        {f'<div class="ed-tr"><b>Treine no site</b>{treino}</div>' if treino else ''}
         <ul class="ed-l">{itens}</ul></details>"""
 
 def corpo_cargo(c, cargo):
     ds = disciplinas(c, cargo); maior = max(d["q"] * _peso(cargo, d) for d in ds); ntop = sum(len(d["topicos"]) for d in ds)
     objetiva = sum(d["q"] * _peso(cargo, d) for d in ds); nq = sum(d["q"] for d in ds)
-    dados = dict(id=cargo["id"], prova=c["prova"], corte=cargo["corte"], peso=cargo["peso"], objetiva=objetiva,
-                 d=[dict(n=d["nome"], q=d["q"], m=d["mod"], b=d["an"].get("banco", [])) for d in ds])
+    todos = sorted({a for d in ds for t in d["topicos"] for a in t["a"]}); ias = {a: i for i, a in enumerate(todos)}
+    dados = dict(id=cargo["id"], url=f"{c['slug']}/{cargo['slug']}", a=todos, prova=c["prova"], corte=cargo["corte"], peso=cargo["peso"], objetiva=objetiva,
+                 d=[dict(n=d["nome"], q=d["q"], m=d["mod"]) for d in ds])
     vagas = "".join(f"<tr><td>{e(v[0])}</td><td>{v[1]}</td><td>{v[2]}</td><td>{v[3]}</td></tr>" for v in cargo["vagas"])
     ordem = sorted(ds, key=lambda d: -d["q"] * _peso(cargo, d))
     pontos = "".join(f'<li><a href="#d{ds.index(d) + 1}">{e(d["nome"])}</a><span class="ed-barra" aria-hidden="true"><i style="width:{d["q"] * _peso(cargo, d) / maior * 100:.0f}%"></i></span><b>{num(d["q"] * _peso(cargo, d))} pts</b></li>' for d in ordem)
     blocos = ""
     for mod, rot in (("g", "Conhecimentos gerais"), ("e", "Conhecimentos específicos")):
         x = [(i, d) for i, d in enumerate(ds) if d["mod"] == mod]
-        blocos += f'<h3 class="ed-mod">{rot} <small>{sum(d["q"] for _, d in x)} questões, mínimo de {cargo["corte"][mod]} acertos</small></h3>' + "".join(_disciplina(c, cargo, d, i) for i, d in x)
+        blocos += f'<h3 class="ed-mod">{rot} <small>{sum(d["q"] for _, d in x)} questões, mínimo de {cargo["corte"][mod]} acertos</small></h3>' + "".join(_disciplina(c, cargo, d, i, ias) for i, d in x)
     outros = "".join(f'<a class="olink" href="{url(c, k)}"><b>{e(k["nome"])}</b><span>Ver a análise →</span></a>' for k in c["cargos"] if k is not cargo)
     return f"""
   <main id="topo">
@@ -221,7 +220,7 @@ def corpo_cargo(c, cargo):
       <div class="cta-row"><a class="btn btn-primary" href="#painel">Abrir meu painel</a><a class="btn btn-ghost" href="#analise">Ler a análise</a></div>
     </section>
     <div class="ed-w">
-      <section id="painel" class="ed-cx" aria-label="Meu painel"><div class="ed-tit"><h2>Meu painel</h2><p>Marque o que estudou e registre suas questões. Os indicadores se atualizam na hora.</p></div>
+      <section id="painel" class="ed-cx" aria-label="Meu painel"><div class="ed-tit"><h2>Meu painel</h2><p>Marque o que estudou e resolva as questões de cada tópico. Acertos e erros entram aqui sozinhos.</p></div>
         <div id="edPainel"><p>Carregando seu painel…</p></div></section>
 
       <section id="analise" class="ed-sec"><h2>O edital em um minuto</h2>
@@ -240,10 +239,11 @@ def corpo_cargo(c, cargo):
       <section class="ed-sec"><h2>Onde estão os pontos</h2><p>A nota final soma {cargo['total']} pontos: prova objetiva ({num(objetiva)}), {cargo['extra'][0].lower() + cargo['extra'][1:]}. Nas {nq} questões objetivas, os pontos se dividem assim:</p>
         <ul class="ed-pts">{pontos}</ul></section>
 
-      <section class="ed-sec" id="edital"><h2>Edital completo, com análise</h2><p>São {ntop} tópicos com o texto oficial do conteúdo programático. Abra uma disciplina, leia a análise e marque cada tópico estudado.</p>
+      <section class="ed-sec" id="edital"><h2>Edital completo, com análise</h2><p>São {ntop} tópicos com o texto oficial do conteúdo programático. Abra uma disciplina, leia a análise e marque cada tópico estudado. Ao lado, você vê quantas questões já acertou do total que temos.</p>
         <div class="ed-filtro" role="group" aria-label="Mostrar tópicos"><button type="button" data-f="" aria-pressed="true">Todos</button><button type="button" data-f="falta" aria-pressed="false">Falta estudar</button><button type="button" data-f="revisar" aria-pressed="false">Revisar hoje</button><button type="button" data-f="fraco" aria-pressed="false">Errei mais</button></div>
         <p class="ed-vazio" hidden>Nenhum tópico neste filtro.</p>
-        {blocos}</section>
+        {blocos}
+        <p class="ed-nota">O banco cresce aos poucos. Questões novas aparecem sozinhas nos tópicos que cobram o assunto. A mesma questão pode valer para mais de um tópico, mas conta uma vez só no total.</p></section>
 
       <section class="ed-sec"><h2>{e(cargo['disc']['titulo'])}</h2><p>{cargo['disc']['texto']}</p><ol class="ed-ps">{''.join(f'<li>{e(x)}</li>' for x in cargo['disc']['passos'])}</ol></section>
 

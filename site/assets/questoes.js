@@ -25,6 +25,8 @@
     return f;
   };
   const revisar = (id) => { const f = feitas[id]; return !!(f && f.et && f.px <= hoje()); };
+  /* Dia de estudo do painel dos concursos (rb_edital, usado por edital.js) */
+  const anotarDia = (ok) => { try { const x = JSON.parse(localStorage.getItem("rb_edital")) || {}; x.t = x.t || {}; x.log = x.log || {}; const l = x.log[hoje()] = x.log[hoje()] || [0, 0, 0, 0]; l[1]++; if (ok) l[2]++; localStorage.setItem("rb_edital", JSON.stringify(x)); } catch (e) {} };
   const falha = (e) => /limite de questoes/.test(e.message) ? "Você abriu muitas questões em pouco tempo. Faça uma pausa e volte mais tarde." : "Não consegui falar com o banco de questões. Confira sua internet e tente de novo.";
 
   let todas, dia;
@@ -37,13 +39,18 @@
   const CAMPOS = {
     trilha: (q, v) => q.trilhas.includes(v), origem: (q, v) => q.origem === v, banca: (q, v) => q.banca === v, concurso: (q, v) => q.concurso === v,
     ano: (q, v) => String(q.ano) === v, disciplina: (q, v) => q.disciplina === v, assunto: (q, v) => q.assunto === v, situacao: (q, v) => v === "revisar" ? revisar(q.id) : situacao(q) === v, dia: (q) => !!dia && q.id === dia.id,
+    temas: (q, v) => v.split("|").includes(q.assunto),   // assuntos de um tópico do edital
     busca: (q, v) => norm(v).split(/\s+/).filter(Boolean).every(p => q._t.includes(p)),
   };
   const valor = { concurso: q => q.concurso, banca: q => q.banca, ano: q => q.ano, disciplina: q => q.disciplina, assunto: q => q.assunto };
   const NOMES = { trilha: { ti: "Cargo de TI", info: "Informática na prova" }, origem: { prova: "Provas reais", inedita: "Inéditas" }, dia: { hoje: "Questão do dia" }, situacao: { revisar: "Para revisar hoje", nova: "Não respondidas", errada: "Que eu errei", certa: "Que eu acertei" } };
   const F = {};
   if (innerWidth < 700) $("#bqDet").open = false;
-  new URLSearchParams(location.search).forEach((v, k) => { if (CAMPOS[k] && v) F[k] = v.slice(0, 80); });
+  new URLSearchParams(location.search).forEach((v, k) => { if (CAMPOS[k] && v) F[k] = v.slice(0, k === "temas" ? 900 : 80); });
+  // Quem veio do painel de um concurso ganha o caminho de volta
+  const qs = new URLSearchParams(location.search), painel = /^[a-z0-9-]+\/[a-z0-9-]+$/.test(qs.get("painel") || "") ? { painel: qs.get("painel"), ...(/^[0-9a-f]{8}\d*$/.test(qs.get("topico") || "") ? { topico: qs.get("topico") } : {}) } : null;
+  if (painel) raiz.insertAdjacentHTML("afterbegin", `<div class="ct-faixa"><p>Suas respostas entram no painel do concurso.</p><div class="ct-acoes"><a class="btn btn-ghost" href="/concursos/${painel.painel}/${painel.topico ? `?t=${painel.topico}` : ""}">← Voltar ao painel</a></div></div>`);
+  const nomeF = (k) => k === "temas" ? "Tópico: " + F.temas.split("|").slice(0, 2).join(", ") + (F.temas.split("|").length > 2 ? "…" : "") : (NOMES[k] || {})[F[k]] || F[k];
   const passa = (q, menos) => Object.keys(F).every(k => k === menos || CAMPOS[k](q, F[k]));
 
   let lista = [], pos = 0, sessao = {};
@@ -63,7 +70,7 @@
     if (document.activeElement !== $("#bq-busca")) $("#bq-busca").value = F.busca || "";
     $$("[data-chip]", raiz).forEach(b => b.setAttribute("aria-pressed", String((F[b.dataset.chip] || "") === b.dataset.v)));
     const ativos = Object.keys(F);
-    $("#bqAtivos").innerHTML = ativos.map(k => `<button type="button" class="bq-tag" data-tirar="${k}" aria-label="Tirar filtro ${esc((NOMES[k] || {})[F[k]] || F[k])}">${esc((NOMES[k] || {})[F[k]] || F[k])} ✕</button>`).join("")
+    $("#bqAtivos").innerHTML = ativos.map(k => `<button type="button" class="bq-tag" data-tirar="${k}" aria-label="Tirar filtro ${esc(nomeF(k))}">${esc(nomeF(k))} ✕</button>`).join("")
       + (ativos.length ? '<button type="button" class="bq-limpar" data-limpar>Limpar filtros</button>' : "");
     $("#bqTotal").textContent = plural(lista.length);
     const nrev = todas.filter(q => revisar(q.id)).length, b = $("#bqAtalhos");
@@ -72,8 +79,10 @@
     $("#bqMais").textContent = `Mais filtros${ativos.filter(k => !["trilha", "origem", "dia"].includes(k)).length ? " (em uso)" : ""}`;
   }
   function filtrar() {
-    lista = todas.filter(q => passa(q)); pos = 0; sessao = {};
-    const p = new URLSearchParams(F).toString();
+    lista = todas.filter(q => passa(q)); pos = 0;
+    if (F.temas) { const peso = (q) => { const f = feitas[q.id]; return !f ? 0 : f.ok ? 2 : 1; }; lista.sort((a, b) => peso(a) - peso(b)); }   // primeiro as novas, depois as erradas
+    sessao = {};
+    const p = new URLSearchParams({ ...F, ...(painel || {}) }).toString();
     history.replaceState(null, "", location.pathname + (p ? "?" + p : ""));
     pintarFiltros(); desenhar();
   }
@@ -247,7 +256,7 @@
       }
       const ok = i === q.certa;
       if (!Object.keys(sessao).length) track("questoes_inicio", { banca: F.banca || "todas" });
-      sessao[q.id] = i; feitas[q.id] = agendar({ ...feitas[q.id], ok: ok ? 1 : 0 }, ok); salvar(); revelar(q, i);
+      sessao[q.id] = i; feitas[q.id] = agendar({ ...feitas[q.id], ok: ok ? 1 : 0 }, ok); salvar(); anotarDia(ok); revelar(q, i);
       conv.n = (conv.n || 0) + 1; guardaConv();
       if (!conv.fim && conv.n - conv.visto >= CADA) $(".bq-nav", raiz).insertAdjacentHTML("beforebegin", convite());
     }
