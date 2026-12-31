@@ -84,7 +84,7 @@ ANALISE = {
    cuidado="Estudar a Lei da Ficha Limpa pelo texto antigo. A Lei Complementar nº 219/2025 mudou as regras, e o item 5.5 cobra até a discussão no STF."),
 }
 
-DPU = dict(pronto=False, destaque=False,
+DPU = dict(pronto=True, destaque=False,
  slug="dpu", nome="DPU", curto="DPU", de="da", banca="Cebraspe", artigo="o", orgao="DPU", bancas_antes="Cebraspe", arquivo="dpu.json", oficial="https://www.cebraspe.org.br/concursos/DPU_26_DEFENSOR", publicado="30/12/2026", conferido="31/12/2026", analise=ANALISE,
  seo_titulo="Concurso DPU 2027: edital de Defensor Público Federal", seo_cargos="Defensor Público Federal",
  lead="Análise do edital para Defensor Público Federal, com o conteúdo completo dos quatro grupos da prova objetiva.",
@@ -112,7 +112,7 @@ DPU = dict(pronto=False, destaque=False,
  ],
  cargos=[
   dict(id="dpudefensor", slug="defensor-publico-federal", nome="Defensor Público Federal de Segunda Categoria", curto="Defensor Público Federal", tipo="direito", etiqueta="Bacharel em Direito",
-   grupos=[("g3", "Grupo III", "g3"), ("g4", "Grupo IV", "g4"), ("g1", "Grupo I", "g1"), ("g2", "Grupo II", "g2")], ce=True, itens=dict(g3=50, g4=50, g1=50, g2=50), valor=.5, peso=1, corte=dict(g1=0, g2=0, g3=0, g4=0, s=50), sub=True, preparo=("g3", "g4", "g1", "g2"),
+   grupos=[("g3", "Grupo III", "g3"), ("g4", "Grupo IV", "g4"), ("g1", "Grupo I", "g1"), ("g2", "Grupo II", "g2")], ce=True, itens=dict(g3=50, g4=50, g1=50, g2=50), valor=.5, peso=1, corte=dict(g1=0, g2=0, g3=0, g4=0, s=50), sub=True, preparo=("g1", "g2"),
    rot=dict(g3="Grupo III", g4="Grupo IV", g1="Grupo I", g2="Grupo II"),
    blocos=[("g3", "Grupo III: Constitucional, Administrativo, Ambiental, Tributário, Previdenciário e Defensoria", "50 itens, 25 pontos, nota acima de zero"), ("g4", "Grupo IV: Direitos Humanos, Vulneráveis, Internacional e Humanística", "50 itens, 25 pontos, nota acima de zero"),
      ("g1", "Grupo I: Civil, Processo Civil, Consumidor, Trabalho e Tutela Coletiva", "50 itens, 25 pontos, nota acima de zero"), ("g2", "Grupo II: Penal, Processo Penal, Militar e Eleitoral", "50 itens, 25 pontos, nota acima de zero")],
