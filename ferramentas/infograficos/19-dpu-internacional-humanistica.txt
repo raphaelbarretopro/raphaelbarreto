@@ -1,0 +1,456 @@
+= nacionalidade | verde | doc | Direito Internacional | Nacionalidade | brasileira | Nacionalidade: natos, naturalizados e perda
+s Quem é nato, quanto tempo para se naturalizar e o que mudou na perda
+a Internacional: nacionalidade
+f Constituição, art. 12, com a Emenda Constitucional nº 131/2023; Lei nº 13.445/2017, arts. 65 e 67, no Planalto.
+@ 31/12/2026
+t Quem é nato | Nasceu | Condição
+- No Brasil | Salvo filho de estrangeiros a serviço do seu país
+- Fora, com pai ou mãe a serviço do Brasil | Nato, sem outra exigência
+- Fora, com pai ou mãe brasileiros | Registro no consulado, ou morar aqui e optar depois dos 18
+t Naturalização | Tipo | Exigência
+- Ordinária, da lei | 4 anos de residência, português e sem condenação
+- Países de língua portuguesa | 1 ano de residência e idoneidade moral
+- Extraordinária | 15 anos sem interrupção e sem condenação penal
+c nao | Perda, hoje | Só dois casos | Fraude na naturalização ou ataque à ordem democrática, por sentença; Pedido da própria pessoa, sem gerar apatridia | Art. 12, § 4º
+c predio | Cargos só de nato | Art. 12, § 3º | Presidente e Vice; Presidentes da Câmara e do Senado; Ministro do STF; Diplomata e oficial das Forças Armadas; Ministro da Defesa
+c aperto | Portugueses | Quase naturalizados | Com residência permanente e reciprocidade, têm os direitos do brasileiro naturalizado, sem se naturalizar. | Art. 12, § 1º
+! volta | <b>Virar cidadão de outro país não tira mais a nacionalidade brasileira.</b> A Emenda nº 131/2023 acabou com essa hipótese.
+p Nato não é extraditado | O naturalizado pode ser, por crime anterior à naturalização ou por tráfico.
+p Dá para voltar atrás | Quem pediu a perda pode readquirir a nacionalidade originária (§ 5º).
+p Senador pode ser naturalizado | O cargo de nato é o de presidente do Senado.
+r 1 ano, 4 anos // ou 15 anos.
+
+= cooperacao-juridica-mercosul-e-alimentos | azul | aperto | Direito Internacional | Cooperação, Mercosul | e alimentos | Cooperação jurídica, Mercosul e alimentos no exterior
+s Qual instrumento usar e como cobrar pensão de quem mora fora
+a Internacional: cooperação jurídica civil; Internacional: circulação no Mercosul; Internacional: alimentos no exterior
+f CPC, arts. 26 a 41 e 960 a 965; Decretos nº 6.975/2009, nº 9.176/2017 e nº 6.891/2009, no Planalto.
+@ 31/12/2026
+t Qual instrumento? | Instrumento | Para quê | Quem decide aqui
+- Homologação | Dar efeito a sentença estrangeira | STJ
+- Carta rogatória | Cumprir decisão ou ato de juiz estrangeiro | STJ dá o exequatur
+- Auxílio direto | Pedido que não depende de decisão estrangeira | Juiz federal ou órgão administrativo
+c check | Divórcio consensual | Dispensa homologação | A sentença estrangeira de divórcio consensual simples vale direto. | CPC, art. 961, § 5º
+c nao | O que não passa | Ordem pública | O STJ não reexamina o mérito, mas nega o que ofende a soberania, a dignidade ou a ordem pública.
+t Pensão no exterior | Convenção | Quando
+- Haia, de 2007 | Entre países que aderiram. É a mais moderna
+- Nova York, de 1956 | Países que não estão na da Haia
+- Interamericana, de 1989 | Países das Américas que aderiram
+> Morar no Mercosul
+- Pedir | Passaporte ou identidade e certidões
+- Temporária | Até 2 anos
+- 90 dias antes | Pedir a permanente
+- Permanente | Com meios de vida lícitos
+! predio | <b>Autoridade Central:</b> é o órgão que envia e recebe os pedidos. Em geral, é o Ministério da Justiça.
+p Homologação é do STJ | A LINDB ainda cita o STF, mas a Emenda nº 45/2004 mudou a competência.
+p Execução é na Justiça Federal | Depois de homologada, a sentença estrangeira é cumprida por juiz federal (Constituição, art. 109, X).
+p Mercosul vale além do trabalho | O acordo garante igualdade de direitos civis, sociais e de família.
+r Sentença: homologa. // Pedido novo: auxílio direto.
+
+= lindb-lei-estrangeira | roxo | seta | Direito Internacional | Qual lei | se aplica? | LINDB: conflito de leis no espaço
+s Para cada assunto, um critério: domicílio, lugar do bem ou lugar do contrato
+a Internacional: LINDB e lei estrangeira; Civil: LINDB e conflito de normas
+f LINDB (Decreto-Lei nº 4.657/1942), arts. 7º a 17; CPC, arts. 21 a 25, no Planalto.
+@ 31/12/2026
+t O critério de cada tema | Assunto | Lei aplicável | Artigo
+- Nome, capacidade e família | Domicílio da pessoa | 7º
+- Bens | Lugar onde estão | 8º
+- Contratos | Lugar onde foram feitos | 9º
+- Contrato entre ausentes | Residência de quem propôs | 9º, § 2º
+- Herança | Último domicílio do falecido | 10
+c aperto | Herança com brasileiro | Vale a melhor lei | Bens no Brasil de estrangeiro: aplica-se a lei brasileira ao cônjuge ou aos filhos brasileiros, salvo se a de fora for melhor. | Art. 10, § 1º
+c nao | Limite | Ordem pública | Lei ou sentença estrangeira não vale se ofender a soberania, a ordem pública ou os bons costumes. | Art. 17
+t Só a Justiça brasileira julga | Caso | Exemplo
+- Imóvel no Brasil | Disputa de propriedade
+- Inventário de bens no Brasil | Mesmo se o falecido morava fora
+- Divórcio com partilha de bens daqui | Mesmo se o casal mora fora
+c volta | Reenvio | Proibido | O juiz usa a lei estrangeira e ignora se ela mandar aplicar outra. | Art. 16
+c predio | Imunidade do Estado | É relativa | Ato de império tem imunidade. Ato de gestão, como contrato de trabalho, não tem.
+p Domicílio, não nacionalidade | A regra brasileira olha onde a pessoa mora, e não o passaporte.
+p Execução tem mais proteção | Mesmo condenado, o Estado estrangeiro tem os bens protegidos, em regra.
+p Violação de direitos humanos | O STF afastou a imunidade em ato ilícito contra direitos humanos no Brasil (Tema 944).
+r Pessoa: domicílio. Bem: lugar. // Contrato: onde nasceu.
+
+= fontes-e-tratados | azul | doc | Direito Internacional | Fontes e | tratados | Fontes do Direito Internacional e tratados
+s Do artigo 38 ao jus cogens, e o caminho de um tratado até virar regra no Brasil
+a Internacional: fontes e tratados
+f Convenção de Viena sobre Tratados (Decreto nº 7.030/2009), arts. 27 e 53; Constituição, arts. 5º, §§ 2º e 3º, 49, I, e 84, VIII, no Planalto; Estatuto da Corte Internacional de Justiça, art. 38.
+@ 31/12/2026
+c doc | Tratado | Acordo escrito | Entre Estados ou organizações.
+c volta | Costume | Prática + convicção | O Estado faz, e faz por achar obrigatório.
+c balanca | Princípios gerais | Comuns aos países | Boa-fé, coisa julgada.
+c livro | Auxiliares | Decisões e doutrina | Ajudam a revelar a regra.
+> O tratado no Brasil
+- Assinatura | Presidente
+- Congresso | Decreto legislativo
+- Ratificação | Presidente confirma lá fora
+- Decreto | Publicação e força interna
+t Que força ele tem? | Tratado | Posição
+- Direitos humanos, pelo rito do art. 5º, § 3º | Emenda
+- Direitos humanos, sem o rito | Supralegal
+- Outros temas | Lei ordinária
+t Três expressões | Termo | Sentido
+- Jus cogens | Norma que não aceita acordo contrário. Tratado contra ela é nulo
+- Erga omnes | Obrigação com toda a comunidade internacional
+- Soft law | Orienta, sem obrigar, como declarações
+! nao | <b>Lei interna não é desculpa:</b> o Estado não pode usar seu direito interno para descumprir tratado (art. 27).
+p Assinar não basta | Em regra, o Estado só se obriga com a ratificação.
+p Soft law tem efeito | Não obriga, mas orienta juízes e pode virar costume.
+p O artigo 38 não cita jus cogens | A lista é antiga. E entre as fontes não há hierarquia.
+r Presidente assina, Congresso aprova, // Presidente ratifica.
+
+= estados-responsabilidade-e-organizacoes | petroleo | predio | Direito Internacional | Estados e | organizações internacionais | Estados, responsabilidade internacional e organizações
+s Quem é sujeito de Direito Internacional e quando um país responde
+a Internacional: Estados e responsabilidade; Internacional: governança global; Internacional: direitos humanos
+f Síntese nossa da Carta da ONU, do Estatuto da Corte Internacional de Justiça e dos artigos da Comissão de Direito Internacional sobre responsabilidade dos Estados.
+@ ~31/12/2026
+t Quem é quem | Ator | Papel
+- Estado | Sujeito pleno: povo, território, governo e soberania
+- Organização internacional | Criada por tratado, com personalidade própria
+- Indivíduo | Tem direitos, pode denunciar e ser julgado
+- ONG | Influencia e fiscaliza. Em regra, não é sujeito pleno
+> Quando o Estado responde
+- Ato ilícito | Ação ou omissão contra obrigação
+- Atribuição | Feito por agente ou órgão do Estado
+- Dano | Material ou moral
+- Reparação | Restituir, indenizar, dar satisfação
+c balanca | Corte Internacional de Justiça | Principal tribunal da ONU | Fica em Haia; Tem 15 juízes; Só Estados são partes; Também dá parecer
+c pessoa | Proteção diplomática | O país assume a causa | Precisa de nacionalidade e de esgotar os recursos internos.
+t Tribunais que se parecem | Tribunal | Julga
+- Corte Internacional de Justiça | Estados
+- Tribunal Penal Internacional | Pessoas
+- Corte Interamericana | Estados, por violar a Convenção Americana
+! grafico | <b>Governança global:</b> decisões tomadas em conjunto por Estados, organizações, empresas e sociedade, em temas como clima, saúde e migração.
+p Ato de qualquer Poder | O país responde por ato do Executivo, do Legislativo e do Judiciário, e até de Estado federado.
+p A Corte de Haia precisa de aceite | Sem aceitar a competência, o Estado não é julgado.
+p Parecer não é sentença | A opinião consultiva não obriga, em regra. Quem pede são órgãos da ONU.
+r Estado na CIJ, // pessoa no TPI.
+
+= relacoes-diplomaticas-e-consulares | azul | escudo | Direito Internacional | Diplomatas | e cônsules | Relações diplomáticas e consulares
+s Quem pode ser preso, quem pode ser processado e o direito de avisar o consulado
+a Internacional: relações diplomáticas
+f Convenções de Viena sobre Relações Diplomáticas (Decreto nº 56.435/1965), arts. 9, 22, 29, 31, 32 e 37, e Consulares (Decreto nº 61.078/1967), arts. 31, 36, 41 e 43, no Planalto.
+@ 31/12/2026
+t Compare | | Diplomata | Cônsul
+- Função | Representa o Estado | Ajuda nacionais e cuida de documentos
+- Prisão | Não pode | Só por crime grave, com ordem judicial, ou por sentença definitiva
+- Processo penal | Imune, sempre | Imune só por ato de função
+- Família | Também tem imunidade | Em regra, não tem
+- Prédio | Inviolável | Inviolável na parte de trabalho
+c nao | Exceções civis do diplomata | Pode ser processado por | Imóvel particular; Herança, como particular; Trabalho ou comércio fora da função | Art. 31
+c volta | Renúncia | É do Estado | O diplomata não abre mão da própria imunidade. A renúncia é sempre expressa. | Art. 32
+c alerta | Persona non grata | Sem explicar o motivo | O país pode recusar o diplomata a qualquer tempo. | Art. 9
+! pessoa | <b>Estrangeiro preso no Brasil:</b> tem direito de pedir que avisem o seu consulado, sem demora, e de falar com ele (art. 36). É pedido comum da defesa.
+p Embaixada não é território estrangeiro | O prédio é inviolável, mas o solo continua brasileiro.
+p Imune não é impune | O diplomata pode ser processado no seu país de origem.
+p Imunidade à execução é outra | Renunciar ao processo não significa renunciar à execução (art. 32).
+r Diplomata é imune na vida. // Cônsul, só na função.
+
+= tribunal-penal-internacional | vinho | balanca | Direito Internacional | Tribunal Penal | Internacional | Tribunal Penal Internacional
+s Quatro crimes, uma ideia central: ele só entra se o país não quiser ou não puder
+a Internacional: Tribunal Penal Internacional
+f Estatuto de Roma (Decreto nº 4.388/2002), arts. 5 a 8, 11, 13, 17, 26, 27, 29, 77 e 89; Constituição, art. 5º, § 4º, no Planalto.
+@ 31/12/2026
+t Os quatro crimes | Crime | Marca
+- Genocídio | Intenção de destruir um grupo nacional, étnico, racial ou religioso
+- Contra a humanidade | Ataque amplo ou sistemático contra civis
+- De guerra | Violação grave das regras do conflito armado
+- Agressão | Uso ilegal da força por quem dirige um Estado
+! alvo | <b>Complementaridade:</b> o TPI só julga se o Estado não quiser ou não tiver capacidade de investigar e punir de verdade (art. 17).
+> Quem leva o caso
+- Estado-Parte | Comunica ao Procurador
+- Conselho de Segurança | Pode remeter
+- Procurador | Abre por conta própria, com autorização
+c pessoa | Quem é julgado | Pessoas, não países | Maiores de 18 anos na data do fato; Cargo não protege, nem de chefe de Estado | Arts. 26 e 27
+c relogio | Tempo | Desde julho de 2002 | Não julga crime anterior à entrada em vigor. E os crimes não prescrevem. | Arts. 11 e 29
+c cadeado | Penas | Até 30 anos | Prisão perpétua só em caso de extrema gravidade. Não há pena de morte. | Art. 77
+p Entrega não é extradição | Entrega é ao TPI. Extradição é a outro Estado. Por isso, muitos admitem entregar até brasileiro nato.
+p Contra a humanidade vale em paz | Não precisa haver guerra. O crime de guerra, sim, exige conflito.
+p Genocídio pede intenção especial | Matar muitos sem o fim de destruir o grupo pode ser outro crime.
+r Só entra se o país // não quer ou não pode.
+
+= filosofia-norma-e-ordenamento | roxo | livro | Filosofia do Direito | Norma, regra | e ordenamento | Filosofia do Direito: norma, princípio e ordenamento
+s O que a Filosofia do Direito pergunta e como resolver norma contra norma
+a Filosofia: conceito e tarefa; Filosofia: norma e ordenamento
+f Síntese nossa de Kelsen, Bobbio, Dworkin e Alexy.
+@ ~31/12/2026
+c lampada | A tarefa da Filosofia | Perguntar o fundamento | O que é o Direito?; O que é justo?; Como se conhece o Direito?
+c doc | A tarefa da ciência jurídica | Descrever o que vale | Estuda o Direito posto e resolve problemas dentro dele.
+t Regra ou princípio? | | Regra | Princípio
+- Como manda | Faça isto | Busque isto, o quanto der
+- No conflito | Uma vale, a outra não, ou há exceção | Um cede no caso concreto
+- Método | Subsunção | Ponderação
+t Duas regras se contradizem | Critério | Vence
+- Hierárquico | A superior
+- Cronológico | A mais nova
+- Especialidade | A especial
+c grafico | O ordenamento de Bobbio | Três qualidades | <b>Unidade:</b> tudo parte de uma norma fundamental; <b>Coerência:</b> não deve haver antinomia; <b>Completude:</b> há resposta para as lacunas
+c balanca | A ponderação de Alexy | Proporcionalidade | Adequada: serve ao fim; Necessária: não há meio mais leve; Proporcional: o ganho compensa
+! alerta | <b>Positivismo e seus críticos:</b> o positivista separa validade e justiça. Os críticos respondem que norma extremamente injusta não é Direito (Radbruch).
+p Lei especial antiga e geral nova | Em regra, a especial continua valendo.
+p Princípio não é conselho | É norma e obriga.
+p Alexy não é Dworkin | Alexy fala em mandado de otimização. Dworkin, em dimensão de peso e resposta correta.
+r Regra se cumpre. // Princípio se pondera.
+
+= direito-moral-e-interpretacao | roxo | balanca | Filosofia do Direito | Direito, moral | e interpretação | Direito e moral, e métodos de interpretação
+s Três teorias sobre a moral e as formas de ler uma lei
+a Filosofia: Direito e Moral; Filosofia: interpretação do Direito
+f Síntese nossa de Kant, Kelsen, Jellinek, Miguel Reale, Savigny e Dworkin.
+@ ~31/12/2026
+t Direito e moral | | Direito | Moral
+- De onde vem | Do Estado ou da sociedade | Da consciência ou do grupo
+- Quem cobra | Pode usar a força | Remorso ou reprovação
+- Vínculo | Bilateral: dever de um, direito do outro | Unilateral
+c alvo | Mínimo ético | Jellinek | O Direito é a parte da moral que a sociedade precisa impor.
+c pessoas | Círculos secantes | Du Pasquier | Há uma área comum e duas separadas.
+c nao | Círculos separados | Kelsen | A validade do Direito não depende da moral.
+t Métodos de interpretação | Método | Pergunta
+- Gramatical | O que o texto diz?
+- Lógico e sistemático | Como combina com o resto?
+- Histórico | Por que foi criado?
+- Teleológico | Para que serve?
+t Ler a Constituição | Corrente | Ideia
+- Originalismo | O sentido é o da época em que foi escrita
+- Principialismo | O sentido vem de princípios, lidos no presente
+! livro | <b>Miguel Reale:</b> o Direito é fato, valor e norma ao mesmo tempo. É a teoria tridimensional.
+p Clareza não dispensa interpretar | Até para dizer que o texto é claro é preciso interpretar.
+p Originalismo não é só literal | Ele busca o sentido público da época, e não apenas a palavra.
+p Métodos se combinam | Savigny já dizia que são elementos de uma só tarefa.
+r Texto, sistema, história // e finalidade.
+
+= teorias-da-justica | petroleo | balanca | Filosofia do Direito | Teorias | da justiça | Teorias da justiça: Bentham, Rawls, Nozick e Sandel
+s Quatro respostas para a pergunta: o que é uma sociedade justa?
+a Filosofia: teorias da justiça
+f Síntese nossa de Bentham, Mill, Rawls, Nozick, Sandel, MacIntyre, Walzer e Taylor.
+@ ~31/12/2026
+t Quatro respostas | Teoria | Justo é | Autores
+- Utilitarismo | O maior bem para o maior número | Bentham e Mill
+- Liberalismo igualitário | O que aceitaríamos sem saber nosso lugar | Rawls
+- Libertarismo | Respeitar liberdade e propriedade | Nozick
+- Comunitarismo | O que faz sentido na vida da comunidade | Sandel, MacIntyre, Walzer e Taylor
+> O raciocínio de Rawls
+- Posição original | Todos escolhem as regras juntos
+- Véu da ignorância | Ninguém sabe se será rico ou pobre
+- 1º princípio | Liberdades iguais para todos
+- 2º princípio | Desigualdade só com chances iguais e se ajudar os que têm menos
+c dinheiro | Nozick responde | Estado mínimo | Se o ganho foi justo e a troca foi livre, tirar para redistribuir é injusto.
+c pessoas | Sandel responde | Ninguém é uma ilha | A pessoa de Rawls não existe: somos feitos de laços e história.
+t O teste do imposto | Teoria | Tributar o rico para ajudar o pobre?
+- Utilitarismo | Sim, se aumentar o bem total
+- Rawls | Sim, se melhora a vida de quem tem menos
+- Nozick | Não: é tomar o fruto do trabalho
+- Comunitarismo | Depende dos valores compartilhados
+p Rawls não é igualitarismo total | Ele aceita desigualdade, se ela beneficiar os que estão pior.
+p A liberdade vem primeiro | Em Rawls, não se troca liberdade básica por ganho econômico.
+p Mill não é Bentham | Bentham mede quantidade de prazer. Mill diz que há prazeres superiores.
+r Bentham soma, Rawls equilibra, // Nozick protege, Sandel situa.
+
+= direito-e-marxismo | vinho | pessoas | Filosofia do Direito | Direito | e marxismo | Direito e marxismo: Stucka, Pachukanis e Engels
+s Os três autores do edital e no que eles discordam
+a Filosofia: Direito e marxismo
+f Síntese nossa de Stucka, “O papel revolucionário do Direito e do Estado”; Pachukanis, “Teoria geral do Direito e marxismo”; Engels e Kautsky, “O socialismo jurídico”.
+@ ~31/12/2026
+c pessoas | Stucka | O Direito é da classe que domina | É um sistema de relações sociais; Protegido pela força do Estado; Pode servir à revolução | Palavra-chave: interesse de classe
+c aperto | Pachukanis | O Direito nasce da troca | A mercadoria precisa de donos iguais e livres; Daí surge o sujeito de direito; O Direito é próprio do capitalismo | Palavra-chave: forma jurídica
+c nao | Engels e Kautsky | Lei não faz revolução | Criticam o socialismo jurídico de Anton Menger; O socialismo não vem só de novos direitos | Palavra-chave: ilusão jurídica
+t O Direito no futuro | Autor | O que acontece
+- Stucka | Existe um direito da classe trabalhadora na transição
+- Pachukanis | Não há direito proletário: a forma jurídica desaparece junto com o Estado
+- Engels e Kautsky | A luta por direitos é útil, mas não é o fim
+> O raciocínio de Pachukanis
+- Mercadoria | Precisa ser trocada
+- Troca | Exige dois donos iguais
+- Contrato | Vontade livre dos dois
+- Sujeito de direito | A forma que permite tudo isso
+! lampada | <b>Base comum:</b> para o marxismo, o Direito não paira no ar. Ele depende de como a sociedade produz e divide a riqueza.
+p Pachukanis critica o conteúdo e a forma | Para ele, não basta trocar a lei. O problema é o próprio formato jurídico.
+p Stucka olha o conteúdo | Pergunta a qual classe o Direito serve.
+p O socialismo jurídico é o criticado | Engels e Kautsky escrevem contra ele.
+r Stucka: classe. // Pachukanis: forma.
+
+= sociologia-juridica-perspectivas | terra | olho | Sociologia Jurídica | O Direito visto | pela Sociologia | Sociologia Jurídica: ciência, ideologia e fundamentos
+s Marx, Durkheim, Weber e Ehrlich: o que cada um enxerga no Direito
+a Sociologia: Direito como ciência e ideologia; Sociologia: ciência jurídica e social; Sociologia: positivismo, marxismo e historicismo; Sociologia: fundamentos da ordem jurídica
+f Síntese nossa de Marx, Durkheim, Weber, Ehrlich, Savigny e Comte.
+@ ~31/12/2026
+t Quem disse o quê | Autor | O Direito é
+- Durkheim | Sinal visível da solidariedade social
+- Weber | Ordem garantida por um grupo que pode coagir
+- Marx | Expressão das relações de produção e do poder de classe
+- Ehrlich | Direito vivo, que nasce na sociedade
+t Três correntes do edital | Corrente | Ideia
+- Positivismo | Fatos sociais estudados com método, como nas ciências naturais
+- Marxismo | A base econômica condiciona o Direito
+- Historicismo | O Direito nasce do espírito e da história do povo (Savigny)
+c livro | Direito como ciência | Conhecer | Estuda normas e fatos com método e busca explicar.
+c olho | Direito como ideologia | Esconder ou justificar | Faz parecer natural o que é escolha de quem tem poder.
+> Durkheim: dois tipos de solidariedade
+- Mecânica | Pessoas parecidas: Direito repressivo
+- Orgânica | Trabalho dividido: Direito restitutivo
+! predio | <b>Dogmática ou Sociologia?</b> A dogmática pergunta qual norma vale. A Sociologia Jurídica pergunta como o Direito funciona na vida real.
+p Weber não olha só o Estado | Ele fala em um quadro de pessoas que faz cumprir a ordem.
+p Ideologia não é mentira | No sentido crítico, é uma visão que esconde seu próprio interesse.
+p Positivismo tem dois sentidos | O sociológico (Comte) estuda fatos. O jurídico (Kelsen) estuda normas.
+r Durkheim: solidariedade. Weber: poder. // Marx: classe.
+
+= pluralismo-grupos-e-conflito | verde | pessoas | Sociologia Jurídica | Direito fora do | Estado e conflito | Grupos sociais, pluralismo jurídico e conflito
+s Quando a comunidade faz as próprias regras e quando a briga vira processo
+a Sociologia: grupos sociais; Sociologia: direito não estatal; Sociologia: conflito social
+f Síntese nossa de Ehrlich, Boaventura de Sousa Santos, Antonio Carlos Wolkmer e Galanter.
+@ ~31/12/2026
+t Uma ou várias fontes? | | Monismo | Pluralismo
+- Quem cria o Direito | Só o Estado | Estado e grupos sociais
+- Exemplo | A lei publicada | Regras de favela, aldeia ou associação
+- Autor lembrado | Kelsen | Boaventura e Wolkmer
+c predio | O caso Pasárgada | Boaventura de Sousa Santos | Estudo sobre uma favela do Rio, onde a associação de moradores resolvia disputas de casa e terreno.
+c pessoas | Grupos sociais | Criam e usam normas | Família; Sindicato; Igreja; Povo indígena; Movimento social
+> Do problema ao processo
+- Conflito social | Interesses opostos, sem regra que resolva
+- Reconhecimento | A pessoa percebe a injustiça
+- Reclamação | Procura o outro lado
+- Disputa | O outro nega
+- Conflito jurídico | Chega ao Direito, com partes e pedido
+c balanca | Quem ganha mais | Litigante habitual | Bancos e governos usam a Justiça sempre e aprendem a vencer. | Galanter
+c pessoa | Quem perde mais | Litigante eventual | Usa a Justiça uma vez na vida. A Defensoria reduz essa diferença. | Galanter
+! alerta | <b>Conflito não é doença:</b> para autores como Simmel e Coser, ele também muda e une a sociedade.
+p Pluralismo não é ausência de regra | Existe norma, só que não é do Estado.
+p Nem tudo que é local é justo | Regra imposta por violência, como a de milícia, não é o pluralismo que esses autores defendem.
+p Sentença não acaba com o conflito | Ela encerra o processo. A briga social pode continuar.
+r Todo processo tem conflito. // Nem todo conflito vira processo.
+
+= eficacia-legitimidade-e-funcao-simbolica | azul | alvo | Sociologia Jurídica | Eficácia, legitimidade | e função simbólica | Eficácia, legitimidade, função simbólica e opinião pública
+s A lei que pega, a lei que só promete e por que obedecemos
+a Sociologia: função simbólica; Sociologia: eficácia e legitimidade; Sociologia: opinião pública
+f Síntese nossa de Weber, Marcelo Neves, Luhmann, Habermas e Bourdieu.
+@ ~31/12/2026
+t Não confunda | Termo | Pergunta
+- Validade | Foi feita do jeito certo?
+- Vigência | Já está valendo?
+- Eficácia | É cumprida ou aplicada na prática?
+- Legitimidade | As pessoas a aceitam como justa?
+c lampada | Função simbólica | A lei como mensagem | Serve mais para passar uma ideia do que para mudar a realidade.
+c nao | Legislação simbólica | Marcelo Neves | Confirmar valores de um grupo; Mostrar que o Estado agiu; Adiar a solução com um acordo vazio
+t Por que obedecemos? (Weber) | Dominação | Base
+- Tradicional | Sempre foi assim
+- Carismática | Pela pessoa do líder
+- Racional-legal | Pela regra e pelo cargo
+c check | Eficácia | Dois lados | <b>Espontânea:</b> as pessoas cumprem; <b>Por sanção:</b> o Estado pune quem descumpre
+c olho | Opinião pública | Influencia e é influenciada | Pressiona por leis; É moldada pela mídia e pelas redes; Não é a soma exata do que todos pensam
+! alerta | <b>Direito Penal simbólico:</b> pena alta criada depois de um caso famoso, que acalma a opinião pública e pouco reduz o crime.
+p Lei válida pode não pegar | Validade e eficácia social são coisas diferentes.
+p Legal não é legítimo | Uma regra pode seguir o rito e ainda assim ser rejeitada.
+p Simbólico também tem efeito | Ele muda discursos e pode servir de apoio para cobrar direitos.
+r Validade é forma, eficácia é prática, // legitimidade é aceitação.
+
+= estado-povo-e-nacao | verde | predio | Ciência Política | Estado, povo | e nação | Ciência Política: sociedade, Estado, povo e nação
+s Quatro palavras parecidas que a banca troca de propósito
+a Ciência Política: origem e conceito; Ciência Política: sociedade; Ciência Política: Estado; Ciência Política: povo; Ciência Política: nação
+f Síntese nossa de Aristóteles, Maquiavel, Weber, Jellinek, Dalmo Dallari e Paulo Bonavides.
+@ ~31/12/2026
+t As quatro palavras | Termo | O que é
+- População | Todos os que estão no território, inclusive estrangeiros
+- Povo | Quem tem vínculo jurídico com o Estado
+- Nação | Grupo unido por história, cultura e sentimento
+- Estado | Organização política com poder sobre um território
+# Elementos do Estado | 4
+- Povo | O elemento humano
+- Território | O espaço
+- Governo soberano | O poder
+- Finalidade | O bem comum, para parte dos autores
+t O que é o Estado? | Sentido | Ideia
+- Filosófico | Realização da ideia ética (Hegel)
+- Jurídico | Ordem jurídica soberana (Kelsen)
+- Sociológico | Monopólio da força física legítima (Weber)
+t Como nasceu a sociedade? | Teoria | Ideia
+- Natural | O ser humano é social por natureza (Aristóteles)
+- Contratual | Nasce de um acordo (Hobbes, Locke, Rousseau)
+c lampada | Ciência Política | Estuda o poder | Nasce com Aristóteles e ganha autonomia com Maquiavel, que separa política e moral.
+c pessoas | Povo em três sentidos | Bonavides | Político: quem vota; Jurídico: os nacionais; Sociológico: quem partilha a cultura
+p Nação pode existir sem Estado | Curdos são o exemplo clássico. E um Estado pode ter várias nações.
+p Contratualistas discordam | Hobbes quer segurança, Locke quer proteger direitos, Rousseau quer vontade geral.
+p População não é povo | O turista conta na população, mas não é povo.
+r População está, povo pertence, // nação sente.
+
+= poder-soberania-e-formas-de-governo | vinho | balanca | Ciência Política | Poder, formas | e sistemas de governo | Poder, soberania, formas e sistemas de governo
+s Forma de Estado, forma de governo, sistema e regime: um quadro para nunca mais trocar
+a Ciência Política: poder e soberania; Ciência Política: regimes, formas e sistemas
+f Constituição, arts. 1º, 2º e 76, no Planalto. O restante é síntese nossa de Bodin, Weber, Montesquieu e Dallari.
+@ 31/12/2026
+t O quadro que resolve | Pergunta | Tipos | Brasil
+- Forma de Estado | Unitário ou federal | Federação
+- Forma de governo | Monarquia ou república | República
+- Sistema de governo | Presidencialismo ou parlamentarismo | Presidencialismo
+- Regime político | Democracia ou autocracia | Democracia
+t Dois sistemas | | Presidencialismo | Parlamentarismo
+- Chefe de Estado e de governo | A mesma pessoa | Pessoas diferentes
+- Mandato do governo | Fixo | Depende da confiança do Parlamento
+- Queda do governo | Impeachment, por crime | Voto de desconfiança, por política
+c escudo | Soberania | Poder que não reconhece outro acima | Una; Indivisível; Inalienável; Imprescritível
+c pessoas | De quem é? | Do povo | Rousseau fala em soberania popular; Sieyès, em soberania da nação | Constituição, art. 1º, parágrafo único
+> Do absolutismo ao limite
+- Bodin | Cria o conceito de soberania
+- Hobbes | Poder forte, para dar segurança
+- Locke | Poder limitado por direitos
+- Montesquieu | Poder dividido em três
+! alvo | <b>Legitimidade não é legalidade:</b> legal é o poder que segue a lei. Legítimo é o que as pessoas aceitam.
+p República não é democracia | Existe república autoritária e monarquia democrática.
+p Semipresidencialismo é um meio-termo | O presidente é eleito e divide o governo com um primeiro-ministro, como em Portugal e na França.
+p Federação não aceita saída | Na confederação, o Estado pode sair. Na federação brasileira, a união é indissolúvel.
+r Estado: federal. Governo: república. // Sistema: presidencial.
+
+= democracia-participacao-e-redemocratizacao | azul | check | Ciência Política | Democracia, pressão | e redemocratização | Democracia, movimentos sociais e redemocratização
+s Representar, deliberar, participar e pressionar: quem faz o quê
+a Ciência Política: democracia; Ciência Política: grupos de pressão e movimentos sociais; Ciência Política: redemocratização
+f Constituição, arts. 1º e 14; Lei Complementar nº 80/1994, arts. 105-A a 105-C, no Planalto. O restante é síntese nossa de Bobbio, Habermas e Bonavides.
+@ 31/12/2026
+t Tipos de democracia | Tipo | Como funciona
+- Direta | O povo decide sem intermediário
+- Representativa | O povo elege quem decide
+- Semidireta | Representantes mais plebiscito, referendo e iniciativa popular
+- Deliberativa | A decisão vale pelo debate público livre e informado (Habermas)
+t Quem é quem | Ator | O que quer
+- Partido político | Chegar ao poder
+- Grupo de interesse | Defender um interesse comum
+- Grupo de pressão | Influenciar quem decide
+- Movimento social | Mudar a sociedade, com ação coletiva
+c pessoas | Participar além do voto | Canais | Conferências; Audiências públicas; Conselhos; Ouvidorias externas
+c olho | Ouvidoria externa | Defensorias estaduais | O ouvidor-geral vem de fora da carreira e leva a voz da sociedade para dentro. | LC nº 80, art. 105-B
+> A volta da democracia
+- 1974 | Abertura lenta
+- 1979 | Anistia e fim do bipartidarismo
+- 1984 | Diretas Já
+- 1985 | Governo civil
+- 1987 | Constituinte
+- 1988 | Constituição
+! aperto | <b>Estado de bem-estar social:</b> o Estado garante saúde, educação e proteção como direito, e não como favor. A de 1988 segue esse modelo.
+p Plebiscito vem antes | No referendo, o povo confirma ou rejeita o que já foi feito.
+p Lobby não é grupo de pressão | O grupo pressiona. O lobby é a técnica de fazer isso.
+p Diretas Já não venceu na hora | A emenda foi rejeitada em 1984. O voto direto para presidente só voltou em 1989.
+r Partido quer o poder. // Grupo de pressão quer influenciar.
+
+= politicas-publicas | petroleo | volta | Ciência Política | Políticas | públicas | Políticas públicas: tipos e fases
+s Do problema na agenda à avaliação: o ciclo que a banca embaralha
+a Ciência Política: políticas públicas
+f Síntese nossa de Lowi, Kingdon e da literatura sobre o ciclo de políticas públicas.
+@ ~31/12/2026
+! alvo | <b>O que é:</b> conjunto de decisões e ações do poder público para enfrentar um problema coletivo. Decidir não agir também é uma escolha política.
+> O ciclo
+- Agenda | O problema chama atenção
+- Formulação | Quais são as opções?
+- Decisão | Escolhe-se uma
+- Execução | Tira do papel
+- Controle | Acompanha durante
+- Avaliação | Mede o resultado
+t Os tipos de Lowi | Tipo | Como funciona | Exemplo
+- Distributiva | Beneficia alguns, e todos pagam | Obra em uma cidade
+- Redistributiva | Tira de um grupo para outro | Bolsa Família
+- Regulatória | Impõe regras | Código de Trânsito
+- Constitutiva | Define as regras do jogo | Regras eleitorais
+c relogio | Monitorar | Durante | Mostra se está andando no caminho certo.
+c grafico | Avaliar | Antes, durante ou depois | <b>Eficiência:</b> custo; <b>Eficácia:</b> meta; <b>Efetividade:</b> mudança real
+t Política de quem? | Tipo | Duração
+- De Estado | Continua com a troca de governo, como o SUS
+- De governo | Muda com o governante
+p O nome técnico | Execução aparece na prova como implementação, e controle, como monitoramento. As fases se misturam.
+p Eficácia não é efetividade | Entregar mil casas é eficácia. Reduzir a falta de moradia é efetividade.
+p Quem executa também decide | O servidor da ponta faz escolhas todos os dias. É a burocracia de nível de rua (Lipsky).
+r Agenda, formulação, decisão, // execução e avaliação.

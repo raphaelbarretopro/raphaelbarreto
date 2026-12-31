@@ -1,0 +1,109 @@
+= dignidade-minimo-existencial-e-retrocesso | vinho | aperto | Direito Constitucional | Dignidade e | mínimo existencial | Dignidade humana, mínimo existencial e vedação do retrocesso
+s Três ideias que aparecem juntas nas ações da Defensoria
+a Constitucional: princípios fundamentais
+f Constituição, arts. 1º a 4º, no Planalto; decisões do STF e do STJ. O restante é síntese nossa de doutrina.
+@ 31/12/2026
+t As três ideias | Ideia | O que protege | Exemplo
+- Dignidade humana | A pessoa é fim, nunca meio | Proibir condição degradante na prisão
+- Mínimo existencial | O básico para viver com dignidade | Comida, saúde, moradia, educação
+- Vedação do retrocesso | O que já foi conquistado | Não acabar com um programa sem alternativa
+> Pedido de direito social na Justiça
+- O Estado diz | Falta dinheiro
+- Reserva do possível | É preciso provar a falta
+- Mínimo existencial | Limite da desculpa
+- Juiz | Pode mandar cumprir
+c balanca | STF | O que já decidiu | Judiciário pode mandar reformar presídio (RE 592.581); Creche é direito exigível (Tema 548); Políticas públicas em caso de falta grave (Tema 698)
+c doc | Constituição | Onde está | Fundamento: dignidade (art. 1º, III); Objetivo: erradicar a pobreza (art. 3º, III); Relações internacionais: direitos humanos (art. 4º, II)
+t Fundamento ou objetivo? | Tipo | Como reconhecer
+- Fundamentos (art. 1º) | Substantivos: soberania, cidadania, dignidade
+- Objetivos (art. 3º) | Verbos: construir, garantir, erradicar, promover
+! alerta | <b>Dignidade não se pesa como qualquer valor:</b> ela orienta a leitura de todos os outros direitos.
+p Retrocesso não é proibição total | O legislador pode mudar, desde que não esvazie o núcleo do direito.
+p Reserva do possível precisa de prova | Alegar falta de dinheiro não basta.
+p Mínimo existencial não está escrito | A Constituição não usa esse nome. Ele vem da dignidade e dos direitos sociais.
+r Reserva do possível não vence // o mínimo existencial.
+
+= teoria-dos-direitos-fundamentais | vinho | escudo | Direito Constitucional | Teoria dos | direitos fundamentais | Teoria geral dos direitos fundamentais
+s Quem tem, contra quem valem e até onde podem ser limitados
+a Constitucional: direitos fundamentais
+f Constituição, art. 5º e seus §§ 1º a 4º, no Planalto; decisões do STF. O restante é síntese nossa de doutrina.
+@ 31/12/2026
+t Contra quem valem? | Eficácia | Relação | Exemplo
+- Vertical | Pessoa e Estado | Prisão ilegal
+- Horizontal | Pessoa e pessoa | Associação que expulsa sócio sem defesa
+- Diagonal | Partes desiguais | Empregado e grande empresa
+c pessoas | Quem tem | Titulares | Brasileiros; Estrangeiros, mesmo de passagem; Empresas, no que couber
+c alvo | Núcleo essencial | O limite do limite | A lei pode restringir, mas não esvaziar o direito.
+c grafico | Proporcionalidade | Dois lados | <b>Excesso:</b> o Estado não pode ir longe demais; <b>Proteção deficiente:</b> nem ficar aquém
+> O teste da restrição
+- Adequação | A medida serve ao fim?
+- Necessidade | Há meio mais leve?
+- Proporcional | O ganho compensa?
+t Casos que caem | Tema | O que vale
+- Casa, sem mandado | Flagrante, desastre, socorro. À noite, com razões justificadas depois
+- Conversa telefônica | Ordem do juiz, para investigação ou processo penal
+- Biografia | Não precisa de autorização (ADI 4.815)
+- Ação afirmativa | Compatível com a igualdade (ADPF 186)
+- Direito ao esquecimento | Não existe em geral (Tema 786)
+! check | <b>Aplicação imediata:</b> as normas de direitos fundamentais valem desde já (art. 5º, § 1º). E a lista não é fechada (§ 2º).
+p Nenhum direito é absoluto | Em regra, todos podem ceder. A proibição da tortura é a exceção lembrada pela doutrina.
+p Estrangeiro turista também tem | O texto fala em residentes, mas o STF estende a proteção a quem está no país.
+p Titular não é só pessoa física | Empresa tem honra objetiva e pode sofrer dano moral (Súmula 227 do STJ).
+r Nem excesso, // nem proteção de menos.
+
+= organizacao-dos-poderes-numeros-e-prazos | azul | predio | Direito Constitucional | Os três Poderes: | números e prazos | Organização dos Poderes: processo legislativo, CPI, Presidente e Judiciário
+s Emenda, medida provisória, veto, CPI e impeachment sem decoreba solta
+a Constitucional: organização dos Poderes
+f Constituição, arts. 53, 58, 60, 62, 66, 69, 70, 71, 86, 97, 103-A e 103-B, no Planalto.
+@ 31/12/2026
+t Quantos votos? | Ato | Aprovação
+- Lei ordinária | Maioria simples
+- Lei complementar | Maioria absoluta
+- Emenda à Constituição | 3/5, em 2 turnos, nas 2 Casas
+- Derrubar veto | Maioria absoluta, em sessão conjunta
+- Abrir CPI | Pedido de 1/3 da Casa
+- Súmula vinculante | 2/3 do STF
+- Declarar lei inconstitucional | Maioria absoluta do tribunal ou do órgão especial
+> A medida provisória
+- Presidente edita | Relevância e urgência
+- Vale na hora | Com força de lei
+- 60 dias | Mais 60, se prorrogar
+- 45 dias | Tranca a pauta
+- Congresso | Converte ou rejeita
+c check | CPI pode | Investigar | Ouvir testemunhas; Quebrar sigilo bancário, fiscal e de registros telefônicos; Prender só em flagrante
+c nao | CPI não pode | Só o juiz | Grampear telefone; Mandar buscar em casa; Decretar prisão preventiva; Bloquear bens
+c alerta | Presidente acusado | 2/3 da Câmara autorizam | Crime comum: STF julga; Responsabilidade: Senado julga; Afastado por até 180 dias | Art. 86
+c predio | CNJ | 15 membros | Controla a parte administrativa e a conduta de juízes. Não muda sentença. | Art. 103-B
+! dinheiro | <b>TCU:</b> julga as contas de quem administra dinheiro público. As do Presidente, ele só aprecia: quem julga é o Congresso.
+p Veto tem 15 dias úteis | O silêncio vira sanção. E o veto parcial não pode cortar só uma palavra.
+p MP não trata de Direito Penal | Também não de processo, nacionalidade e direitos políticos.
+p Emenda não vai à sanção | Quem promulga são as Mesas da Câmara e do Senado.
+r CPI investiga. // Juiz autoriza e condena.
+
+= agentes-publicos-concurso-e-estabilidade | terra | pessoa | Direito Administrativo | Agentes públicos: | concurso e estabilidade | Agentes públicos: concurso, temporários e estabilidade
+s Cargo, emprego ou função? E a regra de acumulação que mudou em 2025
+a Administrativo: agentes públicos
+f Constituição, arts. 37, 39 e 41, com a Emenda Constitucional nº 138/2025; Leis nº 8.745/1993, arts. 3º e 4º, e nº 14.965/2024, art. 1º, no Planalto; decisões do STF.
+@ 31/12/2026
+t Três vínculos | | Cargo efetivo | Emprego público | Temporário
+- Regra | Estatuto | CLT | Contrato especial
+- Entrada | Concurso | Concurso | Seleção simplificada
+- Estabilidade | Sim, após 3 anos | Não | Não
+t O estável só perde o cargo por | Motivo | Detalhe
+- Sentença | Definitiva
+- Processo administrativo | Com ampla defesa
+- Avaliação de desempenho | Conforme lei complementar
+- Excesso de gasto com pessoal | Art. 169 da Constituição
+c check | Pode acumular | Se os horários permitirem | Dois cargos de professor; Professor com outro cargo de qualquer natureza; Dois de saúde, com profissão regulamentada | Art. 37, XVI
+c doc | Concurso | Até 2 anos | Prorroga uma vez, por igual período. Passou dentro das vagas, tem direito à nomeação. | Art. 37, III, e Tema 161
+c relogio | Temporário | Excepcional interesse | A lei precisa prever o caso, com prazo certo e necessidade real. | Art. 37, IX
+> Palavras com R
+- Reintegração | Demissão anulada: volta
+- Recondução | Volta ao cargo anterior
+- Reversão | Aposentado que volta
+- Readaptação | Cargo compatível com a limitação
+! alerta | <b>Regime jurídico único:</b> o STF validou, em 2024, a regra que acaba com a obrigação de regime único (ADI 2.135). Vale para o futuro.
+p Professor e técnico ficou para trás | Desde a Emenda nº 138/2025, o segundo cargo pode ser de qualquer natureza.
+p A Lei dos Concursos não vale para todos | Ela não se aplica a concursos de juiz, promotor e Defensor Público (art. 1º, § 3º).
+p Cadastro de reserva é expectativa | Vira direito se houver preterição sem motivo (Tema 784).
+r Concurso, 3 anos, avaliação: // estabilidade.

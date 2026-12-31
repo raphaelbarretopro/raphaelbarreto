@@ -1,0 +1,396 @@
+= constitucionalismo-e-conceito-de-constituicao | vinho | livro | Direito Constitucional | Constituição: | conceito e tipos | Constitucionalismo e conceito de Constituição
+s Do movimento que limitou o poder até o bloco de constitucionalidade
+a Constitucional: constitucionalismo; Constitucional: Constituição e bloco de constitucionalidade
+f Constituição, art. 5º, §§ 2º e 3º, no Planalto. O restante é síntese nossa de doutrina.
+@ 31/12/2026
+> Do poder sem limite à Constituição forte
+- Antigo e medieval | Limites pontuais ao rei, como a Magna Carta
+- Moderno | Texto escrito, separação de poderes e direitos (EUA e França)
+- Social | Direitos sociais (México, 1917, e Weimar, 1919)
+- Contemporâneo | Força normativa, princípios e jurisdição constitucional
+t O que é a Constituição? | Autor | Resposta | Sentido
+- Lassalle | A soma dos fatores reais de poder | Sociológico
+- Schmitt | A decisão política fundamental | Político
+- Kelsen | A norma que valida as outras | Jurídico
+- Hesse | Norma com força própria, que também muda a realidade | Força normativa
+c doc | A de 1988 é | Seis rótulos | Promulgada; Escrita; Analítica; Dogmática; Rígida; Formal
+c balanca | Tratados de direitos humanos | Dois degraus | <b>Emenda:</b> se aprovado em 2 turnos, por 3/5, nas duas Casas; <b>Supralegal:</b> os demais, segundo o STF | Art. 5º, § 3º
+! escudo | <b>Bloco de constitucionalidade:</b> além do texto de 1988, também servem de parâmetro os princípios implícitos e os tratados aprovados como emenda.
+p Supralegal não é emenda | Fica abaixo da Constituição e acima da lei comum.
+p Lassalle não é Hesse | Para Lassalle, sem poder real a Constituição é folha de papel. Hesse responde que ela também tem força.
+p Rígida não é imutável | Pode mudar, mas por um processo mais difícil que o da lei.
+r Lassalle vê poder, Schmitt vê decisão, // Kelsen vê norma.
+
+= poder-constituinte | vinho | chave | Direito Constitucional | Poder | constituinte | Poder constituinte
+s Quem cria a Constituição, quem pode mudá-la e o que não pode ser mexido
+a Constitucional: poder constituinte
+f Constituição, art. 60, no Planalto. O restante é síntese nossa de doutrina.
+@ 31/12/2026
+t Quatro poderes | Tipo | O que faz | Limite
+- Originário | Cria a Constituição | Inicial e sem limite jurídico anterior, na visão clássica
+- Derivado reformador | Emenda a Constituição | Art. 60
+- Derivado revisor | Revisão única, já feita (1993 e 1994) | Art. 3º do ADCT
+- Derivado decorrente | Estados fazem as suas Constituições | Princípios da Constituição Federal
+# Quem pode propor emenda | 3
+- 1/3 | Dos deputados ou dos senadores
+- Presidente | Da República
+- Mais da metade | Das Assembleias, cada uma por maioria relativa
+> Como a emenda passa
+- 2 turnos | Em cada Casa do Congresso
+- 3/5 dos votos | Dos membros, em cada turno
+- Promulgação | Mesas da Câmara e do Senado, sem sanção
+c nao | Cláusulas pétreas | Art. 60, § 4º | Forma federativa; Voto direto, secreto, universal e periódico; Separação dos Poderes; Direitos e garantias individuais
+c relogio | Sem emenda durante | Limite circunstancial | Intervenção federal; Estado de defesa; Estado de sítio | Art. 60, § 1º
+! volta | <b>Mutação constitucional:</b> o texto continua igual, mas o sentido muda pela interpretação.
+p República não está na lista | A forma republicana não é cláusula pétrea expressa. A federativa é.
+p Emenda não vai à sanção | O presidente pode propor, mas não sanciona nem veta.
+p Rejeitada só volta no outro ano | A mesma matéria não pode ser reapresentada na mesma sessão legislativa (§ 5º).
+r Dois turnos, três quintos, // duas Casas.
+
+= normas-constitucionais-e-interpretacao | vinho | lampada | Direito Constitucional | Eficácia e | interpretação das normas | Normas constitucionais e interpretação
+s A classificação de José Afonso da Silva e os princípios que a banca troca
+a Constitucional: normas e interpretação
+f Constituição, art. 5º, § 1º, no Planalto. O restante é síntese nossa de doutrina.
+@ 31/12/2026
+t Eficácia da norma | Tipo | Precisa de lei para valer? | A lei pode restringir? | Exemplo
+- Plena | Não | Não | Remédios constitucionais
+- Contida | Não | Sim | Liberdade de profissão (art. 5º, XIII)
+- Limitada | Sim, para o efeito completo | Não se aplica | Normas programáticas
+c alvo | Eficácia mínima | Toda norma tem | Mesmo a limitada já barra lei contrária e orienta a interpretação.
+c check | Aplicação imediata | Direitos fundamentais | As normas que definem direitos e garantias valem desde já. | Art. 5º, § 1º
+t Princípios de interpretação | Princípio | Ideia central
+- Unidade | Ler a Constituição como um todo, sem contradição
+- Concordância prática | Em conflito, preservar um pouco de cada bem
+- Máxima efetividade | Escolher o sentido que dá mais efeito à norma
+- Força normativa | Preferir a solução que mantém a Constituição viva
+- Justeza | O intérprete não pode mudar a divisão de funções
+! balanca | <b>Interpretação conforme:</b> a lei tem mais de um sentido, e se escolhe o que combina com a Constituição. Se o texto só permite um sentido, e ele é contrário, não cabe.
+p Contida já nasce forte | Ela produz todos os efeitos até que uma lei a restrinja. Quem espera a lei é a limitada.
+p Princípio não revoga princípio | Na colisão, um cede no caso concreto. Os dois continuam válidos.
+p Conforme tem limite | O juiz não pode criar um sentido que o texto não comporta.
+r Contida pode encolher. // Limitada precisa crescer.
+
+= constituicoes-brasileiras | terra | volta | História constitucional | As Constituições | do Brasil | Constituições brasileiras e transição democrática
+s Quem fez cada uma, a marca principal e o caminho da ditadura até 1988
+a Constitucional: história constitucional
+f Lei nº 6.683/1979, art. 1º, no Planalto. O restante é síntese nossa de história constitucional.
+@ 31/12/2026
+t Uma linha para cada | Ano | Origem | Marca
+- 1824 | Outorgada | Império, Poder Moderador e religião oficial
+- 1891 | Promulgada | República, federação e Estado laico
+- 1934 | Promulgada | Direitos sociais e voto feminino
+- 1937 | Outorgada | Estado Novo, apelidada de Polaca
+- 1946 | Promulgada | Volta da democracia
+- 1967 | Imposta pelo regime | Poder concentrado na União
+- 1988 | Promulgada | Constituição Cidadã
+> Da ditadura à democracia
+- 1964 | Golpe e Atos Institucionais
+- 1968 | AI-5 suspende garantias
+- 1969 | Emenda nº 1 refaz o texto de 1967
+- 1979 | Lei de Anistia
+- 1985 | Emenda nº 26 convoca a Constituinte
+- 1988 | Nova Constituição
+c doc | Lei de Anistia | Lei nº 6.683/1979 | Crimes políticos e conexos entre 2/9/1961 e 15/8/1979. | Art. 1º
+c balanca | Duas leituras | STF e Corte Interamericana | O STF manteve a lei (ADPF 153); A Corte a considerou contrária à Convenção (Gomes Lund, 2010)
+p 1934 trouxe os direitos sociais | Não foi a de 1988 a primeira. E o voto feminino já vinha do Código Eleitoral de 1932.
+p A Emenda nº 1/1969 é debatida | Formalmente é emenda. Muitos autores a tratam como uma nova Constituição.
+p 1824 durou mais | Foram 65 anos, a vida mais longa entre as Constituições brasileiras.
+r Outorgadas: 1824 e 1937. // Promulgadas: 1891, 1934, 1946 e 1988.
+
+= remedios-constitucionais | vinho | escudo | Direito Constitucional | Remédios | constitucionais | Remédios constitucionais
+s Qual ação usar, quem pode pedir e o prazo que derruba o mandado de segurança
+a Constitucional: remédios constitucionais
+f Constituição, art. 5º, LXVIII a LXXIII e LXXVII; Leis nº 12.016/2009, nº 13.300/2016, nº 9.507/1997 e nº 4.717/1965, no Planalto.
+@ 31/12/2026
+t Qual remédio usar? | Ação | Protege | Quem pede
+- Habeas corpus | Liberdade de ir e vir | Qualquer pessoa, até sem advogado
+- Habeas data | Informação sobre o próprio autor | O titular da informação
+- Mandado de segurança | Direito líquido e certo | O titular do direito
+- Mandado de injunção | Direito travado por falta de norma | Quem não consegue exercer o direito
+- Ação popular | Patrimônio público, moralidade, ambiente e cultura | O cidadão
+c relogio | Mandado de segurança | 120 dias | Contam da ciência do ato. | Lei nº 12.016, art. 23
+c doc | Habeas data | Só depois da recusa | Ou de mais de 10 dias sem resposta ao pedido de acesso. | Lei nº 9.507, art. 8º
+c pessoas | Injunção coletiva | A Defensoria pode | Também MP, partido e sindicato, entidade ou associação com 1 ano. | Lei nº 13.300, art. 12
+c dinheiro | De graça | HC e habeas data | A ação popular também, salvo má-fé. | Art. 5º, LXXIII e LXXVII
+! nao | <b>Não cabe mandado de segurança</b> contra decisão transitada em julgado, nem contra ato com recurso administrativo de efeito suspensivo, sem caução (art. 5º da Lei nº 12.016).
+p Habeas data é pessoal | Para informação de interesse geral negada pelo órgão, o caminho é o mandado de segurança.
+p Pessoa jurídica não propõe ação popular | Só o cidadão, isto é, o eleitor.
+p MS coletivo: a Defensoria não está na lista | O art. 21 cita partido, sindicato, entidade de classe e associação. A lei da injunção cita a Defensoria.
+r HC é corpo, HD é dado, MS é prova, // MI é falta de norma.
+
+= federacao-e-intervencao | vinho | predio | Direito Constitucional | Federação e | intervenção | Federação, competências e intervenção
+s Quem faz o quê na Constituição e quando a União entra no Estado
+a Constitucional: organização do Estado
+f Constituição, arts. 18, 21 a 25, 30 e 34 a 36, no Planalto.
+@ 31/12/2026
+t De quem é a competência? | Tipo | Quem | Como reconhecer
+- Exclusiva (art. 21) | União executa | Não se delega
+- Privativa (art. 22) | União legisla | Pode delegar por lei complementar
+- Comum (art. 23) | Todos executam | Cuidar, proteger, zelar
+- Concorrente (art. 24) | União, Estados e DF legislam | União faz a norma geral
+- Local (art. 30) | Município | Interesse local e suplementar
+- Residual (art. 25) | Estado | O que não foi proibido
+> Na concorrente, quem manda?
+- União fez norma geral | Estado suplementa
+- União não fez | Estado legisla por inteiro
+- União fez depois | A lei estadual fica suspensa no que contrariar
+c alerta | Intervenção | É a exceção | A regra é a autonomia. As hipóteses estão em lista fechada. | Arts. 34 e 35
+c balanca | Princípios sensíveis | Precisa do STF | A União só intervém se o STF aceitar a representação do Procurador-Geral da República. | Art. 36, III
+p Suspende, não revoga | A lei federal posterior suspende a eficácia da estadual. Se a federal cair, a estadual volta.
+p União não intervém em Município de Estado | Só em Município de Território Federal.
+p Município não está no art. 24 | Ele suplementa a legislação, pelo art. 30, II.
+r Comum é fazer. // Concorrente é legislar.
+
+= funcoes-essenciais-a-justica | petroleo | pessoas | Direito Constitucional | Funções essenciais | à Justiça | Funções essenciais à Justiça
+s Ministério Público, Advocacia Pública, Advocacia e Defensoria: quem defende quem
+a Constitucional: funções essenciais à Justiça
+f Constituição, arts. 127 a 135, no Planalto.
+@ 31/12/2026
+t Quem defende quem? | Instituição | Defende | Chefe na União
+- Ministério Público | Ordem jurídica, democracia e interesses sociais | Procurador-Geral da República
+- Advocacia Pública | União, Estados e DF | Advogado-Geral da União
+- Advocacia | O cliente particular | OAB é a entidade da classe
+- Defensoria Pública | Os necessitados | Defensor Público-Geral Federal
+c predio | Ministério Público | Art. 127 | Unidade, indivisibilidade e independência funcional; Autonomia funcional e administrativa; Tem vitaliciedade após 2 anos
+c escudo | Defensoria | Art. 134 | Os mesmos três princípios; Orienta, promove direitos humanos e defende; Autonomia desde as Emendas 45, 74 e 80
+c doc | AGU | Art. 131 | Chefe de livre nomeação pelo Presidente; Representa a União; Dá consultoria ao Executivo
+c pessoa | Advogado | Art. 133 | Indispensável à administração da Justiça; Inviolável por atos no exercício da profissão, nos limites da lei
+! dinheiro | <b>Dívida ativa tributária da União</b> é cobrada pela Procuradoria-Geral da Fazenda Nacional (art. 131, § 3º).
+p Defensoria não representa o Estado | Quem faz isso é a Advocacia Pública. A Defensoria pode até processar o Estado.
+p Não é parte do Judiciário | As quatro são funções essenciais à Justiça, fora dos três Poderes clássicos.
+p Defensor não é advogado público | São carreiras e capítulos diferentes da Constituição.
+r MP pela sociedade, AGU pela União, // Defensoria por quem precisa.
+
+= processos-estruturais | petroleo | grafico | Direito Constitucional | Processo | estrutural | Processos estruturais e controle de políticas públicas
+s Quando o problema não é um ato, mas o jeito como a instituição funciona
+a Constitucional: processos estruturais e políticas públicas; Tutela Coletiva: processos estruturais
+f Síntese nossa da doutrina e das decisões do STF na ADPF 347 e no Tema 698 da repercussão geral.
+@ ~31/12/2026
+t Processo comum ou estrutural? | | Comum | Estrutural
+- O problema | Um fato já ocorrido | Um estado de coisas que continua
+- As partes | Autor e réu | Muitos grupos e interesses
+- A decisão | Paga ou faz algo | Define metas e pede um plano
+- O fim | Sentença e execução | Acompanhamento em etapas
+> Como anda
+- Diagnóstico | Mostrar a falha geral
+- Meta | O estado que se quer alcançar
+- Plano | O órgão propõe, com prazos
+- Monitoramento | Juiz e sociedade acompanham
+- Ajuste | O plano muda se não funcionar
+c alerta | Estado de coisas inconstitucional | ADPF 347 | Violação grave e generalizada de direitos; Falha de vários órgãos ao longo do tempo; Solução depende de muitas autoridades | Caso das prisões brasileiras
+c balanca | Tema 698 do STF | Fim, não o meio | Se o serviço falta ou é muito deficiente, o juiz pode intervir. Em regra, aponta o resultado, e a Administração escolhe o caminho.
+p Reserva do possível não é senha | O Estado precisa provar a falta de recursos. E o mínimo existencial pesa contra ela.
+p Não basta haver muitos autores | O que torna o caso estrutural é a causa do problema, não o número de pessoas.
+p O juiz não vira prefeito | A ideia é cobrar o plano e o resultado, com diálogo.
+r Não é punir o passado. // É mudar o que continua errado.
+
+= ordem-economica-e-financas-publicas | terra | dinheiro | Direito Constitucional | Ordem econômica | e finanças públicas | Ordem econômica e finanças públicas
+s Livre iniciativa, reforma agrária, orçamento e o regime fiscal sustentável
+a Constitucional: ordem econômica; Constitucional: finanças públicas
+f Constituição, arts. 165, 170, 173, 184 a 186 e 191; Lei Complementar nº 200/2023, arts. 1º, 3º e 5º, no Planalto.
+@ 31/12/2026
+c aperto | Dois fundamentos | Art. 170 | Valorização do trabalho humano; Livre iniciativa | Fim: existência digna
+c alvo | Princípios | Art. 170, I a IX | Propriedade e função social; Livre concorrência; Defesa do consumidor e do ambiente; Pleno emprego | A lista tem 9 incisos
+c predio | Estado empresário | É exceção | Só por segurança nacional ou relevante interesse coletivo. | Art. 173
+t Reforma agrária | Ponto | Regra
+- Quem desapropria | Só a União
+- Pagamento da terra | Títulos da dívida agrária, em até 20 anos
+- Benfeitorias úteis e necessárias | Dinheiro
+- Função social rural (art. 186) | Uso adequado, ambiente, trabalho e bem-estar, ao mesmo tempo
+t Três leis do orçamento | Lei | Para quê
+- PPA | Diretrizes, objetivos e metas de médio prazo
+- LDO | Metas e prioridades, e orienta a LOA
+- LOA | Receitas e despesas do ano
+! grafico | <b>Regime fiscal sustentável (LC nº 200/2023):</b> a despesa cresce até 70% do aumento real da receita, se a meta foi cumprida, ou até 50%, se não foi (art. 5º).
+p Desapropriar é da União, para reforma agrária | O Município desapropria por outros motivos, como utilidade pública.
+p Usucapião rural | Até 50 hectares, 5 anos, com moradia e trabalho. Imóvel público nunca (art. 191).
+p Fundamento não é princípio | Trabalho e livre iniciativa são fundamentos. Concorrência é princípio.
+r PPA planeja, LDO prioriza, // LOA executa.
+
+= ordem-social | verde | aperto | Direito Constitucional | Ordem | social | Ordem social: saúde, educação, família e povos indígenas
+s O que a Constituição promete em saúde, educação e proteção de grupos
+a Constitucional: ordem social
+f Constituição, arts. 194, 196, 198, 208, 226 a 231 e art. 68 do ADCT, no Planalto.
+@ 31/12/2026
+c escudo | Seguridade social | Três partes | <b>Saúde:</b> para todos, sem contribuir; <b>Assistência:</b> para quem precisa, sem contribuir; <b>Previdência:</b> para quem contribui | Art. 194
+c check | SUS | Art. 198 | Descentralização; Atendimento integral, com prioridade à prevenção; Participação da comunidade
+c livro | Educação básica | Dos 4 aos 17 anos | Obrigatória e gratuita, também para quem não estudou na idade certa. | Art. 208, I
+t Proteção na Constituição | Grupo | O que garante
+- Criança, adolescente e jovem | Absoluta prioridade, dever de família, sociedade e Estado (art. 227)
+- Pessoa idosa | Amparo e transporte urbano gratuito aos maiores de 65 anos (art. 230)
+- Povos indígenas | Direitos originários sobre as terras que tradicionalmente ocupam (art. 231)
+- Quilombolas | Propriedade definitiva das terras ocupadas (art. 68 do ADCT)
+! balanca | <b>Saúde na Justiça:</b> União, Estados e Municípios respondem solidariamente (Tema 793 do STF). Para remédios, o STF fixou regras próprias nos Temas 6 e 1.234.
+p Saúde não exige contribuição | Quem exige é a previdência. Saúde e assistência, não.
+p Quilombola recebe propriedade | Já a terra indígena é bem da União, com posse e usufruto dos povos.
+p Gratuidade aos 65 | O transporte urbano gratuito da Constituição começa aos 65, e não aos 60 anos.
+r Saúde para todos, assistência para quem precisa, // previdência para quem contribui.
+
+= estado-de-defesa-e-de-sitio | azul | alerta | Direito Constitucional | Estado de defesa | e de sítio | Estado de defesa, estado de sítio e segurança pública
+s Os dois regimes de crise e a ordem dos passos, que é onde a prova pega
+a Constitucional: defesa do Estado
+f Constituição, arts. 49, 136 a 142 e 144, no Planalto.
+@ 31/12/2026
+t Compare | | Defesa | Sítio
+- Quando | Ordem pública ou calamidade, em local restrito | Comoção nacional, falha da defesa, guerra
+- Congresso | Aprova depois | Autoriza antes
+- Prazo | 30 dias, mais 30 | 30 dias por vez, ou o tempo da guerra
+- Quem é ouvido | Conselhos da República e de Defesa Nacional | Os mesmos dois
+- Voto no Congresso | Maioria absoluta | Maioria absoluta
+> Estado de defesa
+- Ouvir os Conselhos | Opinião não obriga
+- Decretar | Prazo, área e medidas
+- 24 horas | Enviar ao Congresso
+- 10 dias | Congresso decide
+c nao | Mesmo na defesa | Preso não fica incomunicável | A prisão é avisada ao juiz na hora e não passa de 10 dias, salvo ordem judicial. | Art. 136, § 3º
+c escudo | Segurança pública | Art. 144 | Polícia Federal, Rodoviária Federal e Ferroviária Federal; Polícias civis, militares e penais; Corpos de bombeiros militares
+p Sítio pede licença | O Presidente solicita autorização. Na defesa, ele decreta e depois comunica.
+p Os Conselhos só opinam | O Presidente precisa ouvir, mas não precisa seguir.
+p Nada de emenda | Nos dois casos, a Constituição não pode ser emendada.
+r Defesa decreta e avisa. // Sítio pede e espera.
+
+= licitacoes-e-contratos-lei-14133 | terra | doc | Direito Administrativo | Licitações | e contratos | Licitações e contratos: Lei nº 14.133/2021
+s Modalidades, contratação direta, sanções e o que a Administração muda sozinha
+a Administrativo: licitações e contratos
+f Lei nº 14.133/2021, arts. 28 a 33, 74, 75, 104, 124, 125 e 156, no Planalto.
+@ 31/12/2026
+t As cinco modalidades | Modalidade | Para quê
+- Pregão | Bens e serviços comuns
+- Concorrência | Bens e serviços especiais, obras e engenharia
+- Concurso | Trabalho técnico, científico ou artístico
+- Leilão | Vender bens. Vence o maior lance
+- Diálogo competitivo | Inovação, quando o mercado ajuda a definir a solução
+c nao | Inexigível | Não dá para competir | Fornecedor exclusivo; Artista consagrado; Notória especialização | Art. 74
+c check | Dispensável | Dá, mas a lei libera | Baixo valor; Licitação anterior sem interessados; Emergência | Art. 75
+# As 4 sanções (art. 156) | 4
+- Advertência | Falta leve
+- Multa | Pode somar às outras
+- Impedimento | Até 3 anos, no ente que puniu
+- Inidoneidade | De 3 a 6 anos, no país todo
+! alvo | <b>Mudança unilateral:</b> a Administração pode aumentar ou reduzir até 25% do valor inicial atualizado. Em reforma, o aumento vai até 50% (art. 125).
+p Tomada de preços e convite acabaram | Não existem na lei nova. E é proibido criar ou combinar modalidades.
+p Publicidade não é inexigível | A lei proíbe a inexigibilidade para serviços de publicidade.
+p Valor muda todo ano | Os limites da dispensa são atualizados por decreto. Confira o vigente.
+r Inexigível: não há disputa. // Dispensável: a lei deixa.
+
+= servicos-publicos-e-concessoes | azul | empresa | Direito Administrativo | Serviços públicos | e concessões | Serviços públicos, concessões e PPP
+s Quem presta, quem paga e como o contrato termina
+a Administrativo: serviços públicos e concessões; Administrativo: usuários de serviços públicos
+f Leis nº 8.987/1995, arts. 2º, 6º e 35 a 39, e nº 11.079/2004, arts. 2º e 5º, no Planalto.
+@ 31/12/2026
+t Quem paga a conta? | Contrato | Remuneração
+- Concessão comum | Tarifa do usuário
+- PPP patrocinada | Tarifa mais dinheiro público
+- PPP administrativa | A Administração paga, como usuária direta ou indireta
+# Regras da PPP | 3
+- R$ 10 milhões | É o valor mínimo
+- 5 a 35 anos | Prazo, com prorrogação
+- Não vale | Só para mão de obra, equipamento ou obra
+t Como a concessão acaba | Causa | O que é
+- Termo | O prazo terminou
+- Encampação | Interesse público, com lei e indenização prévia
+- Caducidade | A empresa descumpriu
+- Rescisão | A empresa pede na Justiça, por culpa do poder público
+- Anulação | Ilegalidade
+c check | Serviço adequado | Art. 6º | Regular e contínuo; Eficiente e seguro; Atual e para todos; Cortês e com tarifa módica
+c alerta | Pode cortar? | Emergência ou aviso prévio | O aviso vale para razão técnica ou de segurança e para falta de pagamento. | Art. 6º, § 3º
+p Encampação não é punição | Ela ocorre por interesse público. Quem pune a empresa é a caducidade.
+p Permissão também tem licitação | Ela é precária, feita por contrato de adesão, e pode ser dada a pessoa física.
+p Concessão não é para pessoa física | A lei fala em pessoa jurídica ou consórcio de empresas.
+r Encampou, foi interesse. // Caducou, foi falta.
+
+= responsabilidade-civil-do-estado | vinho | balanca | Direito Administrativo | Responsabilidade | civil do Estado | Responsabilidade civil do Estado
+s Quando o Estado paga sem culpa, quando não paga e quando cobra do agente
+a Administrativo: responsabilidade civil do Estado
+f Constituição, art. 37, § 6º, no Planalto. Teses do STF citadas pelo tema da repercussão geral.
+@ 31/12/2026
+> O que a vítima precisa provar
+- Conduta | De um agente público, nessa qualidade
+- Dano | Material ou moral
+- Nexo | O dano veio da conduta
+c predio | O Estado | Responsabilidade objetiva | Não se discute culpa. Vale também para a empresa que presta serviço público. | Art. 37, § 6º
+c pessoa | O agente | Responsabilidade subjetiva | Só paga com dolo ou culpa, em ação de regresso movida pelo Estado.
+c nao | O que afasta | Quebra do nexo | Culpa só da vítima; Força maior; Fato só de terceiro | Culpa de ambos reduz o valor
+t Casos que caem | Situação | Como fica
+- Omissão genérica | Em regra, precisa provar a falha do serviço
+- Morte de preso | Estado responde, se tinha o dever de evitar (Tema 592)
+- Preso em condição degradante | Indenização, até por dano moral (Tema 365)
+- Crime de foragido | Só com ligação direta entre a fuga e o dano (Tema 362)
+- Erro de cartório | Estado responde e cobra do responsável (Tema 777)
+! alvo | <b>Teoria do risco administrativo:</b> o Estado responde sem culpa, mas pode se defender mostrando que o nexo não existe.
+p A vítima não processa o agente | Para o STF, a ação vai contra o Estado, que depois cobra do agente (Tema 940).
+p Risco administrativo não é integral | No integral, nada afasta o dever de pagar. É a exceção, como no dano nuclear.
+p Não usuário também tem direito | A concessionária responde de forma objetiva até por dano a quem não usa o serviço (Tema 130).
+r Estado sem culpa. // Agente só com culpa.
+
+= intervencao-na-propriedade-e-desapropriacao | terra | predio | Direito Administrativo | Desapropriação | e outras intervenções | Intervenção do Estado na propriedade
+s Do tombamento à desapropriação: quem perde o quê e quando recebe
+a Administrativo: intervenção na propriedade e desapropriação
+f Constituição, arts. 5º, 182, 184 e 243; Decreto-Lei nº 3.365/1941, arts. 8º e 10; Lei nº 4.132/1962, art. 3º, no Planalto.
+@ 31/12/2026
+t Sem tomar a propriedade | Tipo | O que é | Indeniza?
+- Limitação | Regra geral, como altura do prédio | Em regra, não
+- Servidão | Uso de parte do imóvel, como a rede elétrica | Se houver prejuízo
+- Requisição | Perigo público iminente | Depois, se houver dano
+- Ocupação temporária | Uso por um tempo, como canteiro de obra | Se houver prejuízo
+- Tombamento | Preserva valor histórico ou cultural | Em regra, não
+t Desapropriação | Motivo | Quem | Pagamento
+- Necessidade ou utilidade pública | Todos os entes | Dinheiro, justo e prévio
+- Interesse social | Todos os entes | Dinheiro, justo e prévio
+- Reforma agrária | União | Títulos da dívida agrária
+- Imóvel urbano sem uso | Município | Títulos da dívida pública
+- Cultura ilegal de drogas ou trabalho escravo | União | Nada: é expropriação
+c relogio | Prazo do decreto | Depois caduca | <b>Utilidade pública:</b> 5 anos; <b>Interesse social:</b> 2 anos
+c dinheiro | Imissão provisória | Entrar antes do fim | O juiz autoriza se houver urgência e depósito. | Decreto-Lei nº 3.365, art. 15
+p Tombar não é desapropriar | O dono continua dono. Ele só não pode destruir nem descaracterizar o bem.
+p Requisição paga depois | Na desapropriação, a indenização é prévia. Na requisição, vem depois e só se houver dano.
+p O Legislativo pode começar | A lei permite que ele tome a iniciativa, mas quem executa é o Executivo (art. 8º).
+r Utilidade: 5 anos. // Interesse social: 2 anos.
+
+= bens-publicos-e-prescricao | petroleo | banco | Direito Administrativo | Bens públicos | e prescrição | Bens públicos e prescrição contra a Fazenda
+s Os três tipos de bem, por que ninguém usucape e os prazos de 5 anos
+a Administrativo: bens públicos; Administrativo: prescrição e Fazenda Pública
+f Código Civil, arts. 98 a 103; Decreto nº 20.910/1932, arts. 1º, 3º, 4º, 8º e 9º; Lei nº 9.873/1999, arts. 1º e 2º, no Planalto.
+@ 31/12/2026
+c pessoas | Uso comum | Rua, praça, praia | Aberto a todos. Pode até haver cobrança.
+c predio | Uso especial | Escola, hospital, repartição | Serve à Administração ou a um serviço.
+c dinheiro | Dominical | Sem destino público | Pode ser vendido, cumprida a lei.
+# O que protege o bem público | 4
+- Não se vende à vontade | Inalienável enquanto tiver uso público
+- Não se penhora | A dívida vai por precatório
+- Não se usucape | Nem o dominical
+- Não se dá em garantia | Sem hipoteca ou penhor
+t Prazos de 5 anos | Situação | Regra
+- Cobrar da Fazenda | 5 anos do ato ou do fato (Decreto nº 20.910)
+- Parcela mensal | Prescreve parcela a parcela
+- Interrupção | Uma vez só. Volta pela metade
+- Fazenda punir pela polícia | 5 anos (Lei nº 9.873)
+- Processo parado | Mais de 3 anos: prescrição intercorrente
+! volta | <b>Afetar</b> é dar destino público ao bem. <b>Desafetar</b> é tirar. Só o bem desafetado pode ser vendido.
+p Dominical também não se usucape | A Constituição proíbe a usucapião de qualquer imóvel público.
+p Pedido pendente segura o prazo | A prescrição não corre enquanto a Administração estuda o pedido (art. 4º).
+p Bem de estatal que explora atividade econômica | Em regra, é bem privado.
+r Uso comum, especial e dominical: // nenhum se usucape.
+
+= terras-indigenas-e-quilombolas | terra | pessoas | Direito Administrativo | Terras indígenas | e quilombolas | Terras públicas, indígenas e quilombolas
+s De quem é a terra, quem demarca e o que o STF decidiu sobre o marco temporal
+a Administrativo: terras públicas e indígenas
+f Constituição, arts. 20, 188, 231 e art. 68 do ADCT; Decretos nº 1.775/1996 e nº 4.887/2003; Lei nº 14.701/2023, no Planalto; notícia do STF sobre a ADC 87.
+@ 31/12/2026
+t Compare | | Indígena | Quilombola
+- De quem é a terra | Da União | Da comunidade
+- Direito do povo | Posse permanente e usufruto exclusivo | Propriedade definitiva
+- Quem conduz | Funai | Incra
+- Ato final | Homologação pelo Presidente e registro | Título coletivo, que não se vende
+> Demarcação indígena
+- Estudo | Grupo técnico da Funai
+- Contestação | Prazo para interessados
+- Ministro | Declara os limites
+- Homologação | Decreto do Presidente
+- Registro | Cartório e patrimônio da União
+c nao | Marco temporal | Rejeitado pelo STF | Tema 1.031, em 2023; De novo em dezembro de 2025, contra o trecho da Lei nº 14.701 | ADC 87 e ADIs 7.582, 7.583 e 7.586
+c predio | Terra devoluta | Pública e sem destino | Em regra, dos Estados. É da União a indispensável a fronteiras, fortificações, vias federais e preservação ambiental. | Art. 20, II
+p Demarcar não cria o direito | O direito é originário. A demarcação só o reconhece.
+p Terreno de marinha é da União | São 33 metros, contados da preamar média de 1831.
+p Terra indígena não se vende | É inalienável, indisponível, e os direitos sobre ela não prescrevem (art. 231, § 4º).
+r Indígena usa, a União é dona. // Quilombola é dono.

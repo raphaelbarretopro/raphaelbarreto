@@ -1,0 +1,594 @@
+= teoria-geral-dos-direitos-humanos | azul | livro | Direitos Humanos | Teoria geral e | Declaração Universal | Direitos humanos: teoria geral e Declaração Universal
+s De onde vieram, o que os une e a briga entre universal e cultural
+a Direitos Humanos: teoria geral; Direitos Humanos: Declaração Universal e universalismo; Direitos Humanos: literatura e direitos humanos
+f Declaração Universal dos Direitos Humanos, de 1948. O restante é síntese nossa de doutrina.
+@ ~31/12/2026
+> A construção
+- Humanitário | Regras para a guerra
+- Liga das Nações | Limite ao Estado
+- OIT | Trabalho digno
+- 1945 | Nasce a ONU
+- 1948 | Declaração Universal
+- 1966 | Os dois Pactos
+t As dimensões | Dimensão | Ideia | Exemplo
+- 1ª | Liberdade | Vida, voto, propriedade
+- 2ª | Igualdade | Saúde, trabalho, educação
+- 3ª | Fraternidade | Paz e meio ambiente
+# Características | 4
+- Universais | De todas as pessoas
+- Indivisíveis | Não se separam em mais e menos importantes
+- Interdependentes | Um precisa do outro
+- Irrenunciáveis | Ninguém abre mão deles
+t Universal ou cultural? | Visão | O que defende
+- Universalismo | Direitos valem em qualquer cultura
+- Relativismo | O sentido depende da cultura
+- Multicultural (Boaventura) | Diálogo entre culturas, todas incompletas
+- Universalismo de confluência (Joaquín Herrera Flores) | O universal se constrói, é ponto de chegada
+! livro | <b>Direito à literatura:</b> para Antonio Candido, a ficção humaniza e é uma necessidade de todos, como outros direitos básicos.
+p A Declaração não é tratado | É resolução da Assembleia da ONU. Muitos autores a veem como costume internacional.
+p Dimensão não apaga a anterior | Os direitos se somam. Por isso muitos evitam a palavra geração.
+p A Declaração tem os dois tipos | Ela já trouxe direitos civis e sociais no mesmo texto.
+r Universal, indivisível, // interdependente.
+
+= pactos-de-1966-civis-e-sociais | azul | balanca | Direitos Humanos | Direitos civis | e direitos sociais | Direitos civis e políticos e direitos econômicos, sociais e culturais
+s Os dois Pactos da ONU, o que o Estado deve em cada um e quem fiscaliza
+a Direitos Humanos: direitos civis e políticos; Direitos Humanos: direitos econômicos, sociais e culturais
+f Decreto nº 592/1992 e Decreto nº 591/1992, art. 2º, no Planalto. O restante é síntese nossa de doutrina.
+@ 31/12/2026
+t Compare | | Civis e políticos | Econômicos, sociais e culturais
+- Exemplos | Vida, liberdade, voto, julgamento justo | Trabalho, saúde, educação, moradia
+- Como cumprir | De imediato | De forma progressiva, com o máximo de recursos
+- Comitê da ONU | Direitos Humanos | Direitos Econômicos, Sociais e Culturais
+c check | Obrigação do Estado | Três verbos | <b>Respeitar:</b> não violar; <b>Proteger:</b> não deixar terceiro violar; <b>Realizar:</b> criar política e serviço
+c alerta | Progressivo não é nunca | O que vale já | Garantir o núcleo mínimo; Não discriminar; Não andar para trás sem justificar; Dar passos concretos
+c volta | No sistema interamericano | Artigo 26 | A Corte passou a julgar direitos sociais de forma direta a partir do caso Lagos del Campo (2017).
+c doc | Protocolo de San Salvador | Direitos sociais nas Américas | Petição individual expressa só para educação e direitos sindicais. | Art. 19, 6
+! escudo | <b>Direitos que nem a emergência suspende:</b> vida, proibição da tortura e da escravidão, legalidade penal, personalidade jurídica e liberdade de pensamento (art. 4º do Pacto de Direitos Civis).
+p Direito civil também custa dinheiro | Eleição e tribunal têm custo. A divisão entre direito que custa e que não custa é falsa.
+p Pacto não é Declaração | Os Pactos de 1966 são tratados e obrigam quem os ratificou.
+p Progressividade não livra de agir | O Estado precisa mostrar o esforço e o plano.
+r Respeitar, proteger, // realizar.
+
+= justica-de-transicao-e-desaparecimento-forcado | vinho | olho | Direitos Humanos | Justiça de transição | e desaparecimento forçado | Justiça de transição e desaparecimento forçado
+s Como uma democracia lida com os crimes da ditadura e o que diz a Corte Interamericana
+a Direitos Humanos: democracia e justiça de transição; Direitos Humanos: desaparecimento forçado
+f Leis nº 6.683/1979, nº 9.140/1995, nº 10.559/2002 e nº 12.528/2011; Decreto nº 8.767/2016, art. 2, no Planalto; casos da Corte Interamericana.
+@ 31/12/2026
+# Os pilares da transição | 4
+- Verdade | Contar o que houve
+- Justiça | Investigar e punir
+- Reparação | Indenizar e reconhecer
+- Reformas | Mudar as instituições
+t No Brasil | Lei | O que fez
+- 6.683/1979 | Anistia
+- 9.140/1995 | Reconheceu como mortos os desaparecidos
+- 10.559/2002 | Reparação ao anistiado político
+- 12.528/2011 | Comissão Nacional da Verdade
+> O que é desaparecimento forçado
+- Privar da liberdade | Prisão, sequestro ou detenção
+- Agente do Estado | Ou quem age com o seu apoio
+- Negar ou esconder | Não admite nem conta o destino
+t Condenações do Brasil | Caso | Tema
+- Gomes Lund (2010) | Guerrilha do Araguaia e anistia
+- Herzog (2018) | Crime contra a humanidade e imprescritível
+c balanca | STF | ADPF 153 | Considerou válida a Lei de Anistia, em 2010.
+c predio | Corte Interamericana | A anistia não impede punir | Para a Corte, a lei não pode barrar a investigação de violações graves.
+p É crime permanente | Continua enquanto não se sabe o destino da pessoa.
+p Comissão da Verdade não punia | Ela investigava e contava a história. Não julgava ninguém.
+p Cláusula democrática | A Carta Democrática da OEA, de 2001, permite suspender o país em que a democracia for rompida.
+r Verdade, justiça, reparação // e reforma.
+
+= tortura-e-prevencao | vinho | nao | Direitos Humanos | Combate | à tortura | Tortura: conceito e sistema de prevenção
+s O que é tortura no tratado e na lei brasileira, e quem pode entrar nos presídios sem avisar
+a Direitos Humanos: tortura e prevenção
+f Decreto nº 40/1991, arts. 1 e 2; Leis nº 12.847/2013, arts. 2º, 3º e 7º a 9º, e nº 9.455/1997, art. 1º; Constituição, art. 5º, XLIII, no Planalto.
+@ 31/12/2026
+t Duas definições | | Convenção da ONU | Lei nº 9.455/1997
+- Sofrimento | Agudo, físico ou mental | Físico ou mental
+- Autor | Agente público ou quem age com seu aval | Qualquer pessoa
+- Finalidade | Confissão, castigo, intimidação, discriminação | Confissão, crime, discriminação ou castigo a quem está sob guarda
+c predio | SNPCT | O sistema | Reúne órgãos e entidades que monitoram locais de privação de liberdade. | Art. 2º
+c pessoas | CNPCT | O comitê | 23 membros: 11 do governo e 12 da sociedade. Acompanha e propõe. | Art. 7º
+c olho | MNPCT | O mecanismo | Peritos que visitam os locais e fazem recomendações. | Arts. 8º e 9º
+# O que a Constituição diz | 3
+- Sem fiança | Inafiançável
+- Sem perdão | Não cabe graça nem anistia
+- Quem se omite | Responde, se podia evitar
+! alerta | <b>Nada justifica a tortura:</b> nem guerra, nem emergência, nem ordem de superior (art. 2 da Convenção).
+p Tortura prescreve? | A Constituição não a lista entre os crimes imprescritíveis. Mas a Corte Interamericana não aceita prescrição em violações graves.
+p Comitê não é mecanismo | O comitê acompanha a política. O mecanismo visita.
+p Prova por tortura não vale | É ilícita e contamina o que vier dela.
+r Comitê propõe, // mecanismo visita.
+
+= defensores-de-direitos-humanos | verde | escudo | Direitos Humanos | Defensores de | direitos humanos | Defensores de direitos humanos e Acordo de Escazú
+s Quem é defensor, como o Brasil protege e por que Escazú importa
+a Direitos Humanos: defensores de direitos humanos
+f Declaração da ONU sobre Defensores de Direitos Humanos (Resolução 53/144, de 1998) e Acordo de Escazú, de 2018. Síntese nossa.
+@ ~31/12/2026
+! pessoa | <b>Quem é:</b> toda pessoa ou grupo que atua, de forma pacífica, para promover ou proteger direitos humanos. Não precisa de cargo, diploma nem entidade.
+c check | Direitos do defensor | Declaração da ONU | Reunir-se e associar-se; Denunciar e criticar; Receber recursos; Ser protegido pelo Estado
+c escudo | Programa de proteção | PPDDH | Atende quem sofre ameaça por sua atuação, com medidas de proteção e articulação com outros órgãos.
+> Acordo de Escazú: três acessos
+- Informação | Saber o que afeta o ambiente
+- Participação | Opinar antes da decisão
+- Justiça | Reagir ao dano
+t Não confunda os programas | Programa | Para quem
+- PPDDH | Defensores, comunicadores e ambientalistas ameaçados
+- Provita | Vítimas e testemunhas de crimes
+- PPCAAM | Crianças e adolescentes ameaçados de morte
+c nuvem | Marca de Escazú | O primeiro do tipo | É o primeiro tratado do mundo com regras específicas para proteger defensores ambientais. | Artigo 9
+c balanca | Na Corte Interamericana | Casos do Brasil | Gabriel Sales Pimenta (2022); Nogueira de Carvalho (2006) | Tratam de defensores mortos
+p Defensor não é só advogado | Líder indígena, jornalista e agricultora podem ser.
+p Declaração não é tratado | A de 1998 orienta. Escazú é que é tratado.
+p Escazú é regional | Vale para América Latina e Caribe.
+r Informar, participar // e buscar justiça.
+
+= tecnologia-ia-e-neurodireitos | roxo | lampada | Direitos Humanos | IA, tecnologia | e neurodireitos | Direitos humanos, inteligência artificial e neurodireitos
+s Caixa-preta, viés, vigilância e a proteção do que se passa na mente
+a Direitos Humanos: inteligência artificial e era digital; Direitos Humanos: neurodireitos
+f Constituição, art. 5º, LXXIX; Lei nº 13.709/2018, arts. 5º, 6º e 20, no Planalto. O restante é síntese nossa de doutrina.
+@ 31/12/2026
+t Palavras do edital | Termo | Em português claro
+- Opacidade (caixa-preta) | Ninguém sabe explicar como a máquina decidiu
+- Viés algorítmico | O sistema repete a discriminação dos dados
+- Assimetria informacional | A empresa sabe muito. A pessoa, quase nada
+- Soberania digital | O país controla sua infraestrutura e seus dados
+- Autodeterminação informativa | A pessoa controla o uso dos seus dados
+c check | Decisão automatizada | Dá para pedir revisão | Vale para decisão tomada só por máquina que afete seus interesses. | LGPD, art. 20
+c olho | Reconhecimento facial | Risco de injustiça | Erra mais com alguns grupos e pode levar inocentes à prisão.
+# Os neurodireitos | 5
+- Privacidade mental | Dado do cérebro é seu
+- Identidade pessoal | Continuar sendo você
+- Livre-arbítrio | Decidir sem manipulação
+- Acesso justo | À melhoria cognitiva
+- Sem viés | Proteção contra algoritmo discriminatório
+! cadeado | <b>Proteção de dados é direito fundamental</b> desde a Emenda Constitucional nº 115/2022 (art. 5º, LXXIX).
+p A LGPD não cita neurodado | Muitos o tratam como dado sensível, por ligação com a saúde. Falta regra expressa.
+p Revisão por pessoa | O artigo 20 garante a revisão, mas não obriga que ela seja feita por um ser humano.
+p Máquina não é neutra | O algoritmo reflete dados e escolhas humanas.
+r Se decide sobre mim, // preciso poder questionar.
+
+= racismo-conceitos | terra | pessoas | Relações étnico-raciais | Racismo: | conceitos do edital | Racismo: conceitos e formação histórica
+s Raça, etnia, tipos de racismo e as ideias que a banca espera reconhecer
+a Antidiscriminatório: racismo: conceitos e história
+f Síntese nossa de autores como Silvio Almeida, Kabengele Munanga, Cida Bento e Lélia Gonzalez.
+@ ~31/12/2026
+t Quatro palavras | Termo | O que é
+- Preconceito | Juízo antecipado sobre alguém
+- Discriminação | Tratar diferente e prejudicar
+- Racismo | Sistema que dá vantagem a um grupo racial
+- Etnia | Grupo unido por cultura, língua e história
+c pessoa | Individual | Ato de alguém | Ofensa ou recusa por uma pessoa ou grupo.
+c predio | Institucional | Regras do lugar | Instituições que funcionam dando vantagem a um grupo.
+c grafico | Estrutural | O normal da sociedade | O racismo faz parte da economia, da política e do dia a dia.
+t Ideias para reconhecer | Expressão | Sentido
+- Mito da democracia racial | Dizer que no Brasil não há racismo, por causa da mistura
+- Branqueamento | Projeto de embranquecer a população com imigração europeia
+- Pacto da branquitude | Acordo não dito que protege vantagens de brancos (Cida Bento)
+- Colonialidade | O poder colonial continua depois da independência
+- Interseccionalidade | Raça, gênero e classe se cruzam (Kimberlé Crenshaw)
+! lampada | <b>Raça não é biologia:</b> para a ciência, é uma construção social. O STF adotou esse sentido no caso Ellwanger (HC 82.424).
+p Estrutural não livra ninguém | Dizer que o racismo é estrutural não tira a responsabilidade de quem o pratica.
+p Abolição sem reparação | A Lei Áurea, de 1888, não trouxe terra, trabalho nem educação aos libertos.
+p Raça não é etnia | Raça é construção ligada à aparência. Etnia é ligada à cultura.
+r Individual, institucional, // estrutural.
+
+= discriminacao-tipos-e-igualdade | roxo | balanca | Relações étnico-raciais | Tipos de | discriminação | Teoria da discriminação e da igualdade
+s Direta, indireta, múltipla ou por associação? Os exemplos que resolvem a questão
+a Antidiscriminatório: teoria da discriminação
+f Decreto nº 10.932/2022, art. 1, no Planalto. O restante é síntese nossa de doutrina.
+@ 31/12/2026
+t Qual é o tipo? | Tipo | Como reconhecer | Exemplo
+- Direta | A regra ou o ato exclui de propósito | Não contratar por ser negra
+- Indireta | A regra parece neutra, mas pesa em um grupo | Exigir altura sem necessidade
+- Múltipla ou agravada | Dois ou mais motivos ao mesmo tempo | Raça e deficiência
+- Interseccional | Os motivos se cruzam e criam algo novo | Mulher negra em cargo de chefia
+- Por associação | A pessoa sofre pela ligação com outra | Mãe de criança com deficiência
+- Por erro | O agressor se engana sobre a vítima | Ofender quem pensa ser gay
+c doc | Igualdade formal | Perante a lei | A mesma regra para todos.
+c aperto | Igualdade material | De resultados | Tratar de forma diferente para corrigir a desvantagem.
+c olho | Reconhecimento | De identidade | Respeitar a diferença, e não só dividir recursos.
+! grafico | <b>Impacto desproporcional:</b> não é preciso provar a intenção. Vale o efeito da regra sobre o grupo, se não houver justificativa razoável.
+p Ação afirmativa não é privilégio | A Convenção diz que medidas especiais não são discriminação, se forem temporárias e proporcionais.
+p Estigma não é estereótipo | Estereótipo é a ideia pronta. Estigma é a marca que desvaloriza a pessoa.
+p Neutra no papel, injusta na prática | Essa é a pista da discriminação indireta.
+r Direta exclui. // Indireta parece neutra.
+
+= leis-antirracistas-e-cotas | terra | doc | Relações étnico-raciais | Leis antirracistas | e cotas | Leis antirracistas, cotas e sistema internacional
+s Racismo, injúria racial, cotas no ensino e no serviço público, com os números atuais
+a Antidiscriminatório: legislação nacional; Antidiscriminatório: sistema internacional; Direitos Humanos: igualdade racial
+f Constituição, art. 5º, XLII; Leis nº 7.716/1989, arts. 2º-A e 20, nº 12.288/2010, art. 1º, nº 12.711/2012, art. 1º, e nº 15.142/2025, art. 1º; Decreto nº 10.932/2022, no Planalto.
+@ 31/12/2026
+t Racismo ou injúria racial? | | Racismo (art. 20) | Injúria racial (art. 2º-A)
+- Quem é atingido | Um grupo ou a coletividade | Uma pessoa
+- Pena básica | 1 a 3 anos e multa | 2 a 5 anos e multa
+- Fiança e prescrição | Sem fiança e sem prescrição | O mesmo regime
+# Cotas em números | 3
+- 50% | Vagas das universidades federais, para escola pública (Lei nº 12.711)
+- 30% | Vagas em concursos federais (Lei nº 15.142)
+- Três grupos | Pretos e pardos, indígenas e quilombolas
+t Outras normas | Norma | O que faz
+- Lei nº 12.288/2010 | Estatuto da Igualdade Racial. Cria o Sinapir
+- Leis nº 10.639 e nº 11.645 | História e cultura afro-brasileira e indígena na escola
+- Convenção da ONU, de 1965 | Eliminar a discriminação racial
+- Convenção Interamericana contra o Racismo | Vale como emenda constitucional
+- Durban, 2001 | Declaração e plano contra o racismo
+c check | O STF já decidiu | Casos | Cotas raciais são constitucionais (ADPF 186); Homofobia entra na Lei do Racismo (ADO 26); Injúria racial não prescreve (HC 154.248)
+p Injúria racial é racismo | Desde 2023, ela está na Lei nº 7.716, e não mais no Código Penal.
+p 20% ficou no passado | A cota em concursos federais subiu para 30% em 2025.
+p Convenção de 1965 não é emenda | Quem tem força de emenda é a Interamericana, de 2013.
+r Racismo e injúria racial: // sem fiança e sem prescrição.
+
+= povos-tradicionais-e-convencao-169 | verde | pessoas | Relações étnico-raciais | Povos tradicionais | e Convenção 169 | Povos tradicionais e Convenção 169 da OIT
+s Quem decide a identidade de um povo e quando ele precisa ser consultado
+a Antidiscriminatório: Estado pluriétnico e Convenção 169; Antidiscriminatório: povos e comunidades tradicionais
+f Decreto nº 10.088/2019 (Convenção 169 da OIT), arts. 1, 6 e 14; Decreto nº 6.040/2007, art. 3º; Lei nº 13.123/2015; Constituição, arts. 215, 231 e 232, no Planalto.
+@ 31/12/2026
+! pessoa | <b>Autoidentificação:</b> a consciência da própria identidade é critério fundamental para dizer quem é o povo (art. 1, 2, da Convenção 169).
+> A consulta (art. 6)
+- Prévia | Antes da medida
+- Livre | Sem pressão
+- Informada | Com dados claros
+- Boa-fé | Para buscar acordo
+- Adequada | Pelas instituições do próprio povo
+c doc | Quando consultar | Lei ou ato que os afete | Vale para medida legislativa ou administrativa que possa atingi-los diretamente.
+c pessoas | Quem são | Decreto nº 6.040 | Grupos com cultura própria; Que se reconhecem assim; Usam o território para viver; Ex.: quilombolas, ribeirinhos, ciganos, seringueiros
+c aperto | Conhecimento tradicional | Tem dono | Usar exige consentimento prévio e divisão justa dos ganhos. | Lei nº 13.123
+t Estado e diversidade | Modelo | Ideia
+- Integração | O povo deveria se dissolver na sociedade (Estatuto do Índio, de 1973)
+- Multicultural | Reconhece e respeita as culturas (Constituição de 1988)
+- Plurinacional | Vários povos formam o Estado (Bolívia e Equador)
+p Tutela ficou para trás | A Constituição reconhece aos povos indígenas o direito de ir à Justiça por conta própria (art. 232).
+p Consulta não é audiência pública | A audiência é para todos. A consulta segue o jeito do povo afetado.
+p A Convenção está em outro decreto | O Decreto nº 5.051 foi substituído pelo nº 10.088, de 2019.
+r Prévia, livre, // informada e de boa-fé.
+
+= liberdade-religiosa-e-racismo-religioso | roxo | lampada | Relações étnico-raciais | Liberdade | religiosa | Liberdade religiosa e racismo religioso
+s Estado laico, religiões de matriz africana e o que o STF já resolveu
+a Antidiscriminatório: liberdade religiosa
+f Constituição, arts. 5º, VI a VIII, 19, I, 150, VI, b, e 210; Leis nº 7.716/1989, art. 20, e nº 12.288/2010, arts. 23 a 26, no Planalto; decisões do STF.
+@ 31/12/2026
+c predio | Estado laico | Neutro, não inimigo | Não adota religião; Não atrapalha culto; Pode colaborar pelo interesse público | Art. 19, I
+c escudo | Liberdade de crença | Três lados | Crer, não crer e mudar; Praticar em público; Proteger os locais de culto | Art. 5º, VI
+c alerta | Racismo religioso | O alvo tem cor | O ataque a terreiros atinge a religião e a origem africana de quem a pratica.
+t O STF já decidiu | Tema | Resultado
+- Sacrifício ritual de animais | Lei que o protege é constitucional (RE 494.601)
+- Ensino religioso confessional | Pode, com matrícula facultativa (ADI 4.439)
+- Discurso que prega ódio a outra religião | A liberdade tem limite
+- Guarda religiosa e concurso | Pode mudar data ou horário, se for razoável (Tema 386)
+c doc | Escusa de consciência | Trocar o dever | Quem se recusa por crença cumpre prestação alternativa. Se recusar também, perde direitos políticos. | Art. 5º, VIII
+c check | Crime | Art. 20 da Lei nº 7.716 | Discriminar por religião é crime da Lei do Racismo.
+p Laico não é ateu | O Estado não prega nem combate religião.
+p Terreiro também é templo | Tem a mesma proteção e a mesma imunidade de impostos.
+p Crítica não é crime | Defender a própria fé é livre. Incitar ódio ou violência, não.
+r Estado neutro, // culto protegido.
+
+= seletividade-penal-e-raca | vinho | balanca | Relações étnico-raciais | Justiça criminal | e raça | Seletividade penal e filtragem racial
+s Abordagem, reconhecimento por foto e o julgamento com perspectiva racial
+a Antidiscriminatório: justiça criminal e raça
+f Código de Processo Penal, arts. 226, 240 e 244, no Planalto; decisões do STF e do STJ; Protocolo do CNJ.
+@ 31/12/2026
+c alerta | Filtragem racial | Suspeito pela cor | A abordagem não pode se basear em raça, cor ou aparência. | STF, HC 208.240
+c olho | Busca pessoal | Precisa de fundada suspeita | Denúncia anônima ou impressão do policial, sozinhas, não bastam. | STJ, RHC 158.580
+c nao | Reconhecimento | Tem rito obrigatório | Foto sozinha não condena. Sem o rito do art. 226, a prova é inválida. | STJ, HC 598.886
+> O rito do reconhecimento (art. 226)
+- Descrever | A pessoa conta como era o suspeito
+- Alinhar | Colocar ao lado de pessoas parecidas
+- Apontar | Quem reconhece indica
+- Registrar | Auto detalhado
+t Onde a seletividade aparece | Momento | Exemplo
+- Lei | Penas altas para crimes de pobres
+- Polícia | Mais abordagem em certos bairros
+- Justiça | Palavra do policial como prova única
+- Prisão | Maioria de pessoas negras
+c doc | Protocolo do CNJ | Perspectiva racial | Orienta o juiz a notar estereótipos e a pesar o contexto racial em cada fase.
+c escudo | Papel da Defensoria | O que pedir | Nulidade da busca e da prova; Câmera corporal; Dados de raça no processo
+p Nervosismo não basta | Atitude suspeita sem dado concreto não autoriza revista.
+p Reconheceu na delegacia, e agora? | Repetir em juízo não conserta o ato que nasceu errado.
+p Seletividade não é acaso | É a escolha, consciente ou não, de quem o sistema alcança.
+r Cor não é // fundada suspeita.
+
+= vulnerabilidade-e-regras-de-brasilia | petroleo | pessoas | Populações vulneráveis | Vulnerabilidade e | Regras de Brasília | Vulnerabilidade e Regras de Brasília
+s O conceito que abre a matéria e o documento que ensina a atender
+a Vulneráveis: vulnerabilidade e Regras de Brasília; Vulneráveis: outros grupos
+f Regras de Brasília sobre Acesso à Justiça das Pessoas em Condição de Vulnerabilidade (2008, atualizadas em 2018). Síntese nossa.
+@ ~31/12/2026
+! escudo | <b>Quem é vulnerável:</b> quem, por idade, gênero, condição física ou mental, ou por razões sociais, econômicas, étnicas ou culturais, tem dificuldade especial para exercer direitos na Justiça.
+t Hipossuficiência e vulnerabilidade | Tipo | Exemplo
+- Econômica | Não paga advogado sem prejuízo do sustento
+- Organizacional | Grupo disperso, sem quem o represente
+- Jurídica | Não conhece ou não consegue usar o processo
+- Social | Exclusão por origem, moradia ou condição
+- Interseccional | Várias ao mesmo tempo
+# Causas citadas nas Regras | 6
+- Idade | Criança e pessoa idosa
+- Deficiência | Física, mental ou sensorial
+- Povo ou minoria | Indígenas e outros grupos
+- Migração | E deslocamento interno
+- Pobreza e gênero | E ser vítima de crime
+- Prisão | Privação de liberdade
+> Como atender bem
+- Linguagem simples | Sem palavra difícil
+- Informação | Direitos e etapas
+- Prioridade | Menos espera
+- Ambiente | Seguro e acessível
+- Intérprete | Quando preciso
+p Não é tratado | As Regras orientam. O CNJ recomenda e a Defensoria usa, mas elas não são lei.
+p Vulnerável não é incapaz | A pessoa decide. O sistema é que precisa se adaptar.
+p A lista não é fechada | Outros grupos podem ser incluídos, conforme o país e o caso.
+r A Justiça se adapta, // a pessoa decide.
+
+= crianca-e-adolescente-eca | azul | escudo | Populações vulneráveis | Direitos da criança | e do adolescente | Criança e adolescente: ECA, adoção e medidas
+s Proteção integral, família, ato infracional e escuta protegida
+a Vulneráveis: criança e adolescente
+f Constituição, art. 227; Leis nº 8.069/1990, arts. 2º, 19, 28, 39, 42, 101, 108, 112, 121 e 122, e nº 13.431/2017, arts. 4º, 7º, 8º, 10 e 11, no Planalto.
+@ 31/12/2026
+# Idades | 3
+- Criança | Até 12 anos incompletos
+- Adolescente | De 12 a 18 anos
+- Até 21 | Em casos que a lei indicar
+> Família vem primeiro
+- Natural | Pais e filhos
+- Extensa | Avós, tios e parentes próximos
+- Acolhimento | Revisto a cada 3 meses, por até 18 meses, em regra
+- Substituta | Guarda, tutela ou adoção
+c aperto | Adoção | Irrevogável | Adotante com 18 anos ou mais; 16 anos mais velho; Avós e irmãos não podem; Sem procuração | Arts. 39 e 42
+c doc | Escuta protegida | Dois nomes | <b>Escuta especializada:</b> na rede de proteção; <b>Depoimento especial:</b> na polícia ou na Justiça, uma vez só, se possível | Lei nº 13.431
+t Ato infracional | Ponto | Regra
+- Criança | Só medida de proteção
+- Adolescente | Medida socioeducativa, da advertência à internação
+- Internação antes da sentença | Até 45 dias
+- Internação | Até 3 anos, com revisão a cada 6 meses
+- Liberação obrigatória | Aos 21 anos
+- Descumpriu medida | Internação de até 3 meses
+p Tráfico não gera internação sozinho | A lei pede violência, repetição grave ou descumprimento (Súmula 492 do STJ).
+p Pobreza não tira o filho | Falta de recursos não é motivo para perder o poder familiar (art. 23).
+p Infância é prioridade absoluta | O dever é da família, da sociedade e do Estado.
+r 45 dias antes, // 3 anos no máximo.
+
+= direitos-das-mulheres-e-maria-da-penha | vinho | escudo | Populações vulneráveis | Mulheres e | Lei Maria da Penha | Direitos das mulheres e Lei Maria da Penha
+s As seis formas de violência, as medidas protetivas e os tratados
+a Vulneráveis: mulheres e gênero
+f Lei nº 11.340/2006, arts. 5º, 7º, 19, 22, 24-A e 41, com a Lei nº 15.384/2026; Decretos nº 4.377/2002 e nº 1.973/1996, no Planalto; súmulas do STJ.
+@ 31/12/2026
+# Formas de violência (art. 7º) | 6
+- Física | Agride o corpo
+- Psicológica | Humilha, controla, isola
+- Sexual | Obriga ou impede escolha
+- Patrimonial | Retém ou destrói bens
+- Moral | Calúnia, difamação, injúria
+- Vicária | Fere alguém querido para atingir a mulher
+> Onde a lei vale (art. 5º)
+- Casa | Mesmo sem parentesco
+- Família | Laço natural ou por vontade
+- Relação íntima | Atual ou passada, sem morar junto
+c relogio | Medida protetiva | O juiz pode dar na hora | Não precisa de boletim, inquérito ou ação; Vale enquanto houver risco; Vem antes de ouvir o agressor | Art. 19
+c alerta | Descumpriu? | É crime | Vale mesmo se a medida veio de juiz cível. | Art. 24-A
+c nao | Sem benefício | Lei nº 9.099 não se aplica | Nem suspensão do processo, nem transação penal. | Art. 41 e Súmula 536
+t Os tratados | Tratado | Foco
+- CEDAW (ONU, 1979) | Toda discriminação contra a mulher
+- Belém do Pará (OEA, 1994) | Violência contra a mulher
+c doc | Protocolo do CNJ | Perspectiva de gênero | O juiz deve afastar estereótipos ao julgar. | Resolução nº 492/2023
+p A vicária é novidade de 2026 | Material antigo lista só cinco formas.
+p Lesão não depende da vontade da vítima | A ação é pública incondicionada (Súmula 542).
+p Mulher trans está protegida | O STJ aplica a lei pelo gênero, e não só pelo sexo de nascimento.
+r Física, psicológica, sexual, // patrimonial, moral e vicária.
+
+= pessoa-idosa | terra | pessoa | Populações vulneráveis | Direitos da | pessoa idosa | Direitos da pessoa idosa
+s 60, 65 ou 80 anos? A idade certa para cada direito
+a Vulneráveis: pessoa idosa
+f Lei nº 10.741/2003, arts. 1º, 3º, 10, 12, 15, 34, 39, 40, 43, 45 e 71; Constituição, art. 230, no Planalto.
+@ 31/12/2026
+t A idade de cada direito | Direito | A partir de
+- Ser pessoa idosa pela lei | 60 anos
+- Prioridade no processo | 60 anos
+- BPC | 65 anos
+- Ônibus urbano gratuito | 65 anos
+- Prioridade especial | 80 anos
+c dinheiro | Alimentos | O idoso escolhe | A obrigação é solidária: ele pode cobrar de um filho só. | Art. 12
+c predio | Viagem entre Estados | 2 vagas gratuitas | Por ônibus, para renda de até 2 salários mínimos. Acabaram? Desconto de 50% ou mais. | Art. 40
+c escudo | Saúde | Sem reajuste por idade | O plano não pode cobrar mais só por causa da idade. | Art. 15, § 3º
+t Quando a proteção entra (art. 43) | Ameaça vem de | Exemplo
+- Sociedade ou Estado | Falta de atendimento
+- Família ou curador | Abandono ou abuso
+- Condição pessoal | Situação de risco
+! aperto | <b>Convenção Interamericana sobre os Direitos das Pessoas Idosas (2015):</b> fala em autonomia, vida independente e cuidado. A Câmara aprovou o texto em dezembro de 2026. Falta o Senado.
+p Solidária só para o idoso | Nos demais casos, a obrigação de alimentos não é solidária.
+p Mais de 80 passa na frente | Entre pessoas idosas, quem tem mais de 80 é atendido antes.
+p Idade não tira a capacidade | Envelhecer não é motivo para curatela.
+r 60 é idoso, 65 é BPC e ônibus, // 80 é superprioridade.
+
+= pessoa-com-deficiencia | petroleo | check | Populações vulneráveis | Direitos da pessoa | com deficiência | Direitos da pessoa com deficiência
+s Modelo social, curatela só no patrimônio e o tratado que vale como emenda
+a Vulneráveis: pessoa com deficiência
+f Lei nº 13.146/2015, arts. 2º a 4º, 6º, 84, 85 e 88; Decreto nº 6.949/2009, no Planalto.
+@ 31/12/2026
+! doc | <b>A Convenção da ONU vale como emenda constitucional.</b> Foi a primeira aprovada pelo rito do art. 5º, § 3º.
+> Deficiência não está só na pessoa
+- Impedimento | Físico, mental, intelectual ou sensorial, de longo prazo
+- Barreira | Escada, preconceito, falta de Libras
+- Resultado | Participação sem igualdade
+t Dois modelos | Modelo | Onde está o problema
+- Médico | Na pessoa, que precisa de cura
+- Biopsicossocial | Na barreira, que a sociedade deve remover
+c check | Capacidade | Plena | Casar e ter filhos; Votar; Trabalhar; Decidir sobre o corpo | Art. 6º
+c doc | Curatela | Só patrimônio e negócios | É medida extraordinária e dura o menor tempo possível. | Arts. 84 e 85
+c aperto | Decisão apoiada | Ajuda para decidir | A pessoa escolhe ao menos 2 apoiadores de confiança. Quem decide é ela. | Código Civil, art. 1.783-A
+t Três expressões | Termo | O que é
+- Desenho universal | Já nasce para todos
+- Adaptação razoável | Ajuste para uma pessoa, sem custo desproporcional
+- Tecnologia assistiva | Recurso que dá autonomia, como leitor de tela
+p Negar adaptação é discriminar | Recusar adaptação razoável está no conceito legal de discriminação (art. 4º, § 1º).
+p Não existe mais interdição total | Pela lei, a curatela não alcança casamento, voto nem o próprio corpo.
+p Capacitismo é preconceito | É tratar a pessoa como incapaz por causa da deficiência.
+r A barreira é da sociedade, // a decisão é da pessoa.
+
+= populacao-lgbtqia | roxo | aperto | Populações vulneráveis | Direitos da | população LGBTQIA+ | Direitos da população LGBTQIA+
+s Quase tudo veio do STF: as decisões que você precisa ligar ao tema
+a Vulneráveis: população LGBTQIA+
+f Decisões do STF citadas pelo número; Resoluções nº 175/2013 e nº 348/2020 do CNJ; Opinião Consultiva 24/17 da Corte Interamericana. Síntese nossa.
+@ ~31/12/2026
+t As decisões | Tema | Decisão
+- União estável entre pessoas do mesmo sexo | ADPF 132 e ADI 4.277 (2011)
+- Nome e gênero no registro, sem cirurgia | ADI 4.275 (2018)
+- Homofobia e transfobia na Lei do Racismo | ADO 26 e MI 4.733 (2019)
+- Doação de sangue por homens gays | ADI 5.543 (2020)
+- Ofensa individual também é crime | MI 4.733, embargos (2023)
+c doc | Mudar o registro | Direto no cartório | Sem cirurgia; Sem laudo; Sem ordem judicial; Basta a própria declaração, a partir dos 18 anos
+c aperto | Casamento | Cartório não pode negar | O CNJ obriga a celebrar e a converter a união em casamento. | Resolução nº 175/2013
+c predio | Prisão | A pessoa é ouvida | O juiz pergunta e considera a preferência do local. | Resolução CNJ nº 348/2020
+t Não confunda | Termo | Sobre o quê
+- Orientação sexual | Por quem a pessoa se atrai
+- Identidade de gênero | Como a pessoa se reconhece
+- Expressão de gênero | Como a pessoa se apresenta
+! livro | <b>Princípios de Yogyakarta (2006):</b> aplicam os direitos humanos já existentes à orientação sexual e à identidade de gênero.
+p Yogyakarta não é tratado | É documento de especialistas. Orienta juízes, mas não foi assinado por Estados.
+p Não há lei específica | A punição da homofobia vem da decisão do STF, até que o Congresso legisle.
+p Nome social não é retificação | O nome social é usado no dia a dia. A retificação muda o registro civil.
+r Orientação é por quem. // Identidade é quem.
+
+= situacao-de-rua-moradia-e-catadores | terra | predio | Populações vulneráveis | Situação de rua, | moradia e catadores | População em situação de rua, moradia e catadores
+s ADPF 976, despejo coletivo e o direito de quem vive da reciclagem
+a Vulneráveis: situação de rua e moradia; Vulneráveis: catadores
+f Decreto nº 7.053/2009, art. 1º; Leis nº 14.821/2024, art. 1º, e nº 12.305/2010, arts. 7º e 36; Constituição, art. 6º, no Planalto; decisões do STF; Resolução nº 510/2023 do CNJ.
+@ 31/12/2026
+! pessoas | <b>Quem é:</b> grupo com pobreza extrema, vínculos familiares rompidos ou frágeis e sem moradia convencional regular (Decreto nº 7.053/2009).
+c nao | ADPF 976 | O que o poder público não pode | Recolher pertences à força; Remover pessoas à força; Usar arquitetura hostil
+c check | ADPF 976 | O que ele deve fazer | Fazer diagnóstico; Garantir abrigo e higiene; Avisar antes da zeladoria urbana
+> Despejo coletivo, hoje
+- Visita | A comissão vai ao local
+- Mediação | Tentar acordo
+- Aviso | Ciência prévia aos moradores
+- Destino | Abrigo ou moradia adequada
+- Vulneráveis | Não separar famílias
+c predio | Moradia | Direito social | Está no art. 6º desde a Emenda nº 26/2000. | Vale na defesa contra remoções
+c doc | Lei nº 14.821/2024 | Trabalho digno | Trabalho, renda, qualificação e escolaridade para quem está na rua.
+c volta | Catadores | Lei nº 12.305/2010 | Inclusão na coleta seletiva; Cooperativas com prioridade; Contratação direta, com dispensa de licitação
+p Falta de endereço não barra direito | A pessoa pode usar o SUS, o CadÚnico e a Justiça sem comprovante de residência.
+p A ADPF 828 acabou, a regra ficou | Ela suspendeu despejos na pandemia. Depois vieram as comissões de conflitos fundiários.
+p Morar na rua não é crime | A mendicância deixou de ser contravenção em 2009.
+r Sem remoção à força, // sem tomar pertences.
+
+= migrantes-refugiados-e-apatridas | azul | seta | Populações vulneráveis | Migrantes, refugiados | e apátridas | Migrantes, refugiados e apátridas
+s Quem é quem, o que garante a Lei de Migração e as três formas de retirada
+a Vulneráveis: migrantes, refugiados e apátridas; Internacional: migração e apatridia
+f Leis nº 13.445/2017, arts. 1º, 3º, 4º, 26, 49 a 62, e nº 9.474/1997, arts. 1º, 3º, 7º, 8º, 33, 34 e 37, no Planalto.
+@ 31/12/2026
+t Quem é quem | Pessoa | Por que veio
+- Imigrante | Trabalha ou mora no Brasil
+- Refugiado | Temor de perseguição ou grave violação de direitos
+- Apátrida | Nenhum país o reconhece como seu
+- Asilado | Perseguição política. O Estado decide se concede
+- Acolhida humanitária | Crise, conflito ou desastre no país de origem
+# Os cinco motivos do refúgio | 5
+- Raça | Perseguição
+- Religião | Perseguição
+- Nacionalidade | Perseguição
+- Grupo social | Perseguição
+- Opinião política | Perseguição
+t Retirada do país | Medida | Quando
+- Repatriação | Barrado na chegada
+- Deportação | Situação irregular. Antes, ao menos 60 dias para regularizar
+- Expulsão | Crime grave, com sentença definitiva
+c nao | Não devolução | Regra de ouro | Ninguém volta para lugar onde sua vida ou liberdade corre risco. | Lei nº 9.474, arts. 7º e 37
+c check | Direitos | Iguais aos nacionais | Saúde, assistência e previdência; Educação; Reunião familiar; Defensoria gratuita | Art. 4º
+c pessoas | Expulsão proibida | Quem tem laço aqui | Filho brasileiro sob guarda ou dependência; Cônjuge no Brasil; Chegou até os 12 anos | Art. 55
+p Entrar sem visto não impede o refúgio | O ingresso irregular não barra o pedido (art. 8º).
+p Migrar não é crime | A não criminalização é princípio da lei. Situação irregular é questão administrativa.
+p Expulsão coletiva é proibida | Cada caso precisa ser visto de forma individual (art. 61).
+r Refúgio é direito. // Asilo é decisão do Estado.
+
+= pessoas-presas | vinho | cadeado | Populações vulneráveis | Pessoas | presas | Pessoas presas: direitos, progressão e regras internacionais
+s ADPF 347, Mandela, Bangkok e as frações novas da progressão
+a Vulneráveis: pessoas presas
+f Lei nº 7.210/1984, arts. 41, 52, 82, 89, 112 e 126, na redação em vigor em 31/12/2026, no Planalto; Regras de Mandela e de Bangkok; decisões do STF.
+@ 31/12/2026
+t Progressão de regime (art. 112) | Situação | Fração da pena
+- Regra geral | 1/6
+- Sem violência, reincidente | 20%
+- Com violência ou ameaça, primário | 25%
+- Com violência ou ameaça, reincidente | 30%
+- Hediondo, primário | 70%
+- Hediondo com morte ou feminicídio, primário | 75%
+- Hediondo, reincidente | 80%
+- Hediondo com morte, reincidente | 85%
+c pessoas | Gestante ou mãe | 1/8 da pena | Sem violência; Sem crime contra o filho; Primária e com bom comportamento; Fora de organização criminosa | Art. 112, § 3º
+c livro | Remição | Trabalho ou estudo | 3 dias de trabalho tiram 1 dia; 12 horas de estudo tiram 1 dia | Art. 126
+c alerta | ADPF 347 | Estado de coisas inconstitucional | O STF mandou fazer um plano nacional para as prisões, o Pena Justa.
+t Regras da ONU | Documento | Para quem
+- Mandela | Todas as pessoas presas. Isolamento longo, acima de 15 dias, é proibido
+- Bangkok | Mulheres presas: saúde, gravidez e filhos
+- Tóquio | Alternativas à prisão
+c escudo | Prisão domiciliar | HC 143.641 | Presa provisória gestante ou com filho de até 12 anos incompletos ou com deficiência, salvo exceções.
+p As frações mudaram em 2026 | Material antigo fala em 16%, 40% e 50%. E a regra depende da data do crime: a mais dura não volta no tempo.
+p Voto do preso provisório | A Constituição só tira o voto na condenação definitiva. A Lei nº 15.358/2026 mudou o Código Eleitoral para barrá-lo. O TSE afastou a regra em 2026, e há ação no STF.
+p RDD agora vai até 2 anos | Pode se repetir por nova falta grave (art. 52).
+r Lei mais dura // só vale dali para a frente.
+
+= saude-mental-e-drogas | petroleo | aperto | Populações vulneráveis | Saúde mental | e uso de drogas | Saúde mental, internação e uso de drogas
+s Os três tipos de internação e por que ela é a última opção
+a Vulneráveis: saúde mental e drogas
+f Lei nº 10.216/2001, arts. 2º, 4º e 6º a 9º, no Planalto; Resolução nº 487/2023 do CNJ; Tema 506 do STF.
+@ 31/12/2026
+! alerta | <b>Internar é exceção:</b> só quando os recursos fora do hospital forem insuficientes, e sempre com laudo médico (arts. 4º e 6º).
+t Três internações | Tipo | Quem pede | Detalhe
+- Voluntária | A própria pessoa | Assina e pode pedir para sair
+- Involuntária | Outra pessoa | Aviso ao Ministério Público em 72 horas
+- Compulsória | O juiz | Decisão judicial, com base em laudo
+c predio | RAPS | A rede de cuidado | CAPS; Atenção básica; Residências terapêuticas; Leitos em hospital geral
+c volta | Redução de danos | Cuidar sem exigir parar | Diminui riscos e mantém o vínculo com a pessoa.
+c nao | Fim dos manicômios judiciais | Política antimanicomial | O tratamento da pessoa que cumpre medida de segurança deve ocorrer na rede de saúde. | CNJ, Resolução nº 487
+c balanca | Maconha para uso próprio | Não é crime | Até 40 gramas ou 6 plantas fêmeas, presume-se uso. Continua sendo ilícito administrativo. | STF, Tema 506
+p Compulsória não é involuntária | Na compulsória, quem determina é o juiz.
+p Médico sempre participa | Nenhuma internação psiquiátrica acontece sem laudo.
+p 40 gramas é presunção | A polícia pode provar tráfico com menos, e a defesa pode provar uso com mais.
+r Voluntária eu peço, involuntária outro pede, // compulsória o juiz manda.
+
+= trabalho-escravo-contemporaneo | vinho | cadeado | Populações vulneráveis | Trabalho | escravo hoje | Trabalho escravo contemporâneo
+s As quatro situações do artigo 149: basta uma
+a Vulneráveis: trabalho escravo; Trabalho: trabalho escravo contemporâneo
+f Código Penal, art. 149; Constituição, art. 243; Lei nº 7.998/1990, art. 2º-C, no Planalto; Corte Interamericana, caso Fazenda Brasil Verde (2016).
+@ 31/12/2026
+c alerta | Trabalho forçado | Sob ameaça | A pessoa não consegue sair.
+c relogio | Jornada exaustiva | Além do limite humano | Esgota o corpo e tira o descanso.
+c predio | Condição degradante | Sem o mínimo | Sem água, banheiro, comida ou abrigo dignos.
+c dinheiro | Servidão por dívida | Preso à conta | Dívida com o patrão impede de ir embora.
+t O que acontece com quem explora | Área | Consequência
+- Penal | Reclusão de 2 a 8 anos e multa
+- Propriedade | Expropriação, sem indenização (art. 243)
+- Trabalho | Verbas, dano moral e resgate
+- Lista suja | Cadastro público de empregadores
+> O resgate
+- Denúncia | Disque 100 ou Sistema Ipê
+- Fiscalização | Grupo móvel, com a DPU
+- Resgate | Retirada e verbas
+- Seguro-desemprego | 6 parcelas de 1 salário mínimo
+- Acolhimento | Assistência e volta segura
+! balanca | <b>Fazenda Brasil Verde:</b> primeira condenação do Brasil na Corte Interamericana por trabalho escravo. Para ela, o crime não pode prescrever.
+p Não precisa estar trancado | O bem protegido é a dignidade. Condição degradante já configura o crime.
+p Eram 3 parcelas, agora são 6 | O seguro-desemprego do resgatado aumentou. E basta uma das quatro situações para haver crime.
+p Consentir não vale | A vítima aceitar não torna legal a exploração.
+r Forçado, exaustivo, degradante // ou preso por dívida.
+
+= escalpelamento | azul | alerta | Populações vulneráveis | Combate ao | escalpelamento | Combate ao escalpelamento
+s Acidente nos rios da Amazônia que tem lei própria e a DPU na linha de frente
+a Vulneráveis: escalpelamento
+f Leis nº 11.970/2009 e nº 12.199/2010, no Planalto. O restante é síntese nossa.
+@ ~31/12/2026
+! alerta | <b>O que é:</b> o cabelo se enrosca no eixo do motor do barco, que gira descoberto, e arranca o couro cabeludo. Atinge sobretudo mulheres e meninas ribeirinhas.
+c escudo | Lei nº 11.970/2009 | Cobrir o motor | Tornou obrigatória a proteção no motor, no eixo e nas partes móveis das embarcações.
+c doc | Lei nº 12.199/2010 | Dia nacional | 28 de agosto é o Dia Nacional de Combate e Prevenção ao Escalpelamento.
+> Do acidente ao direito
+- Socorro | Cirurgia e longo tratamento
+- Sequelas | Dor, cicatriz e exclusão
+- Direitos | Saúde, benefício e reparação
+- Prevenção | Cobertura do eixo e informação
+t O que a Defensoria pode buscar | Área | Pedido
+- Saúde | Cirurgia reparadora, prótese capilar e apoio psicológico
+- INSS | Benefício por incapacidade ou auxílio-acidente
+- Assistência | BPC, se houver deficiência e baixa renda
+- Coletivo | Fiscalização e entrega de proteção para os barcos
+p Não é só acidente doméstico | Envolve segurança da navegação, saúde e gênero.
+p Competência federal aparece | A segurança da navegação é fiscalizada pela Marinha.
+p Dano estético soma | Pode ser pedido junto com o dano moral (Súmula 387 do STJ).
+r Eixo coberto, // vida protegida.

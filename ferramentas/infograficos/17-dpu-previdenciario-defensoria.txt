@@ -1,0 +1,200 @@
+= seguridade-social-e-custeio | verde | cofre | Previdência e assistência | Seguridade social | e custeio | Seguridade social e custeio
+s Os princípios, quem paga a conta e o que é salário de contribuição
+a Previdenciário: seguridade social; Previdenciário: custeio
+f Constituição, arts. 194, 195 e 201; Lei nº 8.212/1991, arts. 12, 20 a 22, 25 e 28; Emenda Constitucional nº 103/2019, no Planalto.
+@ 31/12/2026
+# Objetivos da seguridade (art. 194) | 4
+- Universalidade | Cobrir os riscos e atender a todos
+- Igualdade | Entre cidade e campo
+- Seletividade | Escolher quem mais precisa
+- Diversidade da base | Várias fontes de dinheiro
+t Quem paga | Contribuinte | Sobre o quê
+- Empresa | Folha, receita ou faturamento e lucro
+- Trabalhador e segurado | Salário de contribuição, com alíquota progressiva
+- Apostas e loterias | Receita dos concursos de prognósticos
+- Importador | Bens e serviços do exterior
+- Segurado especial | Venda da produção rural
+c dinheiro | Salário de contribuição | A base da conta | Tem piso e teto; Entra: salário, 13º, horas extras; Não entra: vale-transporte na forma da lei, diárias e PLR
+c relogio | Noventena | 90 dias | Contribuição nova ou maior só vale depois de 90 dias. Não espera o ano seguinte. | Art. 195, § 6º
+! escudo | <b>Regra da contrapartida:</b> nenhum benefício pode ser criado, aumentado ou estendido sem a fonte de custeio total (art. 195, § 5º).
+p Aposentado do INSS não paga sobre o benefício | A Constituição proíbe. Mas, se voltar a trabalhar, contribui sobre o salário.
+p Custeio é de toda a sociedade | De forma direta e indireta, e não só de quem trabalha.
+p Gestão tem quatro lados | Trabalhadores, empregadores, aposentados e governo.
+r Benefício novo exige // dinheiro certo.
+
+= segurados-carencia-e-beneficios-do-inss | azul | pessoas | Previdência e assistência | INSS: segurados | e carência | Segurados, qualidade e carência no INSS
+s Quem está coberto, por quanto tempo sem pagar e quantas contribuições cada benefício pede
+a Previdenciário: benefícios do Regime Geral
+f Lei nº 8.213/1991, arts. 11, 13, 15, 16, 24 a 27-A, 74 e 103; Emenda Constitucional nº 103/2019, art. 19; Lei nº 15.371/2026, no Planalto.
+@ 31/12/2026
+# Segurados obrigatórios | 5
+- Empregado | Com vínculo
+- Doméstico | Em casa de família
+- Avulso | Pelo sindicato ou OGMO
+- Contribuinte individual | Autônomo e MEI
+- Especial | Rural e pesca, em família
+t Carência: contribuições exigidas | Benefício | Carência
+- Incapacidade temporária ou permanente | 12
+- Aposentadoria por idade e especial | 180
+- Auxílio-reclusão | 24
+- Pensão por morte, salário-família e auxílio-acidente | Nenhuma
+- Incapacidade por acidente ou doença da lista | Nenhuma
+t Período de graça: coberto sem pagar | Situação | Tempo
+- Parou de trabalhar | Até 12 meses
+- Mais de 120 contribuições seguidas | Até 24 meses
+- Desempregado, com prova | Mais 12 meses
+- Facultativo | Até 6 meses
+c pessoa | Dependentes | Três classes | Cônjuge, companheiro e filhos; Pais; Irmãos | Uma classe exclui a seguinte
+c volta | Perdeu e voltou | Metade da carência | Vale para incapacidade, maternidade e reclusão. | Art. 27-A
+c alvo | Regra nova de idade | Filiado após a reforma | Mulher: 62 anos e 15 de contribuição; Homem: 65 anos e 20 de contribuição | EC nº 103, art. 19
+p Salário-maternidade sem carência | A lei ainda cita 10 meses para autônoma, mas o STF derrubou essa exigência (ADI 2.110).
+p Cônjuge não prova dependência | Na primeira classe, ela é presumida. Pais e irmãos precisam provar.
+p Salário-paternidade é novo | Foi criado pela Lei nº 15.371/2026.
+r 12 para doença, 24 para reclusão, // 180 para idade.
+
+= regimes-proprios-e-especiais | roxo | predio | Previdência e assistência | Regimes próprios | e complementar | Regimes próprios, complementar e militares
+s A previdência do servidor federal e o que mudou com a reforma de 2019
+a Previdenciário: regimes próprios e especiais
+f Constituição, arts. 40, 142 e 202; Emenda Constitucional nº 103/2019, arts. 10, 20 e 26; Leis nº 12.618/2012 e nº 13.954/2019, no Planalto.
+@ 31/12/2026
+t Cada um no seu regime | Quem | Regime
+- Servidor de cargo efetivo | Próprio (RPPS)
+- Só cargo em comissão, temporário ou emprego público | INSS (RGPS)
+- Militar das Forças Armadas | Sistema próprio de proteção social
+t Aposentadoria do servidor federal | Tipo | Regra permanente
+- Voluntária, mulher | 62 anos de idade
+- Voluntária, homem | 65 anos de idade
+- Tempos exigidos | 25 de contribuição, 10 no serviço público e 5 no cargo
+- Compulsória | 75 anos, com valor proporcional
+c dinheiro | Previdência complementar | Desde 2013, na União | O regime próprio paga até o teto do INSS; Quem quer mais adere à Funpresp; O órgão também contribui | Lei nº 12.618
+c check | Abono de permanência | Ficar trabalhando | Quem já pode se aposentar e continua pode receber valor de até a sua contribuição. | Art. 40, § 19
+c relogio | Transição | Quem já era servidor | Há regra por pontos e regra com pedágio de 100% sobre o tempo que faltava. | EC nº 103, arts. 4º e 20
+! nao | <b>Proibido criar novo regime próprio</b> desde a reforma de 2019 (art. 40, § 22).
+p Comissionado puro vai para o INSS | Só o cargo efetivo dá direito ao regime próprio.
+p Compulsória é aos 75 | Material antigo fala em 70 anos.
+p Militar não se aposenta | Ele passa à reserva remunerada ou é reformado.
+r Efetivo no próprio, // comissionado no INSS.
+
+= processo-previdenciario | azul | balanca | Previdência e assistência | Processo | previdenciário | Processo previdenciário: INSS, Juizado e TNU
+s Do pedido no INSS ao recurso na Turma Nacional, com os prazos que decidem o caso
+a Previdenciário: processo administrativo no INSS; Previdenciário: processo judicial previdenciário
+f Lei nº 10.259/2001, arts. 3º, 6º, 10, 14 e 17; Lei nº 8.213/1991, arts. 103 e 103-A; Constituição, art. 109, § 3º, no Planalto; teses do STF.
+@ 31/12/2026
+> O caminho
+- Pedido no INSS | Obrigatório antes da ação
+- Recurso | Conselho de Recursos da Previdência
+- Juizado Federal | Até 60 salários mínimos
+- Turma Recursal | Reexamina o caso
+- TNU | Une o entendimento no país
+c doc | Pedido prévio | Tema 350 do STF | Sem pedido, em regra, não há interesse de agir. Não é preciso esgotar os recursos.
+c alvo | TNU | Só direito material | Cabe se turmas de regiões diferentes divergem ou se a decisão contraria súmula ou jurisprudência dominante do STJ. | Art. 14, § 2º
+t Prazos que decidem | Situação | Prazo
+- Pedir revisão do benefício | 10 anos (decadência)
+- Cobrar parcelas atrasadas | 5 anos (prescrição)
+- INSS anular ato favorável | 10 anos, salvo má-fé
+- Pagar condenação de pequeno valor | 60 dias da requisição
+c predio | Justiça Estadual | Dois casos | Acidente do trabalho; Cidade sem vara federal por perto, na forma da lei | Art. 109, I e § 3º
+c check | Melhor benefício | Direito do segurado | O INSS deve orientar e conceder a opção mais vantajosa.
+p Juizado sem advogado | A parte pode ir sozinha no início. Para recorrer, precisa de advogado ou defensor.
+p Trabalho rural não se prova só com testemunha | É preciso início de prova material (Súmula 149 do STJ).
+p TNU não reexamina fatos | Nem discute regra de processo.
+r Primeiro o INSS, // depois a Justiça.
+
+= modelos-de-assistencia-juridica | petroleo | aperto | Defensoria Pública | Modelos de | assistência jurídica | Acesso à justiça e modelos de assistência jurídica
+s Pro bono, judicare e salaried staff: quem paga o advogado de quem não pode pagar
+a Defensoria: acesso à justiça e modelos
+f Constituição, art. 5º, LXXIV, e art. 134; Lei nº 1.060/1950; CPC, arts. 98 a 102, no Planalto. As ondas são síntese nossa de Cappelletti e Garth.
+@ 31/12/2026
+t Os modelos | Modelo | Quem atende | Quem paga
+- Pro bono | Advogado voluntário | Ninguém
+- Judicare | Advogado particular, por caso | O Estado
+- Salaried staff | Profissional fixo, com salário | O Estado
+- Misto | Combina os anteriores | Depende do país
+! predio | <b>O Brasil escolheu o salaried staff:</b> defensor concursado, em carreira própria, que atende de forma integral e gratuita.
+> As ondas de acesso à justiça
+- 1ª | Assistência aos pobres
+- 2ª | Direitos coletivos e difusos
+- 3ª | Novos meios de resolver conflitos
+t Não confunda | Termo | O que é
+- Assistência jurídica | Orientação e defesa, dentro e fora do processo
+- Assistência judiciária | Só a defesa no processo
+- Justiça gratuita | Dispensa de custas e despesas
+> A história no Brasil
+- 1934 | Constituição prevê assistência judiciária
+- 1950 | Lei nº 1.060
+- 1988 | Defensoria na Constituição
+- 1994 | Lei Complementar nº 80
+- 2014 | Emenda nº 80
+p Justiça gratuita vale com advogado particular | O CPC permite pedir gratuidade mesmo com advogado contratado (art. 99, § 4º).
+p Integral é mais que judicial | A Constituição fala em assistência jurídica integral, e não só judiciária.
+p Judicare paga por caso | No staff, o profissional recebe salário, e não por processo.
+r Judicare paga o caso. // Staff paga o salário.
+
+= defensoria-na-constituicao | petroleo | predio | Defensoria Pública | A Defensoria na | Constituição | Defensoria na Constituição e princípios institucionais
+s Artigo 134, as três emendas e o que significa defensor natural
+a Defensoria: Defensoria na Constituição; Defensoria: princípios institucionais
+f Constituição, art. 134 e ADCT, art. 98; Lei Complementar nº 80/1994, arts. 3º e 4º-A, IV; Emenda Constitucional nº 80/2014, no Planalto.
+@ 31/12/2026
+! escudo | <b>O artigo 134 em uma frase:</b> instituição permanente e essencial à Justiça, instrumento do regime democrático, para orientar, promover direitos humanos e defender, em todos os graus, de forma integral e gratuita, os necessitados.
+t As três emendas | Emenda | O que trouxe
+- 45, de 2004 | Autonomia para as Defensorias estaduais
+- 74, de 2013 | Autonomia para a DPU e para a do DF
+- 80, de 2014 | Seção própria e princípios no texto da Constituição
+t Os três princípios (art. 134, § 4º) | Princípio | Na prática
+- Unidade | Os membros formam uma só instituição, sob a mesma direção
+- Indivisibilidade | Um defensor substitui o outro sem quebrar a defesa
+- Independência funcional | Ninguém diz ao defensor qual tese usar no caso
+c pessoa | Defensor natural | Regra prévia | O caso vai a quem a regra já indicava, e não a alguém escolhido depois. | LC nº 80, art. 4º-A, IV
+c relogio | Artigo 98 do ADCT | Defensor em toda comarca | O prazo era de 8 anos, contados de 2014. A prioridade é onde há mais exclusão e mais gente.
+p A 45 não alcançou a DPU | A autonomia da DPU só veio com a Emenda 74.
+p São os mesmos princípios do MP | Unidade, indivisibilidade e independência funcional.
+p Independência não é da instituição | Independência é do membro no caso. A instituição tem autonomia.
+r 45 estaduais, 74 União, // 80 princípios.
+
+= dpu-e-lei-complementar-80 | petroleo | doc | Defensoria Pública | A DPU na Lei | Complementar 80 | DPU: funções e organização na Lei Complementar nº 80/1994
+s Como a DPU se organiza, onde atua e quem é necessitado
+a Defensoria: Lei Complementar 80 e a DPU
+f Lei Complementar nº 80/1994, arts. 3º-A, 4º, 4º-A, 5º, 6º e 14 a 18, no Planalto.
+@ 31/12/2026
+t A estrutura (art. 5º) | Órgãos | Quais
+- Administração superior | Defensoria e Subdefensoria-Geral, Conselho Superior e Corregedoria-Geral
+- Atuação | Defensorias nos Estados e no DF, e os Núcleos
+- Execução | Defensores Públicos Federais
+c pessoa | O chefe | Defensor Público-Geral Federal | Membro estável, com mais de 35 anos; Lista tríplice da carreira; Aprovado pelo Senado; Mandato de 2 anos, com uma recondução | Art. 6º
+c predio | Onde atua | Art. 14 | Justiça Federal; Justiça do Trabalho; Justiça Eleitoral e Militar; Tribunais Superiores; Órgãos administrativos da União
+t Quem é necessitado? | Tipo | Exemplo
+- Econômico | Não pode pagar advogado
+- Jurídico | Réu sem defesa, ausente ou incapaz
+- Organizacional | Grupo vulnerável sem força para se organizar
+# Direitos do assistido (art. 4º-A) | 4
+- Informação | Horários, locais e andamento
+- Qualidade | Atendimento eficiente
+- Revisão | Se o defensor recusar o caso
+- Defensores distintos | Se houver interesses opostos
+p Necessitado não é só o pobre | O conceito alcança também quem está em desvantagem jurídica ou organizacional.
+p Defensoria atende antes da ação | A solução extrajudicial é função prioritária (art. 4º, II).
+p Pode ir ao sistema internacional | A lei prevê representar perante os órgãos de direitos humanos (art. 4º, VI).
+r Conselho normatiza, // Corregedoria fiscaliza.
+
+= atuacao-extrajudicial-e-coletiva-da-defensoria | petroleo | pessoas | Defensoria Pública | Atuação extrajudicial | e coletiva | Atuação extrajudicial e coletiva da Defensoria
+s O acordo que vale como sentença, a ação civil pública e o guardião dos vulneráveis
+a Defensoria: atuação extrajudicial e coletiva; Tutela Coletiva: Defensoria Pública
+f Lei Complementar nº 80/1994, art. 4º; Lei nº 7.347/1985, arts. 5º e 6º; CPC, arts. 554 e 784, IV; Lei nº 7.210/1984, arts. 61 e 81-A, no Planalto; decisões do STF.
+@ 31/12/2026
+c aperto | Acordo com o defensor | Já é título executivo | O acordo referendado pela Defensoria pode ser executado direto. | CPC, art. 784, IV
+c pessoas | Ação civil pública | A Defensoria pode propor | O STF confirmou a legitimidade (ADI 3.943). | Lei nº 7.347, art. 5º, II
+t Dois papéis no processo | | Representante | Guardiã dos vulneráveis
+- Nome técnico | Defesa da parte | Custos vulnerabilis
+- Fala por quem | Uma pessoa ou um grupo | A própria instituição, em favor dos vulneráveis
+- Quando | Há assistido certo | O caso atinge grupo vulnerável
+- Precisa de pedido? | Sim | Não
+t Outras frentes | Onde | O que faz
+- Prisões | É órgão da execução penal e visita os presídios
+- Despejo coletivo | É intimada se houver pessoas pobres (CPC, art. 554, § 1º)
+- Audiência pública | Pode convocar, sobre suas funções
+- Curadoria especial | Defende o réu ausente ou incapaz sem representante
+! alvo | <b>Termo de ajustamento de conduta:</b> a Defensoria pode firmar, como órgão público legitimado (Lei nº 7.347, art. 5º, § 6º).
+p Não precisa provar a pobreza de todos | Na ação coletiva, basta que haja pessoas necessitadas entre as possíveis beneficiadas.
+p Custos vulnerabilis não é custos legis | O fiscal da ordem jurídica é o Ministério Público. A Defensoria defende o lado vulnerável.
+p Mediar não é julgar | O mediador aproxima. Quem decide são as partes.
+r Acordo referendado, // título na mão.

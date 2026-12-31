@@ -25,6 +25,8 @@ with sync_playwright() as p:
         k = next((x / 100 for x in range(72, 126, 2) if cabe(x / 100)), None)
         print(f"{r['slug']}: " + (f"cabe, letra a {100 / k:.0f}%" + (f", {fora} bloco(s) só na página" if fora else "") if k else "NÃO CABE")); ruins += [] if k else [r["slug"]]
         if not k: os.remove(tmp); continue
+        corta = g.evaluate("[...document.querySelectorAll('.p-card h3,.p-card .tt,.p-fluxo .tt,.p-num .tt,.p-tab td,.p-cab h2')].filter(x=>x.scrollWidth>x.clientWidth+1&&getComputedStyle(x).display!=='inline').map(x=>x.textContent)")
+        if corta: print(f"  CORTADO em {r['slug']}: {corta}"); ruins.append(r["slug"])
         g.set_viewport_size(dict(width=round(1080 * k), height=round(1350 * k))); g.screenshot(path=os.path.join(S, "assets", "resumos", r["slug"] + ".jpg"), type="jpeg", quality=92)
         im = Image.open(os.path.join(S, "assets", "resumos", r["slug"] + ".jpg")).resize((1080, 1350), Image.LANCZOS); im.save(os.path.join(S, "assets", "resumos", r["slug"] + ".jpg"), quality=84, optimize=True)
         os.remove(tmp); g.set_viewport_size(dict(width=1080, height=1350))

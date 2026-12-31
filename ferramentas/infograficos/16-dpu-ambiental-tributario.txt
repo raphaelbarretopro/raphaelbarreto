@@ -1,0 +1,468 @@
+= principios-do-direito-ambiental | verde | livro | Direito Ambiental | Princípios do | direito ambiental | Princípios do direito ambiental
+s Prevenir ou precaver? Quem paga e quem recebe? As trocas que a banca faz
+a Ambiental: princípios; Ambiental: conceito de meio ambiente
+f Constituição, art. 225; Lei nº 6.938/1981, arts. 3º, 4º e 14, § 1º, no Planalto. O restante é síntese nossa de doutrina.
+@ 31/12/2026
+c check | Prevenção | O risco é conhecido | A ciência já sabe que faz mal. Evita-se ou reduz-se. | Exemplo: licença de fábrica
+c alerta | Precaução | O risco é incerto | Falta certeza científica, mas o dano pode ser grave. A dúvida pede cuidado. | Exemplo: tecnologia nova
+t Quem paga, quem recebe | Princípio | Ideia
+- Poluidor-pagador | Quem polui arca com o custo e com o reparo
+- Usuário-pagador | Quem usa o recurso paga, mesmo sem poluir
+- Protetor-recebedor | Quem conserva pode ser recompensado
+t Outros princípios do edital | Princípio | Ideia
+- Equidade intergeracional | Preservar para quem ainda vai nascer
+- Informação e participação | Saber e opinar, como em audiência pública
+- Cooperação | Entre países, entes e sociedade
+- Vedação do retrocesso | Não baixar a proteção sem compensar
+# Os quatro aspectos do meio ambiente | 4
+- Natural | Água, ar, solo, fauna e flora
+- Artificial | A cidade construída
+- Cultural | Patrimônio material e imaterial
+- Do trabalho | Local e condições de trabalho
+p Pagar não é comprar o direito de poluir | O poluidor-pagador obriga a prevenir e a reparar.
+p Certeza é prevenção | Se o item fala em falta de certeza científica, é precaução.
+p Conceito legal é amplo | A lei fala em condições, leis e interações que abrigam e regem a vida (art. 3º, I).
+r Prevenção sabe. // Precaução suspeita.
+
+= competencias-ambientais-e-sisnama | verde | predio | Direito Ambiental | Competências | e Sisnama | Competências ambientais e Política Nacional do Meio Ambiente
+s Constituição, LC nº 140/2011 e Lei nº 6.938/1981: quem legisla, quem licencia e quem multa
+a Ambiental: Constituição e competências; Ambiental: Política Nacional do Meio Ambiente
+f Constituição, arts. 23, 24 e 225; Lei Complementar nº 140/2011, arts. 7º a 9º, 13, 15 e 17; Lei nº 6.938/1981, arts. 6º, 8º e 9º, no Planalto.
+@ 31/12/2026
+c doc | Legislar | Concorrente | União faz a norma geral; Estados e DF suplementam; Municípios tratam do interesse local | Arts. 24 e 30
+c escudo | Proteger | Comum | Todos os entes fiscalizam e cuidam. | Art. 23, VI e VII
+t O Sisnama | Órgão | Papel
+- Conselho de Governo | Órgão superior: assessora o Presidente
+- Conama | Consultivo e deliberativo: normas e padrões
+- Ministério do Meio Ambiente | Órgão central
+- Ibama e ICMBio | Executores federais
+- Órgãos estaduais | Seccionais
+- Órgãos municipais | Locais
+> Quem licencia?
+- Um ente só | O licenciamento é único
+- Os outros opinam | Sem obrigar o licenciador
+- Quem licencia multa | E os demais também podem fiscalizar
+c volta | Atuação supletiva | Entra no lugar | Quando o ente não tem órgão capacitado ou conselho. | LC nº 140, art. 15
+c aperto | Atuação subsidiária | Ajuda | Apoio técnico, científico ou financeiro, a pedido do ente. | LC nº 140, art. 16
+! alvo | <b>Dois autos de infração pelo mesmo fato?</b> Prevalece o do órgão que tem a competência para licenciar (art. 17, § 3º).
+p Supletiva não é subsidiária | Supletiva substitui. Subsidiária auxilia.
+p Fiscalizar é de todos | Licenciar é de um só. A competência comum de fiscalizar continua.
+p Conama não é órgão central | O central é o Ministério. O Conama é consultivo e deliberativo.
+r Um licencia, // todos fiscalizam.
+
+= licenciamento-ambiental | verde | check | Direito Ambiental | Licenciamento | ambiental | Licenciamento ambiental: Lei nº 15.190/2025
+s A lei geral nova: sete licenças, prazos e quando é preciso estudo de impacto
+a Ambiental: licenciamento
+f Lei nº 15.190/2025, arts. 3º, 5º a 7º, 9º, 18, 21, 22 e 29; Constituição, art. 225, § 1º, IV, no Planalto.
+@ 31/12/2026
+t As sete licenças (art. 5º) | Licença | Para quê | Validade
+- LP, prévia | Aprova a ideia e o lugar | 3 a 6 anos
+- LI, de instalação | Autoriza construir | 3 a 6 anos
+- LO, de operação | Autoriza funcionar | 5 a 10 anos
+- LAU, única | Tudo em uma etapa só | 5 a 10 anos
+- LAC, por adesão e compromisso | O empreendedor declara e se compromete | 5 a 10 anos
+- LOC, corretiva | Regulariza quem opera sem licença | 5 a 10 anos
+- LAE, especial | Atividade ou obra estratégica | 5 a 10 anos
+c check | Quando cabe a LAC | Condições juntas | Pequeno ou médio porte; Baixo ou médio potencial poluidor; Impactos e controles já conhecidos | Art. 22
+c doc | EIA | Impacto significativo | A Constituição exige estudo prévio, com publicidade. | Art. 225, § 1º, IV
+c relogio | Renovação | 120 dias antes | Pedida nesse prazo, a licença continua valendo até a resposta. | Art. 7º
+c pessoas | Povos tradicionais | Convenção 169 da OIT | A consulta deve ser prévia, livre e informada. | Decreto nº 10.088
+p LAC não é licença automática | Exige condições somadas. Se faltar uma, não cabe.
+p Três fases ainda existem | O rito ordinário continua com LP, LI e LO.
+p Licença não é para sempre | Toda licença tem prazo e condicionantes.
+r LP aprova, LI constrói, // LO funciona.
+
+= recursos-hidricos-saneamento-e-residuos | azul | nuvem | Direito Ambiental | Água, saneamento | e resíduos | Recursos hídricos, saneamento e resíduos sólidos
+s Três políticas em uma tela: quem pode usar a água e para onde vai o lixo
+a Ambiental: recursos hídricos; Ambiental: saneamento e resíduos
+f Leis nº 9.433/1997, arts. 1º, 5º, 12, 16 e 33; nº 11.445/2007, art. 11-B; nº 12.305/2010, arts. 9º, 30 e 33, no Planalto.
+@ 31/12/2026
+c nuvem | A água é | Art. 1º | Bem de domínio público; Limitada e com valor econômico; De uso múltiplo; Gerida por bacia hidrográfica
+c alerta | Na escassez | Primeiro as pessoas e os animais | Consumo humano e dessedentação de animais têm prioridade.
+t Precisa de outorga? | Uso | Outorga
+- Captar água para abastecimento ou indústria | Sim
+- Poço para consumo final ou produção | Sim
+- Lançar esgoto em rio | Sim
+- Gerar energia hidrelétrica | Sim
+- Uso insignificante ou pequeno núcleo rural | Não
+> A ordem do lixo (art. 9º)
+- Não gerar | O melhor resíduo é o que não existe
+- Reduzir | Gerar menos
+- Reutilizar | Usar de novo
+- Reciclar | Transformar
+- Tratar | Diminuir o risco
+- Dispor | Só o rejeito, em local adequado
+c grafico | Metas do saneamento | Até 31/12/2033 | <b>99%</b> com água potável; <b>90%</b> com coleta e tratamento de esgoto | Lei nº 11.445, art. 11-B
+c volta | Logística reversa | Volta ao fabricante | Agrotóxicos, pilhas, pneus, óleos, lâmpadas e eletrônicos. | Lei nº 12.305, art. 33
+p Outorga não vende a água | Dá o direito de uso, por até 35 anos, renovável.
+p Rejeito não é resíduo | Rejeito é o que sobra quando não dá mais para aproveitar.
+p Responsabilidade é compartilhada | Fabricante, comércio, consumidor e serviço público participam.
+r Não gerar vem antes de // reciclar.
+
+= codigo-florestal | verde | alvo | Direito Ambiental | Código | Florestal | Código Florestal: APP, reserva legal e CAR
+s Lei nº 12.651/2012: o que não se toca, o que se usa com manejo e os percentuais
+a Ambiental: Código Florestal e florestas
+f Lei nº 12.651/2012, arts. 3º, 4º, 7º, 12, 15, 17, 29 e 59; Lei nº 11.284/2006; Lei nº 14.119/2021, no Planalto.
+@ 31/12/2026
+t Compare | | APP | Reserva Legal
+- Onde | Zona rural e urbana | Só imóvel rural
+- Para quê | Proteger água, solo e estabilidade | Conservar vegetação e uso sustentável
+- Pode usar? | Só em casos da lei | Sim, com manejo aprovado
+- Medida | Pela distância do rio, topo ou encosta | Por percentual do imóvel
+# Reserva Legal (art. 12) | 4
+- 80% | Floresta na Amazônia Legal
+- 35% | Cerrado na Amazônia Legal
+- 20% | Campos gerais na Amazônia Legal
+- 20% | Resto do país
+t Faixa de APP na beira do rio | Largura do rio | Faixa mínima
+- Menos de 10 m | 30 m
+- De 10 a 50 m | 50 m
+- De 50 a 200 m | 100 m
+- De 200 a 600 m | 200 m
+- Mais de 600 m | 500 m
+c doc | CAR | Obrigatório | Registro eletrônico de todos os imóveis rurais. É condição para aderir ao PRA. | Arts. 29 e 59
+c dinheiro | Concessão florestal | Uso, não venda | O particular maneja a floresta pública após licitação. A terra continua pública. | Lei nº 11.284
+p CAR não prova a propriedade | Ele é cadastro ambiental, não título de terra.
+p A dívida segue o imóvel | Quem compra assume o dever de recompor a APP (art. 7º, § 2º).
+p APP pode contar na reserva | Em certas condições, sem abrir área nova para uso (art. 15).
+r APP protege a água. // Reserva é percentual.
+
+= unidades-de-conservacao | verde | escudo | Direito Ambiental | Unidades de | conservação | Unidades de conservação: Lei nº 9.985/2000
+s Os dois grupos, as doze categorias e o que acontece com quem mora lá
+a Ambiental: unidades de conservação
+f Lei nº 9.985/2000, arts. 7º, 8º, 14, 18, 20, 22, 25 e 42, no Planalto.
+@ 31/12/2026
+c escudo | Proteção integral | Só uso indireto | Estação Ecológica; Reserva Biológica; Parque Nacional; Monumento Natural; Refúgio de Vida Silvestre | 5 categorias (art. 8º)
+c aperto | Uso sustentável | Conservar e usar | APA; Área de Relevante Interesse Ecológico; Floresta Nacional; Reserva Extrativista; Reserva de Fauna; Reserva de Desenvolvimento Sustentável; RPPN | 7 categorias (art. 14)
+> Criar, mudar e acabar
+- Criar | Ato do Poder Público, com estudo e consulta
+- Ampliar | Mesmo nível do ato que criou, com consulta
+- Reduzir ou extinguir | Só por lei específica
+t Populações tradicionais | Onde | Podem ficar?
+- Reserva Extrativista | Sim, ela existe para elas
+- Reserva de Desenvolvimento Sustentável | Sim
+- Floresta Nacional | Sim, se já moravam lá
+- Proteção integral | Em regra, não. Há reassentamento e indenização das benfeitorias
+! alvo | <b>Zona de amortecimento:</b> toda unidade precisa ter, menos a APA e a RPPN (art. 25).
+p Reserva Biológica não é Extrativista | A Biológica é de proteção integral. A Extrativista é de uso sustentável.
+p Estação Ecológica dispensa consulta | Ela e a Reserva Biológica podem ser criadas sem consulta pública (art. 22, § 4º).
+p RPPN é particular | A área continua privada, com proteção perpétua averbada no registro.
+r Decreto cria. // Só lei reduz.
+
+= mudancas-climaticas | azul | grafico | Direito Ambiental | Mudanças | climáticas | Mudanças climáticas: leis, Acordo de Paris e mercado de carbono
+s O vocabulário do clima e o mercado regulado que nasceu em 2024
+a Ambiental: mudanças climáticas
+f Leis nº 12.187/2009, arts. 4º a 6º; nº 14.904/2024; nº 15.042/2024, arts. 1º, 2º, 29 e 30; Decreto nº 9.073/2017, no Planalto.
+@ 31/12/2026
+c volta | Mitigar | Atacar a causa | Reduzir emissões e aumentar a captura de gases.
+c escudo | Adaptar | Lidar com o efeito | Preparar cidades e pessoas para seca, enchente e calor. | Lei nº 14.904/2024
+t Quatro normas | Norma | O que faz
+- Acordo de Paris | Conter o aquecimento bem abaixo de 2 °C, com esforço para 1,5 °C
+- Lei nº 12.187/2009 | Cria a política nacional do clima
+- Lei nº 14.904/2024 | Diretrizes para os planos de adaptação
+- Lei nº 15.042/2024 | Cria o mercado regulado de carbono (SBCE)
+# Quem entra no SBCE, por ano | 2
+- Acima de 10 mil tCO2e | Plano de monitoramento e relato das emissões
+- Acima de 25 mil tCO2e | Também a conciliação das obrigações
+c doc | CBE | Cota de emissão | O direito de emitir 1 tonelada.
+c check | CRVE | Certificado | Prova que 1 tonelada foi reduzida ou removida.
+c balanca | Litígio climático | O clima no tribunal | Ações que cobram metas, políticas ou reparação. Na ADPF 708, o STF mandou retomar o Fundo Clima.
+p Agropecuária primária ficou de fora | Ela não é atividade regulada no SBCE (art. 1º, § 2º).
+p Meta do Acordo de Paris é de cada país | A NDC é definida pelo próprio país e deve avançar com o tempo.
+p Mitigar não é adaptar | Trocar carvão por vento é mitigar. Construir contenção de enchente é adaptar.
+r Mitigar corta a causa. // Adaptar reduz o estrago.
+
+= justica-ambiental-e-desastres | terra | alerta | Direito Ambiental | Justiça ambiental | e desastres | Justiça ambiental, desastres e barragens
+s Por que o dano não atinge todos por igual e quais direitos têm os atingidos
+a Ambiental: justiça ambiental e desastres
+f Leis nº 12.608/2012, arts. 2º e 3º; nº 12.334/2010; nº 14.755/2023, arts. 2º e 3º, no Planalto. O restante é síntese nossa de doutrina.
+@ 31/12/2026
+c balanca | Justiça ambiental | Dividir o peso | Nenhum grupo deve suportar mais dano que os outros.
+c pessoas | Racismo ambiental | Quem vive perto do risco | Lixões, enchentes e poluição atingem mais pessoas negras, indígenas e pobres.
+> Defesa civil: cinco ações
+- Prevenção | Evitar o risco
+- Mitigação | Reduzir o risco
+- Preparação | Plano e treino
+- Resposta | Socorro
+- Recuperação | Reconstruir
+# Direitos dos atingidos por barragem (art. 3º) | 4
+- Reparação | Reposição, indenização ou compensação
+- Reassentamento | Coletivo, como opção prioritária
+- Escolha | Livre e informada
+- Negociação | De preferência coletiva
+t Quem é atingido? | Situação | Conta?
+- Perdeu a casa ou a posse | Sim
+- Perdeu área de pesca | Sim
+- Imóvel desvalorizado pela barragem | Sim
+! alerta | <b>Falta de certeza não é desculpa:</b> a incerteza sobre o risco de desastre não impede medidas preventivas (art. 2º, § 2º, da Lei nº 12.608).
+p Não é só rompimento | A lei protege também na construção, na operação e na desativação da barragem.
+p Atingido não é só o dono | Posseiro, pescador e trabalhador também entram.
+p Defesa civil é de todos | O dever é da União, dos Estados, do DF e dos Municípios.
+r Prevenir, mitigar, preparar, // responder e recuperar.
+
+= politica-urbana-e-estatuto-da-cidade | azul | empresa | Direito Ambiental | Política | urbana | Política urbana e Estatuto da Cidade
+s Plano diretor, IPTU progressivo e as usucapiões de moradia
+a Ambiental: política urbana
+f Constituição, arts. 182 e 183; Lei nº 10.257/2001, arts. 5º a 10, 25, 28, 32 e 40; Lei nº 13.089/2015, no Planalto.
+@ 31/12/2026
+> Imóvel urbano parado
+- 1. Notificar | Parcelar, edificar ou utilizar
+- 2. IPTU progressivo | Alíquota sobe por 5 anos seguidos
+- 3. Desapropriar | Títulos públicos, em até 10 anos
+c doc | Plano diretor | Lei municipal | Obrigatório acima de 20 mil habitantes; Revisto a cada 10 anos; Vale para a cidade toda, inclusive área rural
+c alvo | Função social | Quem define é o plano | O imóvel cumpre sua função quando atende ao plano diretor. | Art. 182, § 2º
+t Usucapião de moradia | | Individual | Coletiva
+- Área | Até 250 m² | Menos de 250 m² por possuidor, na média
+- Tempo | 5 anos sem oposição | Mais de 5 anos sem oposição
+- Uso | Moradia própria ou da família | Núcleo urbano informal
+- Outro imóvel | Não pode ter | Não podem ter
+t Três instrumentos | Nome | O que é
+- Preempção | Município tem preferência na compra
+- Outorga onerosa | Pagar para construir acima do limite básico
+- Operação consorciada | Obras com moradores e investidores
+p A ordem importa | Não dá para pular direto para a desapropriação com títulos.
+p Governança da metrópole é outra lei | O Estatuto da Metrópole trata do que é comum entre Municípios.
+p APP urbana também existe | A regularização fundiária nela exige estudo técnico.
+r Notifica, tributa, // desapropria.
+
+= responsabilidade-ambiental | vinho | balanca | Direito Ambiental | Responsabilidade | ambiental | Responsabilidade ambiental e defesa em juízo
+s Um dano, três respostas: civil, administrativa e penal
+a Ambiental: responsabilidade ambiental; Ambiental: tutela processual
+f Constituição, art. 225, § 3º; Leis nº 6.938/1981, art. 14, § 1º, nº 9.605/1998, art. 3º, e nº 7.347/1985, art. 5º; Decreto nº 6.514/2008, art. 21, no Planalto; súmulas do STJ.
+@ 31/12/2026
+t Três esferas, ao mesmo tempo | Esfera | Precisa de culpa? | Resultado
+- Civil | Não: objetiva, risco integral | Reparar e indenizar
+- Administrativa | Sim, para o STJ | Multa, embargo, apreensão
+- Penal | Sim: dolo ou culpa | Pena, inclusive para empresa
+# A regra civil em quatro ideias | 4
+- Objetiva | Não se discute culpa
+- Solidária | Cobra-se de um ou de todos
+- Segue o imóvel | O comprador também responde (Súmula 623)
+- Não prescreve | O reparo do dano (Tema 999 do STF)
+c check | Reparar e indenizar | Podem se somar | Recuperar a área não afasta a indenização. | Súmula 629 do STJ
+c pessoas | Defensoria | Pode propor ação civil pública | Ela está na lista de legitimados. | Lei nº 7.347, art. 5º, II
+c volta | Ônus da prova | Pode ser invertido | Quem polui prova que não causou o dano. | Súmula 618 do STJ
+c relogio | Multa | 5 anos para apurar | Processo parado por mais de 3 anos também prescreve. | Decreto nº 6.514, art. 21
+! nao | <b>Fato consumado não cola:</b> obra pronta não apaga o dano ambiental (Súmula 613 do STJ).
+p A empresa responde por crime | E não é preciso processar também uma pessoa física ao mesmo tempo, segundo o STF.
+p Risco integral não aceita desculpa | Nem força maior afasta o dever civil de reparar.
+p Multa prescreve, reparo não | São prazos de esferas diferentes.
+r Civil sem culpa. // Penal e multa, com culpa.
+
+= tributos-especies-e-principios | verde | dinheiro | Direito Tributário | Espécies de | tributo e princípios | Tributos: espécies, princípios e justiça fiscal
+s O que faz de uma cobrança um tributo e o que limita o poder de cobrar
+a Tributário: espécies de tributos; Tributário: justiça fiscal; Tributário: princípios e fontes
+f Constituição, arts. 145, 148, 149 e 150; Código Tributário Nacional, arts. 3º, 4º, 97 e 113, no Planalto.
+@ 31/12/2026
+t As cinco espécies | Espécie | Quando se cobra
+- Imposto | Sem contrapartida direta do Estado
+- Taxa | Poder de polícia ou serviço específico e divisível
+- Contribuição de melhoria | Obra pública que valoriza o imóvel
+- Empréstimo compulsório | Calamidade, guerra ou investimento urgente. Só por lei complementar
+- Contribuição especial | Dinheiro com destino certo, como a seguridade
+t Princípios que limitam | Princípio | Regra
+- Legalidade | Só lei cria ou aumenta
+- Isonomia | Tratar igual quem está em situação igual
+- Irretroatividade | Não alcança fato passado
+- Anterioridade anual | Só no ano seguinte
+- Noventena | E só depois de 90 dias
+- Não confisco | Tributo não pode tomar o bem
+c balanca | Capacidade contributiva | Quem pode mais paga mais | Vale para os impostos, sempre que possível. | Art. 145, § 1º
+c grafico | Regressividade | Pesa mais no pobre | Imposto sobre consumo é igual para todos e leva fatia maior da renda baixa. | A lei deve atenuar (§ 4º)
+! alvo | <b>Princípios novos (EC nº 132/2023):</b> simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente (art. 145, § 3º).
+p Taxa não é tarifa | Taxa é obrigatória e vem de lei. Tarifa ou preço público vem de contrato.
+p Multa não é tributo | Tributo não pode ser sanção por ato ilícito (art. 3º do CTN).
+p Nome não importa | O que define a espécie é o fato gerador, não o apelido da cobrança (art. 4º do CTN).
+r Imposto não promete nada. // Taxa entrega serviço ou fiscalização.
+
+= competencia-e-imunidades | verde | escudo | Direito Tributário | Competência | e imunidades | Competência tributária e imunidades
+s Quem pode criar cada imposto e quem a Constituição deixou de fora
+a Tributário: competência e imunidades
+f Constituição, arts. 5º, 149-A, 150, 153, 155, 156, 156-A e 195; Lei Complementar nº 187/2021, no Planalto.
+@ 31/12/2026
+t Quem cobra o quê | Ente | Impostos
+- União | II, IE, IR, IPI, IOF, ITR e Imposto Seletivo
+- Estados e DF | ITCMD, ICMS e IPVA
+- Municípios e DF | IPTU, ITBI e ISS
+- Estados, DF e Municípios juntos | IBS
+c predio | Imunidade recíproca | Entre os entes | Um não cobra imposto do patrimônio, da renda ou dos serviços do outro. | Art. 150, VI, a
+c livro | Outras imunidades | Art. 150, VI | Entidades religiosas e templos; Partidos e sindicatos de trabalhadores; Educação e assistência sem fins lucrativos; Livros, jornais e periódicos; Música e vídeo de autores brasileiros
+t Imunidade, isenção e não incidência | | Onde está | O que faz
+- Imunidade | Constituição | Proíbe criar o tributo
+- Isenção | Lei | Dispensa de pagar
+- Não incidência | Fora da regra | O fato não gera tributo
+# Gratuidades para quem precisa (art. 5º) | 4
+- Petição e certidão | Direito de todos
+- Assistência jurídica | Para quem prova falta de recursos
+- Nascimento e óbito | Registro gratuito aos pobres
+- HC e habeas data | Sempre gratuitos
+p Imunidade do art. 150 é de imposto | Ela não livra de taxas.
+p Entidade beneficente tem outra | A do art. 195, § 7º, trata das contribuições para a seguridade, e a lei exige certificação (LC nº 187).
+p Competência não se transfere | O ente pode delegar a cobrança, mas não o poder de criar o tributo.
+r Imunidade é da Constituição. // Isenção é da lei.
+
+= reforma-tributaria-do-consumo | petroleo | volta | Direito Tributário | Reforma do | consumo | Reforma tributária do consumo: IBS, CBS e Imposto Seletivo
+s EC nº 132/2023 e LC nº 214/2025: o que entra, o que sai e em que ano
+a Tributário: reforma do consumo
+f Emenda Constitucional nº 132/2023, arts. 8º e 125 a 129 do ADCT; Constituição, arts. 153, VIII, 156-A e 195, V, no Planalto.
+@ 31/12/2026
+t Entra e sai | Novo | De quem | No lugar de
+- CBS | União | PIS e Cofins
+- IBS | Estados, DF e Municípios | ICMS e ISS
+- Imposto Seletivo | União | Nada: é novo, sobre o que faz mal à saúde ou ao ambiente
+> A transição
+- 2026 | Teste: CBS a 0,9% e IBS a 0,1%
+- 2027 | CBS e Seletivo valem. PIS e Cofins acabam
+- 2029 a 2032 | ICMS e ISS caem, e o IBS sobe
+- 2033 | Só o sistema novo
+c alvo | Como funciona | Regras do IBS | Cobrado no destino; Não cumulativo; Regra única no país; Alíquota de cada ente
+c dinheiro | Cashback | Devolução | Parte do IBS e da CBS volta para famílias de baixa renda.
+c aperto | Cesta Básica Nacional | Alíquota zero | A lei complementar lista os alimentos. | EC nº 132, art. 8º
+! lampada | <b>Por que importa para a DPU:</b> devolução a famílias pobres, cesta básica e compra de veículo por pessoa com deficiência estão no programa.
+p IBS não é da União | A União cobra a CBS e o Seletivo. O IBS é de Estados, DF e Municípios.
+p IPI não acaba de vez | A alíquota vai a zero em 2027, com exceção ligada à Zona Franca de Manaus.
+p Destino, não origem | O imposto fica com o lugar do consumo.
+r CBS é federal. // IBS é dos Estados e Municípios.
+
+= defesa-do-contribuinte-e-multas | petroleo | escudo | Direito Tributário | Defesa do contribuinte | e multas | Código de Defesa do Contribuinte e limites das multas
+s As mudanças de 2026: direitos novos, devedor contumaz e teto para as multas
+a Tributário: CTN e defesa do contribuinte; Tributário: infrações e multas
+f Lei Complementar nº 225/2026, arts. 3º a 5º e 11 a 13; Código Tributário Nacional, arts. 97, 113-A e 138, com a LC nº 236/2026, no Planalto.
+@ 31/12/2026
+c check | O fisco deve | Art. 3º da LC nº 225 | Presumir a boa-fé; Reduzir litígios; Escolher o meio menos pesado; Reprimir a fraude
+c pessoa | O contribuinte pode | Art. 4º | Receber explicação simples; Ver os autos e ter cópia; Recorrer ao menos uma vez; Não reapresentar documento que o fisco já tem
+t Teto das multas (art. 113-A do CTN) | Situação | Limite
+- Regra | 75% do tributo
+- Dolo: fraude, sonegação ou conluio | 100%
+- Reincidência | 150%
+c alerta | Devedor contumaz | Três marcas juntas | Dívida substancial; Reiterada; Injustificada | LC nº 225, art. 11
+c relogio | Antes do rótulo | 30 dias | Ele é notificado e pode pagar, parcelar ou se defender. | LC nº 225, art. 12
+# Contumaz federal: números | 2
+- R$ 15 milhões | E mais de 100% do patrimônio conhecido
+- 4 seguidos ou 6 alternados | Períodos em falta, em 12 meses
+! dinheiro | <b>Denúncia espontânea:</b> quem confessa e paga antes da fiscalização fica livre até da multa de mora (art. 138).
+p Dever não é ser contumaz | Estar em dívida não basta. Precisa ser substancial, reiterada e sem justificativa.
+p Fiscalização começou, acabou a chance | Depois do início do procedimento, a denúncia não é mais espontânea.
+p Só lei fixa multa | Decreto não cria penalidade (art. 97, V).
+r 75 na regra, 100 na fraude, // 150 na reincidência.
+
+= obrigacao-e-responsabilidade-tributaria | terra | pessoas | Direito Tributário | Obrigação e | responsabilidade | Obrigação e responsabilidade tributária
+s Quem deve, quem paga no lugar e quando o sócio responde
+a Tributário: obrigação tributária; Tributário: responsabilidade tributária
+f Código Tributário Nacional, arts. 113, 114, 121 a 126, 128 a 138, no Planalto; súmulas do STJ.
+@ 31/12/2026
+c dinheiro | Obrigação principal | Pagar | Tributo ou multa. Nasce com o fato gerador. | Art. 113, § 1º
+c doc | Obrigação acessória | Fazer ou não fazer | Emitir nota, declarar, guardar livro. | Art. 113, § 2º
+t Quem está do lado do devedor | | Quem é
+- Contribuinte | Tem relação direta com o fato gerador
+- Responsável | A lei manda pagar, sem ser contribuinte
+- Solidário | Deve junto. Não há ordem de cobrança
+t Responsabilidade | Tipo | Exemplo | Artigo
+- Sucessão de imóvel | Comprador assume o IPTU atrasado | 130
+- Sucessão por morte | Espólio e herdeiros, até o valor da herança | 131
+- De terceiros | Pais, tutores, inventariante | 134
+- Pessoal | Quem agiu com excesso de poder ou contra a lei | 135
+c nao | Sócio não paga sozinho | Falta de pagamento não basta | Só responde se agiu contra a lei ou o contrato. | Súmula 430 do STJ
+c alerta | Empresa sumiu | Presume-se irregular | Fechar sem avisar o fisco permite cobrar do sócio-gerente. | Súmula 435 do STJ
+! alvo | <b>Contrato particular não muda o devedor:</b> o inquilino pode combinar de pagar o IPTU, mas o fisco cobra o proprietário (art. 123).
+p Criança pode dever tributo | A capacidade tributária não depende da civil (art. 126).
+p Comprou em leilão, comprou limpo | Na arrematação, a dívida recai sobre o preço (art. 130, parágrafo único).
+p Acessória descumprida vira multa | E a multa é obrigação principal (art. 113, § 3º).
+r Só a dívida não basta. // Fraude chega ao sócio.
+
+= credito-tributario | verde | relogio | Direito Tributário | Crédito | tributário | Crédito tributário: suspensão, extinção, prescrição e decadência
+s A linha do tempo do crédito e as listas atualizadas em 2026
+a Tributário: crédito tributário
+f Código Tributário Nacional, arts. 142, 150, 151, 156, 165, 168, 173 a 175, com a LC nº 236/2026, no Planalto.
+@ 31/12/2026
+> A linha do tempo
+- Fato gerador | Nasce a obrigação
+- Decadência | 5 anos para lançar
+- Lançamento | Nasce o crédito
+- Prescrição | 5 anos para cobrar
+- Execução | O despacho que cita interrompe
+c relogio | Suspende | Art. 151 | Moratória e parcelamento; Depósito integral; Recurso administrativo; Liminar ou tutela; Arbitragem, transação aceita e mediação
+c check | Extingue | Art. 156 | Pagamento e compensação; Transação e remissão; Prescrição e decadência; Decisão final favorável
+c nao | Exclui | Art. 175 | Isenção: dispensa o tributo antes; Anistia: perdoa a multa
+t Três tipos de lançamento | Tipo | Quem faz | Exemplo
+- De ofício | Só o fisco | IPTU
+- Por declaração | Contribuinte informa, fisco calcula | ITBI, em muitos Municípios
+- Por homologação | Contribuinte paga antes, fisco confere | Imposto de renda
+! dinheiro | <b>Pagou a mais?</b> São 5 anos para pedir de volta, contados da extinção do crédito (art. 168).
+p Remissão não é anistia | Remissão extingue o crédito já lançado. Anistia exclui a multa.
+p Homologação conta diferente | Com pagamento parcial, os 5 anos contam do fato gerador. Com fraude, do ano seguinte.
+p Depósito precisa ser integral | Depósito de parte do valor não suspende a cobrança.
+r Antes de lançar, decai. // Depois de lançar, prescreve.
+
+= execucao-fiscal-e-divida-ativa | vinho | cofre | Direito Tributário | Execução fiscal | e dívida ativa | Dívida ativa, execução fiscal e defesa do executado
+s Da inscrição à penhora: prazos, defesas e o que não pode ser tomado
+a Tributário: execução fiscal e ações; Tributário: fiscalização e dívida ativa
+f Lei nº 6.830/1980, arts. 2º, 3º, 8º, 16 e 40; Lei nº 8.009/1990, arts. 1º e 3º; CTN, arts. 185-A, 198 e 204, no Planalto; teses do STF e do STJ.
+@ 31/12/2026
+> O caminho
+- Inscrição | Vira dívida ativa
+- Certidão (CDA) | Título que se presume certo
+- Citação | 5 dias para pagar ou garantir
+- Penhora | Bens do devedor
+- Embargos | 30 dias, com garantia
+t Como se defender | Defesa | Quando
+- Exceção de pré-executividade | Erro que o juiz pode ver sem produzir prova. Dispensa garantia
+- Embargos | Defesa completa, depois de garantir
+- Ação anulatória | Antes ou durante a execução
+c predio | Bem de família | Não se penhora | Exceção: tributo do próprio imóvel, como o IPTU. | Lei nº 8.009, art. 3º
+c relogio | Processo parado | 1 ano + 5 anos | Sem achar devedor ou bens, suspende por 1 ano. Depois correm 5. | Prescrição intercorrente, art. 40
+c nao | Valor baixo | Pode ser extinta | O STF admite encerrar a cobrança por falta de interesse. Antes, exige tentar acordo e protesto. | Tema 1.184
+c olho | Dados bancários | Sem ordem judicial | O fisco pode acessar, com processo aberto. Passa a ter dever de sigilo. | LC nº 105
+p Pobre também precisa garantir? | A lei exige garantia, mas o STJ a dispensa de quem prova que não tem bens.
+p A prescrição interrompe no despacho | Basta o juiz mandar citar. Não precisa a citação acontecer.
+p CDA pode ser corrigida | Até a decisão de primeira instância, com novo prazo de defesa.
+r Citação: 5 dias. // Embargos: 30, com garantia.
+
+= imposto-de-renda-e-tributos-da-uniao | verde | grafico | Direito Tributário | Imposto de renda | da pessoa física | Imposto de renda e outros tributos da União
+s Quem ficou livre em 2026, doença grave e valores recebidos de uma vez
+a Tributário: tributos da União e imposto de renda
+f Constituição, arts. 153 e 154; Leis nº 7.713/1988, arts. 6º, XIV, e 12-A, e nº 15.270/2025, arts. 1º a 3º, no Planalto; súmulas do STJ.
+@ 31/12/2026
+# Desde janeiro de 2026, por mês | 3
+- Até R$ 5.000 | Imposto zero
+- De R$ 5.000,01 a R$ 7.350 | Desconto que vai diminuindo
+- Acima de R$ 7.350 | Tabela normal
+c escudo | Doença grave | Aposentadoria isenta | Vale para aposentadoria, reforma e pensão, nas doenças da lista da lei. | Lei nº 7.713, art. 6º, XIV
+c volta | Recebeu atrasados | Conta mês a mês | O imposto usa tabela proporcional aos meses, e não o valor todo de uma vez. | Art. 12-A
+t Doença grave: o que cai | Dúvida | Resposta
+- Quem ainda trabalha tem a isenção? | Não sobre o salário (STF, ADI 6.025)
+- Precisa de sintoma atual? | Não (Súmula 627 do STJ)
+- Precisa de laudo oficial na Justiça? | Não, se houver outra prova (Súmula 598 do STJ)
+t Outros tributos da União | Tributo | Marca
+- ITR | Progressivo. Pequena gleba não paga
+- II, IE, IPI e IOF | O Executivo muda a alíquota, nos limites da lei
+- Grandes fortunas | Previsto, mas nunca criado
+! alvo | <b>Imposto de renda segue três critérios:</b> generalidade, universalidade e progressividade (art. 153, § 2º).
+p Isenção até 5 mil não é faixa da tabela | A lei criou uma redução do imposto que zera a conta.
+p Lucros também entraram | Acima de R$ 50 mil no mês, pagos pela mesma empresa, há retenção de 10%.
+p Imposto residual exige lei complementar | A União pode criar outro, sem repetir base e sem ser cumulativo (art. 154, I).
+r Até 5 mil, zero. // Até 7.350, desconto.
+
+= processo-fiscal-e-transacao | azul | aperto | Direito Tributário | Processo fiscal | e acordo | Processo administrativo fiscal, transação e arbitragem
+s Os prazos novos em dias úteis e as saídas sem briga na Justiça
+a Tributário: processo administrativo fiscal; Tributário: transação e arbitragem
+f Decreto nº 70.235/1972, arts. 15 a 17, 33 e 42; CTN, arts. 171 a 171-C e 208-A a 208-C, com a LC nº 236/2026; Lei nº 13.988/2020, arts. 2º, 11 e 24, no Planalto.
+@ 31/12/2026
+> O processo federal
+- Auto de infração | Fatos, lei e valor
+- Impugnação | 20 dias úteis
+- 1ª instância | Delegacia de julgamento
+- Recurso voluntário | 20 dias úteis
+- 2ª instância | CARF
+c relogio | Impugnou, suspendeu | Sem cobrança até decidir | A defesa no prazo suspende a exigência. | CTN, art. 208-C, I
+c nao | Não contestou, perdeu | Matéria não impugnada | O ponto que a defesa não ataca fica sem discussão. | Decreto nº 70.235, art. 17
+t Três jeitos de resolver | Meio | Quem decide | Como é
+- Transação | As partes, com concessões | Descontos e prazo, na forma da lei
+- Mediação | As partes, com ajuda | O mediador não decide
+- Arbitragem | O árbitro | Sentença vincula como a judicial
+c dinheiro | O que a transação dá | Lei nº 13.988, art. 11 | Desconto em multa, juros e encargos; Prazo maior; Troca de garantia | O tributo principal não entra no desconto
+c pessoa | Pequeno valor | Causas menores | Para pessoa física, microempresa e empresa de pequeno porte. | Art. 24
+p O prazo mudou | Material antigo fala em 30 dias corridos. Hoje são 20 dias úteis.
+p Transação por adesão não se negocia | Quem adere aceita todas as condições do edital.
+p Não é renúncia de receita | O Código diz isso de forma expressa (art. 171-C).
+r Defesa e recurso: // 20 dias úteis.
