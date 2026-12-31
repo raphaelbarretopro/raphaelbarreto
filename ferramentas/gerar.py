@@ -1024,7 +1024,10 @@ def pagina_concursos():
     h = h.replace('property="og:type" content="article"', 'property="og:type" content="website"').replace('>Receber cupons</a>', '>Receber o Radar</a>')
     h = h.replace("/assets/raphael-og.jpg", "/assets/og/concursos.jpg").replace("/assets/og/certificacoes.jpg", "/assets/og/concursos.jpg")
     gratis = "".join(f'<a class="olink" href="/simulado-{c.lower()}/"><b>Simulado {c} grátis</b><span>{len(q)} questões com explicação →</span></a>' for c, q in SIMULADOS_GRATIS.items() if c in ['AZ-900', 'SC-900', 'AI-901', 'PL-900', 'DP-900', 'AB-900'])
-    return h + concursos.CORPO.replace("<!--gratis-->", gratis) + concursos.RODAPE
+    h = h.replace("</head>", "  <style>" + open(os.path.join(SITE, "assets", "avisos.css"), encoding="utf-8").read() + "</style>\n</head>", 1)
+    import resumos as Z
+    numeros, cargos = concursos.partes(editais_concursos, len(Z.RESUMOS))
+    return h + concursos.CORPO.replace("<!--gratis-->", gratis).replace("<!--numeros-->", numeros).replace("<!--cargos-->", cargos) + concursos.RODAPE
 
 # ---------------------------------------------------------------- questões de concurso
 def _moldura_concurso(html):

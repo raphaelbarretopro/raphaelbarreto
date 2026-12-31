@@ -39,7 +39,7 @@ def slide(c, i, n):
               <div><dt>Banca</dt><dd>{e(c['banca'])}</dd></div>
               <div><dt>Exige</dt><dd>{e(c['requisito'])}</dd></div>
             </dl>
-            {f'<a class="btn btn-primary btn-block" href="{c["analise"]}">Ver o edital analisado →</a><a class="rd-of" href="{c["link"]}" target="_blank" rel="noopener">Página oficial ↗</a>' if c.get('analise') else f'<a class="btn btn-primary btn-block" href="{c["link"]}" target="_blank" rel="noopener">Ver página oficial ↗</a>'}
+            {f'<a class="btn btn-primary btn-block" href="{c["analise"]}">Escolher o cargo e estudar →</a><a class="rd-of" href="{c["link"]}" target="_blank" rel="noopener">Página oficial ↗</a>' if c.get('analise') else f'<a class="btn btn-primary btn-block" href="{c["link"]}" target="_blank" rel="noopener">Ver página oficial ↗</a>'}
           </div>
         </article>"""
 
@@ -66,6 +66,18 @@ ESTILO = """<style>
 .cc-nota{margin-top:18px}.cc-nota a{text-decoration:underline;text-underline-offset:3px}
 .tag.cc-aberta{color:#6ee7b7;border-color:rgba(52,211,153,.4)}.tag.cc-fim{color:var(--ink3)}
 .cc-trilha ul{margin:0;padding-left:20px;color:var(--ink2);display:grid;gap:6px;font-size:15px}
+.hm-num{list-style:none;margin:34px auto 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;width:min(860px,100%)}.hm-num li{padding:18px 12px;border-radius:20px;background:linear-gradient(135deg,rgba(79,140,255,.2),rgba(124,92,255,.14));border:1px solid rgba(124,92,255,.45)}
+.hm-num b{display:block;font:700 clamp(32px,5vw,48px)/1 var(--display);font-variant-numeric:tabular-nums}.hm-num span{display:block;margin-top:8px;color:var(--ink2);font-size:14.5px;line-height:1.35}
+.hm-cont{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between;width:min(860px,100%);margin:6px auto 26px;padding:22px;text-align:left;border-radius:22px;background:rgba(52,211,153,.12);border:1px solid rgba(52,211,153,.55)}.hm-cont[hidden]{display:none}
+.hm-cont>div:first-child{flex:1 1 300px}.hm-cont small{color:#6ee7b7;font-weight:600;font-size:14px}.hm-cont .hm-fraco{color:var(--ink2);font-weight:500}.hm-cont b{display:block;font:600 21px/1.3 var(--display);margin:3px 0}.hm-cont p{margin:0;color:var(--ink2)}.hm-acoes{display:flex;flex-wrap:wrap;gap:10px}
+.hm-barra{display:block;height:8px;margin:12px 0 6px;border-radius:6px;background:rgba(255,255,255,.14);overflow:hidden}.hm-barra i{display:block;height:100%;background:#34d399}
+.hm-cg{grid-template-columns:repeat(3,1fr)}.hm-cg .card{display:flex;flex-direction:column;gap:14px}.hm-cg .card h3{margin:0}.hm-cg .cc-dados{margin:0}.hm-cg .hm-pe{margin-top:auto;display:grid;gap:10px}.hm-q{margin:0;padding:14px 16px;border-radius:16px;background:rgba(124,92,255,.18);border:1px solid rgba(124,92,255,.5);line-height:1.35}.hm-q b{display:block;font:700 44px/1 var(--display);font-variant-numeric:tabular-nums;margin-bottom:4px}
+.hm-pronto{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px;align-items:start}.hm-rec{list-style:none;margin:0;padding:0;display:grid;gap:4px}.hm-rec li{display:grid;grid-template-columns:34px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--line)}.hm-rec li:first-child{border-top:0;padding-top:0}
+.hm-rec i{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;font:700 16px var(--display);color:#07080f;background:linear-gradient(135deg,#4f8cff,#a78bfa)}.hm-rec b{display:block;font:600 18px/1.3 var(--display)}.hm-rec p{margin:4px 0 0;color:var(--ink2);font-size:15px}
+.hm-ex{padding:22px;border-radius:24px;background:#10142b;border:1px solid rgba(79,140,255,.55);box-shadow:0 24px 70px rgba(0,0,0,.45)}.hm-ex header{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;margin:0 0 14px}.hm-ex h3{margin:0;font-size:21px}.hm-ex .tag{font-size:12.5px}
+.hm-ex ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}.hm-ex li{padding:14px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid var(--line)}.hm-ex li small{display:block;color:#a9c5ff;font-weight:600;font-size:13.5px}.hm-ex li.ok{opacity:.7}.hm-ex li.ok small{color:#6ee7b7}.hm-ex li b{display:block;margin:3px 0 10px;font-weight:500;line-height:1.45}
+.hm-ex li p{display:flex;flex-wrap:wrap;gap:7px;margin:0}.hm-ex li p span{padding:6px 11px;border-radius:9px;border:1px solid var(--line);font-size:13px;font-weight:600}.hm-ex li p span:first-child{border-color:rgba(79,140,255,.6);background:rgba(79,140,255,.18)}.hm-ex>p{margin:14px 0 0;color:var(--ink2);font-size:14px}
+@media(max-width:980px){.hm-cg,.hm-pronto{grid-template-columns:1fr}}@media(max-width:640px){.hm-num{grid-template-columns:1fr 1fr}}
 @media(max-width:860px){.cc-2,.cc-etapas,.cc-links,.cc-links.cc-4{grid-template-columns:1fr}}
 </style>"""
 
@@ -79,11 +91,15 @@ CORPO = f"""
       <div class="avatar reveal"><img src="/assets/raphael-300.webp" srcset="/assets/raphael-130.webp 130w, /assets/raphael-180.webp 180w, /assets/raphael-300.webp 300w" sizes="(max-width:640px) 102px, 122px" width="300" height="300" alt="Foto de Raphael Barreto" fetchpriority="high"></div>
       <h1>Estude comigo para concursos de <span class="grad">TI</span></h1>
       <p class="lead reveal">Tenho 20+ anos de TI e sou iniciante em concursos. Fui aprovado no DATAPREV sem estudar, só com a experiência de mercado. Agora vou estudar de verdade e mostrar tudo: cronograma, questões, erros e notas.</p>
+      <aside class="hm-cont" id="continue" aria-label="Continue de onde parou" hidden></aside>
       <div class="cta-row reveal">
-        <a class="btn btn-primary magnetic" href="#alerta">Receber o Radar de concursos</a>
+        <a class="btn btn-primary magnetic" href="#cargos">Escolher meu cargo</a>
         <a class="btn btn-ghost magnetic" href="/questoes/">Resolver questões</a>
       </div>
+      <!--numeros-->
     </section>
+
+    <!--cargos-->
 
     <section class="section" id="radar">
       <header class="section-head reveal">
@@ -99,13 +115,15 @@ CORPO = f"""
     <section class="section" id="questoes">
       <header class="section-head reveal">
         <h2>Questões de concurso de TI, grátis</h2>
-        <p>Provas reais da FGV e questões inéditas, todas com explicação. Filtre por banca, concurso, ano e assunto.</p>
+        <p>Provas reais de três bancas e questões inéditas, todas com explicação. Filtre por banca, órgão, ano, disciplina e assunto.</p>
       </header>
-      <div class="cc-links cc-4">
+      <div class="cc-links">
         <a class="olink cc-dia" href="/questoes/?dia=hoje"><b>Questão do dia</b><span>Uma por dia, com explicação →</span></a>
+        <a class="olink" href="/questoes/?orgao=Banco+Central&amp;origem=prova"><b>Provas do Banco Central</b><span>2024, 2013 e 2009, Cebraspe e Cesgranrio →</span></a>
         <a class="olink" href="/questoes/?concurso=DATAPREV+2026"><b>DATAPREV 2026</b><span>Análise de Negócio de TI, FGV →</span></a>
+        <a class="olink" href="/questoes/?origem=inedita"><b>Questões inéditas</b><span>No padrão da FGV, para o Banco Central 2027 →</span></a>
         <a class="olink" href="/questoes/?trilha=info"><b>Informática para concursos</b><span>Segurança, bancos de dados e IA →</span></a>
-        <a class="olink" href="/questoes/?origem=inedita"><b>Questões inéditas</b><span>Com base no edital do Banco Central →</span></a>
+        <a class="olink" href="/questoes/?trilha=geral"><b>Outras matérias</b><span>Português, lógica, direito e gestão →</span></a>
       </div>
       <p class="cc-nota"><a href="/questoes/">Ver todas as questões</a></p>
     </section>
@@ -194,9 +212,68 @@ RODAPE = """
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="/assets/dados.js"></script>
   <script src="/assets/comum.js"></script>
+  <script src="/assets/conta.js"></script>
+  <script src="/assets/avisos.js"></script>
   <script src="/assets/radar.js"></script>
+  <script src="/assets/contagem.js"></script>
+  <script src="/assets/home.js"></script>
 
 <script>document.querySelectorAll("[data-trilha]").forEach(function(a){a.addEventListener("click",function(){document.querySelector('select[name="interesses"]').selectedIndex=a.dataset.trilha==="ti"?0:1})})</script>
 </body>
 </html>
 """
+
+# ---------------------------------------------------------------- partes montadas com os dados dos editais
+# Concurso novo em editais_concursos.CONCURSOS aparece aqui sozinho, com os cargos, os números e os botões.
+def partes(X, n_infograficos):
+    """Números do topo, cargos e recursos, para os marcadores <!--numeros--> e <!--cargos-->."""
+    n = X.CONTAGEM; topicos = ncargos = 0; cards = ""; dados = {}
+    for c in X.CONCURSOS:
+        for k in c["cargos"]:
+            nt = sum(len(d["topicos"]) for d in X.disciplinas(c, k)); topicos += nt; ncargos += 1; u = X.url(c, k); ch = f"{c['slug']}--{k['slug']}"
+            dados[k["id"]] = dict(n=f"{c['nome']}: {k['curto']}", u=u)
+            cards += f"""<article class="card"><div class="card-top"><span class="tag">{e(c['nome'])} · {c['banca']}</span></div>
+          <h3>{e(k['nome'])}</h3>
+          <p class="hm-q" data-cargo="{ch}" data-banca="{c['banca']}"><b data-v>{n['cargos'].get(ch, 0)}</b> questões grátis para este cargo</p>
+          <dl class="cc-dados"><div><dt>Salário inicial</dt><dd>{k['salario']}</dd></div><div><dt>Vagas</dt><dd>{sum(v[1] for v in k['vagas'])}</dd></div><div><dt>Exige</dt><dd>{e(k['escolaridade'])}</dd></div><div><dt>Tópicos do edital</dt><dd>{nt}</dd></div><div><dt>Até a prova*</dt><dd data-prova="{c['prova']}">{_dia(c['prova'])}</dd></div></dl>
+          <div class="hm-pe"><a class="btn btn-primary btn-block" href="{u}#cronograma">Criar meu cronograma</a><a class="btn btn-ghost btn-block" href="{u}">Ver edital e painel</a></div></article>"""
+    numeros = "".join(f'<li {a}><b data-v>{v}</b><span>{r}</span></li>' for v, r, a in ((n["total"], "questões com explicação", "data-total"), (topicos, "tópicos de edital analisados", "data-conta"), (n_infograficos, "infográficos de estudo", "data-conta"), (ncargos, "cargos com painel próprio", "data-conta")))
+    provas = " e ".join(f"{c['nome']}, {_dia(c['prova'])}" for c in X.CONCURSOS)
+    recursos = [("Cronograma do seu tamanho", "Diga quantas horas e quais dias você tem. O site distribui os tópicos até a prova e avisa se não couber."),
+                ("Missão de hoje", "Você abre a página e já sabe o que estudar. Atrasou? Um toque reorganiza o resto."),
+                ("Questões em cada tópico do edital", "Resolva no estilo da banca, veja a explicação e siga direto para o próximo tópico."),
+                (f"{n_infograficos} infográficos", "O assunto em uma tela, com as pegadinhas que a prova costuma usar. Ao lado, a lei ou o documento oficial, quando existe."),
+                ("Revisão que se agenda sozinha", "O que você errou volta em 1, 7 e 30 dias."),
+                ("Painel com nota estimada", "Acertos, erros, ritmo e a comparação com a nota mínima de cada parte da prova."),
+                ("Tudo guardado na sua conta", "Entre com o Google e continue no celular ou no computador.")]
+    cargos = f"""<section class="section" id="cargos">
+      <header class="section-head reveal">
+        <h2>Escolha seu cargo e comece hoje</h2>
+        <p>Cada cargo tem uma página só dele: edital explicado, questões, infográficos, cronograma e painel. Tudo grátis.</p>
+      </header>
+      <div class="cards hm-cg">{cards}</div>
+      <p class="cc-nota">*Data provável da prova: {provas}. As questões somam provas reais e inéditas criadas para este site.</p>
+      <script type="application/json" id="cargosDados">{_json(dados)}</script>
+    </section>
+
+    <section class="section" id="recursos">
+      <header class="section-head reveal">
+        <h2>Chega de perder tempo decidindo o que estudar</h2>
+        <p>Veja o que espera por você na página do seu cargo.</p>
+      </header>
+      <div class="hm-pronto">
+        <ol class="hm-rec">{"".join(f'<li><i>{i}</i><div><b>{e(a)}</b><p>{e(b)}</p></div></li>' for i, (a, b) in enumerate(recursos, 1))}</ol>
+        <aside class="hm-ex" aria-label="Exemplo de missão do dia"><header><h3>Missão de hoje</h3><span class="tag">Exemplo</span></header>
+          <ol><li class="ok"><small>✓ Feito · Língua Portuguesa</small><b>Interpretação de textos</b><p><span>Rever questões</span><span>Infográfico</span></p></li>
+            <li><small>Estudar · 35 min · Segurança de redes</small><b>Segmentação de redes e Zero Trust</b><p><span>Resolver questões</span><span>Infográfico</span><span>Ler na fonte</span></p></li>
+            <li><small>Revisar · Legislação e Ética</small><b>Conflito de interesses</b><p><span>Resolver questões</span><span>Infográfico</span><span>Ler na fonte</span></p></li></ol>
+          <p>A sua sai das horas que você tem e do peso de cada matéria na prova.</p>
+          <a class="btn btn-primary btn-block" href="#cargos" style="margin-top:16px">Montar a minha</a></aside>
+      </div>
+    </section>
+"""
+    return f'<ul class="hm-num reveal">{numeros}</ul>', cargos
+
+def _json(d):
+    import json
+    return json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

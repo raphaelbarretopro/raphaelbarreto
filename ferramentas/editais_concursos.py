@@ -166,6 +166,9 @@ CONCURSOS = [BCB]
 EM_PREPARO = [dict(nome="ANPD", texto="Especialista em Regulação, com 5 vagas para TI. Inscrições até 25/01/2027.", link="https://www.cebraspe.org.br/concursos/anpd_26")]
 GERAIS_TEC = 4   # no Técnico, as quatro primeiras disciplinas são de conhecimentos gerais
 
+# Totais de questões, gravados por gera_carga.py (pasta privada). A página corrige com o número do momento
+CONTAGEM = json.load(open(os.path.join(AQUI, "contagem.json"), encoding="utf-8")) if os.path.exists(os.path.join(AQUI, "contagem.json")) else dict(total=0, reais=0, ineditas=0, cargos={})
+
 def _id(disciplina, t): return hashlib.md5((disciplina + "|" + t["p"] + "|" + t["t"]).encode()).hexdigest()[:8]
 
 def disciplinas(c, cargo):
@@ -331,7 +334,7 @@ def corpo_concurso(c):
         n = sum(len(d["topicos"]) for d in disciplinas(c, k)); v = sum(x[1] for x in k["vagas"])
         info = "Área de TI" if k["tipo"] == "ti" else "Tem informática na prova"
         cards += f"""<article class="card"><div class="card-top"><span class="tag">{info}</span></div><h3>{e(k['nome'])}</h3><p class="desc">{e(k['resumo'])}</p>
-          <dl class="cc-dados"><div><dt>Vagas</dt><dd>{v}</dd></div><div><dt>Salário inicial</dt><dd>{k['salario']}</dd></div><div><dt>Exige</dt><dd>{e(k['escolaridade'])}</dd></div><div><dt>Tópicos no edital</dt><dd>{n}</dd></div></dl><p class="ed-qtd" data-cargo="{c['slug']}--{k['slug']}" data-banca="{c['banca']}" hidden><b>0</b> questões para treinar</p>
+          <dl class="cc-dados"><div><dt>Vagas</dt><dd>{v}</dd></div><div><dt>Salário inicial</dt><dd>{k['salario']}</dd></div><div><dt>Exige</dt><dd>{e(k['escolaridade'])}</dd></div><div><dt>Tópicos no edital</dt><dd>{n}</dd></div></dl><p class="ed-qtd" data-cargo="{c['slug']}--{k['slug']}" data-banca="{c['banca']}"><b data-v>{CONTAGEM["cargos"].get(c["slug"] + "--" + k["slug"], 0)}</b> questões para treinar</p>
           <a class="btn btn-primary" href="{url(c, k)}">Ver análise e estudar →</a></article>"""
     return f"""
   <main id="topo">

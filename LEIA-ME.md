@@ -199,9 +199,11 @@ Ligado em 31/12/2026. Projeto `raphael-barreto-site` no Google Cloud (conta Gmai
 | `site/assets/avisos.js` e `avisos.css` | Janelas de login e de Instagram com contatos. Login: depois da 1ª resposta, uma vez por dia. Instagram: na 5ª resposta e depois a cada 15 |
 | `site/assets/cronograma.js` | Cálculo e tela do cronograma. A Missão de hoje (`edital.js`) segue o que ele marca para o dia |
 | `site/assets/editais/*.json` | Tópicos na ordem do edital, gerados por `gerar.py`. É o que leva de um tópico ao próximo em `/questoes/` |
-| `site/assets/contagem.js` | Contador de questões nos cartões da página do concurso |
+| `site/assets/contagem.js` | Contador de questões na página inicial e nos cartões da página do concurso |
+| `ferramentas/contagem.json` | Totais escritos na página, só números. `gera_carga.py` (pasta privada) atualiza; depois rode `gerar.py` e publique |
+| `site/assets/home.js` | "Continue de onde parou" e dias até a prova na página inicial |
 
-Concurso novo precisa de `orgao` e `bancas_antes`, e cada cargo, de `antes` (nome do cargo nas provas antigas), em `ferramentas/editais_concursos.py`.
+Concurso novo entra sozinho na página inicial (cartões, números e botões). Ele precisa de `orgao` e `bancas_antes`, e cada cargo, de `antes` (nome do cargo nas provas antigas), em `ferramentas/editais_concursos.py`.
 
 ### Convite do Instagram e avisos de concursos
 - O convite aparece a cada 15 respostas (`CADA`, em `site/assets/questoes.js`) e ao concluir um bloco. Nunca bloqueia questões.
