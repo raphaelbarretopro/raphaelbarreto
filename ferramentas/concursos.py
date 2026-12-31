@@ -23,8 +23,8 @@ RADAR = [
                  ("Objetivas", "o resultado final das provas objetivas", "2027-05-19"), ("Discursiva", "o resultado provisório da discursiva", "2027-07-12"), ("Classificação", "a classificação final", None)]),
 ]
 
-TITULO = "Concursos de TI e informática para provas: estude comigo"
-DESC = "Radar de concursos de TI, método de estudo gratuito e informática para provas. Raphael Barreto, 20+ anos de TI e iniciante em concursos, estuda junto com você."
+TITULO = "Concursos de TI e informática: questões e edital explicado"
+DESC = "Estude de graça para concursos de TI e informática: edital explicado, mais de 3 mil questões comentadas, infográficos e um plano para cada dia."
 
 def _dia(iso): a, m, d = iso[:10].split("-"); return f"{d}/{m}/{a}"
 
@@ -109,11 +109,11 @@ CORPO = f"""
   <main id="topo">
     <section class="hero">
       <div class="avatar reveal"><img src="/assets/raphael-300.webp" srcset="/assets/raphael-130.webp 130w, /assets/raphael-180.webp 180w, /assets/raphael-300.webp 300w" sizes="(max-width:640px) 102px, 122px" width="300" height="300" alt="Foto de Raphael Barreto" fetchpriority="high"></div>
-      <h1>Estude comigo para concursos de <span class="grad">TI</span></h1>
-      <p class="lead reveal">Tenho 20+ anos de TI e sou iniciante em concursos. Fui aprovado no DATAPREV sem estudar, só com a experiência de mercado. Agora vou estudar de verdade e mostrar tudo: cronograma, questões, erros e notas.</p>
+      <h1>Vamos estudar para <span class="grad">concursos de TI e Informática</span>?</h1>
+      <p class="lead reveal">Trabalho com TI há mais de 20 anos e criei esta plataforma para organizar os meus próprios estudos. Agora ela é sua também: edital explicado, questões comentadas e infográficos, de graça.</p>
       <aside class="hm-cont" id="continue" aria-label="Continue de onde parou" hidden></aside>
       <div class="cta-row reveal">
-        <a class="btn btn-primary magnetic" href="#cargos">Escolher meu cargo</a>
+        <a class="btn btn-primary magnetic" href="#cargos">Escolher meu concurso</a>
         <a class="btn btn-ghost magnetic" href="/questoes/">Resolver questões</a>
       </div>
       <!--numeros-->
