@@ -285,7 +285,7 @@ def corpo_cargo(c, cargo):
         pmax = max(p for _, p in cargo["partes"])
         pontos = "".join(f'<li><span>{e(n)}</span><span class="ed-barra" aria-hidden="true"><i style="width:{p / pmax * 100:.0f}%"></i></span><b>{num(p)} pts</b></li>' for n, p in cargo["partes"])
     onde = cargo["onde"] if itens else f"A nota final soma {cargo['total']} pontos: prova objetiva ({num(objetiva)}), {cargo['extra'][0].lower() + cargo['extra'][1:]}. Nas {nq} questões objetivas, os pontos se dividem assim:"
-    ant = f"""<li><b data-na>…</b><strong>Provas anteriores deste cargo</strong><span>Questões reais de {e(cargo['antes'])} do {e(c['nome'])}, feitas por outras bancas: {e(c['bancas_antes'])}.</span><a href="/questoes/?edital={c['slug']}/{cargo['slug']}&amp;orgao={c['orgao'].replace(' ', '+')}&amp;origem=prova">Resolver →</a></li>""" if cargo["antes"] else f"""<li><b data-na>…</b><strong>Provas anteriores deste cargo</strong><span>{e(c['sem_antes'])}</span></li>"""
+    ant = f"""<li><b data-na>…</b><strong>Provas anteriores deste cargo</strong><span>Questões reais de {e(cargo['antes'])} {c.get('de', 'do')} {e(c['nome'])}, {"feitas pela mesma banca desta prova" if c['bancas_antes'] == c['banca'] else "feitas por outras bancas: " + e(c['bancas_antes'])}.</span><a href="/questoes/?edital={c['slug']}/{cargo['slug']}&amp;orgao={c['orgao'].replace(' ', '+')}&amp;origem=prova">Resolver →</a></li>""" if cargo["antes"] else f"""<li><b data-na>…</b><strong>Provas anteriores deste cargo</strong><span>{e(c['sem_antes'])}</span></li>"""
     pendente = bool(cargo.get("preparo"))
     outros = "".join(f'<a class="olink" href="{url(c, k)}"><b>{e(k["nome"])}</b><span>Ver a análise →</span></a>' for k in c["cargos"] if k is not cargo)
     return f"""
