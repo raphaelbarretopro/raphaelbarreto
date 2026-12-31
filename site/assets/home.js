@@ -3,7 +3,7 @@
   "use strict";
   const { $, $$, esc, track } = window.RB, ler = (k) => { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch (e) { return {}; } };
   const hoje = new Date().toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" }), pl = (n, a, b) => `${n} ${n === 1 ? a : b}`;
-  $$("[data-prova]").forEach(x => { const d = Math.round((Date.parse(x.dataset.prova + "T12:00:00Z") - Date.parse(hoje + "T12:00:00Z")) / 864e5); if (d > 0) x.textContent = pl(d, "dia", "dias"); });
+  $$("[data-prova]").forEach(x => { const d = Math.round((Date.parse(x.dataset.prova + "T12:00:00Z") - Date.parse(hoje + "T12:00:00Z")) / 864e5); if (d > 0) x.textContent = pl(d, "dia", "dias"); else x.textContent = d ? "prova já realizada" : "é hoje"; });
   const cx = $("#continue"), dados = $("#cargosDados"); if (!cx || !dados) return;
   const E = ler("rb_edital"), Q = ler("rb_questoes"), C = JSON.parse(dados.textContent), t = E.t || {}, usados = Object.keys(C).filter(id => (E.c || {})[id] || (E.m || {})[id]);
   const rev = Object.values(Q).filter(f => f && f.et && f.px <= hoje).length;

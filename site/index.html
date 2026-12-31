@@ -910,7 +910,10 @@ if(/^([a-z]{2,3}-[a-z]?\d{2,3}|cupons|quiz|microsoft|aws|guia50|depoimentos|obri
 .offer .rd-orgao{font-size:clamp(42px,6.4vw,72px);line-height:1.05;margin:18px 0 10px;padding-bottom:.06em}
 .rd-cargo{font:600 clamp(20px,2.6vw,27px)/1.25 var(--display);margin:0 0 10px}.rd-vagas{color:var(--ink2);margin:0 0 14px}
 .offer .price small{color:var(--ink2);font-size:14px}.offer .price{flex-wrap:wrap}
-.offer .cc-dados{margin:0 0 18px}.rd-of{display:block;margin-top:10px;text-align:center;font-size:14px;color:var(--ink2);text-decoration:underline;text-underline-offset:3px}.rd-falta{margin:0 0 10px;text-align:center;color:var(--ink2);font-size:14.5px}.countdown[hidden],.rd-falta[hidden]{display:none}
+.offer .cc-dados{margin:0 0 18px}.rd-of{display:block;margin-top:10px;text-align:center;font-size:14px;color:var(--ink2);text-decoration:underline;text-underline-offset:3px}.rd-falta{margin:0 0 10px;text-align:center;color:var(--ink2);font-size:14.5px}.countdown[hidden],.rd-falta[hidden],.rd-aviso[hidden],.offer .btn[hidden]{display:none}
+.rd-aviso{margin:0 0 14px;padding:16px;border-radius:16px;text-align:center;line-height:1.5;background:rgba(79,140,255,.14);border:1px solid rgba(79,140,255,.5)}.rd-aviso b{display:block;font:600 20px/1.3 var(--display);margin-bottom:4px}
+.rd-etapas{list-style:none;margin:14px 0 8px;padding:0;display:flex;gap:4px}.rd-etapas li{flex:1 1 0;height:7px;border-radius:4px;background:rgba(255,255,255,.14)}.rd-etapas span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.rd-etapas .foi{background:#34d399}.rd-etapas .agora{background:linear-gradient(90deg,#4f8cff,#a78bfa)}.rd-passo{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 14px;margin:0 0 16px;font-size:14px;color:var(--ink2)}.rd-passo b{color:var(--ink)}
 .badge-hot.rd-aberta{color:#6ee7b7;background:rgba(52,211,153,.14);border-color:rgba(52,211,153,.45)}.badge-hot.rd-aberta i{background:#34d399;animation-name:rdv}
 .badge-hot.rd-breve{color:#a9c5ff;background:rgba(79,140,255,.14);border-color:rgba(79,140,255,.45)}.badge-hot.rd-breve i{background:#4f8cff;animation-name:rda}
 .badge-hot.rd-fim{color:var(--ink3);background:none;border-color:var(--line)}.badge-hot.rd-fim i{background:var(--ink3);animation:none}
@@ -1030,7 +1033,7 @@ if(/^([a-z]{2,3}-[a-z]?\d{2,3}|cupons|quiz|microsoft|aws|guia50|depoimentos|obri
         <p>Concursos com vagas ligadas a TI. Os dados vêm dos editais.</p>
       </header>
       <div class="offers" id="radarSlides"><div class="offers-track" tabindex="0" role="region" aria-label="Concursos no Radar">
-        <article class="offer" aria-label="1 de 2: Banco Central" data-abre="2027-01-04T16:00:00-03:00" data-fecha="2027-02-04T18:00:00-03:00">
+        <article class="offer" aria-label="1 de 2: Banco Central" data-abre="2027-01-04T16:00:00-03:00" data-fecha="2027-02-04T18:00:00-03:00" data-etapas="[[&quot;Prova&quot;,&quot;a prova&quot;,&quot;2027-04-11T08:00:00-03:00&quot;],[&quot;Gabarito&quot;,&quot;o gabarito preliminar&quot;,null],[&quot;Classificação&quot;,&quot;a classificação final&quot;,null]]">
           <div>
             <span class="badge-hot" data-estado><i></i><span>Inscrições de 04/01/2027 a 04/02/2027</span></span>
             <h3 class="code-big rd-orgao">Banco Central</h3>
@@ -1041,15 +1044,18 @@ if(/^([a-z]{2,3}-[a-z]?\d{2,3}|cupons|quiz|microsoft|aws|guia50|depoimentos|obri
           <div class="offer-side">
             <p class="rd-falta" data-falta hidden></p>
             <div class="countdown" role="timer" hidden><div><b data-u="d">0</b><small>dias</small></div><div><b data-u="h">0</b><small>horas</small></div><div><b data-u="m">0</b><small>min</small></div><div><b data-u="s">0</b><small>seg</small></div></div>
+            <p class="rd-aviso" data-aviso hidden></p>
+            <ol class="rd-etapas" aria-label="Etapas do concurso"><li data-n="Inscrições" data-q="04/02"><span>Inscrições: 04/02/2027</span></li><li data-n="Prova" data-q="11/04"><span>Prova: 11/04/2027</span></li><li data-n="Gabarito" data-q="a divulgar"><span>Gabarito: data a divulgar</span></li><li data-n="Classificação" data-q="a divulgar"><span>Classificação: data a divulgar</span></li></ol><p class="rd-passo" data-passo></p>
             <dl class="cc-dados">
               <div><dt>Inscrições</dt><dd>04/01/2027 a 04/02/2027</dd></div>
               <div><dt>Prova (data provável)</dt><dd>11/04/2027</dd></div>
               <div><dt>Banca</dt><dd>FGV</dd></div>
               <div><dt>Exige</dt><dd>Nível superior em qualquer área</dd></div>
             </dl>
-            <a class="btn btn-primary btn-block" href="/concursos/banco-central/">Escolher o cargo e estudar →</a><a class="rd-of" href="https://conhecimento.fgv.br/concursos/bcb26" target="_blank" rel="noopener">Página oficial ↗</a>
+            <a class="btn btn-primary btn-block" data-revisar href="/concursos/banco-central/" hidden>Revisar as questões →</a>
+            <a class="btn btn-primary btn-block" data-normal href="/concursos/banco-central/">Escolher o cargo e estudar →</a><a class="rd-of" href="https://conhecimento.fgv.br/concursos/bcb26" target="_blank" rel="noopener">Página oficial ↗</a>
           </div>
-        </article><article class="offer" aria-label="2 de 2: ANPD" data-abre="2026-12-28T10:00:00-03:00" data-fecha="2027-01-25T18:00:00-03:00">
+        </article><article class="offer" aria-label="2 de 2: ANPD" data-abre="2026-12-28T10:00:00-03:00" data-fecha="2027-01-25T18:00:00-03:00" data-etapas="[[&quot;Prova&quot;,&quot;a prova&quot;,&quot;2027-04-18&quot;],[&quot;Gabarito&quot;,&quot;a consulta ao gabarito preliminar&quot;,&quot;2027-04-20T19:00:00-03:00&quot;],[&quot;Gabarito geral&quot;,&quot;a divulgação geral dos gabaritos&quot;,&quot;2027-04-23&quot;],[&quot;Objetivas&quot;,&quot;o resultado final das provas objetivas&quot;,&quot;2027-05-19&quot;],[&quot;Discursiva&quot;,&quot;o resultado provisório da discursiva&quot;,&quot;2027-07-12&quot;],[&quot;Classificação&quot;,&quot;a classificação final&quot;,null]]">
           <div>
             <span class="badge-hot" data-estado><i></i><span>Inscrições de 28/12/2026 a 25/01/2027</span></span>
             <h3 class="code-big rd-orgao">ANPD</h3>
@@ -1060,13 +1066,16 @@ if(/^([a-z]{2,3}-[a-z]?\d{2,3}|cupons|quiz|microsoft|aws|guia50|depoimentos|obri
           <div class="offer-side">
             <p class="rd-falta" data-falta hidden></p>
             <div class="countdown" role="timer" hidden><div><b data-u="d">0</b><small>dias</small></div><div><b data-u="h">0</b><small>horas</small></div><div><b data-u="m">0</b><small>min</small></div><div><b data-u="s">0</b><small>seg</small></div></div>
+            <p class="rd-aviso" data-aviso hidden></p>
+            <ol class="rd-etapas" aria-label="Etapas do concurso"><li data-n="Inscrições" data-q="25/01"><span>Inscrições: 25/01/2027</span></li><li data-n="Prova" data-q="18/04"><span>Prova: 18/04/2027</span></li><li data-n="Gabarito" data-q="20/04"><span>Gabarito: 20/04/2027</span></li><li data-n="Gabarito geral" data-q="23/04"><span>Gabarito geral: 23/04/2027</span></li><li data-n="Objetivas" data-q="19/05"><span>Objetivas: 19/05/2027</span></li><li data-n="Discursiva" data-q="12/07"><span>Discursiva: 12/07/2027</span></li><li data-n="Classificação" data-q="a divulgar"><span>Classificação: data a divulgar</span></li></ol><p class="rd-passo" data-passo></p>
             <dl class="cc-dados">
               <div><dt>Inscrições</dt><dd>28/12/2026 a 25/01/2027</dd></div>
               <div><dt>Prova (data provável)</dt><dd>18/04/2027</dd></div>
               <div><dt>Banca</dt><dd>Cebraspe</dd></div>
               <div><dt>Exige</dt><dd>Graduação na área de Computação</dd></div>
             </dl>
-            <a class="btn btn-primary btn-block" href="https://www.cebraspe.org.br/concursos/anpd_26" target="_blank" rel="noopener">Ver página oficial ↗</a>
+            <a class="btn btn-primary btn-block" data-revisar href="/questoes/" hidden>Revisar as questões →</a>
+            <a class="btn btn-primary btn-block" data-normal href="https://www.cebraspe.org.br/concursos/anpd_26" target="_blank" rel="noopener">Ver página oficial ↗</a>
           </div>
         </article>
       </div></div>

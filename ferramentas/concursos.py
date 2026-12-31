@@ -3,16 +3,24 @@ from html import escape as e
 
 RADAR_ATUALIZADO = "2026-12-30"
 
-# abre/fecha: data e hora de Brasília. O slide mostra sozinho a contagem e o estado; os encerrados vão para o fim.
+# abre/fecha: data e hora de Brasília. O slide mostra sozinho a contagem e o estado e passa para a etapa seguinte quando uma termina:
+# abrir inscrições > encerrar inscrições > prova > cada item de etapas > texto final, com o convite para revisar as questões.
+# etapas: (nome curto, frase depois de "Falta para", data). Data com hora conta até a hora; só com o dia, até a meia-noite, e no dia mostra "É hoje".
+# Etapa sem data no edital: use None. O slide avisa que não há data e aponta a página oficial. Saiu a data? Troque aqui, atualize RADAR_ATUALIZADO e publique.
 RADAR = [
     dict(orgao="Banco Central", cargo="Auditor", banca="FGV", salario="R$ 20.000,00",
          abre="2027-01-04T16:00:00-03:00", fecha="2027-02-04T18:00:00-03:00", prova="11/04/2027",
          vagas="Inteligência de Dados: 38 vagas (26 em Brasília, 7 em São Paulo e 5 no Rio). Segurança Cibernética: 15 vagas em Brasília.",
-         requisito="Nível superior em qualquer área", link="https://conhecimento.fgv.br/concursos/bcb26", analise="/concursos/banco-central/"),
+         requisito="Nível superior em qualquer área", link="https://conhecimento.fgv.br/concursos/bcb26", analise="/concursos/banco-central/",
+         # Editais 01 e 02/2026: só a prova tem data. O resto sai na página da FGV
+         etapas=[("Prova", "a prova", "2027-04-11T08:00:00-03:00"), ("Gabarito", "o gabarito preliminar", None), ("Classificação", "a classificação final", None)]),
     dict(orgao="ANPD", cargo="Especialista em Regulação, formação em TI", banca="Cebraspe", salario="R$ 17.726,42",
          abre="2026-12-28T10:00:00-03:00", fecha="2027-01-25T18:00:00-03:00", prova="18/04/2027",
          vagas="5 vagas imediatas para TI, com lotação em Brasília.",
-         requisito="Graduação na área de Computação", link="https://www.cebraspe.org.br/concursos/anpd_26"),
+         requisito="Graduação na área de Computação", link="https://www.cebraspe.org.br/concursos/anpd_26",
+         # Edital nº 1, Anexo I (cronograma previsto)
+         etapas=[("Prova", "a prova", "2027-04-18"), ("Gabarito", "a consulta ao gabarito preliminar", "2027-04-20T19:00:00-03:00"), ("Gabarito geral", "a divulgação geral dos gabaritos", "2027-04-23"),
+                 ("Objetivas", "o resultado final das provas objetivas", "2027-05-19"), ("Discursiva", "o resultado provisório da discursiva", "2027-07-12"), ("Classificação", "a classificação final", None)]),
 ]
 
 TITULO = "Concursos de TI e informática para provas: estude comigo"
@@ -20,9 +28,15 @@ DESC = "Radar de concursos de TI, método de estudo gratuito e informática para
 
 def _dia(iso): a, m, d = iso[:10].split("-"); return f"{d}/{m}/{a}"
 
+def _json(d):
+    import json
+    return json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+
 def slide(c, i, n):
     """Um slide do Radar, no mesmo formato dos cupons (classes offers-track e offer). O radar.js cuida da contagem e da troca."""
-    return f"""<article class="offer" aria-label="{i} de {n}: {e(c['orgao'])}" data-abre="{c['abre']}" data-fecha="{c['fecha']}">
+    etapas = [("Inscrições", "", c["fecha"])] + c["etapas"]
+    passos = "".join(f'<li data-n="{e(a)}" data-q="{_dia(d)[:5] if d else "a divulgar"}"><span>{e(a)}: {_dia(d) if d else "data a divulgar"}</span></li>' for j, (a, _, d) in enumerate(etapas))
+    return f"""<article class="offer" aria-label="{i} de {n}: {e(c['orgao'])}" data-abre="{c['abre']}" data-fecha="{c['fecha']}" data-etapas="{e(_json([[a, b, d] for a, b, d in c['etapas']]))}">
           <div>
             <span class="badge-hot" data-estado><i></i><span>Inscrições de {_dia(c['abre'])} a {_dia(c['fecha'])}</span></span>
             <h3 class="code-big rd-orgao">{e(c['orgao'])}</h3>
@@ -33,13 +47,16 @@ def slide(c, i, n):
           <div class="offer-side">
             <p class="rd-falta" data-falta hidden></p>
             <div class="countdown" role="timer" hidden><div><b data-u="d">0</b><small>dias</small></div><div><b data-u="h">0</b><small>horas</small></div><div><b data-u="m">0</b><small>min</small></div><div><b data-u="s">0</b><small>seg</small></div></div>
+            <p class="rd-aviso" data-aviso hidden></p>
+            <ol class="rd-etapas" aria-label="Etapas do concurso">{passos}</ol><p class="rd-passo" data-passo></p>
             <dl class="cc-dados">
               <div><dt>Inscrições</dt><dd>{_dia(c['abre'])} a {_dia(c['fecha'])}</dd></div>
               <div><dt>Prova (data provável)</dt><dd>{e(c['prova'])}</dd></div>
               <div><dt>Banca</dt><dd>{e(c['banca'])}</dd></div>
               <div><dt>Exige</dt><dd>{e(c['requisito'])}</dd></div>
             </dl>
-            {f'<a class="btn btn-primary btn-block" href="{c["analise"]}">Escolher o cargo e estudar →</a><a class="rd-of" href="{c["link"]}" target="_blank" rel="noopener">Página oficial ↗</a>' if c.get('analise') else f'<a class="btn btn-primary btn-block" href="{c["link"]}" target="_blank" rel="noopener">Ver página oficial ↗</a>'}
+            <a class="btn btn-primary btn-block" data-revisar href="{c.get('analise') or '/questoes/'}" hidden>Revisar as questões →</a>
+            {f'<a class="btn btn-primary btn-block" data-normal href="{c["analise"]}">Escolher o cargo e estudar →</a><a class="rd-of" href="{c["link"]}" target="_blank" rel="noopener">Página oficial ↗</a>' if c.get('analise') else f'<a class="btn btn-primary btn-block" data-normal href="{c["link"]}" target="_blank" rel="noopener">Ver página oficial ↗</a>'}
           </div>
         </article>"""
 
@@ -51,7 +68,10 @@ ESTILO = """<style>
 .offer .rd-orgao{font-size:clamp(42px,6.4vw,72px);line-height:1.05;margin:18px 0 10px;padding-bottom:.06em}
 .rd-cargo{font:600 clamp(20px,2.6vw,27px)/1.25 var(--display);margin:0 0 10px}.rd-vagas{color:var(--ink2);margin:0 0 14px}
 .offer .price small{color:var(--ink2);font-size:14px}.offer .price{flex-wrap:wrap}
-.offer .cc-dados{margin:0 0 18px}.rd-of{display:block;margin-top:10px;text-align:center;font-size:14px;color:var(--ink2);text-decoration:underline;text-underline-offset:3px}.rd-falta{margin:0 0 10px;text-align:center;color:var(--ink2);font-size:14.5px}.countdown[hidden],.rd-falta[hidden]{display:none}
+.offer .cc-dados{margin:0 0 18px}.rd-of{display:block;margin-top:10px;text-align:center;font-size:14px;color:var(--ink2);text-decoration:underline;text-underline-offset:3px}.rd-falta{margin:0 0 10px;text-align:center;color:var(--ink2);font-size:14.5px}.countdown[hidden],.rd-falta[hidden],.rd-aviso[hidden],.offer .btn[hidden]{display:none}
+.rd-aviso{margin:0 0 14px;padding:16px;border-radius:16px;text-align:center;line-height:1.5;background:rgba(79,140,255,.14);border:1px solid rgba(79,140,255,.5)}.rd-aviso b{display:block;font:600 20px/1.3 var(--display);margin-bottom:4px}
+.rd-etapas{list-style:none;margin:14px 0 8px;padding:0;display:flex;gap:4px}.rd-etapas li{flex:1 1 0;height:7px;border-radius:4px;background:rgba(255,255,255,.14)}.rd-etapas span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.rd-etapas .foi{background:#34d399}.rd-etapas .agora{background:linear-gradient(90deg,#4f8cff,#a78bfa)}.rd-passo{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 14px;margin:0 0 16px;font-size:14px;color:var(--ink2)}.rd-passo b{color:var(--ink)}
 .badge-hot.rd-aberta{color:#6ee7b7;background:rgba(52,211,153,.14);border-color:rgba(52,211,153,.45)}.badge-hot.rd-aberta i{background:#34d399;animation-name:rdv}
 .badge-hot.rd-breve{color:#a9c5ff;background:rgba(79,140,255,.14);border-color:rgba(79,140,255,.45)}.badge-hot.rd-breve i{background:#4f8cff;animation-name:rda}
 .badge-hot.rd-fim{color:var(--ink3);background:none;border-color:var(--line)}.badge-hot.rd-fim i{background:var(--ink3);animation:none}
@@ -273,7 +293,3 @@ def partes(X, n_infograficos):
     </section>
 """
     return f'<ul class="hm-num reveal">{numeros}</ul>', cargos
-
-def _json(d):
-    import json
-    return json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

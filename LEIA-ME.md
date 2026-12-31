@@ -200,6 +200,7 @@ Ligado em 31/12/2026. Projeto `raphael-barreto-site` no Google Cloud (conta Gmai
 | `site/assets/cronograma.js` | Cálculo e tela do cronograma. A Missão de hoje (`edital.js`) segue o que ele marca para o dia |
 | `site/assets/editais/*.json` | Tópicos na ordem do edital, gerados por `gerar.py`. É o que leva de um tópico ao próximo em `/questoes/` |
 | `site/assets/contagem.js` | Contador de questões na página inicial e nos cartões da página do concurso |
+| `site/assets/radar.js` | Contador do Radar: abertura, fim das inscrições, prova, gabarito, resultados e texto final. As datas ficam em `RADAR` > `etapas`, em `ferramentas/concursos.py`; etapa sem data usa `None` |
 | `ferramentas/contagem.json` | Totais escritos na página, só números. `gera_carga.py` (pasta privada) atualiza; depois rode `gerar.py` e publique |
 | `site/assets/home.js` | "Continue de onde parou" e dias até a prova na página inicial |
 
