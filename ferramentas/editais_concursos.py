@@ -2,6 +2,7 @@
 O conteúdo programático é o texto oficial, em ferramentas/editais/<arquivo>.json. A análise (textos abaixo) é nossa.
 Para um concurso novo: gere o JSON a partir do PDF oficial, preencha um dicionário como BCB e inclua em CONCURSOS."""
 import hashlib, json, os
+from urllib.parse import urlencode
 from html import escape as e
 
 from temas import BANCAS, assuntos_do_topico
@@ -119,7 +120,18 @@ AUD = dict(edital="Edital nº 01/2026", pdf=PDF + "edital-auditor_bcn-2026.pdf",
 BCB = dict(
  slug="banco-central", nome="Banco Central", curto="Bacen", banca="FGV", arquivo="banco_central.json", oficial=OFICIAL, publicado="28/12/2026", conferido="30/12/2026",
  abre="2027-01-04T16:00:00-03:00", fecha="2027-02-04T18:00:00-03:00", prova="2027-04-11", prova_txt="11/04/2027 (data provável)",
- datas=[("04/01/2027, 16h", "Abrem as inscrições e os pedidos de isenção"), ("06/01/2027, 18h", "Termina o prazo para pedir isenção da taxa. São só três dias"), ("04/02/2027, 18h", "Encerram as inscrições"), ("05/02/2027", "Último dia para pagar a taxa (GRU)"), ("05/04/2027", "Divulgação dos locais de prova, a partir deste dia"), ("11/04/2027", "Prova objetiva e discursiva, no mesmo dia")],
+ # Datas: quando e texto (página); titulo, ini, fim e nota (Google Agenda). Prazo com hora vira evento que TERMINA na hora limite; só com dia vira dia inteiro.
+ # Horas de Brasília. cargos=[ids] quando a data não vale para todos. Conferir no edital e atualizar a cada retificação.
+ datas=[
+  dict(quando="04/01/2027, 16h", texto="Abrem as inscrições e os pedidos de isenção", titulo="Abertura das inscrições e da isenção", ini="2027-01-04T16:00", fim="2027-01-04T17:00", nota="As inscrições abrem às 16h e vão até 04/02/2027, às 18h. O pedido de isenção da taxa também abre às 16h, mas termina em 06/01/2027, às 18h."),
+  dict(quando="06/01/2027, 18h", texto="Termina o prazo para pedir isenção da taxa. São só três dias", titulo="Último dia para pedir isenção da taxa (até 18h)", ini="2027-01-06T17:00", fim="2027-01-06T18:00", nota="O pedido de isenção termina às 18h. Vale para inscritos no CadÚnico com renda de até meio salário mínimo por pessoa e para doadores de medula óssea (item 5.1). Separe os documentos antes."),
+  dict(quando="04/02/2027, 18h", texto="Encerram as inscrições", titulo="Último dia de inscrição (até 18h)", ini="2027-02-04T17:00", fim="2027-02-04T18:00", nota="As inscrições encerram às 18h. Evite deixar para a última hora. Depois de se inscrever, gere a GRU: ela vence em 05/02/2027."),
+  dict(quando="05/02/2027", texto="Último dia para pagar a taxa (GRU)", titulo="Último dia para pagar a taxa (GRU)", ini="2027-02-05", fim="2027-02-06", nota="Taxa: R$ 100,00 para Auditor e R$ 70,00 para Técnico. Pague dentro do horário do seu banco. Pagamento depois deste dia não vale."),
+  dict(quando="05/04/2027", texto="Divulgação dos locais de prova, a partir deste dia", titulo="Consultar o local de prova", ini="2027-04-05", fim="2027-04-06", nota="Os locais saem a partir deste dia, no site da FGV. Consulte o endereço e planeje o caminho."),
+  dict(quando="11/04/2027, 8h às 13h", texto="Prova objetiva de Auditor (data provável)", titulo="Prova objetiva de Auditor", ini="2027-04-11T08:00", fim="2027-04-11T13:00", cargos=["inteligencia", "ciber"], nota="Data provável, segundo o edital: confirme antes. Os portões fecham às 7h30. Chegue às 6h30, com documento e caneta. A discursiva é no mesmo dia, das 16h às 20h."),
+  dict(quando="11/04/2027, 16h às 20h", texto="Prova discursiva de Auditor (data provável)", titulo="Prova discursiva de Auditor", ini="2027-04-11T16:00", fim="2027-04-11T20:00", cargos=["inteligencia", "ciber"], nota="Data provável, segundo o edital: confirme antes. Os portões fecham às 15h30. São 2 questões de até 30 linhas."),
+  dict(quando="11/04/2027, 8h às 13h30", texto="Prova objetiva e redação de Técnico, no mesmo turno (data provável)", titulo="Prova objetiva e redação de Técnico", ini="2027-04-11T08:00", fim="2027-04-11T13:30", cargos=["tecnico"], nota="Data provável, segundo o edital: confirme antes. Os portões fecham às 7h30. Chegue às 6h30, com documento e caneta. São 80 questões e 1 redação."),
+ ],
  fora="O edital de Auditor também tem os perfis Supervisão (37 vagas) e Política Econômica (10 vagas). Eles não têm disciplina de TI nem de informática, por isso não entraram nesta análise.",
  cargos=[
   dict(AUD, id="inteligencia", slug="inteligencia-de-dados", nome="Auditor: Inteligência de Dados", curto="Inteligência de Dados", tipo="ti", grupos=[("geral", "Conhecimentos gerais", "g"), ("inteligencia", "Conhecimentos específicos", "e")],
@@ -203,6 +215,26 @@ def _disciplina(c, cargo, d, i, ias, ifo, ire):
         <div class="ed-an"><p><b>O que a prova pede</b>{e(an['pede'])}</p><p><b>Por onde começar</b>{e(an['comece'])}</p><p><b>Cuidado</b>{e(an['cuidado'])}</p></div>
         <ul class="ed-l">{itens}</ul></details>"""
 
+def link_agenda(c, d, pagina):
+    """Google Agenda já preenchido. O candidato confere e salva na conta dele: o site não acessa a agenda."""
+    junta = lambda x: x.replace("-", "").replace(":", "") + ("00" if "T" in x else "")
+    prova = d["titulo"].startswith("Prova")
+    nota = d["nota"] + (" Horário de Brasília." if "T" in d["ini"] else "") + f"\n\nPágina oficial: {c['oficial']}\nAnálise do edital e painel de estudos: https://raphaelbarreto.com.br{pagina}\n\nDatas do edital, conferidas em {c['conferido']}. Podem mudar por retificação."
+    q = dict(action="TEMPLATE", text=f"{c['nome']}: {d['titulo']}", dates=junta(d["ini"]) + "/" + junta(d["fim"]), ctz="America/Sao_Paulo", details=nota)
+    if prova: q["location"] = "Ver o local no site da FGV, a partir de 05/04/2027"
+    return "https://calendar.google.com/calendar/render?" + urlencode(q)
+
+def bloco_datas(c, cargo=None):
+    itens = ""
+    for d in c["datas"]:
+        if cargo and cargo["id"] not in d.get("cargos", [cargo["id"]]): continue
+        fim = d["fim"] + (":00" if "T" in d["fim"] else "T00:00:00") + "-03:00"
+        itens += (f'<li data-fim="{fim}"><b>{e(d["quando"])}</b><span>{e(d["texto"])}</span>'
+                  f'<a class="ag" href="{e(link_agenda(c, d, url(c, cargo) if cargo else url(c)))}" target="_blank" rel="noopener nofollow" aria-label="Adicionar ao Google Agenda: {e(d["titulo"])} (abre em outra aba)">'
+                  '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>Google Agenda</a></li>')
+    return f"""<section class="ed-sec" id="datas"><h2>Datas para não perder</h2><p>O botão abre o Google Agenda com tudo preenchido. Confira, escolha as notificações que quer receber e toque em Salvar.</p><ul class="ed-datas">{itens}</ul>
+        <p class="ed-nota">Horários de Brasília: se o seu fuso é outro, o Google Agenda converte sozinho. A isenção vale para inscritos no CadÚnico com renda de até meio salário mínimo por pessoa e para doadores de medula óssea (item 5.1). Se o edital for retificado, o evento salvo não muda sozinho.</p></section>"""
+
 def corpo_cargo(c, cargo):
     assert c["banca"] in BANCAS, f"Banca {c['banca']} não está em BANCAS (temas.py)"
     ds = disciplinas(c, cargo); maior = max(d["q"] * _peso(cargo, d) for d in ds); ntop = sum(len(d["topicos"]) for d in ds)
@@ -242,6 +274,8 @@ def corpo_cargo(c, cargo):
         <div class="ed-fases">{''.join(f'<div><b>{e(a)}</b><span>{e(b)}</span><small>{e(t)}</small></div>' for a, b, t in cargo['fases'])}</div>
         <div class="table-wrap"><table class="tbl"><thead><tr><th>Onde</th><th>Vagas</th><th>Ampla concorrência</th><th>{'Redações' if cargo['id'] == 'tecnico' else 'Discursivas'} corrigidas (ampla)</th></tr></thead><tbody>{vagas}</tbody></table></div>
         <p class="ed-nota">As demais vagas são reservadas (pessoas com deficiência, pretas e pardas, indígenas e quilombolas), cada grupo com a sua lista de correção. O número corrigido pode aumentar por empate e pela regra de equilíbrio entre mulheres e homens (11.10.1).</p></section>
+
+      {bloco_datas(c, cargo)}
 
       <section class="ed-sec"><h2>O que muda a sua estratégia</h2><p>Lemos o edital inteiro. Isto é o que costuma passar despercebido. Os números entre parênteses são os itens do edital.</p>
         <ol class="ed-ins">{''.join(f'<li><h3>{e(a)}</h3><p>{e(b)}</p></li>' for a, b in cargo['leitura'])}</ol></section>
@@ -294,8 +328,7 @@ def corpo_concurso(c):
     </section>
     <div class="ed-w">
       <section class="ed-sec"><h2>Escolha o seu cargo</h2><div class="ed-cards">{cards}</div><p class="ed-nota">{e(c['fora'])}</p></section>
-      <section class="ed-sec"><h2>Datas para não perder</h2><ul class="ed-datas">{''.join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in c['datas'])}</ul>
-        <p class="ed-nota">A isenção vale para inscritos no CadÚnico com renda de até meio salário mínimo por pessoa e para doadores de medula óssea (item 5.1).</p></section>
+      {bloco_datas(c)}
       <section class="ed-sec"><h2>Qual cargo combina com você?</h2><ul class="ed-pq">
         <li><b>Você gosta de dados, estatística e IA</b><a href="{url(c, c['cargos'][0])}">Inteligência de Dados</a></li>
         <li><b>Você vem de infraestrutura, redes ou segurança</b><a href="{url(c, c['cargos'][1])}">Segurança Cibernética</a></li>

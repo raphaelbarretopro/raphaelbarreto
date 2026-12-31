@@ -283,6 +283,13 @@
     }
   }
 
+  /* ---------- Datas do edital: prazo vencido perde o botão da agenda ---------- */
+  $$(".ed-datas li[data-fim]").forEach(li => {
+    const a = $(".ag", li);
+    if (new Date(li.dataset.fim) < new Date()) { li.classList.add("foi"); a.outerHTML = "<em>Já passou</em>"; }
+    else a.addEventListener("click", () => track("agenda_edital", { data: $("span", li).textContent }));
+  });
+
   window.RB = { $, $$, esc, fmt, track, toast, byId, couponActive, courseUrl, couponChip, totalQ, daysLeft, deadline, simFor, simSoon, notifyFor, observeReveal, attachTilt, reduced, params };
   // Inicializa depois que os scripts específicos da página rodarem
   addEventListener("rb:pronto", () => { observeReveal(); attachTilt(); });
