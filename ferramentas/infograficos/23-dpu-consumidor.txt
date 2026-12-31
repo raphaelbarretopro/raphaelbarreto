@@ -1,0 +1,920 @@
+= consumidor-na-constituicao | azul | balanca | Consumidor | Proteção na | Constituição | O consumidor na Constituição
+s A defesa do consumidor é direito fundamental e também limite da economia
+a Consumidor: proteção constitucional
+f Constituição, arts. 5º, XXXII, e 170, V, e ADCT, art. 48; Código de Defesa do Consumidor, art. 7º, no Planalto.
+@ 31/12/2026
+t Os três pontos da Constituição | Onde está | O que diz
+- Art. 5º, XXXII | O Estado promoverá, na forma da lei, a defesa do consumidor
+- Art. 170, V | É princípio da ordem econômica
+- ADCT, art. 48 | Mandou o Congresso elaborar o código em 120 dias
+# O que isso muda | 3
+- Dever do Estado | Ele precisa agir, e não só deixar de atrapalhar
+- Limite da iniciativa privada | Lucro e livre concorrência convivem com a proteção
+- Eficácia entre particulares | O direito vale contra a empresa também
+c livro | Diálogo das fontes | Leis que se somam | O CDC não exclui direitos de outras leis, tratados e regulamentos; Aplica-se junto o que protege melhor | CDC, art. 7º
+c pessoas | Igualdade | Quem sofre mais | Gênero, raça, idade, deficiência e migração podem aumentar a fragilidade de quem compra. | Olhar de direitos humanos
+c predio | Competência | Para legislar | Produção e consumo: concorrente entre União, Estados e DF; Município atua no interesse local | Arts. 24, V, e 30, I
+! escudo | <b>Direito fundamental e princípio econômico:</b> a mesma proteção aparece nos dois lugares.
+p Não é só princípio da economia | Está também no rol de direitos fundamentais.
+p Diálogo não é revogação | A lei especial e o CDC podem valer ao mesmo tempo.
+p A Constituição não fixou os direitos | Ela mandou proteger. A lei detalha.
+r O consumidor é protegido // pela própria Constituição.
+
+= codigo-de-defesa-do-consumidor-base | roxo | livro | Consumidor | CDC: base e | política nacional | CDC e Política Nacional das Relações de Consumo
+s Para que serve o Código e quais ferramentas o poder público tem
+a Consumidor: Código de Defesa do Consumidor
+f Código de Defesa do Consumidor, arts. 1º, 4º, 5º e 7º, no Planalto; Súmula 381 do STJ.
+@ 31/12/2026
+c balanca | Natureza | Ordem pública e interesse social | As partes não podem afastar por contrato; Em regra, o juiz aplica de ofício | Art. 1º
+c alvo | Objetivos | Harmonia e equilíbrio | Atender necessidades; Respeitar dignidade, saúde e segurança; Dar transparência | Art. 4º
+# Princípios da política nacional | 6
+- Vulnerabilidade | O consumidor é a parte mais frágil
+- Ação do governo | Proteção efetiva
+- Harmonização | Boa-fé e equilíbrio
+- Educação | Inclui a financeira e a ambiental
+- Coibir abusos | Também a concorrência desleal
+- Dívida em excesso | Prevenir e tratar
+t Instrumentos do art. 5º | Instrumento | Para quem
+- Assistência jurídica integral e gratuita | Consumidor carente
+- Promotorias e delegacias especializadas | Defesa coletiva e crimes de consumo
+- Juizados e varas especializadas | Solução dos conflitos
+- Núcleos de conciliação e mediação | Superendividamento, desde a Lei nº 14.181/2021
+! alerta | <b>Exceção do STJ:</b> em contrato bancário, o juiz não declara de ofício que a cláusula é abusiva (Súmula 381).
+p Educação financeira é princípio | Foi incluída em 2021, junto com o superendividamento.
+p Ordem pública não é direito público | A relação continua entre particulares, com limites fortes.
+p Associações também entram | O Estado estimula sua criação, mas não as substitui.
+r O CDC não trata iguais // quem está em posição desigual.
+
+= relacao-de-consumo | verde | pessoas | Consumidor | Relação | de consumo | Quem é consumidor e quem é fornecedor
+s Sem consumidor, fornecedor e produto ou serviço, o CDC não entra
+a Consumidor: relação de consumo
+f Código de Defesa do Consumidor, arts. 2º, 3º, 17, 22 e 29, no Planalto; Súmulas 297, 563, 602 e 608 do STJ.
+@ 31/12/2026
+t Os quatro consumidores | Tipo | Quem é
+- Padrão, art. 2º | Pessoa física ou jurídica que adquire ou usa como destinatária final
+- Coletividade, art. 2º, parágrafo único | Grupo que participou da relação, mesmo sem identificação
+- Vítima do evento, art. 17 | Quem sofreu o acidente sem ter comprado
+- Exposto às práticas, art. 29 | Quem viu a oferta, a publicidade ou o contrato
+t As três teorias | Teoria | Destinatário final é
+- Maximalista | Quem retira o produto do mercado, para qualquer uso
+- Finalista | Quem usa para si, sem finalidade econômica
+- Finalista mitigada, a do STJ | Aceita o profissional que prova ser vulnerável no caso
+c empresa | Fornecedor | Atividade habitual | Pessoa física ou jurídica; Pública ou privada; Até ente sem personalidade | Art. 3º
+c dinheiro | Serviço | Com remuneração | Vale a remuneração indireta, como o estacionamento "grátis" da loja. | Trabalho com vínculo fica fora
+! check | <b>O CDC se aplica</b> a bancos (Súmula 297), cooperativas habitacionais (Súmula 602) e previdência aberta (Súmula 563).
+p Plano de autogestão fica fora | A Súmula 608 aplica o CDC aos outros planos de saúde.
+p Previdência fechada também fica fora | Só a aberta segue o CDC.
+p Vender o próprio carro usado | Sem habitualidade, a pessoa não é fornecedora.
+r Primeiro prove a relação de consumo. // Depois use o CDC.
+
+= vulnerabilidade-do-consumidor | vinho | pessoa | Consumidor | Vulnerável e | hipervulnerável | Vulnerabilidade, hipossuficiência e hipervulnerabilidade
+s Todo consumidor é vulnerável, e alguns precisam de proteção reforçada
+a Consumidor: vulnerabilidade
+f Código de Defesa do Consumidor, arts. 4º, I, 6º, VIII, 39, IV, e 54-C, IV; Leis nº 10.741/2003, nº 13.146/2015 e nº 15.211/2025, no Planalto.
+@ 31/12/2026
+# Tipos de vulnerabilidade | 5
+- Técnica | Não conhece o produto
+- Jurídica | Não domina contrato, juros ou contabilidade
+- Fática | A empresa tem mais poder econômico
+- Informacional | Recebe dados incompletos
+- Digital | Enfrenta telas, algoritmos e golpes
+t Não confunda | Ponto | Vulnerabilidade | Hipossuficiência
+- O que é | Condição de todo consumidor pessoa física | Dificuldade de provar no caso
+- Direito | Material: abre a proteção do CDC | Processual: pode inverter o ônus da prova
+- Precisa provar? | Não | O juiz avalia
+# Quem pode ser hipervulnerável | 4
+- Idade | Criança, adolescente e pessoa idosa
+- Condição | Deficiência, doença ou transtorno do jogo
+- Instrução | Pessoa analfabeta ou com pouca escolaridade
+- Situação social | Pobreza, rua, migração, povos indígenas e tradicionais
+c escudo | Criança e adolescente | Mundo digital | Vedado perfilar para publicidade; Vedadas caixas de recompensa em jogos para esse público | Lei nº 15.211/2025
+c pessoas | Pessoa idosa | Crédito | Dificultar acesso a banco por causa da idade é crime. Negar crédito por superendividamento não é. | Lei nº 10.741/2003, art. 96
+p Vulnerável não é igual a hipossuficiente | O primeiro é regra. O segundo depende do caso.
+p Empresa pode ser vulnerável | Mas precisa demonstrar isso.
+p Transtorno do jogo está no edital | Ele agrava a vulnerabilidade, sem retirar a capacidade civil por si só.
+r Quanto maior a fragilidade, // maior o dever de cuidado.
+
+= direitos-basicos-do-consumidor | petroleo | check | Consumidor | Direitos | básicos | Direitos básicos do consumidor
+s O art. 6º do CDC é a lista que resolve muitos itens de prova
+a Consumidor: direitos básicos
+f Código de Defesa do Consumidor, art. 6º, no Planalto.
+@ 31/12/2026
+# A lista do art. 6º, em palavras simples | 4
+- Vida, saúde e segurança | Contra produto ou serviço perigoso
+- Educação e escolha | Liberdade para contratar
+- Informação | Preço, quantidade, qualidade, tributos e riscos
+- Contra abusos | Na publicidade, na venda e no contrato
+- Contrato equilibrado | Modificar ou revisar cláusula
+- Prevenção e reparação | Dano individual, coletivo e difuso
+- Acesso à Justiça | Com proteção aos necessitados
+- Defesa facilitada | Inclusive com inversão da prova
+- Serviço público | Adequado e eficaz
+- Crédito responsável | Desde 2021
+- Mínimo existencial | Preservado na dívida e no crédito
+- Preço por medida | Por quilo, litro, metro ou outra unidade
+t Modificar ou revisar? | Situação | O que cabe
+- A cláusula já nasceu desproporcional | Modificação
+- Um fato posterior deixou a prestação pesada demais | Revisão
+c olho | Informação acessível | Pessoa com deficiência | A informação deve chegar em formato que ela consiga usar. | Art. 6º, parágrafo único
+c balanca | Revisão no CDC | Sem imprevisão | Basta fato superveniente que torne a prestação excessivamente onerosa. | Art. 6º, V
+! lampada | <b>Incluídos em 2021:</b> crédito responsável, mínimo existencial e preço por unidade de medida (incisos XI, XII e XIII).
+p A inversão da prova não é automática no art. 6º | Exige alegação verossímil ou hipossuficiência, a critério do juiz.
+p A revisão não exige fato imprevisível | Essa exigência é do Código Civil.
+p Os direitos se somam | O art. 7º mantém direitos de outras leis e tratados.
+r Leia o art. 6º // até saber dizer sem olhar.
+
+= fato-do-produto-e-do-servico | terra | alerta | Consumidor | Acidente | de consumo | Fato do produto e do serviço
+s Quando o defeito passa do produto e atinge a pessoa
+a Consumidor: fato e vício do produto e do serviço
+f Código de Defesa do Consumidor, arts. 8º a 17, 27, 28 e 88, no Planalto; Súmula 479 do STJ.
+@ 31/12/2026
+t Quem responde pelo acidente | Responsável | Regra
+- Fabricante, produtor, construtor e importador | Sem depender de culpa, art. 12
+- Comerciante | Só se não der para identificar os outros ou se conservar mal, art. 13
+- Fornecedor de serviço | Sem depender de culpa, art. 14
+- Profissional liberal | Só com prova de culpa, art. 14, § 4º
+# O fornecedor se livra se provar | 3
+- Não colocou no mercado | Só para produto
+- O defeito não existe | Produto ou serviço
+- Culpa exclusiva | Do consumidor ou de terceiro
+c aperto | Fortuito interno | Responde | Risco ligado à atividade, como a fraude no sistema do banco. | Súmula 479
+c nao | Fortuito externo | Em regra, não responde | Fato estranho à atividade, que rompe o nexo. | Construção da jurisprudência
+c lampada | Risco do desenvolvimento | Tema discutido | O defeito que a ciência da época não via. O CDC não o lista entre as excludentes. | Doutrina
+> Recall: descobriu o perigo depois da venda
+- Avisa as autoridades | De imediato
+- Avisa os consumidores | Com anúncio publicitário
+- Paga o anúncio | A despesa é da empresa
+- Corrige | Sem custo para quem comprou
+! relogio | <b>Prazo para pedir indenização:</b> cinco anos, contados do conhecimento do dano e de quem o causou (art. 27).
+p Produto novo não torna o antigo defeituoso | Melhor qualidade no mercado não é defeito.
+p Atender ao recall é direito | Não atender, por si só, não apaga a responsabilidade da empresa.
+p Regresso, sim. Denunciação, não | O art. 88 veda a denunciação da lide nesse caso.
+r Se atingiu a pessoa ou outros bens, // é fato, e não só vício.
+
+= vicio-do-produto-e-do-servico | azul | doc | Consumidor | Vício e | garantia | Vício do produto e do serviço, garantia e personalidade jurídica
+s O produto não funciona como deveria, mas o problema fica nele mesmo
+a Consumidor: fato e vício do produto e do serviço
+f Código de Defesa do Consumidor, arts. 18 a 25, 28 e 50, no Planalto.
+@ 31/12/2026
+t Vício ou fato? | Pergunta | Vício | Fato
+- O que é atingido | O valor ou o uso do próprio bem | A pessoa ou outros bens
+- Quem responde | Toda a cadeia, em conjunto | O comerciante só em casos próprios
+- Prazo | 30 ou 90 dias para reclamar | 5 anos para indenização
+> Vício de qualidade do produto
+- Reclama | Loja ou fabricante
+- 30 dias | Prazo para consertar
+- Não consertou | O consumidor escolhe
+- Troca, dinheiro ou desconto | Mais perdas e danos
+# Os 30 dias não são obrigatórios quando | 3
+- Produto essencial | A escolha é imediata
+- Conserto prejudica | A qualidade ou as características
+- Conserto desvaloriza | O valor do bem cai
+c grafico | Vício de quantidade | Escolha imediata | Desconto; Completar o peso ou a medida; Trocar; Receber o dinheiro | Art. 19
+c doc | Serviço com vício | Sem prazo de 30 dias | Refazer sem custo; Dinheiro de volta; Desconto | Art. 20
+c escudo | Garantia contratual | Soma à legal | Precisa de termo escrito. A legal existe sempre e não pode ser afastada. | Arts. 24, 25 e 50
+! empresa | <b>Atingir os sócios:</b> no CDC basta a personalidade jurídica ser obstáculo ao ressarcimento (art. 28, § 5º).
+p O prazo de conserto pode mudar | De 7 a 180 dias, por acordo. Na adesão, em separado e por escrito.
+p Não saber do vício não isenta | A ignorância do fornecedor não o livra (art. 23).
+p Defeito que machuca não é vício | Aí se aplica a regra do fato.
+r No vício, a cadeia toda responde. // A escolha é do consumidor.
+
+= decadencia-e-prescricao-no-consumo | vinho | relogio | Consumidor | Prazos do | consumidor | Decadência e prescrição nas relações de consumo
+s Reclamar do defeito tem um prazo. Pedir indenização tem outro
+a Consumidor: decadência e prescrição
+f Código de Defesa do Consumidor, arts. 26 e 27; Código Civil, arts. 205 e 206, no Planalto; Súmulas 412 e 477 e Temas 938 e 1.414 do STJ.
+@ 31/12/2026
+t Os prazos do CDC | Situação | Prazo | Começa
+- Vício em não durável | 30 dias | Entrega ou fim do serviço
+- Vício em durável | 90 dias | Entrega ou fim do serviço
+- Vício oculto | 30 ou 90 dias | Quando o defeito aparece
+- Acidente de consumo | 5 anos | Ao conhecer o dano e o autor
+c aperto | O que obsta a decadência | Duas hipóteses | Reclamação comprovada, até a resposta negativa clara; Inquérito civil, até o encerramento | Art. 26, § 2º
+c nao | O que não obsta | Atenção | Reclamação ao fornecedor é a causa legal. A queixa ao Procon não aparece no texto do artigo. | Art. 26, § 2º
+t Outros prazos cobrados | Pedido | Regra
+- Prestação de contas sobre tarifa bancária | Não se aplica o art. 26, Súmula 477
+- Devolução de tarifa de água e esgoto | Prazo do Código Civil, Súmula 412
+- Devolução da comissão de corretagem | 3 anos, Tema 938
+- Desconto indevido no benefício | O STJ tem usado os 5 anos do art. 27
+! relogio | <b>Ainda sem resposta:</b> o Tema 1.414 vai dizer se há prazo para anular cartão consignado com reserva de margem.
+p Reclamar não é processar | A reclamação comprovada ao fornecedor já impede a decadência.
+p Vício oculto não vence na entrega | O prazo só começa quando ele fica evidente.
+p Decadência e prescrição não se trocam | Vício decai. Indenização por acidente prescreve.
+r Vício: 30 ou 90 dias. // Acidente: 5 anos.
+
+= danos-ao-consumidor | terra | aperto | Consumidor | Danos ao | consumidor | Responsabilidade civil por danos ao consumidor
+s Quais prejuízos podem ser indenizados e quando o dano é presumido
+a Consumidor: danos ao consumidor
+f Código de Defesa do Consumidor, arts. 6º, VI, 7º, 22 e 25; Constituição, art. 37, § 6º, no Planalto; Súmulas 385 e 388 e Temas 1.156 e 1.365 do STJ.
+@ 31/12/2026
+# Tipos de dano | 4
+- Material | O que perdeu e o que deixou de ganhar
+- Moral individual | Atinge a pessoa
+- Moral coletivo | Atinge valores de um grupo
+- Social | Piora a vida de toda a sociedade
+t Dano moral presumido? | Situação | Resposta
+- Inscrição indevida em cadastro | Em regra, sim
+- Já havia inscrição legítima antes | Não cabe, Súmula 385
+- Devolução indevida de cheque | Sim, Súmula 388
+- Só demora na fila do banco | Não por si só, Tema 1.156
+- Só recusa indevida do plano de saúde | Não por si só, Tema 1.365
+c relogio | Desvio produtivo | Tempo perdido | O consumidor gasta tempo útil para resolver um erro que não é dele. | Teoria usada em parte das decisões
+c pessoas | Dano moral coletivo | Sem prova de dor | Basta a lesão grave e intolerável a valores da coletividade. | STJ
+c predio | Concessionária | Responde sem culpa | Vale para quem usa o serviço e para o terceiro atingido. | Constituição, art. 37, § 6º
+! dinheiro | <b>Responsabilidade solidária:</b> havendo mais de um autor do dano, todos respondem juntos (art. 7º, parágrafo único).
+p A Súmula 385 não apaga a inscrição errada | O nome sai do cadastro. O que falta é o dano moral.
+p Dano moral coletivo não é soma de danos individuais | Ele pertence ao grupo.
+p "Não por si só" não é nunca | Outros fatos do caso podem comprovar o dano.
+r Reparação integral // é direito básico do consumidor.
+
+= oferta-e-publicidade | roxo | olho | Consumidor | Oferta e | publicidade | Oferta, publicidade enganosa e publicidade abusiva
+s O que foi anunciado passa a fazer parte do contrato
+a Consumidor: práticas comerciais e publicidade
+f Código de Defesa do Consumidor, arts. 30 a 38 e 60; Lei nº 15.211/2025, no Planalto.
+@ 31/12/2026
+# A empresa não cumpre a oferta: o consumidor escolhe | 3
+- Exigir | Cumprimento forçado
+- Aceitar outro | Produto ou serviço equivalente
+- Desistir | Dinheiro de volta e perdas e danos
+t Enganosa ou abusiva? | Enganosa | Abusiva
+- Induz a erro | Ofende valores
+- Informação falsa ou omissão de dado essencial | Discrimina, explora medo ou incita violência
+- Exemplo: esconder uma taxa | Exemplo: aproveitar a pouca experiência da criança
+# Princípios da publicidade | 5
+- Identificação | O público percebe que é anúncio
+- Vinculação | O anúncio obriga
+- Veracidade | Sem mentira
+- Não abusividade | Sem ofensa
+- Transparência | Guardar os dados que provam o anúncio
+c check | Prova da verdade | É de quem patrocina | Inversão feita pela própria lei. | Art. 38
+c escudo | Criança e adolescente | Regra digital | Vedado o perfilamento para lhes dirigir publicidade comercial. | Lei nº 15.211/2025, art. 22
+c volta | Contrapropaganda | Corrigir o estrago | Mesma forma, frequência e dimensão, às custas do infrator. | Art. 60
+! pessoas | <b>Vendedor também vincula:</b> a empresa responde em conjunto pelos atos de prepostos e representantes (art. 34).
+p Publicidade comparativa pode | Desde que seja objetiva, verdadeira e sem confundir marcas.
+p Exagero óbvio não vincula | O que obriga é a informação suficientemente precisa.
+p Peças de reposição continuam | Enquanto houver fabricação ou importação e por tempo razoável depois.
+r Prometeu com precisão? // Tem de cumprir.
+
+= praticas-abusivas-e-cobranca | vinho | nao | Consumidor | Práticas abusivas | e cobrança | Práticas abusivas, cobrança e devolução em dobro
+s O STJ decidiu em 2026: a devolução em dobro não depende de provar má-fé
+a Consumidor: práticas comerciais e publicidade
+f Código de Defesa do Consumidor, arts. 39 a 42-A e 71, no Planalto; Súmula 532 e Tema 929 do STJ.
+@ 31/12/2026
+# Práticas abusivas mais cobradas | 6
+- Venda casada | Um produto só com o outro
+- Envio sem pedido | Vira amostra grátis
+- Aproveitar fraqueza | Idade, saúde, pouca instrução ou condição social
+- Vantagem excessiva | Exigir demais
+- Sem orçamento | Fazer serviço sem autorização
+- Subir preço | Sem justa causa
+c doc | Orçamento | Vale 10 dias | Contados do recebimento, salvo acordo diferente. | Art. 40
+c banco | Cartão não pedido | É abusivo | Gera indenização e multa administrativa. | Súmula 532
+c nao | Cobrança | Sem humilhação | Vedados ameaça, constrangimento e exposição ao ridículo. | Arts. 42 e 71
+> Devolução em dobro: o Tema 929
+- Cobrou o que não devia | E o consumidor pagou
+- Contrariou a boa-fé objetiva | Não precisa provar má-fé
+- Quem prova o contrário | O fornecedor
+- Engano justificável | Aí a devolução é simples
+! alerta | <b>Engano justificável, segundo o STJ:</b> divergência nos tribunais sobre a cobrança ou cláusula anulada só depois.
+p Só cobrar não basta para o dobro | O artigo fala em valor pago em excesso.
+p A recusa em corrigir pesa contra a empresa | Ela serve de indício para o dobro.
+p O documento de cobrança tem dados obrigatórios | Nome, endereço e CPF ou CNPJ do fornecedor.
+r Cobrar errado pode custar // o dobro.
+
+= cadastros-de-consumidores | petroleo | grafico | Consumidor | Cadastros e | nota de crédito | Cadastro de inadimplentes, Cadastro Positivo e pontuação
+s Quem pode anotar, por quanto tempo e como o consumidor corrige
+a Consumidor: práticas comerciais e publicidade
+f Código de Defesa do Consumidor, art. 43; Lei nº 12.414/2011, no Planalto; Súmulas 323, 359, 404, 548 e 550 e Temas 710 e 1.315 do STJ.
+@ 31/12/2026
+t Negativo ou positivo? | Ponto | Inadimplentes | Cadastro Positivo
+- O que registra | Dívida não paga | Pagamentos feitos
+- Precisa autorizar? | Não, mas avisa antes | Não, e avisa em até 30 dias
+- Tempo máximo | 5 anos | 15 anos
+- Pode sair? | Quando paga ou vence o prazo | Quando pedir, sem custo
+> Negativação correta
+- Dívida vencida | Existe e pode ser cobrada
+- Aviso prévio | Feito pelo órgão do cadastro
+- Inscrição | Com dados verdadeiros
+- Pagou tudo | O credor retira em 5 dias úteis
+c doc | Aviso | Sem AR | Não precisa de aviso de recebimento; Pode ser eletrônico, se provar envio e entrega | Súmula 404 e Tema 1.315
+c grafico | Pontuação de crédito | É lícita | Dispensa consentimento; O consumidor pode pedir explicação dos dados usados | Súmula 550 e Tema 710
+c alerta | Informação errada | Corrigir já | O consumidor exige a correção; O arquivista avisa os destinatários em 5 dias úteis | Art. 43, § 3º
+! escudo | <b>No Cadastro Positivo,</b> banco de dados, fonte e consulente respondem juntos e sem depender de culpa (art. 16).
+p Quem avisa é o órgão mantenedor | Quem retira depois do pagamento é o credor.
+p O histórico detalhado exige autorização | A nota de crédito pode ser consultada sem ela.
+p A execução não estica os 5 anos | O prazo do cadastro é próprio (Súmula 323).
+r Avisa antes, corrige rápido // e apaga em 5 anos.
+
+= protecao-contratual-do-consumidor | azul | doc | Consumidor | Contratos e | cláusulas abusivas | Proteção contratual do consumidor
+s O contrato não vale só porque foi assinado
+a Consumidor: proteção contratual
+f Código de Defesa do Consumidor, arts. 6º, V, 46 a 54 e 54-F; Código Civil, art. 478, no Planalto; Súmula 381 do STJ.
+@ 31/12/2026
+# Regras de leitura | 4
+- Conhecer antes | Sem acesso ao texto, não obriga
+- Dúvida | Interpreta a favor do consumidor
+- Adesão | Letra corpo 12 ou maior
+- Limite de direito | Escrito com destaque
+c volta | Arrependimento | 7 dias | Compra fora do estabelecimento; Conta da assinatura ou do recebimento; Devolve tudo, de imediato e corrigido | Art. 49
+c dinheiro | Multa por atraso | Até 2% | Sobre a prestação, em crédito e financiamento. | Art. 52, § 1º
+c check | Pagar antes | Com desconto | Liquidar total ou parcialmente reduz juros proporcionalmente. | Art. 52, § 2º
+t CDC ou Código Civil? | Revisão por onerosidade | CDC, art. 6º, V | Código Civil, art. 478
+- Fato posterior | Sim | Sim
+- Precisa ser imprevisível? | Não | Sim
+- Vantagem extrema da outra parte? | Não | Sim
+# Cláusulas nulas mais cobradas | 6
+- Tirar responsabilidade | Do fornecedor
+- Inverter a prova | Contra o consumidor
+- Impor arbitragem | Obrigatória
+- Mudar preço | Só por vontade da empresa
+- Limitar a Justiça | Incluída em 2021
+- Perder tudo o que pagou | Em compra parcelada
+! chave | <b>A nulidade de uma cláusula não derruba o contrato inteiro,</b> salvo se o resto ficar pesado demais para uma das partes (art. 51, § 2º).
+p Contrato conexo cai junto | Desistiu da compra? O crédito ligado a ela também se resolve.
+p Contrato cativo de longa duração | Plano de saúde é o exemplo clássico: cria dependência e confiança.
+p Banco tem regra própria | Ali, o juiz não reconhece abuso de ofício (Súmula 381).
+r Na dúvida, vence // a leitura do consumidor.
+
+= comercio-eletronico-e-plataformas | verde | nuvem | Consumidor | Compra | pela internet | Comércio eletrônico, plataformas e algoritmos
+s O site precisa se identificar, informar e aceitar a desistência
+a Consumidor: comércio eletrônico
+f Decreto nº 7.962/2013; Código de Defesa do Consumidor, arts. 7º, 14, 36 e 49; Leis nº 13.709/2018 e nº 15.211/2025, no Planalto.
+@ 31/12/2026
+# O site deve mostrar | 4
+- Quem vende | Nome e CPF ou CNPJ
+- Onde fica | Endereço físico e eletrônico
+- O que cobra | Frete e outras despesas separados
+- Como cumpre | Prazo, pagamento e restrições
+> Arrependimento na internet
+- Pede em 7 dias | Pela mesma ferramenta da compra
+- Empresa confirma | De imediato
+- Avisa o banco ou cartão | Para não lançar ou estornar
+- Contratos ligados | Acabam sem custo
+t Compra coletiva também informa | Dado | Para quê
+- Quantidade mínima | Saber se a oferta vai valer
+- Prazo para usar | Não perder o cupom
+- Quem é o site e quem entrega | Saber de quem cobrar
+c pessoas | Plataforma | Pode responder | Quem participa da venda e lucra integra a cadeia. Site que só anuncia tem tratamento diferente, conforme o caso. | Analise o papel dela
+c olho | Algoritmo | Transparência | O titular pode pedir revisão de decisão só automatizada que afete seus interesses. | LGPD, art. 20
+c alerta | Anúncio de influenciador | Precisa aparecer como anúncio | O público deve perceber na hora que é publicidade. | CDC, art. 36
+! escudo | <b>Resumo antes de pagar:</b> o site mostra o contrato resumido e permite corrigir erros antes de concluir.
+p Não precisa dar motivo | O arrependimento é livre dentro dos 7 dias.
+p Compra na loja física é diferente | O art. 49 trata de compra fora do estabelecimento.
+p Marketplace não responde sempre nem nunca | Depende da atuação dele naquela venda.
+r Comprou com um clique? // Desiste pela mesma ferramenta.
+
+= sac-novo-decreto-2026 | roxo | relogio | Consumidor | O novo SAC | de 2026 | Serviço de Atendimento ao Consumidor: Decreto nº 13.135/2026
+s O decreto de 2022 foi revogado. Estude só as regras novas
+a Consumidor: comércio eletrônico
+f Decreto nº 13.135/2026, no Planalto, em vigor vinte dias depois da publicação de 13/10/2026.
+@ 31/12/2026
+t Quem precisa cumprir | Fornecedor | Condição
+- Setor regulado pelo governo federal | Conforme critérios da agência ou do órgão
+- Serviço financeiro por meio digital | Sujeito ao Banco Central
+- Plataformas de venda, transporte e entrega | Apresentam à Senacon seu modelo de atendimento
+c nuvem | Canal eletrônico | 24 horas, 7 dias | Pelo menos um canal; Pessoa humana das 8h às 20h, todos os dias | Art. 12
+c pessoa | Telefone | Obrigatório | Pessoa humana das 8h às 20h, todos os dias; Urgência: a qualquer hora | Art. 14
+c olho | Robô e IA | Podem triar e resolver | Desde que exista a opção de falar com uma pessoa. | Art. 3º, § 3º
+# Números que caem | 6
+- 5 níveis | Máximo no menu
+- 20 segundos | Espera em pelo menos 80% dos casos
+- 300 segundos | Espera nos demais e retorno da ligação que caiu
+- 7 dias corridos | Resposta da demanda
+- 48 horas | Suspender cobrança indevida
+- 90 dias | Guardar gravações e mensagens
+! check | <b>Cancelar é tão fácil quanto contratar:</b> mesmo canal, efeito imediato e mesmo com conta em atraso (art. 20).
+p SAC é gratuito em todos os canais | E não pode exigir dados antes de começar.
+p Publicidade na espera é proibida | Isso vale para qualquer etapa.
+p Repetir a história também não pode | Só com razão técnica justificada.
+r Decreto nº 11.034/2022: revogado. // Vale o Decreto nº 13.135/2026.
+
+= dados-pessoais-do-consumidor | petroleo | cadeado | Consumidor | Dados do | consumidor | LGPD e defesa do consumidor
+s A empresa que usa seus dados também responde por eles
+a Consumidor: dados pessoais
+f Lei nº 13.709/2018, arts. 2º, VI, 7º, X, 11, 18, 20, 42 a 48; Código de Defesa do Consumidor, art. 43; Lei nº 8.213/1991, art. 124-G, no Planalto.
+@ 31/12/2026
+c balanca | CDC e LGPD | Andam juntos | A defesa do consumidor é fundamento da LGPD; O titular pode reclamar também ao Procon | Arts. 2º, VI, e 18, § 8º
+c banco | Proteção do crédito | Base própria | Permite tratar dado comum sem consentimento, respeitada a lei do setor. | Art. 7º, X
+c alerta | Dado sensível | Mais cuidado | A proteção do crédito não está entre as bases do art. 11. | Saúde e biometria, por exemplo
+# O consumidor pode pedir | 6
+- Confirmação | Se tratam seus dados
+- Acesso | Quais são
+- Correção | O que está errado
+- Eliminação | Nos casos da lei
+- Com quem dividiu | Público ou privado
+- Revisão | De decisão só automatizada
+t Vazamento de dados | Pergunta | Resposta
+- Quem responde? | Controlador ou operador, conforme o caso
+- Dano moral é automático? | Para dado comum, o STJ tem exigido prova do dano
+- E dado sensível? | O STJ já reconheceu dano presumido
+- Em relação de consumo? | Valem também as regras do CDC, art. 45
+! pessoas | <b>Dados do INSS:</b> o uso indevido de dados do beneficiário segue a LGPD, com responsabilidade civil e penal (Lei nº 8.213/1991, art. 124-G).
+p Consentimento não é a única base | A proteção do crédito dispensa, mas não dispensa informação.
+p Vazar não é sempre culpa do cliente | A empresa tem dever de segurança.
+p A ANPD não substitui o Procon | Cada um age na sua competência.
+r Quem lucra com o dado // cuida do dado.
+
+= contratos-bancarios-e-juros | azul | banco | Consumidor | Bancos, juros | e tarifas | Contratos bancários, juros, capitalização e tarifas
+s O CDC vale para bancos, mas juro alto não é automaticamente abusivo
+a Consumidor: bancos e contratos de crédito
+f Código de Defesa do Consumidor, arts. 3º, § 2º, e 52, no Planalto; Súmulas 297, 379, 381, 382, 472, 539 e 541 e Temas 28, 247, 958, 972, 1.085 e 1.378 do STJ.
+@ 31/12/2026
+t O que o STJ aceita | Tema | Regra
+- Juros acima de 12% ao ano | Não são abusivos por si só, Súmula 382
+- Capitalização menor que anual | Pode, se prevista de forma expressa, Súmula 539
+- Taxa anual maior que 12 vezes a mensal | Basta para cobrar a taxa anual, Súmula 541
+- Juros de mora | Até 1% ao mês, sem lei específica, Súmula 379
+- Comissão de permanência | Não soma com juros nem multa, Súmula 472
+c dinheiro | Tarifas | Serviço claro | Abusiva a cobrança de terceiro sem dizer qual serviço; Válida a avaliação do bem, se foi feita e não é excessiva | Tema 958
+c escudo | Seguro | Livre escolha | O banco não pode obrigar a contratar com ele ou com quem indicar. | Tema 972
+c banco | Desconto em conta | Com autorização | Empréstimo comum pode descontar da conta-salário. O limite do consignado não se aplica. | Tema 1.085
+t A mora cai? | O que é abusivo | Efeito
+- Juros ou capitalização do período normal | Afasta a mora, Tema 28
+- Encargo acessório, como tarifa ou seguro | Não afasta a mora, Tema 972
+! relogio | <b>Em aberto:</b> o Tema 1.378 discute se a taxa média do Banco Central basta para dizer que os juros são abusivos.
+p O juiz não revisa de ofício | Em contrato bancário, a parte precisa pedir (Súmula 381).
+p A autorização do débito pode ser retirada | O Tema 1.085 vale enquanto ela durar.
+p Caixa também é banco | O CDC se aplica, e a competência é da Justiça Federal, em regra.
+r Juro alto pede prova. // Falta de informação pede revisão.
+
+= credito-habitacional-fies-penhor-seguro | terra | predio | Consumidor | Casa, estudo, | penhor e seguro | Habitação, FIES, penhor, alienação fiduciária e seguros
+s Contratos comuns na Justiça Federal, cada um com seu limite
+a Consumidor: bancos e contratos de crédito
+f Código de Defesa do Consumidor; Leis nº 9.514/1997 e nº 15.040/2024, no Planalto; Súmulas 473, 609, 610, 616, 620 e 638 e Temas 349, 350, 996 e 1.095 do STJ.
+@ 31/12/2026
+t O CDC se aplica? | Contrato | Resposta
+- Financiamento da casa própria | Sim, com limites. Não vale onde há cobertura do FCVS
+- FIES | O STJ não aplica o CDC: é programa de governo
+- Penhor de joia na Caixa | Sim. É nula a cláusula que limita a indenização por roubo ou extravio, Súmula 638
+- Imóvel em alienação fiduciária registrada, devedor em mora | A resolução segue a Lei nº 9.514/1997, Tema 1.095
+c predio | Seguro da casa | Obrigatório, com escolha | O banco não impõe a seguradora. | Súmula 473
+c relogio | Minha Casa, Minha Vida | Prazo certo | A entrega não pode ficar presa à concessão do financiamento. | Tema 996
+c livro | FIES | Dois temas | A lei pode exigir fiador; O Tema 350 vedou juros capitalizados no crédito educativo | Temas 349 e 350
+> Seguro na lei nova
+- Aviso do sinistro | Com os documentos
+- 30 dias | Seguradora responde sobre a cobertura
+- Passou o prazo | Perde o direito de recusar
+- Mais 30 dias | Para pagar
+t Recusa do seguro | Motivo | O que diz o STJ
+- Doença anterior | Ilícita sem exame prévio ou prova de má-fé, Súmula 609
+- Atraso no prêmio | Precisa avisar antes, Súmula 616
+- Suicídio nos 2 primeiros anos | Sem cobertura, mas devolve a reserva, Súmula 610
+- Embriaguez no seguro de vida | Não afasta o pagamento, Súmula 620
+! alerta | <b>FIES mudou por lei:</b> a tese sobre capitalização é antiga. Confira a lei vigente na data do contrato.
+p Lei nova do seguro | A Lei nº 15.040/2024 está em vigor desde dezembro de 2025.
+p Tema 1.095 exige registro e mora | Sem isso, a tese não se encaixa do mesmo jeito.
+p Exigir o seguro é uma coisa | Exigir a seguradora do banco é outra, e é vedado.
+r Primeiro veja o contrato. // Depois escolha a lei.
+
+= fraudes-bancarias-e-pix | vinho | alerta | Consumidor | Golpes, Pix | e bancos | Fraudes bancárias e golpes digitais
+s Quando o banco responde e o que fazer logo depois do golpe
+a Consumidor: fraudes bancárias e golpes digitais
+f Código de Defesa do Consumidor, art. 14, no Planalto; Súmula 479 e Tema 1.061 do STJ; Resolução BCB nº 1/2020 e Instrução Normativa BCB nº 766/2026, do Banco Central.
+@ 31/12/2026
+c banco | Regra | Responde sem culpa | Fraude de terceiro dentro da operação bancária é fortuito interno. | Súmula 479
+c olho | Dever de segurança | Notar o estranho | Valor, horário e sequência fora do perfil do cliente pedem bloqueio ou checagem. | Falha do serviço
+c nao | Pode se livrar | Se provar | Culpa exclusiva do consumidor ou de terceiro, sem falha do banco. | Art. 14, § 3º, II
+> Caiu em golpe do Pix
+- Contesta no banco | O quanto antes, até 80 dias
+- Bancos bloqueiam | O que ainda houver de saldo
+- Análise | O caminho do dinheiro é rastreado
+- Devolução | Total ou parcial, em até 11 dias
+t Golpes do edital | Golpe | O que examinar
+- Falsa central | O criminoso tinha dados que só o banco teria?
+- Invasão da conta | O sistema aceitou aparelho novo sem checar?
+- Conta aberta com documento falso | Quem conferiu a identidade?
+- Conta usada para receber o golpe | O banco dela ignorou sinais de fraude?
+! relogio | <b>Dois prazos de 80 dias:</b> a vítima conta da data do Pix. Quem sofreu devolução indevida conta da devolução.
+p O MED não garante o dinheiro | Ele depende de saldo e da análise. A ação judicial continua possível.
+p Desacordo comercial não é caso de MED | Ele serve para fraude e falha operacional.
+p Assinatura contestada: o banco prova | É dele o ônus da autenticidade (Tema 1.061).
+r Golpe se combate com pressa // e com prova.
+
+= credito-consignado-margens | verde | grafico | Consumidor | Consignado: | margens atuais | Crédito consignado: quem pode e quanto pode descontar
+s A medida que baixou a margem em 2026 perdeu a validade. Voltou a regra da lei
+a Consumidor: crédito consignado
+f Leis nº 10.820/2003, arts. 1º, 2º-A e 6º, nº 14.509/2022 e nº 8.213/1991, art. 115, no Planalto; Temas 1.085 e 1.414 do STJ.
+@ 31/12/2026
+t Quanto pode descontar | Quem | Total | Como divide
+- Empregado da CLT | 40% | 35% empréstimo e 5% cartão
+- Aposentado e pensionista do INSS | 45% | 35% empréstimo, 5% cartão de crédito e 5% cartão de benefício
+- Quem recebe BPC | 35% | 30% empréstimo e 5% cartão
+- Servidor federal | 45% | 35% livre e 5% para cada cartão
+c nuvem | Trabalhador da CLT | Plataforma digital | A contratação pode ser por sistema público; O empregador desconta e repassa | Lei nº 10.820/2003, art. 2º-A
+c banco | Cartão com reserva | RMC e RCC | RMC é do cartão de crédito consignado; RCC é do cartão consignado de benefício | Desconta a parcela mínima da fatura
+c aperto | Passou do limite | Perde garantias | O banco que retém acima do teto perde as garantias da lei. | Art. 6º, § 6º
+> Para liberar no INSS
+- Benefício bloqueado | É a regra
+- Autorização pessoal | Prévia e específica
+- Biometria | Rosto ou digital
+- Segunda checagem | Assinatura qualificada ou mais de um fator
+! relogio | <b>Cartão consignado em julgamento:</b> o Tema 1.414 vai definir quando ele é válido ou abusivo. Os processos estão suspensos.
+p O limite não vale para débito comum em conta | O Tema 1.085 separa os dois.
+p BPC tem margem menor | São 35%, e não 45%.
+p A MP nº 1.355/2026 caducou | Ela previa 40% e o fim gradual do cartão. Não vale mais.
+r CLT 40, INSS 45, // BPC 35.
+
+= consignado-fraude-e-desconto-indevido | terra | nao | Consumidor | Desconto indevido | no benefício | Fraude no consignado e descontos associativos no INSS
+s Desde 2026, associação não pode mais descontar mensalidade do benefício
+a Consumidor: crédito consignado
+f Leis nº 15.327/2026 e nº 8.213/1991, art. 115; Código de Defesa do Consumidor, arts. 14, 39 e 42; Código Civil, art. 595, no Planalto; Temas 929, 1.061 e 1.116 do STJ; Tema 183 da TNU.
+@ 31/12/2026
+> Desconto que a pessoa não reconhece
+- Contesta | Banco, associação e INSS
+- Quem descontou devolve | Valor integral e atualizado
+- Prazo | Até 30 dias da notificação ou da decisão final
+- Fraude | Comunicada ao Ministério Público
+t Quem responde | Situação | Regra da TNU, Tema 183
+- O banco do empréstimo é o mesmo que paga o benefício | Só o banco
+- É outro banco | O banco, e o INSS de forma subsidiária
+c doc | Assinatura contestada | O banco prova | Quem juntou o contrato demonstra que a assinatura é verdadeira. | Tema 1.061
+c dinheiro | Devolução em dobro | Sem provar má-fé | Basta a cobrança contrariar a boa-fé objetiva. | Tema 929
+c nao | Mensalidade associativa | Proibida | Nem com autorização do beneficiário. | Lei nº 15.327/2026
+# Atenção redobrada | 3
+- Pessoa analfabeta | O Código Civil pede assinatura a rogo e duas testemunhas
+- Pessoa idosa | Assediar para contratar é vedado
+- Pessoa com deficiência | A informação precisa ser acessível
+! relogio | <b>Pessoa analfabeta:</b> o Tema 1.116 ainda vai decidir se basta o contrato a rogo com duas testemunhas.
+p Dinheiro que caiu na conta sem pedido | Serviço não solicitado equivale a amostra grátis, mas os tribunais podem mandar compensar.
+p O INSS não responde sempre | No Tema 183, a responsabilidade é subsidiária e só em parte dos casos.
+p Mensalidade não é consignado | A proibição de 2026 atinge a mensalidade. O consignado segue permitido.
+r Não autorizou? // Conteste e peça de volta.
+
+= superendividamento-prevencao | roxo | dinheiro | Consumidor | Superendividamento: | prevenção | Superendividamento: conceito e crédito responsável
+s A lei protege quem se endividou de boa-fé e cobra cuidado de quem empresta
+a Consumidor: superendividamento: prevenção
+f Código de Defesa do Consumidor, arts. 51, XVII e XVIII, e 54-A a 54-G, com a Lei nº 14.181/2021; Lei nº 10.741/2003, art. 96, § 3º, no Planalto.
+@ 31/12/2026
+# O conceito tem quatro partes | 4
+- Pessoa natural | Empresa não entra
+- Boa-fé | Sem fraude
+- Dívida de consumo | Vencida e a vencer
+- Não consegue pagar tudo | Sem atingir o mínimo existencial
+t Ativo ou passivo? | Tipo | Causa
+- Ativo | Gastou além do que podia
+- Passivo | Desemprego, doença, separação ou morte na família
+c nao | Fica fora do capítulo | Três casos | Fraude ou má-fé; Contrato feito já sem intenção de pagar; Luxo de alto valor | Art. 54-A, § 3º
+c doc | Informar antes | Custo real | Custo efetivo total; Juros e encargos do atraso; Oferta válida por 2 dias, no mínimo; Direito de quitar antes | Art. 54-B
+c olho | Avaliar | Pode pagar? | O fornecedor analisa as condições de crédito do consumidor antes de contratar. | Art. 54-D
+# O que a oferta de crédito não pode | 4
+- Prometer | "Sem consulta" ou sem avaliação
+- Esconder | Ônus e riscos
+- Assediar | Principalmente idoso, analfabeto ou doente
+- Condicionar | Atender só se desistir da ação
+! aperto | <b>Descumpriu os deveres?</b> O juiz pode reduzir juros e encargos e aumentar o prazo, além da indenização (art. 54-D, parágrafo único).
+p O superendividado ativo também é protegido | O que afasta é a má-fé, e não o erro de cálculo.
+p Contratos ligados caem juntos | Desistir da compra resolve o crédito conexo.
+p Negar crédito ao idoso superendividado não é crime | Está no Estatuto da Pessoa Idosa.
+r Crédito responsável // é dever de quem empresta.
+
+= minimo-existencial-e-stf | vinho | cofre | Consumidor | Mínimo existencial: | o que o STF decidiu | Mínimo existencial no superendividamento
+s Em abril de 2026, o STF manteve os R$ 600, com revisão, e incluiu o consignado
+a Consumidor: mínimo existencial
+f Constituição, art. 1º, III; Decretos nº 11.150/2022 e nº 11.567/2023, no Planalto; ADPFs 1.005, 1.006 e 1.097, do STF.
+@ 31/12/2026
+c dinheiro | Valor atual | R$ 600 por mês | Fixado pelo Decreto nº 11.567/2023; Antes eram 25% do salário mínimo de 2022 | Art. 3º
+c grafico | Como se calcula | Base mensal | Compara a renda total do mês com as parcelas vencidas e a vencer no mesmo mês. | Art. 3º, § 1º
+c volta | Quem atualiza | CMN | O STF mandou fazer estudos e reavaliar o valor pelo menos uma vez por ano. | ADPFs 1.005, 1.006 e 1.097
+t O que o STF decidiu | Ponto | Resultado
+- Fixar o valor por decreto | Pode
+- Valor de R$ 600 | Mantido por enquanto, com reavaliação anual
+- Deixar o consignado fora da conta | Inconstitucional
+# Ainda ficam fora da conta, pelo decreto | 6
+- Imóvel | Financiamento
+- Garantia real | Bem dado em garantia
+- Fiança ou aval | Crédito garantido
+- Rural | Crédito rural
+- Atividade produtiva | Empreendedor
+- Tributo e condomínio | Do imóvel ou do móvel
+! balanca | <b>Fundamento:</b> dignidade da pessoa humana. A dívida não pode consumir o necessário para viver.
+p O consignado agora entra | A regra do decreto que o excluía caiu.
+p O salário mínimo subiu? | O valor não sobe junto. Depende de atualização.
+p Assistência social é outra conta | O decreto não serve para conceder benefício.
+r R$ 600 ainda valem, // mas com revisão anual.
+
+= repactuacao-de-dividas | azul | aperto | Consumidor | Repactuação | de dívidas | Tratamento do superendividamento: conciliação e plano judicial
+s Primeiro todos os credores conversam. Depois o juiz pode impor um plano
+a Consumidor: repactuação de dívidas
+f Código de Defesa do Consumidor, arts. 104-A, 104-B e 104-C, no Planalto; Conflito de Competência 193.066, da Segunda Seção do STJ.
+@ 31/12/2026
+> O caminho
+- Pedido | Só o consumidor pessoa natural
+- Audiência global | Com todos os credores
+- Acordo | Sentença com força de coisa julgada
+- Sem acordo | A pedido, plano judicial compulsório
+t Dois planos | Ponto | Acordo | Plano do juiz
+- Prazo máximo | 5 anos | 5 anos, depois do plano consensual
+- Primeira parcela | Combinada | Em até 180 dias da homologação
+- O credor recebe | O que aceitou | No mínimo o principal corrigido
+- Mínimo existencial | Preservado | Preservado
+c nao | Credor que falta | Sem justificativa | Suspende a dívida; Interrompe os encargos da mora; Entra no plano à força, se o valor for certo; Recebe depois dos presentes | Art. 104-A, § 2º
+c doc | Dívidas fora | Quatro casos | Contrato feito sem intenção de pagar; Garantia real; Financiamento imobiliário; Crédito rural | Art. 104-A, § 1º
+c predio | Competência | Justiça estadual | Mesmo com a Caixa entre os credores. É concurso de credores, exceção ao art. 109, I. | STJ, Segunda Seção
+! pessoas | <b>Fora do Judiciário:</b> Procon, Defensoria e núcleos podem fazer a conciliação global (art. 104-C).
+p Não é insolvência civil | O pedido não declara a pessoa insolvente.
+p Pode repetir, mas espera | Dois anos depois de quitar o plano.
+p O consumidor também se obriga | Não pode agravar a própria situação.
+r Todos os credores na mesa, // um só plano.
+
+= apostas-proibicao-e-restituicao | terra | nao | Consumidor | Apostas on-line: | a proibição de 2026 | Apostas de quota fixa: proibição, transição e restituição
+s A regra é uma medida provisória, ainda não votada. Confira antes da prova
+a Consumidor: apostas de quota fixa
+f Medida Provisória nº 1.394/2026; Leis nº 13.756/2018 e nº 14.790/2023, no Planalto; andamento da medida provisória, no Congresso Nacional.
+@ 31/12/2026
+> Linha do tempo
+- 2018 | A Lei nº 13.756 cria a modalidade
+- 2023 | A Lei nº 14.790 regula o mercado
+- 25/09/2026 | A MP nº 1.394 proíbe
+- 04/03/2027 | Fim do prazo, já prorrogado, para o Congresso
+t O que ficou proibido | Conduta | Alcance
+- Explorar, oferecer e intermediar | Meio físico e digital
+- Fazer publicidade e patrocínio | Qualquer meio
+- Operar de fora do Brasil | Também, se atinge quem está aqui
+- Conceder nova autorização | Vedado desde a publicação
+# A transição | 5
+- Dia 0 | Não entra dinheiro novo
+- 10 dias | Sites e aplicativos fora do ar
+- Mais 2 dias | Lista de apostadores aos bancos
+- Mais 7 dias | Banco devolve ao apostador
+- 30 dias | Fim das autorizações
+c dinheiro | O apostador recebe | Tudo o que é dele | Saldo; Aposta em aberto, que ficou sem efeito; Prêmio já apurado | Sem desconto
+c banco | Não achou a conta? | Caixa Econômica | O valor não entregue vai para conta específica, com identificação do dono. | MP, art. 9º, § 3º
+c livro | Lei antiga | Ainda serve | Aplica-se aos fatos do tempo em que a autorização valia. | MP, art. 29
+! alerta | <b>Se a MP não virar lei até o prazo, perde a eficácia.</b> O edital também cobra a "disciplina legal superveniente".
+p Outras loterias continuam | A proibição é da aposta de quota fixa.
+p A empresa não recebe indenização | A MP nega devolução da outorga e indenização pelo poder público.
+p Fim da autorização não apaga dever | Diferenças e valores não pagos continuam devidos.
+r Proibiu daqui para a frente. // O que era do apostador, volta.
+
+= apostas-responsabilidade-e-protecao | verde | escudo | Consumidor | Apostas: quem | protege e responde | Apostas: publicidade, ludopatia, dívida de jogo e responsabilidade
+s O apostador é consumidor, e a doença do jogo pede cuidado de saúde
+a Consumidor: apostas de quota fixa
+f Medida Provisória nº 1.394/2026, arts. 14 a 23; Lei nº 14.790/2023; Código Civil, arts. 814 e 815; CDC, arts. 37 e 56, no Planalto; ADIs 7.721 e 7.723, do STF.
+@ 31/12/2026
+t Cada um com seu dever | Quem | O que deve fazer
+- Bancos e Pix | Não processar pagamento de aposta, salvo devolução
+- Redes sociais e sites | Impedir a circulação do anúncio, mesmo de terceiros
+- Lojas de aplicativos | Não oferecer o aplicativo proibido
+- Quem anuncia, até influenciador | Não divulgar nem facilitar o acesso
+c olho | Publicidade de aposta | É abusiva por lei | Sanções do CDC, até contrapropaganda; Apuração pelo sistema de defesa do consumidor | MP, art. 18
+c pessoas | Bolsa Família e BPC | STF | Mandou o governo impedir o uso do benefício em apostas; Suspendeu publicidade para criança e adolescente | ADIs 7.721 e 7.723
+c aperto | Transtorno do jogo | É questão de saúde | Tratamento no SUS; Apoio na decisão; Curatela só em medida extraordinária | Sem perda automática da capacidade
+t Dívida de jogo no Código Civil | Situação | Regra
+- Dívida de jogo ou aposta | Não obriga a pagar
+- Pagou por vontade própria | Em regra, não recupera
+- Ganhou com dolo ou perdeu quem é menor ou interdito | Recupera
+- Emprestou para apostar, no ato | Não pode cobrar o reembolso
+- Jogo ou aposta legalmente permitido | A regra não se aplica
+# Na vigência das autorizações, o operador devia | 4
+- Informar | Risco de perda e de transtorno
+- Monitorar | Sinais de dano
+- Permitir limite | De tempo e de valor
+- Autoexcluir | A pedido do apostador
+! chave | <b>Empréstimo comum usado em apostas</b> pode entrar na repactuação, se houver boa-fé e os requisitos do art. 54-A do CDC.
+p Ludopatia não gera incapacidade automática | A curatela é proporcional e atinge atos patrimoniais.
+p Provedor pode responder sem ter criado o anúncio | A MP fala em dever de cuidado.
+p A decisão do STF nas ADIs é cautelar | O mérito ainda precisa ser julgado.
+r Proteção do apostador: // saúde, informação e dinheiro de volta.
+
+= servicos-publicos-essenciais-corte | petroleo | lampada | Consumidor | Água, luz | e corte | Serviços públicos: continuidade, corte e tarifa social
+s O serviço essencial é contínuo, mas pode ser cortado em alguns casos
+a Consumidor: serviços públicos e planos de saúde
+f Código de Defesa do Consumidor, art. 22; Lei nº 8.987/1995, art. 6º, no Planalto; Súmulas 356, 407 e 506 e Tema 699 do STJ.
+@ 31/12/2026
+t Pode cortar? | Situação | Resposta
+- Conta atual sem pagamento, com aviso prévio | Pode
+- Dívida antiga | Em regra, não: cobra por outro meio
+- Conta do morador anterior | Não: a dívida é de quem usou
+- Risco técnico ou de segurança | Pode, em emergência ou com aviso
+# Dias em que o corte não começa | 5
+- Sexta-feira | Vedado
+- Sábado | Vedado
+- Domingo | Vedado
+- Feriado | Vedado
+- Véspera de feriado | Vedado
+c alerta | Fraude no medidor | Tema 699 | Apuração com defesa e aviso; Corte só pelos 90 dias anteriores à descoberta; Feito em até 90 dias do vencimento | O resto se cobra pela via comum
+c pessoas | Tarifa social | Baixa renda | Desconto ou isenção na conta para famílias que cumprem os critérios da lei. | Pede inscrição atualizada nos cadastros
+c dinheiro | Tarifas válidas | Segundo o STJ | Tarifa básica de telefone fixo; Tarifa de água por faixa e categoria | Súmulas 356 e 407
+! escudo | <b>Órgão público também responde:</b> o serviço deve ser adequado, eficiente, seguro e, se essencial, contínuo (CDC, art. 22).
+p Aviso prévio é indispensável | Sem ele, o corte por dívida é irregular.
+p Unidade essencial pede cuidado | Hospital, escola e semelhantes seguem o interesse da coletividade.
+p A Anatel nem sempre entra | Na briga de contrato entre cliente e operadora, ela não é parte (Súmula 506).
+r Corte exige dívida atual, // aviso e dia permitido.
+
+= planos-de-saude-e-rol-da-ans | roxo | escudo | Consumidor | Planos de saúde | e rol da ANS | Saúde suplementar: cobertura, rol, reajuste e rescisão
+s O STF fixou cinco requisitos para o tratamento que está fora da lista
+a Consumidor: serviços públicos e planos de saúde
+f Lei nº 9.656/1998, arts. 10, 13 e 15, no Planalto; ADI 7.265 e Tema 123 do STF; Súmulas 302, 597, 608 e 609 e Temas 952, 1.016, 1.082, 1.314 e 1.365 do STJ.
+@ 31/12/2026
+# Fora do rol: os cinco requisitos somados | 5
+- Prescrição | De médico ou dentista assistente
+- Sem negativa da ANS | Nem análise pendente
+- Sem alternativa | Adequada dentro do rol
+- Prova científica | De alto nível
+- Anvisa | Registro existente
+> Na Justiça, o juiz verifica
+- Pedido ao plano | Negado, demorado ou ignorado
+- Os cinco requisitos | A prova é de quem pede
+- Apoio técnico | NATJUS ou especialista
+- Concedeu? | Oficia à ANS
+t O que o plano não pode | Conduta | Base
+- Limitar os dias de internação | Súmula 302
+- Exigir mais de 24 horas de carência em urgência | Súmula 597
+- Negar por doença anterior sem exame prévio ou má-fé | Súmula 609
+- Parar o tratamento de quem está internado ao encerrar plano coletivo | Tema 1.082
+c grafico | Reajuste por idade | Vale com 3 condições | Está no contrato; Segue a ANS; Não é abusivo nem sem base técnica | Temas 952 e 1.016
+c nao | Cancelar plano individual | Só em dois casos | Fraude; Mais de 60 dias sem pagar em 12 meses, com aviso até o 50º dia | Lei nº 9.656/1998, art. 13
+c livro | Contrato antigo | Antes da lei | A lei de 1998 não alcança o plano antigo que não foi adaptado. | STF, Tema 123
+! relogio | <b>Em revisão:</b> o Tema 1.314 reexamina as Súmulas 302 e 597. Até lá, elas continuam valendo.
+p Laudo do médico sozinho não basta | O STF não aceita decisão apoiada só na prescrição.
+p Autogestão não segue o CDC | Mas segue a lei dos planos de saúde.
+p Recusa indevida não gera dano moral automático | É preciso mostrar algo a mais (Tema 1.365).
+r O rol é a referência. // Fora dele, cinco requisitos.
+
+= transporte-aereo-do-consumidor | azul | seta | Consumidor | Voo atrasado e | mala perdida | Transporte aéreo: atraso, overbooking e bagagem
+s A regra da ANAC mudou em outubro de 2026, e um tema do STF está aberto
+a Consumidor: serviços públicos e planos de saúde
+f Código de Defesa do Consumidor, no Planalto; Resoluções nº 400/2016 e nº 813/2026 da ANAC; Temas 210, 1.240 e 1.417 do STF.
+@ 31/12/2026
+t Assistência durante a espera | Tempo | O que a empresa dá
+- Mais de 2 horas | Alimentação
+- Mais de 4 horas, com pernoite | Hospedagem e transporte
+# Atraso acima de 4 horas, cancelamento ou overbooking: o passageiro escolhe | 3
+- Outro voo | Sem custo
+- Dinheiro de volta | Integral
+- Outro transporte | Quando couber
+c dinheiro | Overbooking | Compensação na hora | 250 DES em voo doméstico; 500 DES em voo internacional | Primeiro a empresa busca voluntários
+c relogio | Mala extraviada | Prazo para achar | 7 dias em voo doméstico; 21 dias em voo internacional | Depois disso, indeniza
+c doc | Assistir não é confessar | Regra nova | Dar assistência não significa reconhecer culpa. | Resolução nº 813/2026
+t Voo internacional: qual norma? | Dano | O que vale
+- Material, como a mala perdida | Convenção de Montreal, com limite de valor, Tema 210
+- Moral | Não se aplica a Convenção, Tema 1.240
+! alerta | <b>Ainda sem tese:</b> o Tema 1.417 vai dizer se vale o CDC ou o Código de Aeronáutica no atraso por caso fortuito ou força maior.
+p A comunicação após 1 hora saiu da regra | Material antigo ainda traz essa faixa.
+p Força maior não tira a assistência | Alimentação e hospedagem continuam devidas.
+p A suspensão do Tema 1.417 é limitada | Atinge casos de fortuito externo, e não qualquer atraso.
+r Dano material: Convenção. // Dano moral: fora dela.
+
+= imovel-na-planta-e-consorcio | terra | predio | Consumidor | Imóvel na planta | e consórcio | Incorporação, distrato, corretagem e consórcio
+s Quanto o comprador perde ao desistir e quanto recebe se a obra atrasar
+a Consumidor: serviços públicos e planos de saúde
+f Lei nº 4.591/1964, com a Lei nº 13.786/2018, e Lei nº 11.795/2008, no Planalto; Súmulas 538 e 543 e Temas 577, 938, 970, 971 e 996 do STJ.
+@ 31/12/2026
+t Quem causou o fim do contrato? | Situação | O comprador recebe
+- Culpa da construtora | Tudo, de imediato, Súmula 543
+- Desistência do comprador, sem patrimônio de afetação | Desconta corretagem e pena de até 25% do que pagou
+- Desistência do comprador, com patrimônio de afetação | A pena pode ir até 50%
+> A obra atrasou
+- Tolerância | Até 180 dias corridos, se clara e destacada
+- Passou disso | O comprador pode desfazer o contrato
+- Recebe tudo e a multa | Em até 60 dias corridos
+- Ou espera | Com indenização pelo atraso
+c dinheiro | Corretagem | Pode passar ao comprador | Se o preço total foi informado antes, com a corretagem em destaque. A taxa SATI é abusiva. | Tema 938
+c aperto | Multa só contra o comprador | Serve para os dois | O juiz a usa para medir a indenização devida pela construtora. | Tema 971
+c nao | Multa e aluguel juntos | Em regra, não | A multa por atraso em valor de aluguel não soma com lucros cessantes. | Tema 970
+t Consórcio | Ponto | Regra
+- Contemplação | Por sorteio ou lance
+- Desistente | Também concorre, para receber o que pagou
+- Taxa de administração | Pode passar de 10%, Súmula 538
+! relogio | <b>Contrato antigo:</b> a Lei nº 13.786/2018 vale para contratos posteriores a ela. Nos anteriores, use a jurisprudência.
+p Devolver só no fim da obra é abusivo | Regra do Tema 577 para contratos sob o CDC.
+p Minha Casa, Minha Vida tem tema próprio | O Tema 996 exige prazo de entrega certo.
+p Lote é outra conta | O loteamento segue a Lei nº 6.766/1979.
+r Culpa da construtora: tudo. // Desistência: desconta.
+
+= sistema-nacional-de-defesa-do-consumidor | petroleo | predio | Consumidor | SNDC, Procon | e sanções | Sistema Nacional de Defesa do Consumidor
+s Quem fiscaliza, quais penas existem e o que é convenção de consumo
+a Consumidor: Sistema Nacional de Defesa do Consumidor
+f Código de Defesa do Consumidor, arts. 55 a 60 e 105 a 107; Decreto nº 2.181/1997; Medida Provisória nº 1.393/2026, no Planalto; Súmula 675 do STJ.
+@ 31/12/2026
+t Quem é quem | Órgão | Papel
+- Senacon | Coordena o sistema, no Ministério da Justiça
+- Procon | Atende, fiscaliza e aplica sanção
+- Agência reguladora | Regula e fiscaliza o setor
+- Defensoria e Ministério Público | Defendem o consumidor, também em juízo
+- Entidade civil | Integra o sistema, mas não multa
+# Sanções do CDC | 6
+- Multa | Conforme gravidade, vantagem e porte
+- Sobre o produto | Apreender, inutilizar, proibir
+- Sobre a atividade | Suspender ou interditar
+- Licença | Cassar
+- Intervenção | Administrativa
+- Contrapropaganda | Corrigir o anúncio
+c grafico | Multa | 200 a 3 milhões de Ufir | Ou índice que a substitua. | Art. 57, § 1º
+c alerta | Combustíveis | R$ 20 mil a R$ 500 milhões | Regra especial para recusa de venda e aumento sem justa causa no setor. | MP nº 1.393/2026
+c check | Dois podem multar | Sem conflito | O Procon pode punir mesmo em setor regulado. | Súmula 675
+> Convenção coletiva de consumo
+- Entidades assinam | Consumidores e fornecedores
+- Registro em cartório | Passa a obrigar
+- Só filiados | Das entidades signatárias
+- Saiu depois? | Continua obrigado
+! relogio | <b>Confira na véspera:</b> a MP nº 1.393/2026 foi aprovada em dezembro e seguiu para sanção. O número da lei ainda pode aparecer.
+p Sanção não depende de processo judicial | Mas exige procedimento administrativo com defesa.
+p As penas podem somar | Inclusive por medida cautelar.
+p Agravantes e atenuantes são lista fechada | O órgão não cria outras (Decreto nº 2.181/1997, art. 26-A).
+r O sistema soma forças. // Não há um dono só.
+
+= crimes-contra-o-consumidor | vinho | aperto | Consumidor | Crimes de | consumo | Crimes do CDC e da Lei nº 8.137/1990
+s Quase todos os crimes do CDC têm pena baixa. Compare com a outra lei
+a Consumidor: crimes de consumo
+f Código de Defesa do Consumidor, arts. 61 a 80; Lei nº 8.137/1990, art. 7º, no Planalto.
+@ 31/12/2026
+t As penas do CDC | Conduta | Detenção
+- Omitir aviso de perigo, art. 63 | 6 meses a 2 anos e multa
+- Não comunicar perigo descoberto depois, art. 64 | 6 meses a 2 anos e multa
+- Serviço muito perigoso contra ordem da autoridade, art. 65 | 6 meses a 2 anos e multa
+- Afirmação falsa ou omissão relevante, art. 66 | 3 meses a 1 ano e multa
+- Publicidade enganosa ou abusiva, art. 67 | 3 meses a 1 ano e multa
+- Publicidade que leva a comportamento perigoso, art. 68 | 6 meses a 2 anos e multa
+- Cobrança com ameaça ou ridículo, art. 71 | 3 meses a 1 ano e multa
+- Dificultar acesso ao cadastro, art. 72 | 6 meses a 1 ano ou multa
+- Não corrigir cadastro ou não dar garantia, arts. 73 e 74 | 1 a 6 meses ou multa
+c lampada | Forma culposa no CDC | Dois artigos | Omitir aviso de perigo; Afirmação falsa na oferta | Arts. 63, § 2º, e 66, § 2º
+c doc | Lei nº 8.137/1990 | 2 a 5 anos ou multa | Vender mercadoria imprópria; Fraudar preço; Induzir a erro; Misturar mercadorias | Art. 7º
+c alerta | Agravantes | Exemplos | Crise econômica ou calamidade; Vítima menor de 18 ou maior de 60; Alimento ou remédio | Art. 76
+! pessoas | <b>Assistente e ação subsidiária:</b> órgãos públicos de defesa do consumidor e associações podem atuar (art. 80).
+p Peça usada sem autorização é crime | Art. 70: detenção de 3 meses a 1 ano e multa.
+p A Lei nº 8.137 tem culpa em três incisos | II, III e IX do art. 7º.
+p Dirigente também responde | Se promover, permitir ou aprovar a conduta (art. 75).
+r CDC: até 2 anos. // Lei nº 8.137: de 2 a 5.
+
+= prova-e-competencia-no-consumo | verde | balanca | Consumidor | Prova, foro | e tutela | Defesa individual do consumidor em juízo
+s Quem prova, onde processa e o que o juiz pode mandar fazer
+a Consumidor: defesa em juízo
+f Código de Defesa do Consumidor, arts. 6º, VIII, 12, 14, 38, 84, 88 e 101; CPC, art. 373; Constituição, art. 109; Lei nº 10.259/2001, no Planalto; Tema 1.396 do STJ.
+@ 31/12/2026
+t Os três caminhos da prova | Regra | Como funciona
+- Inversão pelo juiz, CDC, art. 6º, VIII | Alegação verossímil ou hipossuficiência
+- Inversão pela lei, CDC, arts. 12, 14 e 38 | Automática: a lei já põe o ônus no fornecedor
+- Distribuição dinâmica, CPC, art. 373, § 1º | Quem tem mais facilidade prova, por decisão fundamentada
+c relogio | Momento | Antes da sentença | De preferência no saneamento, com chance de produzir a prova. | Inversão pelo juiz
+c dinheiro | Custo da perícia | Não muda sozinho | Inverter o ônus não obriga a empresa a pagar, mas ela sofre o efeito da falta da prova. | STJ
+c nao | Terceiros | Denunciação vedada | O regresso é em ação própria; Pode chamar a seguradora | Arts. 88 e 101, II
+t Onde processar | Caso | Justiça
+- Empresa privada | Estadual, no domicílio do consumidor
+- Caixa, INSS ou outro ente federal | Federal
+- Causa federal de até 60 salários mínimos | Juizado Especial Federal, competência absoluta onde houver
+- Superendividamento com a Caixa | Estadual, por ser concurso de credores
+> Obrigação de fazer ou não fazer
+- Tutela específica | A primeira opção
+- Resultado equivalente | Se a específica não for possível
+- Multa diária | Até de ofício
+- Perdas e danos | Se o autor quiser ou não houver outro jeito
+! alerta | <b>Em julgamento:</b> o Tema 1.396 discute se é preciso tentar resolver antes, fora da Justiça.
+p "Ou", e não "e" | Basta verossimilhança ou hipossuficiência.
+p O foro do domicílio é vantagem do consumidor | Ele pode escolher o do réu.
+p Dinâmica do CPC não é a inversão do CDC | São regras diferentes, que podem conviver.
+r No CDC, a prova segue // quem tem condições de provar.
+
+= defesa-coletiva-do-consumidor | roxo | pessoas | Consumidor | Defesa coletiva: | três direitos | Defesa coletiva e coisa julgada no CDC
+s Saber qual é o direito mostra quem a sentença alcança
+a Consumidor: defesa em juízo
+f Código de Defesa do Consumidor, arts. 81, 82, 91 a 100, 103 e 104, no Planalto; Tema 1.075 do STF; Súmula 601 do STJ.
+@ 31/12/2026
+t Os três interesses | Tipo | Titular | Exemplo
+- Difuso | Pessoas indeterminadas, ligadas por fato | Anúncio enganoso na TV
+- Coletivo | Grupo ligado por relação jurídica | Clientes do mesmo plano
+- Individual homogêneo | Cada pessoa, com origem comum | Compradores do mesmo lote defeituoso
+t A coisa julgada | Tipo | Alcance | Se perder
+- Difuso | Todos | Nova ação, se faltou prova
+- Coletivo | O grupo | Nova ação, se faltou prova
+- Individual homogêneo | Todos, só se ganhar | Quem não entrou ainda pode processar
+> Direitos individuais homogêneos
+- Sentença genérica | Fixa a responsabilidade
+- Vítimas se habilitam | Provam dano e valor
+- Passou 1 ano | Se poucos aparecerem
+- Fluid recovery | O valor vai para o fundo
+c relogio | Ação individual em curso | 30 dias | Para se beneficiar da coletiva, pede suspensão em 30 dias da ciência nos autos. | Art. 104
+c predio | Alcance no país | Sem limite territorial | O STF derrubou o limite da Lei nº 7.347/1985. | Tema 1.075
+! escudo | <b>A sentença coletiva não prejudica o indivíduo,</b> salvo quem entrou como litisconsorte e perdeu (art. 103, §§ 1º e 2º).
+p Coletivo não é difuso | No coletivo, o grupo pode ser determinado.
+p Associação precisa de 1 ano | O juiz pode dispensar se houver interesse social manifesto.
+p O Ministério Público atua até em serviço público | Súmula 601 do STJ.
+r Difuso: todos. Coletivo: o grupo. // Homogêneo: as vítimas.
+
+= defensoria-na-defesa-do-consumidor | petroleo | escudo | Consumidor | Defensoria e | consumidor | A Defensoria Pública na defesa do consumidor
+s Ela orienta, concilia, faz acordo com a empresa e entra com ação coletiva
+a Consumidor: Defensoria e consumidor
+f Constituição, art. 134; Lei Complementar nº 80/1994, arts. 1º e 4º; Lei nº 7.347/1985, art. 5º, II; Código de Defesa do Consumidor, arts. 5º e 104-C, no Planalto; ADI 3.943 e Tema 607 do STF.
+@ 31/12/2026
+c pessoa | Defesa individual | Quem precisa | Orientar; Conciliar; Propor ação; Recorrer | LC nº 80/1994, art. 4º
+c pessoas | Defesa coletiva | Quando beneficia necessitados | Difusos, coletivos e individuais homogêneos | LC nº 80/1994, art. 4º, VII e VIII
+c predio | DPU | Causa federal | Caixa, INSS, FIES e outros casos da Justiça Federal. | Superendividamento tem regra própria de foro
+# Atuação fora do processo | 5
+- Educar | Direitos e crédito consciente
+- Conciliar | Prioridade da lei
+- Mediar | Com todos os credores
+- Ajustar conduta | Termo que vale como título
+- Articular | Procon, Senacon e agências
+> Superendividado procura a Defensoria
+- Lista as dívidas | E a renda do mês
+- Confere o mínimo | O que sobra para viver
+- Chama os credores | Conciliação global
+- Sem acordo | Processo de repactuação
+t O que o STF já decidiu | Ponto | Resultado
+- Ação civil pública pela Defensoria | Constitucional, ADI 3.943
+- Difusos e coletivos | Legitimidade se, em tese, atingir necessitados, Tema 607
+! balanca | <b>Necessitado não é só quem tem pouca renda:</b> a vulnerabilidade organizacional também justifica a atuação coletiva.
+p Não precisa provar a pobreza de cada um | Na ação coletiva, basta que o grupo possa incluir necessitados.
+p O termo de ajustamento não é só do Ministério Público | Órgãos públicos legitimados também podem firmar.
+p Acordo extrajudicial tem prioridade | A lei manda buscar solução fora do Judiciário.
+r Primeiro orienta e concilia. // Depois, se preciso, processa.
