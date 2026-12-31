@@ -1095,6 +1095,21 @@ def paginas_editais():
                                X.corpo_cargo(c, k), t + [(k["curto"], X.url(c, k))], ["conta.js", "edital.js"]))
     return urls
 
+def paginas_resumos():
+    """Lista e páginas dos resumos em infográfico. Conteúdo em resumos.py; a imagem 4:5 sai de gera_imagens_resumos.py."""
+    import resumos as Z, referencias
+    ler = lambda n: open(os.path.join(SITE, "assets", n), encoding="utf-8").read()
+    def pagina(caminho, titulo, desc, corpo, trilha, imagem, css, extra=()):
+        bc = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": DOMINIO + u} for i, (n, u) in enumerate([("Início", "/"), ("Resumos", "/resumos/")] + trilha)]}
+        ld = {"@type": "WebPage", "@id": f"{DOMINIO}{caminho}#pagina", "url": DOMINIO + caminho, "name": titulo, "description": desc, "inLanguage": "pt-BR", "isPartOf": {"@id": f"{DOMINIO}/#site"}}
+        h = _moldura_concurso(head(titulo, desc, caminho, "<style>" + css + "</style>\n  " + ld_script(PESSOA, SITE_LD, ld, bc), imagem=imagem))
+        grava(caminho.strip("/") + "/index.html", h + corpo + _rodape_concurso(list(extra))); return caminho
+    urls = [pagina("/resumos/", "Resumos em infográfico para concursos de TI", "Infográficos grátis para concursos: LGPD, improbidade, Lei 8.112, riscos, backup, SQL, crase e mais, com fonte oficial e pegadinhas.", Z.corpo_lista(), [], "/assets/og/concursos.jpg", ler("edital.css"))]
+    for r in Z.RESUMOS:
+        u = f"/resumos/{r['slug']}/"
+        urls.append(pagina(u, f"{r['nome']}: resumo para concurso", f"{r['sub']}. Resumo em infográfico, com pegadinhas de prova e fonte oficial. Grátis.", Z.corpo_resumo(r, referencias.refs_do_topico("", r["assuntos"], 6), []), [(r["nome"], u)], f"/assets/resumos/{r['slug']}.jpg", ler("resumo.css"), ["conta.js"]))
+    return urls
+
 def pagina_conta():
     titulo, desc = "Meu desempenho nas questões", "Entre com o Google e acompanhe seu histórico nas questões de concurso."
     css = '<link rel="stylesheet" href="/assets/simulado.css">\n  <style>' + open(os.path.join(SITE, "assets", "questoes.css"), encoding="utf-8").read() + '</style>'
@@ -1182,7 +1197,7 @@ if __name__ == "__main__":
     grava("artigos/index.html", pagina_artigos())
     for a in ARTIGOS:
         grava(f"artigos/{a['slug']}/index.html", pagina_artigo(a))
-    editais = paginas_editais()
+    editais = paginas_editais() + paginas_resumos()
     hoje = date.today().isoformat()
     urls = ["/", "/questoes/"] + editais + ["/certificacoes/", "/artigos/", "/sobre/", "/privacidade/"] + [f"/artigos/{a['slug']}/" for a in ARTIGOS] + [f"/simulado-{cod.lower()}/" for cod in SIMULADOS_GRATIS] + [f"/certificacoes/{c['id']}/" for c in TODAS]
     grava("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +

@@ -5,6 +5,8 @@ import hashlib, json, os
 from html import escape as e
 
 from temas import BANCAS, assuntos_do_topico
+from referencias import refs_do_topico
+from resumos import resumos_do_topico
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 
@@ -166,6 +168,7 @@ def disciplinas(c, cargo):
     for x in r:
         for t in x["topicos"]:
             t["a"] = assuntos_do_topico(x["nome"], t["t"], t["p"])
+            t["f"], t["r"] = refs_do_topico(t["t"], t["a"]), [(r["slug"], r["nome"]) for r in resumos_do_topico(t["t"], t["a"])]
             assert t["a"], f"Tópico sem assunto em temas.py: {x['nome']} | {t['t'][:120]}"
     vistos = {}
     for x in r:
@@ -179,20 +182,22 @@ def num(x): return f"{x:g}".replace(".", ",")
 def url(c, cargo=None): return f"/concursos/{c['slug']}/" + (f"{cargo['slug']}/" if cargo else "")
 def _peso(cargo, d): return cargo["peso"] if d["mod"] == "e" else 1
 
-def _topico(t, ias):
+def _topico(t, ias, ifo, ire):
     txt, forte = e(t["t"]), ""
     cab, sep, resto = t["t"].partition(": ")
     if sep and len(cab) < 90: forte, txt = f"<b>{e(cab)}:</b> ", e(resto)
-    return f"""<li class="ed-t" data-t="{t['id']}" data-a="{','.join(str(ias[a]) for a in t['a'])}"><label><input type="checkbox"><span>{f'<i>{t["n"]}</i> ' if t['n'] else ''}{forte}{txt}</span></label><div class="ed-ac"></div></li>"""
+    return f"""<li class="ed-t" data-t="{t['id']}" data-a="{','.join(str(ias[a]) for a in t['a'])}"{_ids("f", ifo, t["f"])}{_ids("r", ire, t["r"])}><label><input type="checkbox"><span>{f'<i>{t["n"]}</i> ' if t['n'] else ''}{forte}{txt}</span></label><div class="ed-ac"></div></li>"""
 
-def _disciplina(c, cargo, d, i, ias):
+def _ids(nome, indice, itens): return f' data-{nome}="{",".join(str(indice.setdefault(x, len(indice))) for x in itens)}"' if itens else ""
+
+def _disciplina(c, cargo, d, i, ias, ifo, ire):
     an, n, pts = d["an"], len(d["topicos"]), d["q"] * _peso(cargo, d)
     itens, pai = "", None
     for t in d["topicos"]:
         if t["p"] != pai:
             pai = t["p"]
             if pai: itens += f'<li class="ed-sub">{e(pai)}</li>'
-        itens += _topico(t, ias)
+        itens += _topico(t, ias, ifo, ire)
     return f"""<details class="ed-d" data-d="{i}" id="d{i + 1}"><summary><span class="ed-dn"><b>{e(d['nome'])}</b><small>{d['q']} questões · {num(pts)} pontos · {n} tópicos</small></span><span class="ed-dp" data-dp>0%</span><span class="ed-barra" aria-hidden="true"><i></i></span></summary>
         <div class="ed-an"><p><b>O que a prova pede</b>{e(an['pede'])}</p><p><b>Por onde começar</b>{e(an['comece'])}</p><p><b>Cuidado</b>{e(an['cuidado'])}</p></div>
         <ul class="ed-l">{itens}</ul></details>"""
@@ -204,13 +209,16 @@ def corpo_cargo(c, cargo):
     todos = sorted({a for d in ds for t in d["topicos"] for a in t["a"]}); ias = {a: i for i, a in enumerate(todos)}
     dados = dict(id=cargo["id"], url=f"{c['slug']}/{cargo['slug']}", banca=c["banca"], a=todos, prova=c["prova"], corte=cargo["corte"], peso=cargo["peso"], objetiva=objetiva,
                  d=[dict(n=d["nome"], q=d["q"], m=d["mod"]) for d in ds])
+    ifo, ire = {}, {}   # fontes e resumos da página: cada tópico guarda só os números
     vagas = "".join(f"<tr><td>{e(v[0])}</td><td>{v[1]}</td><td>{v[2]}</td><td>{v[3]}</td></tr>" for v in cargo["vagas"])
     ordem = sorted(ds, key=lambda d: -d["q"] * _peso(cargo, d))
     pontos = "".join(f'<li><a href="#d{ds.index(d) + 1}">{e(d["nome"])}</a><span class="ed-barra" aria-hidden="true"><i style="width:{d["q"] * _peso(cargo, d) / maior * 100:.0f}%"></i></span><b>{num(d["q"] * _peso(cargo, d))} pts</b></li>' for d in ordem)
     blocos = ""
     for mod, rot in (("g", "Conhecimentos gerais"), ("e", "Conhecimentos específicos")):
         x = [(i, d) for i, d in enumerate(ds) if d["mod"] == mod]
-        blocos += f'<h3 class="ed-mod">{rot} <small>{sum(d["q"] for _, d in x)} questões, mínimo de {cargo["corte"][mod]} acertos</small></h3>' + "".join(_disciplina(c, cargo, d, i, ias) for i, d in x)
+        blocos += f'<h3 class="ed-mod">{rot} <small>{sum(d["q"] for _, d in x)} questões, mínimo de {cargo["corte"][mod]} acertos</small></h3>' + "".join(_disciplina(c, cargo, d, i, ias, ifo, ire) for i, d in x)
+    dados["f"] = [dict(n=n, u=u) for n, u, _ in ifo]; dados["r"] = [dict(s=s, n=n) for s, n in ire]
+    nf, nr = sum(bool(t["f"]) for d in ds for t in d["topicos"]), sum(bool(t["r"]) for d in ds for t in d["topicos"])
     outros = "".join(f'<a class="olink" href="{url(c, k)}"><b>{e(k["nome"])}</b><span>Ver a análise →</span></a>' for k in c["cargos"] if k is not cargo)
     return f"""
   <main id="topo">
@@ -240,10 +248,11 @@ def corpo_cargo(c, cargo):
       <section class="ed-sec"><h2>Onde estão os pontos</h2><p>A nota final soma {cargo['total']} pontos: prova objetiva ({num(objetiva)}), {cargo['extra'][0].lower() + cargo['extra'][1:]}. Nas {nq} questões objetivas, os pontos se dividem assim:</p>
         <ul class="ed-pts">{pontos}</ul></section>
 
-      <section class="ed-sec" id="edital"><h2>Edital completo, com análise</h2><p>São {ntop} tópicos com o texto oficial do conteúdo programático. Abra uma disciplina, leia a análise e marque cada tópico estudado. Ao lado, o botão Resolver abre as questões daquele tópico. Conforme você responde, a barra do tópico, a da disciplina e a do edital vão enchendo.</p>
+      <section class="ed-sec" id="edital"><h2>Edital completo, com análise</h2><p>São {ntop} tópicos com o texto oficial do conteúdo programático. Abra uma disciplina, leia a análise e marque cada tópico estudado. Conforme você responde às questões, a barra do tópico, a da disciplina e a do edital vão enchendo.</p>
+        <ul class="ed-leg"><li><b>Resolver</b> abre as questões do tópico.</li><li><b>Ler na fonte</b> abre a lei ou o documento oficial. Está em {nf} tópicos, onde existe fonte aberta ou obra de referência.</li><li><b>Resumo</b> abre um infográfico. Está em {nr} tópicos por enquanto.</li></ul>
         <div class="ed-banca"><p><b>Questões da banca: {c['banca']}</b><span>Só entram aqui provas reais da {c['banca']} e inéditas escritas no padrão dela.</span></p>
           <div class="ed-origem" role="group" aria-label="Tipo de questão"><button type="button" data-o="" aria-pressed="true">Todas</button><button type="button" data-o="prova" aria-pressed="false">Provas reais</button><button type="button" data-o="inedita" aria-pressed="false">Inéditas</button></div></div>
-        <div class="ed-filtro" role="group" aria-label="Mostrar tópicos"><button type="button" data-f="" aria-pressed="true">Todos</button><button type="button" data-f="falta" aria-pressed="false">Falta estudar</button><button type="button" data-f="revisar" aria-pressed="false">Revisar hoje</button><button type="button" data-f="fraco" aria-pressed="false">Errei mais</button></div>
+        <div class="ed-filtro" role="group" aria-label="Mostrar tópicos"><button type="button" data-f="" aria-pressed="true">Todos</button><button type="button" data-f="falta" aria-pressed="false">Falta estudar</button><button type="button" data-f="revisar" aria-pressed="false">Revisar hoje</button><button type="button" data-f="fraco" aria-pressed="false">Errei mais</button><button type="button" data-f="resumo" aria-pressed="false">Com resumo</button></div>
         <p class="ed-vazio" hidden>Nenhum tópico neste filtro.</p>
         {blocos}
         <p class="ed-nota">O banco cresce aos poucos. Questões novas da {c['banca']} aparecem sozinhas nos tópicos que cobram o assunto. A mesma questão pode valer para mais de um tópico, mas conta uma vez só no total.</p></section>
@@ -261,7 +270,7 @@ def corpo_cargo(c, cargo):
         <p class="ed-nota">Quando a mesma matéria aparece com o mesmo texto em outro cargo, o que você marcou aqui já aparece lá.</p></section>
 
       <section class="ed-sec ed-fonte"><h2>De onde vem</h2>
-        <p>Conteúdo programático: texto do <a href="{cargo['pdf']}" target="_blank" rel="noopener">{cargo['edital']}, do Banco Central, publicado pela FGV</a> em {c['publicado']}. Conferido em {c['conferido']}. A divisão em tópicos, a análise e o plano são deste site.</p>
+        <p>Conteúdo programático: texto do <a href="{cargo['pdf']}" target="_blank" rel="noopener">{cargo['edital']}, do Banco Central, publicado pela FGV</a> em {c['publicado']}. Conferido em {c['conferido']}. A divisão em tópicos, a análise, o plano e os resumos são deste site. As fontes de “Ler na fonte” foram escolhidas por nós: o edital não traz bibliografia.</p>
         <p>Editais podem ser retificados. Confirme na <a href="{c['oficial']}" target="_blank" rel="noopener">página oficial do concurso</a> antes de se inscrever. Nenhuma análise garante aprovação. Achou um erro? <a href="https://www.instagram.com/raphaelbarretopro/" target="_blank" rel="noopener">Fale comigo no Instagram</a>.</p></section>
     </div>
     <script type="application/json" id="edDados">{json.dumps(dados, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")}</script>
