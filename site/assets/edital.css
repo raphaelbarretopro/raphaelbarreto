@@ -45,3 +45,4 @@
 .ed-ac a.res{font:600 13.5px var(--body);padding:8px 12px;border-radius:10px;border:1px solid rgba(79,140,255,.55);background:rgba(79,140,255,.16);color:var(--ink)!important;text-decoration:none!important}
 .ed-q{display:grid;gap:4px;min-width:104px;text-align:right}.ed-q b{font-size:14.5px;color:var(--ink)}.ed-q u{display:flex;height:6px;border-radius:4px;background:rgba(255,255,255,.12);overflow:hidden;text-decoration:none}.ed-q u i{background:#34d399}.ed-q u i+i{background:#f87171}
 @media(max-width:560px){.ed-q{text-align:left}}
+.ed-ac .em{padding:8px 12px;border-radius:10px;border:1px dashed var(--line);font-size:13px}

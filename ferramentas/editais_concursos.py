@@ -239,7 +239,7 @@ def corpo_cargo(c, cargo):
       <section class="ed-sec"><h2>Onde estão os pontos</h2><p>A nota final soma {cargo['total']} pontos: prova objetiva ({num(objetiva)}), {cargo['extra'][0].lower() + cargo['extra'][1:]}. Nas {nq} questões objetivas, os pontos se dividem assim:</p>
         <ul class="ed-pts">{pontos}</ul></section>
 
-      <section class="ed-sec" id="edital"><h2>Edital completo, com análise</h2><p>São {ntop} tópicos com o texto oficial do conteúdo programático. Abra uma disciplina, leia a análise e marque cada tópico estudado. Ao lado, você vê quantas questões já acertou do total que temos.</p>
+      <section class="ed-sec" id="edital"><h2>Edital completo, com análise</h2><p>São {ntop} tópicos com o texto oficial do conteúdo programático. Abra uma disciplina, leia a análise e marque cada tópico estudado. Ao lado, o botão Resolver abre as questões daquele tópico. Conforme você responde, a barra do tópico, a da disciplina e a do edital vão enchendo.</p>
         <div class="ed-filtro" role="group" aria-label="Mostrar tópicos"><button type="button" data-f="" aria-pressed="true">Todos</button><button type="button" data-f="falta" aria-pressed="false">Falta estudar</button><button type="button" data-f="revisar" aria-pressed="false">Revisar hoje</button><button type="button" data-f="fraco" aria-pressed="false">Errei mais</button></div>
         <p class="ed-vazio" hidden>Nenhum tópico neste filtro.</p>
         {blocos}

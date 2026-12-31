@@ -39,12 +39,13 @@
   function conta() {
     const uso = new Set(), dias = Math.max(0, entre(hoje(), C.prova)), k = { dias, n: T.length, feitos: 0, rev: [], r: 0, a: 0, cob: 0, tot: 0, est: { g: 0, e: 0 }, comDados: 0 };
     D.forEach(d => {
-      d.f = 0;
+      // Tópico marcado vale 100%. Sem marcar, as questões feitas enchem a barra aos poucos: 10 respostas completam (ou todas, se houver mais)
+      d.f = 0; d.pr = d.ts.reduce((x, t) => { const p = placar(t.q); return x + (V(t.id).d ? 1 : p.r / Math.max(10, p.n)); }, 0) / d.ts.length;
       d.ts.forEach(t => { const v = V(t.id); if (v.d) d.f++; if (paraRevisar(v)) k.rev.push(t); });
       const ids = [...new Set(d.ts.flatMap(t => t.q))]; Object.assign(d, placar(ids), { n: d.n, tq: ids.length }); ids.forEach(i => uso.add(i));
       // Taxa puxada para o chute (1 em 5) quando há poucas questões, para a estimativa não se empolgar
       d.tx = (d.a + 1) / (d.r + 5);
-      k.feitos += d.f; k.tot += d.q * d.p; k.cob += d.q * d.p * d.f / d.ts.length; k.est[d.m] += d.q * d.tx; if (d.r) k.comDados++;
+      k.feitos += d.f; k.tot += d.q * d.p; k.cob += d.q * d.p * d.pr; k.est[d.m] += d.q * d.tx; if (d.r) k.comDados++;
       d.ganho = d.q * d.p * (1 - (d.r ? d.tx : .2 + .4 * d.f / d.ts.length));
     });
     const geral = placar([...uso]); k.r = geral.r; k.a = geral.a; k.q = geral.n;
@@ -69,7 +70,7 @@
     const corte = (r, est, min, tot) => `<div class="ed-corte"><p><span>${r}</span><b>${Math.round(est)} de ${tot} (mínimo ${min})</b></p><div class="ed-trilho" aria-hidden="true"><i style="width:${Math.min(100, est / tot * 100)}%"></i><u style="left:${min / tot * 100}%"></u></div></div>`;
     const qt = (x) => D.filter(d => d.m === x).reduce((a, d) => a + d.q, 0);
     painel.innerHTML = `<div class="ed-k">
-      ${kpi(k.cobertura + "%", "do edital coberto", "Cada tópico conta pelos pontos da disciplina")}
+      ${kpi(k.cobertura + "%", "do edital coberto", "Soma tópicos marcados e questões feitas")}
       ${kpi(`${k.feitos}/${k.n}`, "tópicos estudados", k.falta ? `${k.falta === 1 ? "Falta" : "Faltam"} ${k.falta}` : "Tudo estudado: agora é revisar")}
       ${kpi(k.r ? pct(k.a, k.r) + "%" : "–", "de acerto", k.r ? `${pl(k.a, "certa", "certas")} e ${pl(k.r - k.a, "errada", "erradas")}, de ${pl(k.q, "questão", "questões")}` : k.q ? `${pl(k.q, "questão espera", "questões esperam")} por você` : "Resolva questões nos tópicos", k.r >= 10 ? cor(k.a / k.r, .8, .6) : "")}
       ${kpi(k.dias, k.dias === 1 ? "dia até a prova" : "dias até a prova", k.dias ? "Data provável: " + curta(C.prova) + "/" + C.prova.slice(0, 4) : "A data prevista já chegou")}
@@ -83,7 +84,7 @@
       <div class="ed-b"><h3>Onde você ganha mais pontos</h3><ol>${ganhar.map((d, i) => `<li>${i + 1}. <a href="#d${d.i + 1}" data-abre="${d.i}">${esc(d.n)}</a></li>`).join("")}</ol></div>
       <div class="ed-b"><h3>O que pede atenção</h3><p>${pior && pior.a / pior.r < .7 ? `<b>${esc(pior.n)}</b> está com ${pct(pior.a, pior.r)}% de acerto. Volte à teoria e refaça questões.` : pior ? "Nenhuma disciplina com 5 questões ou mais está abaixo de 70%. Siga assim." : "Resolva pelo menos 5 questões de uma disciplina para ver seu ponto fraco."}</p></div>
     </div><div class="ed-dados"><span>${banco === false ? "Não consegui carregar as questões agora. Atualize a página para tentar de novo. " : ""}Guardado só neste navegador.</span><button type="button" data-baixar>Baixar cópia</button><button type="button" data-trazer>Restaurar cópia</button><button type="button" data-zerar>Apagar tudo</button><input type="file" accept="application/json" hidden></div><div data-conf></div>`;
-    D.forEach(d => { const p = Math.round(d.f / d.ts.length * 100); $("[data-dp]", d.el).textContent = (d.tq ? `${d.a}/${d.tq} certas · ` : "") + p + "% estudado"; $(".ed-barra i", d.el).style.width = p + "%"; });
+    D.forEach(d => { const p = Math.round(d.pr * 100); $("[data-dp]", d.el).textContent = (d.tq ? `${d.a}/${d.tq} certas · ` : "") + p + "% concluído"; $(".ed-barra i", d.el).style.width = p + "%"; });
     T.forEach(linha); filtrar();
   }
 
@@ -96,7 +97,7 @@
     const v = V(t.id), c = $("input[type=checkbox]", t.li), rv = paraRevisar(v);
     c.checked = !!v.d; t.li.classList.toggle("ok", !!v.d);
     $(".ed-ac", t.li).innerHTML = (rv ? '<button type="button" class="rev" data-rev>Revisei</button>' : v.d && v.px ? `<span>revisar ${curta(v.px)}</span>` : v.d ? "<span>revisões feitas</span>" : "")
-      + (t.q.length ? questoes(t) : banco ? "<span>questões em breve</span>" : "");
+      + (t.q.length ? questoes(t) : banco ? '<span class="em">Questões em breve</span>' : "");
   }
   function filtrar() {
     let algum = false;
