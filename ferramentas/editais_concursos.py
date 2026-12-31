@@ -172,7 +172,7 @@ BCB = dict(
 # Concurso com pronto=False só aparece na prévia (RASCUNHO=1 python3 ferramentas/gerar.py, sempre em uma cópia da pasta)
 RASCUNHO = bool(os.environ.get("RASCUNHO"))
 CONCURSOS = [c for c in (BCB, ANPD) if c.get("pronto", True) or RASCUNHO]
-EM_PREPARO = [dict(nome="ANPD", texto="Especialista em Regulação, com 5 vagas para TI. Inscrições até 25/01/2027.", link="https://www.cebraspe.org.br/concursos/anpd_26")]
+EM_PREPARO = []  # dict(nome, texto, link): concurso com edital publicado e página ainda em construção
 
 # Totais de questões, gravados por gera_carga.py (pasta privada). A página corrige com o número do momento
 CONTAGEM = json.load(open(os.path.join(AQUI, "contagem.json"), encoding="utf-8")) if os.path.exists(os.path.join(AQUI, "contagem.json")) else dict(total=0, reais=0, ineditas=0, cargos={})

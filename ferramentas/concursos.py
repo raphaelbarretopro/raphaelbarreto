@@ -17,7 +17,7 @@ RADAR = [
     dict(orgao="ANPD", cargo="Especialista em Regulação, formação em TI", banca="Cebraspe", salario="R$ 17.726,42",
          abre="2026-12-28T10:00:00-03:00", fecha="2027-01-25T18:00:00-03:00", prova="18/04/2027",
          vagas="5 vagas imediatas para TI, com lotação em Brasília.",
-         requisito="Graduação na área de Computação", link="https://www.cebraspe.org.br/concursos/anpd_26",
+         requisito="Graduação na área de Computação", link="https://www.cebraspe.org.br/concursos/anpd_26", analise="/concursos/anpd/",
          # Edital nº 1, Anexo I (cronograma previsto)
          etapas=[("Prova", "a prova", "2027-04-18"), ("Gabarito", "a consulta ao gabarito preliminar", "2027-04-20T19:00:00-03:00"), ("Gabarito geral", "a divulgação geral dos gabaritos", "2027-04-23"),
                  ("Objetivas", "o resultado final das provas objetivas", "2027-05-19"), ("Discursiva", "o resultado provisório da discursiva", "2027-07-12"), ("Classificação", "a classificação final", None)]),
