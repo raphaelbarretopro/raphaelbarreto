@@ -84,7 +84,7 @@
 
   window.AVISOS = {
     entrar, convite,
-    respondeu() { conv.n = (conv.n || 0) + 1; guarda(); },
+    respondeu() { conv.n = (conv.n || 0) + 1; guarda(); if (ler(LOGIN) !== hoje()) C.preparar(); },   // adianta o botão do Google
     // Chamado entre uma questão e outra e no fim do tópico: nunca no meio da leitura. Mostra no máximo uma janela e depois segue
     pausa(seguir, fim) {
       if (conv.n && entrar(false, seguir)) return;

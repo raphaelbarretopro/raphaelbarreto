@@ -94,6 +94,6 @@
     if (e.target.closest("[data-copiar]")) navigator.clipboard.writeText(location.href).then(() => toast("Endereço copiado."), () => toast(location.href));
   });
   addEventListener("storage", (e) => { if (e.key === CHAVE) { const antes = sessao && sessao.id; sessao = ler(); if ((sessao && sessao.id) !== antes) mudou(); } });
-  window.CONTA = { ligado, rpc, botao, sair, esquecer: () => { gravar(null); mudou(); }, usuario: () => sessao && { nome: sessao.nome, email: sessao.email } };
+  window.CONTA = { ligado, rpc, botao, preparar: () => { if (ligado && !sessao) carregarGoogle().then(iniciar).catch(() => {}); }, sair, esquecer: () => { gravar(null); mudou(); }, usuario: () => sessao && { nome: sessao.nome, email: sessao.email } };
   pintar();
 })();

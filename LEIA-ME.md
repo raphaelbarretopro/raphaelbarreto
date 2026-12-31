@@ -186,13 +186,21 @@ Quando alguém compartilha uma página, aparece a imagem de `site/assets/og/<có
 - Anulada: `certa` vazia e o motivo na explicação. Desatualizada: a explicação diz o que mudou.
 - Os filtros ficam no endereço. Exemplo para a bio: `/questoes/?banca=FGV&trilha=info`.
 
-### Login com Google (/minha-conta/)
-1. **Google Cloud** (console.cloud.google.com): crie um projeto, abra **Google Auth Platform** e preencha a marca: nome do app, e-mail de suporte, domínio `raphaelbarreto.com.br` e o link `/privacidade/`.
-2. Em **Audience**, escolha **External** e publique o app (**In production**). Em modo de teste, só entram as contas da lista.
-3. Em **Clients**, crie um cliente **Web application**. Em *Authorized JavaScript origins*, coloque `https://raphaelbarreto.com.br`. Em *Authorized redirect URIs*, cole o endereço que aparece na tela do Google no Supabase.
-4. **Supabase > Authentication > Sign In / Providers > Google**: ative e cole o Client ID e o Client secret. O secret fica só no Supabase.
-5. Cole o **Client ID** em `googleClientId`, em `site/assets/dados.js`. Enquanto estiver vazio, o botão fica escondido.
-- Ver alunos: no SQL Editor, `select * from alunos_resumo;`.
+### Login com Google
+Ligado em 31/12/2026. Projeto `raphael-barreto-site` no Google Cloud (conta Gmail do Raphael), em produção, só com nome e e-mail.
+- **Client ID** (público): em `googleClientId`, em `site/assets/dados.js`, e em Supabase > Authentication > Sign In / Providers > Google. O *Client secret* não é usado.
+- Mudou o endereço do site? Inclua o novo em Google Auth Platform > Clientes > Origens JavaScript autorizadas.
+- O que fica na conta: respostas, revisões, painel e cronograma (tabela `paineis`, em `supabase/questoes.sql`).
+
+### Janelas, próximo tópico e cronograma
+| Arquivo | Para que serve |
+|---|---|
+| `site/assets/avisos.js` e `avisos.css` | Janelas de login e de Instagram com contatos. Login: depois da 1ª resposta, uma vez por dia. Instagram: na 5ª resposta e depois a cada 15 |
+| `site/assets/cronograma.js` | Cálculo e tela do cronograma. A Missão de hoje (`edital.js`) segue o que ele marca para o dia |
+| `site/assets/editais/*.json` | Tópicos na ordem do edital, gerados por `gerar.py`. É o que leva de um tópico ao próximo em `/questoes/` |
+| `site/assets/contagem.js` | Contador de questões nos cartões da página do concurso |
+
+Concurso novo precisa de `orgao` e `bancas_antes`, e cada cargo, de `antes` (nome do cargo nas provas antigas), em `ferramentas/editais_concursos.py`.
 
 ### Convite do Instagram e avisos de concursos
 - O convite aparece a cada 15 respostas (`CADA`, em `site/assets/questoes.js`) e ao concluir um bloco. Nunca bloqueia questões.
