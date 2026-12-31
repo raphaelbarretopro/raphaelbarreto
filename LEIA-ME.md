@@ -190,6 +190,7 @@ Quando alguém compartilha uma página, aparece a imagem de `site/assets/og/<có
 Ligado em 31/12/2026. Projeto `raphael-barreto-site` no Google Cloud (conta Gmail do Raphael), em produção, só com nome e e-mail.
 - **Client ID** (público): em `googleClientId`, em `site/assets/dados.js`, e em Supabase > Authentication > Sign In / Providers > Google. O *Client secret* não é usado.
 - Mudou o endereço do site? Inclua o novo em Google Auth Platform > Clientes > Origens JavaScript autorizadas.
+- Ver alunos: no SQL Editor, `select * from alunos_resumo;`.
 - O que fica na conta: respostas, revisões, painel e cronograma (tabela `paineis`, em `supabase/questoes.sql`).
 
 ### Janelas, próximo tópico e cronograma
