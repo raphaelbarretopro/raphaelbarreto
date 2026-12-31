@@ -168,7 +168,7 @@ RESUMOS = [
 # ---------- infográficos escritos em texto (pasta infograficos/)
 """Formato, uma informação por linha e campos separados por " | ":
 = slug | tema | ícone | matéria | título | título em dourado | nome completo
-s subtítulo        a assunto; assunto        f fonte ("C" = conceitos da área, "P" = norma-padrão)
+s subtítulo        a assunto; assunto        f fonte ("C" = conceitos da área, "P" = norma-padrão)        @ data da conferência, se não for a geral (CONFERIDO)
 ! ícone | destaque                      c ícone | título | frase | item; item | rodapé   (linhas "c" seguidas formam uma fileira)
 t título | coluna | coluna              > título (passo a passo)      # título | quantos por linha      as linhas "- a | b" abaixo são o conteúdo
 d tipo | item | item (diagramas.py)     & junta os dois blocos seguintes lado a lado; ~ antes do bloco: só na página, fora da imagem
@@ -221,6 +221,7 @@ def _ler(arq):
             elif k == "s": r["sub"] = v
             elif k == "a": r["assuntos"] = [x.strip() for x in v.split(";")]
             elif k == "f": r["fonte"] = FONTES.get(v, v)
+            elif k == "@": r["data"] = v
             elif k == "p": r["peg"].append((h[0], h[1]))
             elif k == "r": a, _, b = v.partition(" // "); r["frase"] = f"{a} <em>{b}</em>"
             elif k == "-": blocos[-1][2].append(h)
@@ -245,7 +246,7 @@ def poster(r, img=False):
     return f"""<article class="pst t-{r['tema']}{' img' if img else ''}">
       <header class="p-cab"><div><span class="p-k">{r['kicker']}</span><h2 class="tt">{r['t'][0]} <em>{r['t'][1]}</em></h2><p>{r['sub']}</p></div><div class="p-selo">{I[r['ic']]}</div></header>
       <div class="p-cor">{''.join(r['b'])}<section class="p-peg"><h3 class="tt">{I['alerta']}Pegadinhas de prova</h3><ol>{peg}</ol></section></div>
-      <div class="p-pe">{I['lampada']}<p class="tt">{r['frase']}</p><small><b>@raphaelbarretopro</b>raphaelbarreto.com.br</small></div><p class="p-fonte">Fonte: {r['fonte']} {"Escrito" if r["fonte"] in FONTES.values() else "Conferido"} em {CONFERIDO}.</p>
+      <div class="p-pe">{I['lampada']}<p class="tt">{r['frase']}</p><small><b>@raphaelbarretopro</b>raphaelbarreto.com.br</small></div><p class="p-fonte">Fonte: {r['fonte']} {"Escrito" if r["fonte"] in FONTES.values() else "Conferido"} em {r.get("data", CONFERIDO)}.</p>
     </article>"""
 def corpo_resumo(r, refs, onde):
     fontes = "".join(f'<a class="btn btn-ghost" href="{u}" target="_blank" rel="noopener">{e(n)} ↗</a>' for n, u, _ in refs if u)

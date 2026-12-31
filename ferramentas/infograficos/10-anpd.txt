@@ -1,0 +1,137 @@
+= incidentes-com-dados-pessoais | petroleo | alerta | Proteção de dados | Vazou dado pessoal? | quem avisar e quando | Comunicação de incidentes com dados pessoais
+s Resolução CD/ANPD nº 15/2024: critérios, prazos e registro
+a Incidentes com dados pessoais
+f Resolução CD/ANPD nº 15/2024, arts. 3º a 10, 19 e 22, e LGPD, art. 48.
+@ 31/12/2026
+! alerta | O <b>controlador</b> comunica quando o incidente pode causar <b>risco ou dano relevante</b> aos titulares (art. 4º).
+> Preciso comunicar? As duas respostas têm de ser sim (art. 5º)
+- 1. Afeta de verdade? | Pode atingir de forma significativa interesses e direitos do titular
+- 2. Tem dado da lista? | Pelo menos um dos seis tipos abaixo
+# Os seis tipos de dado | 3
+- Sensíveis | Saúde, biometria, religião
+- Pessoas vulneráveis | Crianças, adolescentes e idosos
+- Financeiros | Cartão, transações
+- De acesso | Login, senha e token
+- Sob sigilo | Legal, judicial ou profissional
+- Em larga escala | Muitos titulares
+t Os prazos | O que fazer | Prazo
+- Comunicar a ANPD | 3 dias úteis
+- Comunicar o titular | 3 dias úteis
+- Completar as informações | 20 dias úteis após a comunicação
+- Guardar o registro | 5 anos, no mínimo
+! relogio | Agente de <b>pequeno porte</b> tem os prazos de comunicação em <b>dobro</b>.
+c pessoa | Ao titular | Linguagem simples | De forma direta e individual, quando der para identificar. | E-mail, telefone, carta
+c predio | À ANPD | Formulário eletrônico | Feita pelo encarregado ou por representante do controlador. | Com prova do vínculo
+p Início do prazo | Conta de quando o controlador soube que o incidente afetou dados pessoais. Não conta da data do ataque.
+p Não comunicou? Registra | O registro vale também para o incidente que não precisou ser comunicado.
+p Divulgar não é punir | A ampla divulgação pedida pela ANPD não é sanção. É diferente da publicização da infração.
+r Três dias úteis para avisar. // Cinco anos para guardar.
+
+= eca-digital-deveres-e-vedacoes | vinho | escudo | Proteção digital | ECA Digital | deveres e proibições | ECA Digital: quem deve cumprir, deveres e proibições
+s Lei nº 15.211/2025, em vigor desde 17 de março de 2026
+a ECA Digital: quem deve cumprir; ECA Digital: deveres de prevenção
+f Lei nº 15.211/2025, arts. 1º, 2º, 6º a 9º, 20, 22, 24, 29, 31 e 35, no Planalto.
+@ 31/12/2026
+! escudo | Vale para produto digital <b>feito para</b> crianças e adolescentes ou de <b>acesso provável</b> por eles, mesmo que a empresa esteja fora do Brasil (art. 1º).
+# O que indica acesso provável | 3
+- Atrai | É provável que usem e gostem
+- É fácil | Acesso e uso simples
+- Traz risco | À privacidade, à segurança ou ao desenvolvimento
+c check | Deve fazer | Desde a concepção | Privacidade máxima por padrão; Gestão de riscos; Evitar uso compulsivo; Informar a faixa etária | Arts. 7º e 8º
+c nao | Não pode | Proibições | Caixa de recompensa em jogos; Perfil para dirigir publicidade; Autodeclaração de idade em conteúdo para adultos | Arts. 20, 22 e 9º
+t Números que a prova pode trocar | Regra | Número
+- Conta ligada à de um responsável | Até 16 anos
+- Relatório de transparência, a cada semestre | Mais de 1 milhão de usuários nessa faixa
+- Multa, com faturamento | Até 10% do que o grupo faturou no Brasil
+- Multa, sem faturamento | R$ 10 a R$ 1.000 por usuário, até R$ 50 milhões
+t Quem aplica a punição (art. 35) | Punição | Quem aplica
+- Advertência e multa | A ANPD
+- Suspensão e proibição das atividades | O Poder Judiciário
+p Retirar conteúdo | Notificação da vítima, dos responsáveis ou do Ministério Público já obriga. Não precisa de ordem judicial (art. 29).
+p Denúncia anônima | A notificação precisa identificar o autor. A lei veda a denúncia anônima (art. 29, § 2º).
+p Só para site infantil? | Não. Basta o acesso provável por crianças e adolescentes.
+r Proteção ligada de fábrica. // Reduzir exige escolha informada.
+
+= sso-saml-oauth-e-openid-connect | azul | chave | Segurança da informação | SSO, SAML, OAuth | e OpenID Connect | SSO, SAML, OAuth 2.0 e OpenID Connect
+s Quem prova a identidade e quem só libera o acesso
+a SSO, SAML, OAuth e OIDC
+f RFC 6749 (OAuth 2.0), OpenID Connect Core 1.0 e conceitos consagrados do SAML 2.0.
+@ 31/12/2026
+c pessoa | Autenticação | Quem é você? | Prova a identidade. | SAML e OpenID Connect
+c chave | Autorização | O que pode acessar? | Libera um recurso, com limite. | OAuth 2.0
+t Os três, lado a lado | | SAML 2.0 | OAuth 2.0 | OpenID Connect
+- Serve para | Autenticar e autorizar | Autorizar | Autenticar
+- Entrega | Asserção | Token de acesso | ID Token
+- Formato | XML | Livre | JWT
+- Onde aparece | Sistemas de empresas | APIs e aplicativos | “Entrar com…”
+# Os quatro papéis do OAuth 2.0 | 4
+- Dono do recurso | Você
+- Cliente | O aplicativo que pede
+- Servidor de autorização | Emite o token
+- Servidor de recursos | Guarda os dados
+> Código de autorização, passo a passo
+- Pedido | O aplicativo manda você ao servidor de autorização
+- Permissão | Você entra e autoriza
+- Código | O aplicativo recebe um código temporário
+- Token | Troca o código pelo token de acesso
+- Acesso | Usa o token na API
+! lampada | <b>SSO</b> é o resultado: um login para vários sistemas. SAML e OpenID Connect são <b>jeitos de chegar lá</b>.
+p OAuth não faz login | Ele autoriza. Quem acrescenta a identidade é o OpenID Connect, uma camada por cima dele.
+p SAML usa XML | JSON e JWT são do OpenID Connect. Trocar os formatos é pegadinha clássica.
+p Senha compartilhada? | Não. No OAuth, o aplicativo recebe um token, e a sua senha fica só com o servidor de autorização.
+r OAuth abre a porta. // OpenID diz quem entrou.
+
+= falhas-de-mercado | verde | grafico | Regulação | Falhas | de mercado | Falhas de mercado
+s Quando o mercado sozinho não chega ao melhor resultado, o Estado regula
+a Falhas de mercado
+f C
+@ 31/12/2026
+c empresa | Poder de mercado | Poucos vendem | Sem concorrência, o preço sobe e a oferta cai. | Monopólio, barreiras de entrada
+c seta | Externalidades | Sobra para outros | O efeito atinge quem não participou do negócio. | Poluição, vacina
+c pessoas | Bens públicos | Ninguém fica de fora | Todos usam, poucos querem pagar. | Defesa nacional
+c olho | Assimetria de informação | Um lado sabe mais | Quem sabe menos decide mal. | Seguro, carro usado
+t Público não é o mesmo que estatal | Tipo de bem | Dá para excluir? | O uso de um tira do outro? | Exemplo
+- Privado | Sim | Sim | Um lanche
+- De clube (semipúblico) | Sim | Não | TV por assinatura
+- Comum | Não | Sim | Peixes do mar
+- Público | Não | Não | Farol, defesa
+t Assimetria: antes ou depois do contrato? | | Seleção adversa | Risco moral
+- Quando | Antes | Depois
+- O que se esconde | A característica | O comportamento
+- No seguro | Quem tem mais risco procura mais | Quem tem seguro se cuida menos
+# Como o Estado responde | 4
+- Poder de mercado | Defesa da concorrência e controle de preços
+- Externalidades | Imposto, subsídio ou limite
+- Bens públicos | Oferta paga por tributos
+- Assimetria | Obrigação de informar
+! lampada | <b>Na ANPD:</b> você não sabe o que a empresa faz com os seus dados. É assimetria de informação.
+p Bem comum e bem público | Os dois são abertos a todos. Só o comum se esgota com o uso.
+p Externalidade pode ser boa | Quem se vacina protege também quem está perto. É externalidade positiva.
+p Perigo moral | É outro nome do risco moral. Acontece depois do contrato.
+r Seleção vem antes. // Risco moral vem depois.
+
+= modelo-osi-e-tcp-ip | roxo | seta | Redes de computadores | Modelo OSI | e TCP/IP | Modelos OSI e TCP/IP
+s As sete camadas, o que cada uma faz e quem trabalha nela
+a Modelos OSI e TCP/IP
+f C
+@ 31/12/2026
+t De cima para baixo | Camada OSI | O que faz | Exemplos | Unidade | TCP/IP
+- 7. Aplicação | Atende o programa | HTTP, SMTP, DNS | Dados | Aplicação
+- 6. Apresentação | Formato, compressão e cifra | JPEG, UTF-8 | Dados | Aplicação
+- 5. Sessão | Abre e encerra o diálogo | NetBIOS, RPC | Dados | Aplicação
+- 4. Transporte | Entrega de ponta a ponta | TCP, UDP | Segmento ou datagrama | Transporte
+- 3. Rede | Escolhe a rota | IP, ICMP | Pacote | Internet
+- 2. Enlace | Entrega no trecho local | Ethernet, Wi-Fi, MAC | Quadro | Acesso à rede
+- 1. Física | Transforma em sinal | Cabo, fibra, rádio | Bit | Acesso à rede
+# Quem trabalha em cada camada | 4
+- Gateway | Até a 7, traduz protocolos
+- Roteador | Camada 3
+- Switch e bridge | Camada 2
+- Hub e repetidor | Camada 1
+c check | TCP | Confere a entrega | Cria conexão, põe em ordem e reenvia. | Web, e-mail, arquivos
+c relogio | UDP | Vai direto | Sem conexão e sem garantia, porém mais leve. | DNS, chamadas, jogos
+! lampada | De baixo para cima: <b>F</b>ísica, <b>E</b>nlace, <b>R</b>ede, <b>T</b>ransporte, <b>S</b>essão, <b>A</b>presentação, <b>A</b>plicação.
+p Switch e roteador | O switch comum usa endereço MAC, na camada 2. O roteador usa endereço IP, na camada 3.
+p IP não garante entrega | Ele faz o melhor esforço. Quem confere é o TCP.
+p Modelo não é protocolo | O OSI é uma referência com 7 camadas. O TCP/IP é o que a internet usa, em geral descrito com 4.
+r Switch olha o MAC. // Roteador olha o IP.
