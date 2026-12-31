@@ -197,7 +197,7 @@
       <ul class="sq-ops">${q.ops.map((o, i) => `<li><button type="button" class="sq-op" data-i="${i}"><i>${letras(q)[i]}</i><span>${esc(o)}</span></button></li>`).join("")}</ul>
       <p class="sq-aviso" role="status"></p>
       <div class="bq-expl" hidden><p></p></div><p class="bq-rev" hidden></p>${F.dia ? `<button type="button" class="btn btn-ghost bq-comp" data-imagem>Compartilhar a questão do dia</button>` : ""}
-      <p class="bq-fonte">${real ? `${esc(q.banca)}, ${esc(q.concurso)}, ${esc(q.cargos.join("; "))}, questão ${q.numero} (${esc(q.caderno)}).` : `Questão criada para este site com base no edital ${esc(q.concurso)} (${esc(q.cargos.join("; "))}). Não é da ${esc(q.banca)}.`} <a href="${esc(q.pagina)}" target="_blank" rel="noopener">Página oficial ↗</a></p>
+      <p class="bq-fonte">${real ? `${esc(q.banca)}, ${esc(q.concurso)}, ${esc(q.cargos.join("; "))}, questão ${q.numero} (${esc(q.caderno)}).` : `Questão criada para este site com base no edital ${esc(q.concurso)} (${esc(q.cargos.join("; "))}). Não é d${q.banca === "Cebraspe" ? "o" : "a"} ${esc(q.banca)}.`} <a href="${esc(q.pagina)}" target="_blank" rel="noopener">Página oficial ↗</a></p>
       <div class="bq-nav"><button type="button" class="btn btn-ghost" data-ir="-1"${pos ? "" : " disabled"}>← Anterior</button><button type="button" class="btn btn-ghost" data-ir="1">${pos === lista.length - 1 ? (seq ? "Concluir tópico" : "Ver resultado") : "Pular →"}</button></div>
     </article>`;
     if (sessao[q.id] != null) revelar(q, sessao[q.id]);
