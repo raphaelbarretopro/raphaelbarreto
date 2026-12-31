@@ -215,3 +215,12 @@ Concurso novo entra sozinho na página inicial (cartões, números e botões). E
 - `sitemap.xml` é gerado sozinho. O Google o lê pelo Search Console.
 - A cada publicação, o GitHub avisa o Bing pelo IndexNow. A chave fica em um arquivo `.txt` na raiz do site e é pública por natureza.
 - `msvalidate.01`, na página inicial, comprova o site no Bing Webmaster Tools. Não apague.
+
+## Segundo concurso em diante (ANPD)
+- Cada concurso tem os próprios campos (inscrições, plano, cargos que combinam, textos de fonte). Nada mais fica preso ao Banco Central.
+- `pronto=False` esconde o concurso do site. Prévia: copie a pasta e rode `RASCUNHO=1 python3 ferramentas/gerar.py` **na cópia**. A prévia não para nos tópicos sem infográfico.
+- Prova de certo ou errado: `ce=True`. A nota estimada desconta erros, e a matéria sem questões conta zero. `corte` aceita `s`, o mínimo da soma.
+- Edital que não divide os itens por disciplina: `itens=dict(g=50, e=70)`, `partes`, `onde` e `nota_pontos`. A divisão usada no cronograma é estimativa nossa e a página avisa.
+- `artigo="o"` para banca masculina (o Cebraspe). `analise` no concurso vale antes da análise geral.
+- `ferramentas/ligacoes.py`: ligação de tópicos sob medida por disciplina, sem mexer nas regras dos concursos já publicados.
+- O `id` do cargo usa só letras minúsculas e não pode repetir entre concursos.

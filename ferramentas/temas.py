@@ -114,7 +114,14 @@ AREA_DA_DISCIPLINA = [
  (r"seguranca institucional", ["seguranca"]), (r"estatistica", ["estatistica"]), (r"inteligencia de negocios|visualizacao", ["bi", "estatistica"]), (r"aprendizado de maquina", ["ia"]), (r"qualidade, governanca", ["governanca", "seguranca"]),
  (r"inteligencia de decisao|contexto institucional", ["projetos"]), (r"programacao|software", ["programacao"]), (r"bancos? de dados|engenharia.*dados", ["dados"]), (r"seguranca|cibernetic|ameacas|criptografia", ["seguranca", "governanca"]),
 ]
-TODOS = {a: re.compile(x) for t in TEMAS.values() for a, x in t.items()}
+# Assuntos novos e ligações sob medida, por disciplina (ligacoes.py). O assunto novo não entra nas regras gerais: "(?!)" não casa com nada
+from ligacoes import LIGACAO, NOVOS
+_jeito = {a: x for t in LIGACAO.values() for a, x in t.items()}
+for _area, _l in NOVOS.items():
+    TEMAS.setdefault(_area, {}).update({a: r"(?!)" for a in _l})
+TEMAS["portugues"]["Redação oficial"] = r"redacao oficial|expedientes oficiais|linguagem ao tipo de documento|formato do texto ao genero"
+TODOS = {a: re.compile(_jeito.get(a, x) if x == r"(?!)" else x) for t in TEMAS.values() for a, x in t.items()}
+_err = [(d, a) for d, t in LIGACAO.items() for a in t if a not in TODOS]; assert not _err, _err
 
 def limpo(s): return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn").lower()
 
@@ -124,6 +131,11 @@ def areas(disciplina):
 
 def assuntos_do_topico(disciplina, texto, pai=""):
     """Assuntos do catálogo cobrados por um tópico do edital: primeiro pelo texto do tópico; se não achar, com o título do grupo."""
+    if disciplina in LIGACAO:
+        for t in (limpo(texto), limpo(pai + " " + texto)):
+            r = [a for a, x in LIGACAO[disciplina].items() if re.search(x, t)]
+            if r: return r
+        return []
     for t in (limpo(texto), limpo(pai + " " + texto)):
         r = [a for ar in areas(disciplina) for a, x in TEMAS[ar].items() if re.search(x, t)]
         if r: return list(dict.fromkeys(r))

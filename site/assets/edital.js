@@ -144,7 +144,7 @@
     painel.innerHTML = `<div class="ed-k">
       ${kpi(k.cobertura + "%", "do edital coberto", "Soma tópicos marcados e questões feitas")}
       ${kpi(`${k.feitos}/${k.n}`, "tópicos estudados", k.falta ? `${k.falta === 1 ? "Falta" : "Faltam"} ${k.falta}` : "Tudo estudado: agora é revisar")}
-      ${kpi(k.r ? pct(k.a, k.r) + "%" : "–", `de acerto na ${esc(C.banca)}`, k.r ? `${pl(k.a, "certa", "certas")} e ${pl(k.r - k.a, "errada", "erradas")}, de ${pl(k.q, "questão", "questões")}` : k.q ? `${pl(k.q, "questão espera", "questões esperam")} por você` : "Resolva questões nos tópicos", k.r >= 10 ? cor(k.a / k.r, .8, .6) : "")}
+      ${kpi(k.r ? pct(k.a, k.r) + "%" : "–", `de acerto ${C.no ? "no" : "na"} ${esc(C.banca)}`, k.r ? `${pl(k.a, "certa", "certas")} e ${pl(k.r - k.a, "errada", "erradas")}, de ${pl(k.q, "questão", "questões")}` : k.q ? `${pl(k.q, "questão espera", "questões esperam")} por você` : "Resolva questões nos tópicos", k.r >= 10 ? cor(k.a / k.r, .8, .6) : "")}
       ${kpi(k.dias, k.dias === 1 ? "dia até a prova" : "dias até a prova", k.dias ? "Data provável: " + curta(C.prova) + "/" + C.prova.slice(0, 4) : "A data prevista já chegou")}
       ${kpi(k.semana, "tópicos nos últimos 7 dias", k.falta && k.dias ? `Ritmo necessário: ${k.precisa} por semana` : "Meta de teoria concluída", k.maduro && k.falta && k.dias ? cor(k.semana / k.precisa, 1, .6) : "")}
       ${kpi(k.rev.length, k.rev.length === 1 ? "revisão para hoje" : "revisões para hoje", "Cada tópico volta em 1, 7 e 30 dias", k.feitos ? (k.rev.length > 10 ? "ed-ruim" : k.rev.length ? "ed-med" : "ed-bom") : "")}

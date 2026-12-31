@@ -8,6 +8,7 @@ from html import escape as e
 from temas import BANCAS, assuntos_do_topico
 from referencias import refs_do_topico
 from resumos import resumos_do_topico
+from edital_anpd import ANPD
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 
@@ -170,7 +171,7 @@ BCB = dict(
  ])
 # Concurso com pronto=False só aparece na prévia (RASCUNHO=1 python3 ferramentas/gerar.py, sempre em uma cópia da pasta)
 RASCUNHO = bool(os.environ.get("RASCUNHO"))
-CONCURSOS = [c for c in (BCB,) if c.get("pronto", True) or RASCUNHO]
+CONCURSOS = [c for c in (BCB, ANPD) if c.get("pronto", True) or RASCUNHO]
 EM_PREPARO = [dict(nome="ANPD", texto="Especialista em Regulação, com 5 vagas para TI. Inscrições até 25/01/2027.", link="https://www.cebraspe.org.br/concursos/anpd_26")]
 
 # Totais de questões, gravados por gera_carga.py (pasta privada). A página corrige com o número do momento
@@ -258,6 +259,8 @@ def corpo_cargo(c, cargo):
     todos = sorted({a for d in ds for t in d["topicos"] for a in t["a"]}); ias = {a: i for i, a in enumerate(todos)}
     dados = dict(id=cargo["id"], url=f"{c['slug']}/{cargo['slug']}", nome=f"{c['curto']}, {cargo['curto']}", banca=c["banca"], orgao=c["orgao"], antes=cargo["antes"], a=todos, prova=c["prova"], corte=cargo["corte"], peso=cargo["peso"], objetiva=objetiva,
                  d=[dict(n=d["nome"], q=d["q"], m=d["mod"]) for d in ds])
+    g = c.get("artigo", "a")   # a FGV, o Cebraspe
+    if g == "o": dados["no"] = 1
     if ce: dados.update(ce=1, rot=dict(g="Básicos", e="Específicos"))   # certo ou errado, com um erro anulando um acerto
     ifo, ire = {}, {}   # fontes e resumos da página: cada tópico guarda só os números
     vagas = "".join(f"<tr><td>{e(v[0])}</td><td>{v[1]}</td><td>{v[2]}</td><td>{v[3]}</td></tr>" for v in cargo["vagas"])
@@ -284,9 +287,9 @@ def corpo_cargo(c, cargo):
       <p class="lead">{e(cargo['resumo'])}</p>
       <div class="ed-cont" id="edCont"><p class="tt"><b data-n>…</b><span>questões para estudar<br>{e(cargo['nome'])}</span></p>
         <span class="ed-barra" aria-hidden="true"><i></i></span><p data-fez>Contando as questões deste cargo…</p>
-        <ul><li><b data-nb>…</b><strong>Concursos anteriores da {c['banca']}</strong><span>Questões reais da banca desta prova, nos assuntos deste edital.</span><a href="/questoes/?edital={c['slug']}/{cargo['slug']}&amp;banca={c['banca']}&amp;origem=prova">Resolver →</a></li>
+        <ul><li><b data-nb>…</b><strong>Concursos anteriores d{g} {c['banca']}</strong><span>Questões reais da banca desta prova, nos assuntos deste edital.</span><a href="/questoes/?edital={c['slug']}/{cargo['slug']}&amp;banca={c['banca']}&amp;origem=prova">Resolver →</a></li>
           {ant}
-          <li><b data-ni>…</b><strong>Criadas por nós</strong><span>Inéditas, com base na estrutura e no estilo que a {c['banca']} usa para cobrar cada tópico.</span><a href="/questoes/?edital={c['slug']}/{cargo['slug']}&amp;banca={c['banca']}&amp;origem=inedita">Resolver →</a></li></ul></div>
+          <li><b data-ni>…</b><strong>Criadas por nós</strong><span>Inéditas, com base na estrutura e no estilo que {g} {c['banca']} usa para cobrar cada tópico.</span><a href="/questoes/?edital={c['slug']}/{cargo['slug']}&amp;banca={c['banca']}&amp;origem=inedita">Resolver →</a></li></ul></div>
       <div class="cta-row"><a class="btn btn-primary" href="#cronograma">Criar meu cronograma</a><a class="btn btn-ghost" href="#painel">Abrir meu painel</a><a class="btn btn-ghost" href="#analise">Ler a análise</a></div>
     </section>
     <div class="ed-w">
@@ -316,12 +319,12 @@ def corpo_cargo(c, cargo):
 
       <section class="ed-sec" id="edital"><h2>Edital completo, com análise</h2><p>São {ntop} tópicos com o texto oficial do conteúdo programático. Abra uma disciplina, leia a análise e marque cada tópico estudado. Conforme você responde às questões, a barra do tópico, a da disciplina e a do edital vão enchendo.</p>
         <ul class="ed-leg"><li><b>Resolver</b> abre as questões do tópico.</li><li><b>Ler na fonte</b> abre a lei ou o documento oficial. Está em {nf} tópicos, onde existe fonte aberta ou obra de referência.</li><li><b>Infográfico</b> abre o resumo visual do assunto. Está em todos os {nr} tópicos.</li></ul>
-        <div class="ed-banca"><p><b>Questões da banca: {c['banca']}</b><span>Só entram aqui provas reais da {c['banca']} e inéditas escritas no padrão dela.</span></p>
+        <div class="ed-banca"><p><b>Questões da banca: {c['banca']}</b><span>Só entram aqui provas reais d{g} {c['banca']} e inéditas escritas no padrão del{'e' if g == 'o' else 'a'}.</span></p>
           <div class="ed-origem" role="group" aria-label="Tipo de questão"><button type="button" data-o="" aria-pressed="true">Todas</button><button type="button" data-o="prova" aria-pressed="false">Provas reais</button><button type="button" data-o="inedita" aria-pressed="false">Inéditas</button></div></div>
         <div class="ed-filtro" role="group" aria-label="Mostrar tópicos"><button type="button" data-f="" aria-pressed="true">Todos</button><button type="button" data-f="falta" aria-pressed="false">Falta estudar</button><button type="button" data-f="revisar" aria-pressed="false">Revisar hoje</button><button type="button" data-f="fraco" aria-pressed="false">Errei mais</button></div>
         <p class="ed-vazio" hidden>Nenhum tópico neste filtro.</p>
         {blocos}
-        <p class="ed-nota">O banco cresce aos poucos. Questões novas da {c['banca']} aparecem sozinhas nos tópicos que cobram o assunto. A mesma questão pode valer para mais de um tópico, mas conta uma vez só no total.</p></section>
+        <p class="ed-nota">O banco cresce aos poucos. Questões novas d{g} {c['banca']} aparecem sozinhas nos tópicos que cobram o assunto. A mesma questão pode valer para mais de um tópico, mas conta uma vez só no total.</p></section>
 
       <section class="ed-sec"><h2>{e(cargo['disc']['titulo'])}</h2><p>{cargo['disc']['texto']}</p><ol class="ed-ps">{''.join(f'<li>{e(x)}</li>' for x in cargo['disc']['passos'])}</ol></section>
 
@@ -362,7 +365,7 @@ def corpo_concurso(c):
     <section class="hero hero-guide">
       <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a><span>/</span><a href="/concursos/">Editais</a><span>/</span><b>{e(c['nome'])}</b></nav>
       <h1>Concurso <span class="grad">{e(c['nome'])}</span></h1>
-      <p class="lead">Análise do edital para quem é de TI e para quem vai encarar a informática da prova. Escolha o cargo, leia a análise e acompanhe seu progresso.</p>
+      <p class="lead">{e(c.get('lead', 'Análise do edital para quem é de TI e para quem vai encarar a informática da prova. Escolha o cargo, leia a análise e acompanhe seu progresso.'))}</p>
     </section>
     <div class="ed-w">
       <section class="ed-sec"><h2>Escolha o seu cargo</h2><div class="ed-cards">{cards}</div><p class="ed-nota">{e(c['fora'])}</p></section>

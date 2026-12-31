@@ -1,0 +1,1353 @@
+{
+ "basicos": [
+  {
+   "nome": "Língua Portuguesa",
+   "topicos": [
+    {
+     "n": "1",
+     "t": "Compreensão e interpretação de textos de gêneros variados.",
+     "p": ""
+    },
+    {
+     "n": "2",
+     "t": "Reconhecimento de tipos e gêneros textuais.",
+     "p": ""
+    },
+    {
+     "n": "3",
+     "t": "Domínio da ortografia oficial.",
+     "p": ""
+    },
+    {
+     "n": "4.1",
+     "t": "Emprego de elementos de referenciação, substituição e repetição, de conectores e de outros elementos de sequenciação textual.",
+     "p": "Domínio dos mecanismos de coesão textual"
+    },
+    {
+     "n": "4.2",
+     "t": "Emprego de tempos e modos verbais.",
+     "p": "Domínio dos mecanismos de coesão textual"
+    },
+    {
+     "n": "5.1",
+     "t": "Emprego das classes de palavras.",
+     "p": "Domínio da estrutura morfossintática do período"
+    },
+    {
+     "n": "5.2",
+     "t": "Relações de coordenação entre orações e entre termos da oração.",
+     "p": "Domínio da estrutura morfossintática do período"
+    },
+    {
+     "n": "5.3",
+     "t": "Relações de subordinação entre orações e entre termos da oração.",
+     "p": "Domínio da estrutura morfossintática do período"
+    },
+    {
+     "n": "5.4",
+     "t": "Emprego dos sinais de pontuação.",
+     "p": "Domínio da estrutura morfossintática do período"
+    },
+    {
+     "n": "5.5",
+     "t": "Concordância verbal e nominal.",
+     "p": "Domínio da estrutura morfossintática do período"
+    },
+    {
+     "n": "5.6",
+     "t": "Regência verbal e nominal.",
+     "p": "Domínio da estrutura morfossintática do período"
+    },
+    {
+     "n": "5.7",
+     "t": "Emprego do sinal indicativo de crase.",
+     "p": "Domínio da estrutura morfossintática do período"
+    },
+    {
+     "n": "5.8",
+     "t": "Colocação dos pronomes átonos.",
+     "p": "Domínio da estrutura morfossintática do período"
+    },
+    {
+     "n": "6.1",
+     "t": "Significação das palavras.",
+     "p": "Reescrita de frases e parágrafos do texto"
+    },
+    {
+     "n": "6.2",
+     "t": "Substituição de palavras ou de trechos de texto.",
+     "p": "Reescrita de frases e parágrafos do texto"
+    },
+    {
+     "n": "6.3",
+     "t": "Reorganização da estrutura de orações e de períodos do texto.",
+     "p": "Reescrita de frases e parágrafos do texto"
+    },
+    {
+     "n": "6.4",
+     "t": "Reescrita de textos de diferentes gêneros e níveis de formalidade.",
+     "p": "Reescrita de frases e parágrafos do texto"
+    },
+    {
+     "n": "7.1",
+     "t": "Aspectos gerais da redação oficial.",
+     "p": "Correspondência oficial (conforme Manual de Redação da Presidência da República)"
+    },
+    {
+     "n": "7.2",
+     "t": "Finalidade dos expedientes oficiais.",
+     "p": "Correspondência oficial (conforme Manual de Redação da Presidência da República)"
+    },
+    {
+     "n": "7.3",
+     "t": "Adequação da linguagem ao tipo de documento.",
+     "p": "Correspondência oficial (conforme Manual de Redação da Presidência da República)"
+    },
+    {
+     "n": "7.4",
+     "t": "Adequação do formato do texto ao gênero.",
+     "p": "Correspondência oficial (conforme Manual de Redação da Presidência da República)"
+    }
+   ]
+  },
+  {
+   "nome": "Ética Pública e Responsabilidade Profissional",
+   "topicos": [
+    {
+     "n": "1",
+     "t": "Decreto 1.171/1994: Fundamentos da ética pública.",
+     "p": ""
+    },
+    {
+     "n": "1.1",
+     "t": "Interesse público, dignidade, justiça e responsabilidade; relações entre deveres, consequências e virtudes profissionais; conflitos entre valores em decisões públicas.",
+     "p": ""
+    },
+    {
+     "n": "2",
+     "t": "Lei 8.112/1990: Deveres profissionais.",
+     "p": ""
+    },
+    {
+     "n": "2.1",
+     "t": "Imparcialidade, probidade, diligência e respeito; autonomia técnica e responsabilidade; limites da obediência hierárquica; uso adequado de informação e recursos públicos.",
+     "p": ""
+    },
+    {
+     "n": "3.1",
+     "t": "Identificação de interesses privados em conflito com a função pública e medidas de prevenção, consulta e encaminhamento, nos termos dos arts. 3º a 5º, 8º e 10 da Lei nº 12.813/2013.",
+     "p": "Conflitos de interesses e imparcialidade"
+    },
+    {
+     "n": "3.2",
+     "t": "Impedimento e suspeição no processo administrativo federal, nos termos dos arts. 18 a 21 da Lei nº 9.784/1999; comunicação e abstenção quando exigidas.",
+     "p": "Conflitos de interesses e imparcialidade"
+    }
+   ]
+  },
+  {
+   "nome": "Noções de Regulação e Agências Reguladoras",
+   "topicos": [
+    {
+     "n": "1.1",
+     "t": "pressupostos, objetivos e instrumentos.",
+     "p": "O papel regulador do Estado"
+    },
+    {
+     "n": "1.2",
+     "t": "conceitos básicos: regulação econômica e social; externalidades, bens públicos e bens comuns, assimetria de informação (seleção adversa e perigo moral); falhas de mercado (barreiras de entrada).",
+     "p": "O papel regulador do Estado"
+    },
+    {
+     "n": "1.3",
+     "t": "Estado e regulação; falhas de governo; conceitos de regulação, desregulação e re-regulação.",
+     "p": "O papel regulador do Estado"
+    },
+    {
+     "n": "2",
+     "t": "Lei nº 13.848/2019 (Lei das Agências Reguladoras).",
+     "p": ""
+    },
+    {
+     "n": "3",
+     "t": "Governança regulatória.",
+     "p": ""
+    },
+    {
+     "n": "4",
+     "t": "Intervenções e estratégias regulatórias.",
+     "p": ""
+    },
+    {
+     "n": "5",
+     "t": "Agenda Regulatória e o processo de participação e controle social.",
+     "p": ""
+    },
+    {
+     "n": "6",
+     "t": "Ferramentas de planejamento regulatório.",
+     "p": ""
+    },
+    {
+     "n": "7",
+     "t": "Monitoramento e revisões da Agenda Regulatória.",
+     "p": ""
+    },
+    {
+     "n": "8",
+     "t": "Métodos de avaliação de resultado regulatório.",
+     "p": ""
+    },
+    {
+     "n": "9",
+     "t": "Regulação Responsiva.",
+     "p": ""
+    },
+    {
+     "n": "10",
+     "t": "Agências Reguladoras: Histórico, conceito, características e controle.",
+     "p": ""
+    },
+    {
+     "n": "11.1",
+     "t": "Estrutura jurídica e funções.",
+     "p": "Entidades reguladoras federais no Brasil"
+    },
+    {
+     "n": "11.2",
+     "t": "Autonomia administrativa e poder normativo.",
+     "p": "Entidades reguladoras federais no Brasil"
+    },
+    {
+     "n": "12.1",
+     "t": "Uso de dados, tecnologias digitais e inteligência artificial na atuação regulatória e fiscalizatória.",
+     "p": "Transformação digital e regulação"
+    },
+    {
+     "n": "12.2",
+     "t": "Limitações, riscos e problemas associados ao uso de novas tecnologias no setor público.",
+     "p": "Transformação digital e regulação"
+    },
+    {
+     "n": "13",
+     "t": "LINDB (Decreto-Lei nº 4.657/1942, arts. 20 a 30).",
+     "p": ""
+    },
+    {
+     "n": "14",
+     "t": "Lei nº 13.874/2019 (Lei da Liberdade Econômica).",
+     "p": ""
+    }
+   ]
+  },
+  {
+   "nome": "Noções de Direito Administrativo",
+   "topicos": [
+    {
+     "n": "1",
+     "t": "Conceito e fontes do direito administrativo.",
+     "p": ""
+    },
+    {
+     "n": "1.1",
+     "t": "Regime jurídico administrativo: princípios do direito administrativo.",
+     "p": ""
+    },
+    {
+     "n": "1.2",
+     "t": "Princípios da administração pública.",
+     "p": ""
+    },
+    {
+     "n": "2.1",
+     "t": "Conceito, requisitos, atributos, classificação e espécies.",
+     "p": "Ato administrativo"
+    },
+    {
+     "n": "2.2",
+     "t": "Extinção do ato administrativo: cassação, anulação, revogação e convalidação.",
+     "p": "Ato administrativo"
+    },
+    {
+     "n": "2.3",
+     "t": "Decadência administrativa.",
+     "p": "Ato administrativo"
+    },
+    {
+     "n": "3.1",
+     "t": "Lei nº 8.112/1990.",
+     "p": "Agentes públicos"
+    },
+    {
+     "n": "3.2",
+     "t": "Disposições constitucionais aplicáveis.",
+     "p": "Agentes públicos"
+    },
+    {
+     "n": "4.1",
+     "t": "Hierárquico, disciplinar, regulamentar e de polícia.",
+     "p": "Poderes da administração pública"
+    },
+    {
+     "n": "4.2",
+     "t": "Uso e abuso do poder.",
+     "p": "Poderes da administração pública"
+    },
+    {
+     "n": "5.1",
+     "t": "Conceito.",
+     "p": "Regime jurídico-administrativo"
+    },
+    {
+     "n": "5.2",
+     "t": "Princípios expressos e implícitos da administração pública.",
+     "p": "Regime jurídico-administrativo"
+    },
+    {
+     "n": "6.1",
+     "t": "Centralização, descentralização, concentração e desconcentração.",
+     "p": "Organização administrativa"
+    },
+    {
+     "n": "6.2",
+     "t": "Administração direta e indireta.",
+     "p": "Organização administrativa"
+    },
+    {
+     "n": "6.3",
+     "t": "Autarquias, fundações, empresas públicas e sociedades de economia mista.",
+     "p": "Organização administrativa"
+    },
+    {
+     "n": "7.1",
+     "t": "Controle exercido pela administração pública.",
+     "p": "Controle da administração pública"
+    },
+    {
+     "n": "7.2",
+     "t": "Controle judicial.",
+     "p": "Controle da administração pública"
+    },
+    {
+     "n": "7.3",
+     "t": "Controle legislativo.",
+     "p": "Controle da administração pública"
+    },
+    {
+     "n": "7.4",
+     "t": "Improbidade administrativa: Lei nº 8.429/1992 e suas alterações.",
+     "p": "Controle da administração pública"
+    },
+    {
+     "n": "8.1",
+     "t": "Lei nº 9.784/1999 e suas alterações.",
+     "p": "Processo administrativo"
+    },
+    {
+     "n": "9.1",
+     "t": "Conceito e exercício da competência.",
+     "p": "Competência administrativa"
+    },
+    {
+     "n": "9.2",
+     "t": "Delegação e avocação.",
+     "p": "Competência administrativa"
+    },
+    {
+     "n": "10",
+     "t": "Lei de Acesso à Informação - Lei nº 12.527, de 18 de novembro de 2011, e suas alterações; Decreto nº 7.724/2012 e alterações; Decreto nº 7.845/2012 e alterações.",
+     "p": ""
+    },
+    {
+     "n": "11",
+     "t": "Lei nº 9.986/2000.",
+     "p": ""
+    },
+    {
+     "n": "11.1",
+     "t": "Requisitos para investidura dos dirigentes, mandatos não coincidentes, vedações, perda do mandato e período de quarentena.",
+     "p": ""
+    }
+   ]
+  },
+  {
+   "nome": "Proteção de Dados, ECA Digital e Plataformas Digitais",
+   "topicos": [
+    {
+     "n": "1.1",
+     "t": "Privacidade e proteção de dados pessoais.",
+     "p": "Direitos fundamentais e ambiente digital"
+    },
+    {
+     "n": "1.2",
+     "t": "Proteção de dados pessoais como direito fundamental.",
+     "p": "Direitos fundamentais e ambiente digital"
+    },
+    {
+     "n": "2",
+     "t": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 e alterações).",
+     "p": ""
+    },
+    {
+     "n": "2.1",
+     "t": "Conceitos fundamentais, âmbito de aplicação e hipóteses de não aplicação.",
+     "p": ""
+    },
+    {
+     "n": "2.2",
+     "t": "Dados pessoais, dados pessoais sensíveis, dados anonimizados e pseudonimização.",
+     "p": ""
+    },
+    {
+     "n": "2.3",
+     "t": "Princípios da proteção de dados pessoais.",
+     "p": ""
+    },
+    {
+     "n": "2.4",
+     "t": "Hipóteses legais para o tratamento de dados pessoais.",
+     "p": ""
+    },
+    {
+     "n": "2.5",
+     "t": "Direitos dos titulares.",
+     "p": ""
+    },
+    {
+     "n": "2.6",
+     "t": "Agentes de tratamento e suas responsabilidades.",
+     "p": ""
+    },
+    {
+     "n": "2.7",
+     "t": "Encarregado pelo tratamento de dados pessoais.",
+     "p": ""
+    },
+    {
+     "n": "2.8",
+     "t": "Resolução CD/ANPD nº 18, de 16 de julho de 2024.",
+     "p": ""
+    },
+    {
+     "n": "2.9",
+     "t": "Segurança, boas práticas e comunicação de incidentes de segurança.",
+     "p": ""
+    },
+    {
+     "n": "2.10",
+     "t": "Noções de transferência internacional de dados pessoais.",
+     "p": ""
+    },
+    {
+     "n": "2.11",
+     "t": "Noções de fiscalização e sanções administrativas.",
+     "p": ""
+    },
+    {
+     "n": "2.12",
+     "t": "Proteção de dados pessoais no setor público.",
+     "p": ""
+    },
+    {
+     "n": "3",
+     "t": "Proteção de crianças e adolescentes em ambientes Digitais – Lei nº 15.211/2025 (e alterações) e Decreto nº 12.880/2026.",
+     "p": ""
+    },
+    {
+     "n": "3.1",
+     "t": "Doutrina da proteção integral.",
+     "p": ""
+    },
+    {
+     "n": "3.2",
+     "t": "Princípio do melhor interesse da criança e do adolescente.",
+     "p": ""
+    },
+    {
+     "n": "3.3",
+     "t": "Direitos de crianças e adolescentes no ambiente digital.",
+     "p": ""
+    },
+    {
+     "n": "3.4",
+     "t": "Tratamento de dados pessoais de crianças e adolescentes.",
+     "p": ""
+    },
+    {
+     "n": "3.5",
+     "t": "Âmbito de aplicação e conceitos: produtos e serviços direcionados a crianças e adolescentes ou de acesso provável por eles; perfilamento; caixas de recompensa; lojas de aplicações.",
+     "p": ""
+    },
+    {
+     "n": "3.6",
+     "t": "Deveres de prevenção: configurações padrão mais protetivas, gestão de riscos e uso compulsivo.",
+     "p": ""
+    },
+    {
+     "n": "3.7",
+     "t": "Mecanismos de aferição de idade.",
+     "p": ""
+    },
+    {
+     "n": "3.8",
+     "t": "Supervisão parental.",
+     "p": ""
+    },
+    {
+     "n": "3.9",
+     "t": "Jogos eletrônicos, publicidade digital e redes sociais.",
+     "p": ""
+    },
+    {
+     "n": "3.10",
+     "t": "Prevenção de violações graves, canais de notificação e remoção de conteúdo.",
+     "p": ""
+    },
+    {
+     "n": "3.11",
+     "t": "Transparência e prestação de contas.",
+     "p": ""
+    },
+    {
+     "n": "3.12",
+     "t": "Governança e sanções.",
+     "p": ""
+    },
+    {
+     "n": "4",
+     "t": "Marco Civil da Internet (Lei nº 12.965/2014), Decreto nº 12.975/2026 e Decreto nº 12.976/2026.",
+     "p": ""
+    },
+    {
+     "n": "4.1",
+     "t": "Competências da ANPD na implementação do Marco Civil da Internet; proteção de mulheres no ambiente digital; regulação de plataformas digitais.",
+     "p": ""
+    },
+    {
+     "n": "4.2",
+     "t": "Regime de responsabilidade dos provedores de aplicação por conteúdo gerado por terceiros e interpretação do Supremo Tribunal Federal.",
+     "p": ""
+    },
+    {
+     "n": "4.3",
+     "t": "Obrigações de transparência, prestação de contas, canais de denúncia e gestão de riscos sistêmicos dos provedores.",
+     "p": ""
+    },
+    {
+     "n": "5.1",
+     "t": "Competências e atribuições institucionais.",
+     "p": "Agência Nacional de Proteção de Dados"
+    },
+    {
+     "n": "5.2",
+     "t": "Atuação regulatória e fiscalizatória em matéria de proteção de dados pessoais, de proteção de crianças e adolescentes no ambiente digital e de obrigações de plataformas digitais.",
+     "p": "Agência Nacional de Proteção de Dados"
+    },
+    {
+     "n": "5.3",
+     "t": "Regimento interno da ANPD (Resolução CD/ANPD nº 36/2026).",
+     "p": "Agência Nacional de Proteção de Dados"
+    }
+   ]
+  }
+ ],
+ "dados": [
+  {
+   "nome": "Estatística, Programação e Análise de Dados",
+   "topicos": [
+    {
+     "n": "1",
+     "t": "Exploração e descrição. Tipos de dados e variáveis; distribuições de frequências, medidas de posição e dispersão; exploração e visualização; comparação de grupos e períodos; identificação de padrões, anomalias e limites das fontes.",
+     "p": ""
+    },
+    {
+     "n": "2.1",
+     "t": "Probabilidade e distribuições em aplicações; amostragem, estimação, intervalos de confiança e testes de hipóteses.",
+     "p": "Probabilidade e inferência"
+    },
+    {
+     "n": "2.2",
+     "t": "Pressupostos, incerteza e erros de inferência; significância estatística e relevância prática.",
+     "p": "Probabilidade e inferência"
+    },
+    {
+     "n": "3.1",
+     "t": "Correlação, regressão e análise de variância; pressupostos, tamanho de efeito e interpretação de resultados.",
+     "p": "Relações entre variáveis"
+    },
+    {
+     "n": "3.2",
+     "t": "Associação, predição e causalidade; seleção, representatividade e explicações alternativas em dados administrativos.",
+     "p": "Relações entre variáveis"
+    },
+    {
+     "n": "4.1",
+     "t": "Python 3: estruturas de dados, controle de fluxo, funções, módulos, arquivos e exceções; leitura, análise e depuração de rotinas de manipulação de dados; organização modular, testes e reprodutibilidade de análises.",
+     "p": "Programação para análise"
+    },
+    {
+     "n": "5.1",
+     "t": "Valores ausentes, inconsistências, duplicações, outliers e desbalanceamento; transformação, codificação, normalização e padronização; engenharia e seleção de atributos; prevenção de vazamento de informação na preparação dos dados.",
+     "p": "Preparação e transformação"
+    }
+   ]
+  },
+  {
+   "nome": "Aprendizado de Máquina e Inteligência Artificial",
+   "topicos": [
+    {
+     "n": "1.1",
+     "t": "Aprendizado supervisionado e não supervisionado; noções e limites de abordagens semi-supervisionadas e por reforço.",
+     "p": "Seleção e construção de modelos"
+    },
+    {
+     "n": "1.2",
+     "t": "Regressão, classificação, agrupamento, redução de dimensionalidade e detecção de anomalias; regularização, ensembles, sobreajuste e subajuste; comparação com soluções simples.",
+     "p": "Seleção e construção de modelos"
+    },
+    {
+     "n": "2.1",
+     "t": "Separação de treino, validação e teste.",
+     "p": "Validação e generalização"
+    },
+    {
+     "n": "2.2",
+     "t": "Validação cruzada e temporal.",
+     "p": "Validação e generalização"
+    },
+    {
+     "n": "2.3",
+     "t": "Vazamento de informação.",
+     "p": "Validação e generalização"
+    },
+    {
+     "n": "2.4",
+     "t": "Viés e variância.",
+     "p": "Validação e generalização"
+    },
+    {
+     "n": "2.5",
+     "t": "Generalização e estabilidade dos resultados.",
+     "p": "Validação e generalização"
+    },
+    {
+     "n": "2.6",
+     "t": "Comparação de modelos e adequação ao uso pretendido.",
+     "p": "Validação e generalização"
+    },
+    {
+     "n": "3.1",
+     "t": "Precisão, sensibilidade, especificidade, calibração e métricas de regressão.",
+     "p": "Métricas e efeitos das decisões"
+    },
+    {
+     "n": "3.2",
+     "t": "Custos dos falsos positivos e falsos negativos.",
+     "p": "Métricas e efeitos das decisões"
+    },
+    {
+     "n": "3.3",
+     "t": "Desempenho por grupos, discriminação e incerteza.",
+     "p": "Métricas e efeitos das decisões"
+    },
+    {
+     "n": "3.4",
+     "t": "Explicabilidade e interpretabilidade.",
+     "p": "Métricas e efeitos das decisões"
+    },
+    {
+     "n": "3.5",
+     "t": "Limites do uso de escores para priorização e tomada de decisão.",
+     "p": "Métricas e efeitos das decisões"
+    },
+    {
+     "n": "4.1",
+     "t": "Perceptron e redes multicamadas.",
+     "p": "Redes neurais"
+    },
+    {
+     "n": "4.2",
+     "t": "Funções de ativação e perda, otimização, retropropagação e regularização em nível conceitual e de interpretação de resultados.",
+     "p": "Redes neurais"
+    },
+    {
+     "n": "4.3",
+     "t": "Redes convolucionais, recorrentes e transformers.",
+     "p": "Redes neurais"
+    },
+    {
+     "n": "4.4",
+     "t": "Adequação ao tipo de dado, custo, limitações e alternativas.",
+     "p": "Redes neurais"
+    },
+    {
+     "n": "4.5",
+     "t": "Transferência de aprendizado e ajuste de modelos.",
+     "p": "Redes neurais"
+    },
+    {
+     "n": "5.1",
+     "t": "Pré-processamento e classificação de textos.",
+     "p": "Linguagem natural e modelos generativos"
+    },
+    {
+     "n": "5.2",
+     "t": "Representações vetoriais, embeddings e similaridade semântica.",
+     "p": "Linguagem natural e modelos generativos"
+    },
+    {
+     "n": "5.3",
+     "t": "Modelos de linguagem e LLMs.",
+     "p": "Linguagem natural e modelos generativos"
+    },
+    {
+     "n": "5.4",
+     "t": "Prompts, recuperação de informação para geração de respostas e ajuste de modelos.",
+     "p": "Linguagem natural e modelos generativos"
+    },
+    {
+     "n": "5.5",
+     "t": "Avaliação de respostas, fontes, alucinações e limitações.",
+     "p": "Linguagem natural e modelos generativos"
+    },
+    {
+     "n": "6.1",
+     "t": "Agentes de IA e integração com ferramentas e fontes.",
+     "p": "Agentes e uso seguro de ferramentas"
+    },
+    {
+     "n": "6.2",
+     "t": "Autorização, rastreabilidade e supervisão.",
+     "p": "Agentes e uso seguro de ferramentas"
+    },
+    {
+     "n": "6.3",
+     "t": "Proteção contra instruções maliciosas em conteúdo externo, exposição de dados e uso indevido de ferramentas.",
+     "p": "Agentes e uso seguro de ferramentas"
+    },
+    {
+     "n": "6.4",
+     "t": "Avaliação dos resultados e limites de autonomia.",
+     "p": "Agentes e uso seguro de ferramentas"
+    }
+   ]
+  },
+  {
+   "nome": "Ciência de Dados",
+   "topicos": [
+    {
+     "n": "1",
+     "t": "Dado, informação, conhecimento e inteligência.",
+     "p": ""
+    },
+    {
+     "n": "1.1",
+     "t": "Dados estruturados e não estruturados.",
+     "p": ""
+    },
+    {
+     "n": "1.2",
+     "t": "Dados abertos.",
+     "p": ""
+    },
+    {
+     "n": "2",
+     "t": "Coleta, tratamento, armazenamento, integração e recuperação de dados.",
+     "p": ""
+    },
+    {
+     "n": "3.1",
+     "t": "Conceitos e características.",
+     "p": "Bancos de dados relacionais"
+    },
+    {
+     "n": "3.2",
+     "t": "Metadados, tabelas, visões, índices, chaves e relacionamentos.",
+     "p": "Bancos de dados relacionais"
+    },
+    {
+     "n": "4",
+     "t": "Modelagem relacional, dimensional e multidimensional.",
+     "p": ""
+    },
+    {
+     "n": "5",
+     "t": "Planilhas e SQL.",
+     "p": ""
+    },
+    {
+     "n": "6.1",
+     "t": "Modelo de referência CRISP-DM.",
+     "p": "Processo de ciência de dados"
+    },
+    {
+     "n": "6.2",
+     "t": "Técnicas de pré-processamento de dados.",
+     "p": "Processo de ciência de dados"
+    },
+    {
+     "n": "7",
+     "t": "Visualização e análise exploratória de dados.",
+     "p": ""
+    },
+    {
+     "n": "8.1",
+     "t": "Classificação.",
+     "p": "Mineração de dados"
+    },
+    {
+     "n": "8.2",
+     "t": "Regras de associação.",
+     "p": "Mineração de dados"
+    },
+    {
+     "n": "8.3",
+     "t": "Regressão.",
+     "p": "Mineração de dados"
+    },
+    {
+     "n": "8.4",
+     "t": "Análise de agrupamentos (clusterização).",
+     "p": "Mineração de dados"
+    },
+    {
+     "n": "8.5",
+     "t": "Detecção de anomalias.",
+     "p": "Mineração de dados"
+    },
+    {
+     "n": "8.6",
+     "t": "Modelagem preditiva.",
+     "p": "Mineração de dados"
+    },
+    {
+     "n": "9",
+     "t": "Aprendizado de máquina: fundamentos, principais algoritmos e métricas de desempenho.",
+     "p": ""
+    },
+    {
+     "n": "10",
+     "t": "Big Data: conceitos, premissas e aplicações; soluções de big data.",
+     "p": ""
+    },
+    {
+     "n": "11.1",
+     "t": "Arquitetura de Inteligência de Negócio. DataWarehouse, DataMart, DataLake, DataMesh.",
+     "p": "Business Intelligence e engenharia de dados"
+    },
+    {
+     "n": "11.2",
+     "t": "Técnicas de modelagem dimensional e otimização de bases de dados para BI.",
+     "p": "Business Intelligence e engenharia de dados"
+    },
+    {
+     "n": "11.3",
+     "t": "Tratamento e Qualidade dos dados.",
+     "p": "Business Intelligence e engenharia de dados"
+    },
+    {
+     "n": "11.4",
+     "t": "Visualização e análise exploratória de dados.",
+     "p": "Business Intelligence e engenharia de dados"
+    },
+    {
+     "n": "11.5",
+     "t": "Elaboração de painéis, dashboard e relatórios analíticos.",
+     "p": "Business Intelligence e engenharia de dados"
+    },
+    {
+     "n": "11.6",
+     "t": "Noções de geoprocessamento.",
+     "p": "Business Intelligence e engenharia de dados"
+    },
+    {
+     "n": "11.7",
+     "t": "Governança de Dados.",
+     "p": "Business Intelligence e engenharia de dados"
+    },
+    {
+     "n": "11.8",
+     "t": "Conectores e integração com fontes de dados.",
+     "p": "Business Intelligence e engenharia de dados"
+    }
+   ]
+  },
+  {
+   "nome": "Economia",
+   "topicos": [
+    {
+     "n": "1.1",
+     "t": "Escassez, eficiência produtiva e alocativa, curva de possibilidades de produção, custos de oportunidade.",
+     "p": "Fundamentos de microeconomia"
+    },
+    {
+     "n": "1.2",
+     "t": "Estrutura dos mercados de bens: concorrencial, oligopolista e monopolista.",
+     "p": "Fundamentos de microeconomia"
+    },
+    {
+     "n": "1.3",
+     "t": "Falhas de Mercado: poder de mercado, bens públicos, semipúblicos, bens privados, externalidades, informação assimétrica.",
+     "p": "Fundamentos de microeconomia"
+    },
+    {
+     "n": "2.1",
+     "t": "Evolução das Funções do Governo.",
+     "p": "Economia do Setor Público"
+    },
+    {
+     "n": "2.2",
+     "t": "Papel do Governo na economia: estabilização econômica, promoção do desenvolvimento.",
+     "p": "Economia do Setor Público"
+    },
+    {
+     "n": "3.1",
+     "t": "O Estado Regulador.",
+     "p": "Regulação"
+    },
+    {
+     "n": "3.2",
+     "t": "A criação das Agências Reguladoras.",
+     "p": "Regulação"
+    },
+    {
+     "n": "3.3",
+     "t": "Teoria econômica da regulação, teoria da captura, teoria do agente principal e condicionamentos políticos da regulação.",
+     "p": "Regulação"
+    },
+    {
+     "n": "3.4",
+     "t": "Modelos regulatórios.",
+     "p": "Regulação"
+    }
+   ]
+  },
+  {
+   "nome": "Regulação",
+   "topicos": [
+    {
+     "n": "1.1",
+     "t": "Abordagens: teoria econômica da regulação, teoria da captura, teoria do agente principal.",
+     "p": "Modelos regulatórios"
+    },
+    {
+     "n": "2",
+     "t": "Regulação e Agências Reguladoras.",
+     "p": ""
+    },
+    {
+     "n": "3",
+     "t": "Regulação e formação de preços para estruturas de mercado de concorrência imperfeita.",
+     "p": ""
+    },
+    {
+     "n": "4",
+     "t": "Regulamentação versus desregulamentação: tendências nacionais e internacionais.",
+     "p": ""
+    },
+    {
+     "n": "5.1",
+     "t": "Fiscalização Responsiva.",
+     "p": "Governança Regulatória"
+    },
+    {
+     "n": "5.2",
+     "t": "Regulação por incentivos.",
+     "p": "Governança Regulatória"
+    },
+    {
+     "n": "5.3",
+     "t": "Regulação para competição.",
+     "p": "Governança Regulatória"
+    },
+    {
+     "n": "5.4",
+     "t": "Intervenções e estratégias regulatórias.",
+     "p": "Governança Regulatória"
+    },
+    {
+     "n": "5.5",
+     "t": "Ambiente regulatório experimental (Sandbox Regulatório).",
+     "p": "Governança Regulatória"
+    },
+    {
+     "n": "6",
+     "t": "Agenda Regulatória, ferramentas de planejamento regulatório, Análise do Impacto Regulatório e Avaliação de Resultado Regulatório. Decreto nº 10.411/2020.",
+     "p": ""
+    }
+   ]
+  }
+ ],
+ "ti": [
+  {
+   "nome": "Segurança da Informação, Gestão de Riscos e Privacidade",
+   "topicos": [
+    {
+     "n": "1",
+     "t": "Normas NBR ISO/IEC nº 27001:2022 e nº 27002:2022.",
+     "p": ""
+    },
+    {
+     "n": "2",
+     "t": "Frameworks de segurança da informação e segurança cibernética: CIS Controls e NIST CyberSecurity Framework (CSF).",
+     "p": ""
+    },
+    {
+     "n": "3",
+     "t": "Autenticação, Autorização e Gestão de Identidades: características, fundamentos e conceitos envolvidos.",
+     "p": ""
+    },
+    {
+     "n": "3.1",
+     "t": "Single Sign-On (SSO), SAML, OAuth 2.0, OpenId Connect (OIDC).",
+     "p": ""
+    },
+    {
+     "n": "3.2",
+     "t": "Múltiplos Fatores de Autenticação (MFA) e protocolos de autenticação sem senha (FIDO2/WebAuthn).",
+     "p": ""
+    },
+    {
+     "n": "3.3",
+     "t": "Biometria comportamental, reconhecimento facial, análise de íris, voz e impressão digital.",
+     "p": ""
+    },
+    {
+     "n": "4",
+     "t": "Desenvolvimento seguro de aplicações: SDL, CLASP e OWASP Top 10.",
+     "p": ""
+    },
+    {
+     "n": "5",
+     "t": "Segurança de contêineres: Docker, Kubernetes e runtime security.",
+     "p": ""
+    },
+    {
+     "n": "1.6",
+     "t": "Inteligência de Ameaças e Investigação: OSINT e Esteganografia.",
+     "p": ""
+    },
+    {
+     "n": "7",
+     "t": "Técnicas de coleta de evidências digitais e preservação da cadeia de custódia.",
+     "p": ""
+    }
+   ]
+  },
+  {
+   "nome": "Segurança de Redes de Computadores e Defesa Cibernética",
+   "topicos": [
+    {
+     "n": "1",
+     "t": "Mecanismos e soluções de defesa: Firewall, sistemas de prevenção e detecção de intrusão (IPS e IDS), antivírus, EDR, XDR, SOAR, SIEM, NAT, proxy e VPN.",
+     "p": ""
+    },
+    {
+     "n": "1.2",
+     "t": "Protocolos de segurança em redes e correio eletrônico: IPSEC, DNSSEC, DMARC, DKIM e SPF.",
+     "p": ""
+    },
+    {
+     "n": "1.3",
+     "t": "Segurança de redes sem fio: EAP, WEP, WPA, WPA2, WPA3, autenticação baseada em contexto e protocolo 802.1X.",
+     "p": ""
+    },
+    {
+     "n": "1.4",
+     "t": "Monitoramento e análise de tráfego: sniffers e traffic shaping.",
+     "p": ""
+    },
+    {
+     "n": "1.5",
+     "t": "Ataques a redes de computadores e aplicações: DoS, DDoS, botnets, phishing, zero-day exploits, ping da morte, UDP Flood, MAC flooding, IP spoofing, ARP spoofing, buffer overflow, SQL injection, Cross-Site Scripting (XSS) e DNS Poisoning.",
+     "p": ""
+    },
+    {
+     "n": "1.6",
+     "t": "Frameworks de adversários e ameaças avançadas: MITRE ATT&CK e Ameaças Persistentes Avançadas (APTs).",
+     "p": ""
+    },
+    {
+     "n": "1.7",
+     "t": "Política Nacional de Cibersegurança (PNCiber).",
+     "p": ""
+    },
+    {
+     "n": "1.8",
+     "t": "Política Nacional de Segurança da Informação (PNSI).",
+     "p": ""
+    },
+    {
+     "n": "1.9",
+     "t": "Estratégia Nacional de Cibersegurança (E-Ciber).",
+     "p": ""
+    },
+    {
+     "n": "1.10",
+     "t": "Programa de Privacidade e Segurança da Informação da SGD/MGI.",
+     "p": ""
+    }
+   ]
+  },
+  {
+   "nome": "Criptografia e Tecnologias de Proteção de Dados",
+   "topicos": [
+    {
+     "n": "1",
+     "t": "Sistemas criptográficos simétricos e assimétricos.",
+     "p": ""
+    },
+    {
+     "n": "1.2",
+     "t": "Algoritmos criptográficos: RSA, AES, ECC, IDEA, Twofish, Blowfish, 3DES e RC4.",
+     "p": ""
+    },
+    {
+     "n": "1.3",
+     "t": "Modos de operação de cifras.",
+     "p": ""
+    },
+    {
+     "n": "1.4",
+     "t": "Protocolos de troca de chaves e comunicação segura: Diffie-Hellman e Protocolo Signal.",
+     "p": ""
+    },
+    {
+     "n": "1.5",
+     "t": "Certificação digital.",
+     "p": ""
+    },
+    {
+     "n": "1.6",
+     "t": "Hashes criptográficos: algoritmos MD5, SHA-1, SHA-2, SHA-3 e análise de colisões.",
+     "p": ""
+    },
+    {
+     "n": "1.7",
+     "t": "Ataques criptográficos: força bruta, criptoanálise, canal lateral, ataques de texto conhecido/escolhido e Man-in-the-Middle (MITM).",
+     "p": ""
+    },
+    {
+     "n": "1.8",
+     "t": "Tecnologias de registro distribuído: Blockchain e Criptomoedas.",
+     "p": ""
+    }
+   ]
+  },
+  {
+   "nome": "Análise de Código Malicioso e Engenharia Reversa de Software",
+   "topicos": [
+    {
+     "n": "1",
+     "t": "Taxonomia de malware: vírus, keylogger, trojan, spyware, backdoor, worms, rootkit, adware, fileless, ransomware e malware polimórfico.",
+     "p": ""
+    },
+    {
+     "n": "2",
+     "t": "Técnicas de análise dinâmica e estática: sandboxing, ofuscação de código e compactadores de código executável.",
+     "p": ""
+    },
+    {
+     "n": "3",
+     "t": "Engenharia reversa: técnicas e ferramentas de descompilação de programas, debuggers e Linguagem Assembly.",
+     "p": ""
+    }
+   ]
+  },
+  {
+   "nome": "Bancos de Dados e Engenharia de Dados",
+   "topicos": [
+    {
+     "n": "1",
+     "t": "Arquitetura, modelos lógicos e representação física.",
+     "p": ""
+    },
+    {
+     "n": "2",
+     "t": "SGBDs relacionais e embarcados: fundamentos e SQLite.",
+     "p": ""
+    },
+    {
+     "n": "3",
+     "t": "Linguagem de consulta estruturada (SQL).",
+     "p": ""
+    },
+    {
+     "n": "4",
+     "t": "Transações: características e análise de logs.",
+     "p": ""
+    },
+    {
+     "n": "5",
+     "t": "Bancos de dados NoSQL.",
+     "p": ""
+    },
+    {
+     "n": "6",
+     "t": "Bancos de dados multidimensionais: conceitos envolvidos.",
+     "p": ""
+    }
+   ]
+  },
+  {
+   "nome": "Inteligência Artificial e Aprendizado de Máquina",
+   "topicos": [
+    {
+     "n": "1",
+     "t": "Aprendizado de Máquina: supervisionado, não supervisionado, semi-supervisionado, aprendizado por reforço e análise preditiva.",
+     "p": ""
+    },
+    {
+     "n": "2",
+     "t": "Redes Neurais e Deep Learning.",
+     "p": ""
+    },
+    {
+     "n": "3",
+     "t": "Processamento de Linguagem Natural (PLN) e Grandes Modelos de Linguagem (LLMs).",
+     "p": ""
+    },
+    {
+     "n": "4",
+     "t": "Inteligência Artificial Generativa.",
+     "p": ""
+    }
+   ]
+  },
+  {
+   "nome": "Desenvolvimento Web, APIs e Linguagens de Programação",
+   "topicos": [
+    {
+     "n": "1",
+     "t": "Desenvolvimento Web e interoperabilidade: HTML, XML, JSON, APIs REST e GraphQL.",
+     "p": ""
+    },
+    {
+     "n": "2",
+     "t": "Linguagens de programação: C, Java, JavaScript e Python.",
+     "p": ""
+    },
+    {
+     "n": "3",
+     "t": "Paradigmas de programação: orientação a objetos (objetos, classes, herança, polimorfismo, sobrecarga de métodos) e linguagens procedurais (tipos de dados elementares e estruturados, funções e procedimentos).",
+     "p": ""
+    },
+    {
+     "n": "4",
+     "t": "Estruturas de controle de fluxo de execução.",
+     "p": ""
+    },
+    {
+     "n": "5",
+     "t": "Tradutores e execução: montadores, compiladores, ligadores e interpretadores.",
+     "p": ""
+    },
+    {
+     "n": "6",
+     "t": "Qualidade e análise estática de código-fonte: SonarQube.",
+     "p": ""
+    }
+   ]
+  },
+  {
+   "nome": "Sistemas Operacionais, Auditoria e Forense Digital",
+   "topicos": [
+    {
+     "n": "1",
+     "t": "Arquitetura e componentes de sistemas operacionais: Kernel, gerenciador de memória, gerenciador de arquivos, gerenciador de E/S e middleware.",
+     "p": ""
+    },
+    {
+     "n": "2",
+     "t": "Sistemas de arquivos: NTFS, FAT32, exFAT, EXT3, EXT4 e XFS (características, organização e metadados).",
+     "p": ""
+    },
+    {
+     "n": "3",
+     "t": "Recuperação de dados: principais técnicas de recuperação de arquivos apagados em sistemas de arquivos e em ambientes de nuvem (AWS, Azure e Google Cloud).",
+     "p": ""
+    },
+    {
+     "n": "4",
+     "t": "Sistemas Operacionais Windows, Linux e sistemas operacionais móveis (Android e iOS): arquitetura, gerenciamento de memória e processos, sistemas de arquivos e segurança (modelos de permissão, sandboxing e criptografia de dados).",
+     "p": ""
+    }
+   ]
+  },
+  {
+   "nome": "Redes de Computadores e Computação em Nuvem",
+   "topicos": [
+    {
+     "n": "1",
+     "t": "Tipos, tecnologias e topologias de redes de computadores.",
+     "p": ""
+    },
+    {
+     "n": "2",
+     "t": "Técnicas básicas de comunicação e técnicas de comutação (circuitos, pacotes e células).",
+     "p": ""
+    },
+    {
+     "n": "3",
+     "t": "Elementos de interconexão: gateways, hubs, repetidores, bridges, switches e roteadores.",
+     "p": ""
+    },
+    {
+     "n": "4",
+     "t": "Arquiteturas e modelos de referência: Modelo OSI, arquitetura TCP/IP, arquitetura cliente-servidor e redes peer-to-peer (P2P).",
+     "p": ""
+    },
+    {
+     "n": "5",
+     "t": "Tecnologias de acesso e comunicação sem fio: Ethernet, padrões 802.11, Bluetooth e redes móveis de dados (celular).",
+     "p": ""
+    },
+    {
+     "n": "6",
+     "t": "Protocolos de rede e aplicação: IP, TCP, UDP, SCTP, ARP, TLS, SSL, OSPF, BGP, DNS, DHCP, ICMP, FTP, SFTP, SSH, HTTP, HTTPS, SMTP, IMAP e POP3.",
+     "p": ""
+    },
+    {
+     "n": "7",
+     "t": "Redes de anonimato: Redes TOR.",
+     "p": ""
+    },
+    {
+     "n": "8",
+     "t": "Computação em nuvem: modelos de serviço e implantação.",
+     "p": ""
+    },
+    {
+     "n": "9",
+     "t": "Conceitos de infraestrutura e serviços de computação em nuvem.",
+     "p": ""
+    },
+    {
+     "n": "10",
+     "t": "Serviços em cloud computing para armazenamento de dados, servidores, bancos de dados, redes e softwares.",
+     "p": ""
+    }
+   ]
+  },
+  {
+   "nome": "Governança de TI e Legislação Aplicada",
+   "topicos": [
+    {
+     "n": "1",
+     "t": "Gerenciamento de serviços de TI: ITIL 4 (características gerais).",
+     "p": ""
+    },
+    {
+     "n": "2",
+     "t": "Marco Civil da Internet (Lei nº 12.965/2014): responsabilidades de provedores e guarda/coleta de logs.",
+     "p": ""
+    },
+    {
+     "n": "3.1",
+     "t": "Resolução CD/ANPD nº 15, de 24 de abril de 2024.",
+     "p": "Regulamento de Comunicação de Incidente de Segurança"
+    }
+   ]
+  }
+ ]
+}
