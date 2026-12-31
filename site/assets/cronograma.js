@@ -118,7 +118,7 @@
         ${atr ? `<div class="cr-atr"><p><b>${atr} ${atr === 1 ? "tópico ficou" : "tópicos ficaram"} para trás.</b> Reorganizar distribui tudo de hoje em diante, sem mexer no que você já estudou.</p><button type="button" class="btn btn-primary" data-cr-b="refazer">Reorganizar a partir de hoje</button></div>` : prev && feitos >= prev ? '<p class="cr-bom">Você está em dia com o cronograma.</p>' : ""}
         <div class="cr-nav"><div class="cr-vista" role="group" aria-label="Ver por">${[["dia", "Dia"], ["semana", "Semana"], ["mes", "Mês"]].map(x => `<button type="button" data-cr-v="${x[0]}" aria-pressed="${vista === x[0]}">${x[1]}</button>`).join("")}</div><div><button type="button" data-cr-p="-1" aria-label="Anterior">‹</button><b>${rot}</b><button type="button" data-cr-p="1" aria-label="Próximo">›</button>${dia === h ? "" : '<button type="button" data-cr-p="0">Hoje</button>'}</div></div>${calendario(c)}`;
     }
-    const abrir = () => { window.CONTA.preparar(); editando = true; R = null; raiz.innerHTML = ""; pintar(); raiz.closest("section").scrollIntoView({ block: "start" }); };
+    const abrir = () => { if (window.CONTA.preparar) window.CONTA.preparar(); editando = true; R = null; raiz.innerHTML = ""; pintar(); raiz.closest("section").scrollIntoView({ block: "start" }); };
 
     raiz.addEventListener("submit", (e) => { e.preventDefault(); if (guardar(R)) { raiz.closest("section").scrollIntoView({ block: "start" }); toast && toast("Cronograma pronto. A Missão de hoje já mudou."); ctx.criou && ctx.criou(); } });
     raiz.addEventListener("change", (e) => {
