@@ -11,7 +11,7 @@ create table if not exists public.questoes (
   id          text primary key,
   publicada   boolean not null default true,
   origem      text not null check (origem in ('prova','inedita')),
-  trilhas     text[] not null check (cardinality(trilhas) > 0 and trilhas <@ array['ti','info']),
+  trilhas     text[] not null check (cardinality(trilhas) > 0 and trilhas <@ array['ti','info','geral']),
   banca       text not null,
   orgao       text not null default '',                 -- só o órgão, sem o ano: junta as provas de anos e bancas diferentes
   concurso    text not null,
@@ -40,6 +40,8 @@ create table if not exists public.questoes (
 alter table public.questoes add column if not exists orgao text not null default '', add column if not exists cargos text[] not null default '{}',
   add column if not exists nivel text check (nivel in ('medio','superior')), add column if not exists outros_assuntos text[] not null default '{}',
   add column if not exists situacao text not null default 'valida' check (situacao in ('valida','desatualizada','anulada'));
+alter table public.questoes drop constraint if exists questoes_trilhas_check;
+alter table public.questoes add constraint questoes_trilhas_check check (cardinality(trilhas) > 0 and trilhas <@ array['ti','info','geral']);
 alter table public.questoes alter column certa drop not null;
 alter table public.questoes drop constraint if exists questoes_gabarito;
 alter table public.questoes add constraint questoes_gabarito check (situacao = 'anulada' or certa is not null);
@@ -131,7 +133,7 @@ begin
   select d.questao into v from public.questoes_dia d join public.questoes q on q.id = d.questao and q.publicada and q.situacao = 'valida' where d.dia = h;
   if v is null then
     select q.id into v from public.questoes q left join (select questao, max(dia) as saiu from public.questoes_dia group by 1) d on d.questao = q.id
-      where q.publicada and q.situacao = 'valida' order by d.saiu nulls first, (length(q.antes::text) + length(q.pergunta) + length(q.ops::text) > 900), md5(q.id || h::text) limit 1;
+      where q.publicada and q.situacao = 'valida' order by d.saiu nulls first, not (q.trilhas && array['ti','info']), (length(q.antes::text) + length(q.pergunta) + length(q.ops::text) > 900), md5(q.id || h::text) limit 1;
     if v is null then return null; end if;
     insert into public.questoes_dia as x (dia, questao) values (h, v)
       on conflict (dia) do update set questao = case when exists (select 1 from public.questoes q where q.id = x.questao and q.publicada and q.situacao = 'valida') then x.questao else excluded.questao end

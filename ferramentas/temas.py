@@ -13,7 +13,7 @@ import re, unicodedata
 # Bancas aceitas e o formato das questões de cada uma. O nome liga a questão ao concurso: escreva sempre igual.
 # formatos: "ae" = múltipla escolha; "ce" = certo ou errado. ops = quantidade de alternativas.
 # Banca nova: confira o formato em uma prova real e inclua aqui antes de cadastrar questões.
-BANCAS = {"FGV": {"ae": 5}, "Cebraspe": {"ce": 2, "ae": 5}}
+BANCAS = {"FGV": {"ae": 5}, "Cebraspe": {"ce": 2, "ae": 5}, "Cesgranrio": {"ae": 5}}
 
 TEMAS = {
  "portugues": {
@@ -101,6 +101,10 @@ TEMAS = {
   "Empenho, liquidação e pagamento": r"empenho|faturas, medicoes|documentos fiscais", "Restos a pagar": r"restos a pagar|exercicios anteriores", "Suprimento de fundos": r"suprimento de fundos", "Licitações e contratos": r"14\.133|contratacoes publicas|contratos administrativos|saldos contratuais|reajustes|alternativas de contratacao|despesas de custeio|servicos continuados",
   "Contabilidade pública": r"contabilidade publica|registros contabeis|sistemas orcamentario|regimes contabeis|variacoes patrimoniais|depreciacao|demonstracoes contabeis|orcamentaria, financeira e patrimonial", "Controle interno e externo": r"monitoramento da execucao|avaliacao da execucao|prestacao de contas e|controle interno|auditoria e fiscal|segregacao|controles internos|procedimentos de controle|inconsistencias",
   "Transparência": r"transparencia e divulgacao", "Lei de Responsabilidade Fiscal": r"101/2000", "Análise de custos": r"custos|economicidade|alocacao de recursos", "Indicadores e revisão do orçamento": r"valores orcados|projecao de despesas|indicadores de desempenho orc|apoio a tomada", "Riscos e conformidade no orçamento": r"riscos orcamentarios|compliance|accountability"},
+ # Assuntos que caem em provas anteriores, mas não nos editais já analisados. "(?!)" não casa com nada: só ligam questões, nunca tópicos.
+ # Quando um edital novo cobrar um deles, troque pela palavra que aparece no texto oficial.
+ "software": {a: r"(?!)" for a in ["Arquitetura de software", "Microsserviços e serverless", "Desenvolvimento web", "Java e C#", "Análise de pontos de função", "Análise e modelagem de software", "Blockchain e DLT"]},
+ "infra": {a: r"(?!)" for a in ["Redes de computadores", "Sistemas operacionais", "Arquitetura de computadores", "Armazenamento e RAID", "Virtualização", "Monitoramento e observabilidade", "Portais e colaboração", "Internet e navegadores"]},
 }
 
 # (palavras no nome da disciplina, áreas em que procurar). Vale a primeira linha que combinar.

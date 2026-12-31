@@ -1053,7 +1053,7 @@ def pagina_questoes():
       <div class="ct-faixa" id="ctFaixa" hidden></div>
       <div class="bq-atalhos" id="bqAtalhos"></div>
       <div class="bq-filtros">
-        <div class="bq-linha" role="group" aria-label="Trilha"><span>Trilha</span>{chip("trilha", "", "Todas")}{chip("trilha", "ti", "Cargo de TI")}{chip("trilha", "info", "Informática na prova")}</div>
+        <div class="bq-linha" role="group" aria-label="Trilha"><span>Trilha</span>{chip("trilha", "", "Todas")}{chip("trilha", "ti", "Cargo de TI")}{chip("trilha", "info", "Informática na prova")}{chip("trilha", "geral", "Outras matérias")}</div>
         <div class="bq-linha" role="group" aria-label="Origem"><span>Origem</span>{chip("origem", "", "Todas")}{chip("origem", "prova", "Provas reais")}{chip("origem", "inedita", "Inéditas")}</div>
         <details id="bqDet" open><summary id="bqMais">Mais filtros</summary>
           <div class="bq-grade">{sel("disciplina", "Disciplina", "Todas as disciplinas")}{sel("assunto", "Assunto", "Todos os assuntos")}{sel("banca", "Banca", "Todas as bancas")}{sel("orgao", "Órgão", "Todos os órgãos")}{sel("ano", "Ano", "Todos os anos")}{sel("cargo", "Cargo", "Todos os cargos")}{sel("nivel", "Escolaridade", "Todos os níveis")}
@@ -1065,9 +1065,11 @@ def pagina_questoes():
       <div class="bq-topo"><b id="bqTotal" role="status">Carregando…</b><div id="bqAtivos"></div></div>
       <div id="bqLista"><noscript><p>Esta página precisa de JavaScript para carregar as questões.</p></noscript></div>
       <section class="block"><h2>O que você encontra aqui</h2>
-        <p><b>Cargo de TI:</b> bancos de dados e SQL, BI e ETL, engenharia de software e requisitos, processos de negócio e BPMN, governança com ITIL e COBIT, projetos e métodos ágeis, segurança da informação, inteligência artificial, LGPD, Marco Civil da Internet e raciocínio lógico.</p>
+        <p><b>Cargo de TI:</b> bancos de dados e SQL, BI e ETL, engenharia de software e requisitos, processos de negócio e BPMN, governança com ITIL e COBIT, projetos e métodos ágeis, segurança da informação, inteligência artificial, redes e infraestrutura, estatística, LGPD e Marco Civil da Internet.</p>
         <p><b>Informática na prova:</b> golpes e malware, senhas e autenticação, noções de banco de dados e conceitos de inteligência artificial.</p>
-        <p><b>Concursos:</b> DATAPREV 2026 (FGV) e questões inéditas com base no edital do Banco Central 2026.</p></section>
+        <p><b>Outras matérias:</b> português, inglês, raciocínio lógico, matemática financeira, ética, direito, administração, logística e orçamento.</p>
+        <p><b>Provas reais:</b> DATAPREV 2026 (FGV) e Banco Central 2024 e 2013 (Cebraspe) e 2009 (Cesgranrio).</p>
+        <p><b>Inéditas:</b> escritas no padrão da FGV, com base no edital do Banco Central 2026.</p></section>
       <section class="block"><h2>Como funciona a revisão</h2>
         <p>Errou uma questão? Ela volta no dia seguinte. Se você acertar na revisão, ela volta em 7 dias e depois em 30. Errou de novo, o ciclo recomeça.</p></section>
       <section class="block"><h2>Desatualizada ou anulada?</h2>

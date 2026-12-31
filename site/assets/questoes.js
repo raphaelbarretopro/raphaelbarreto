@@ -50,7 +50,7 @@
   const valor = { disciplina: q => [q.disciplina], assunto: q => q.assuntos, banca: q => [q.banca], orgao: q => [q.orgao], ano: q => [q.ano], cargo: q => q.cargos, nivel: q => q.nivel ? [q.nivel] : [] };
   // Em que disciplina mostrar cada assunto: a que mais usa o assunto como principal
   const casa = {}; { const c = {}; todas.forEach(q => q.assuntos.forEach((a, i) => { const x = c[a] = c[a] || {}; x[q.disciplina] = (x[q.disciplina] || 0) + (i ? 1 : 1000); })); for (const a in c) casa[a] = Object.keys(c[a]).sort((x, y) => c[a][y] - c[a][x])[0]; }
-  const NOMES = { nivel: { medio: "Nível médio", superior: "Nível superior" }, estado: { todas: "Todas as situações", desatualizada: "Só desatualizadas", anulada: "Só anuladas" }, trilha: { ti: "Cargo de TI", info: "Informática na prova" }, origem: { prova: "Provas reais", inedita: "Inéditas" }, dia: { hoje: "Questão do dia" }, situacao: { revisar: "Para revisar hoje", nova: "Não respondidas", errada: "Que eu errei", certa: "Que eu acertei" } };
+  const NOMES = { nivel: { medio: "Nível médio", superior: "Nível superior" }, estado: { todas: "Todas as situações", desatualizada: "Só desatualizadas", anulada: "Só anuladas" }, trilha: { ti: "Cargo de TI", info: "Informática na prova", geral: "Outras matérias" }, origem: { prova: "Provas reais", inedita: "Inéditas" }, dia: { hoje: "Questão do dia" }, situacao: { revisar: "Para revisar hoje", nova: "Não respondidas", errada: "Que eu errei", certa: "Que eu acertei" } };
   const F = {};
   if (innerWidth < 700) $("#bqDet").open = false;
   new URLSearchParams(location.search).forEach((v, k) => { if (CAMPOS[k] && v) F[k] = v.slice(0, k === "temas" ? 900 : 80); });
