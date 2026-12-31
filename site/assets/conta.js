@@ -50,19 +50,24 @@
     const s = document.createElement("script"); s.src = "https://accounts.google.com/gsi/client"; s.async = true; s.onload = ok;
     s.onerror = () => { google = null; erro(new Error("google")); }; document.head.append(s);
   });
+  // O Google aceita uma configuração só por página, e pode haver dois botões (na faixa e na janela)
+  let pronto;
+  const avisa = (m) => $$("[data-ct-msg]").forEach(x => x.textContent = m);
+  const iniciar = () => pronto = pronto || (async () => {
+    const nonce = hex(crypto.getRandomValues(new Uint8Array(16))), selo = hex(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(nonce)));
+    window.google.accounts.id.initialize({ client_id: CFG.googleClientId, nonce: selo, ux_mode: "popup", callback: async (r) => {
+      avisa("Entrando…");
+      try { gravar(montar(await auth("token?grant_type=id_token", { provider: "google", id_token: r.credential, nonce }))); track("login", { method: "google" }); mudou(); toast && toast("Pronto! Seu progresso agora fica na sua conta."); }
+      catch (e) { avisa("Não consegui concluir a entrada. Tente de novo."); }
+    } });
+  })();
   async function botao(alvo) {
     // O Google recusa login dentro do navegador do Instagram, TikTok e Facebook
     if (/Instagram|FBAN|FBAV|musical_ly|BytedanceWebview|TikTok/i.test(navigator.userAgent)) {
       alvo.innerHTML = '<p class="ct-aviso">Para entrar com o Google, abra esta página no Chrome ou no Safari: toque no menu do aplicativo e escolha “Abrir no navegador”.</p><button type="button" class="btn btn-ghost" data-copiar>Copiar endereço</button>'; return;
     }
     try {
-      await carregarGoogle();
-      const nonce = hex(crypto.getRandomValues(new Uint8Array(16))), selo = hex(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(nonce)));
-      window.google.accounts.id.initialize({ client_id: CFG.googleClientId, nonce: selo, ux_mode: "popup", callback: async (r) => {
-        const msg = alvo.parentElement.querySelector("[data-ct-msg]"); if (msg) msg.textContent = "Entrando…";
-        try { gravar(montar(await auth("token?grant_type=id_token", { provider: "google", id_token: r.credential, nonce }))); track("login", { method: "google" }); mudou(); }
-        catch (e) { if (msg) msg.textContent = "Não consegui concluir a entrada. Tente de novo."; botao(alvo); }
-      } });
+      await carregarGoogle(); await iniciar();
       alvo.innerHTML = ""; window.google.accounts.id.renderButton(alvo, { theme: "filled_blue", size: "large", text: "signin_with", shape: "pill", locale: "pt-BR" });
     } catch (e) { alvo.innerHTML = '<p class="ct-aviso">Não consegui carregar o botão do Google. Confira se algum bloqueador está ativo e recarregue a página.</p>'; }
   }
@@ -73,6 +78,10 @@
 
   // ---------- faixa em /questoes/ ----------
   function pintar() {
+    // Botão no topo, em todas as páginas de concurso
+    const topo = $(".topbar .btn-glow"); let t = $(".topbar .ct-entrar");
+    if (t) t.remove();
+    if (topo && ligado && (sessao || location.pathname !== "/minha-conta/")) topo.insertAdjacentHTML("beforebegin", sessao ? `<a class="btn btn-sm btn-ghost ct-entrar" href="/minha-conta/">${esc((sessao.nome || sessao.email).split(" ")[0].slice(0, 14))}</a>` : '<button type="button" class="btn btn-sm btn-ghost ct-entrar" data-entrar>Entrar</button>');
     const f = $("#ctFaixa"); if (!f) return;
     if (!ligado) { f.hidden = true; return; }
     f.hidden = false;
@@ -81,6 +90,7 @@
   }
   document.addEventListener("click", (e) => {
     if (e.target.closest("[data-sair]")) sair();
+    if (e.target.closest("[data-entrar]") && !window.AVISOS) location.href = "/minha-conta/";   // páginas sem a janela de login
     if (e.target.closest("[data-copiar]")) navigator.clipboard.writeText(location.href).then(() => toast("Endereço copiado."), () => toast(location.href));
   });
   addEventListener("storage", (e) => { if (e.key === CHAVE) { const antes = sessao && sessao.id; sessao = ler(); if ((sessao && sessao.id) !== antes) mudou(); } });

@@ -227,7 +227,7 @@ window.STORIES = [
    ===================================================================== */
 window.SOCIAL = {
   /* Login com Google em /questoes/ e /minha-conta/. Vazio = botão escondido. É o "Client ID" (público), nunca o "Client secret". */
-  googleClientId: "",
+  googleClientId: "921384177619-r70lutceorg9ajf8s0i0g2ka2q9gdh8i.apps.googleusercontent.com",
   supabaseUrl: "https://ynwheaphajmcibfajtuc.supabase.co",
   chavePublica: "sb_publishable_G9vqDlUuZP0r9vvQldtrUA_X8_CPwUI"   // chave pública (pode ficar no site)
 };

@@ -1041,14 +1041,11 @@ fieldset.sq-parte legend{float:none;width:100%;display:contents}
 .ct-dias i{flex:1;border-radius:3px 3px 0 0;background:#4f8cff}
 #ctConfirma p{margin:16px 0 10px;font-weight:600}
 @media(max-width:420px){.ct-numeros p{padding:10px;font-size:12.5px}.ct-numeros b{font-size:24px}}
-/* Convite */
-.bq-convite{margin:16px 0;padding:16px 18px;border-radius:16px;background:rgba(124,92,255,.14);border:1px solid rgba(124,92,255,.55)}
-.bq-convite p{margin:0 0 8px}
-.bq-convite .ct-dados{margin-top:12px}
-.bq-aceite{display:flex;gap:10px;align-items:flex-start;margin:14px 0 6px;font-size:14px;color:var(--ink2)}
-.bq-aceite input{flex:none;width:20px;height:20px;margin:2px 0 0}
-.bq-aceite a,.bq-convite p a{text-decoration:underline;text-underline-offset:3px}
-.bq-convite .bq-erro{min-height:1.4em;margin:0;color:#ff9aa3;font-weight:600}
+/* Sequência de tópicos */
+.bq-seq small{display:block;color:#a9c5ff;font-weight:600;font-size:14px}.bq-seq p b{display:block;line-height:1.4;margin-top:2px}
+.bq-prox{margin:22px 0;padding:20px;border-radius:20px;background:rgba(79,140,255,.14);border:1px solid rgba(79,140,255,.6)}.bq-prox small{color:#a9c5ff;font-weight:700;font-size:15px}
+.bq-prox p{margin:6px 0 14px}.bq-prox p b,.bq-prox p span{display:block}.bq-prox p b{font:600 19px/1.35 var(--display)}.bq-prox p span{color:var(--ink2);font-size:14.5px;margin-top:4px}
+.bq-prox label{display:flex;gap:10px;align-items:flex-start;margin:0 0 14px;font-size:15px;color:var(--ink2);cursor:pointer}.bq-prox input{flex:none;width:22px;height:22px;margin:0;accent-color:#4f8cff}
 .bq-atalhos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}
 .bq-atalho{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;justify-content:space-between;padding:14px 16px;font:inherit;text-align:left;color:var(--ink);background:rgba(79,140,255,.12);border:1px solid rgba(79,140,255,.45);border-radius:16px;cursor:pointer}
 .bq-atalho b{font:600 16px var(--display)}.bq-atalho span{color:var(--ink2);font-size:14px}
@@ -1056,6 +1053,20 @@ fieldset.sq-parte legend{float:none;width:100%;display:contents}
 .bq-rev{margin:10px 0 0;color:#a9c5ff;font-size:14.5px}.bq-comp{margin-top:14px}
 
 .bq-estado{margin:12px 0 0;padding:10px 14px;border-radius:12px;border:1px solid rgba(251,191,36,.45);background:rgba(251,191,36,.1);font-size:15px;color:var(--ink2)}.bq-estado b{color:var(--ink)}
+/* Janelas do site: login e convite. Fundo escurecido, com o resto da página parado */
+.av{width:min(520px,100% - 28px);max-height:calc(100dvh - 28px);margin:auto;padding:28px;overflow:auto;color:var(--ink);background:#11142a;border:1px solid rgba(124,92,255,.6);border-radius:24px;box-shadow:0 30px 90px #000}
+.av::backdrop{background:rgba(0,0,0,.82);backdrop-filter:blur(3px)}
+.av h2{margin:0 40px 10px 0;font-size:25px;line-height:1.2}.av p{margin:0 0 12px;color:var(--ink2);line-height:1.55}.av p b{color:var(--ink)}
+.av .av-x{position:absolute;top:14px;right:14px;width:44px;height:44px;font-size:22px;line-height:1;color:var(--ink);background:rgba(255,255,255,.08);border:1px solid var(--line);border-radius:50%;cursor:pointer}
+.av ul{margin:0 0 18px;padding-left:20px;display:grid;gap:6px;color:var(--ink2)}
+.av .ct-google{min-height:44px;color-scheme:light;margin:0 0 10px}.av .btn-block{width:100%;justify-content:center}
+.av-passo{margin:0 0 14px;padding:16px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid var(--line)}.av-passo>b{display:block;margin:0 0 10px}
+.av form{display:grid;gap:12px}.av label:not(.av-aceite){display:grid;gap:5px;font-size:14.5px;color:var(--ink2)}
+.av input:not([type=checkbox]){width:100%;min-width:0;padding:12px;font:inherit;font-size:16px;color:var(--ink);background:#141830;border:1px solid rgba(255,255,255,.28);border-radius:10px}
+.av-aceite{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--ink2)}.av-aceite input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:#4f8cff}.av a:not(.btn){color:#a9c5ff;text-decoration:underline;text-underline-offset:3px}
+.av .av-erro{min-height:1.4em;margin:0;color:#ff9aa3;font-weight:600}.av-nao{display:block;margin:10px auto 0;padding:10px 14px;font:inherit;font-size:15px;color:var(--ink2);background:none;border:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.topbar .ct-entrar{white-space:nowrap}
+@media(max-width:480px){.av{padding:22px 18px}.av h2{font-size:22px}}
 </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://raphaelbarreto.com.br/#raphael", "name": "Raphael Barreto", "url": "https://raphaelbarreto.com.br/sobre/", "image": "https://raphaelbarreto.com.br/assets/raphael.webp", "jobTitle": "Microsoft Certified Educator", "description": "Profissional de TI há 21 anos, instrutor no SENAI-RJ (FIRJAN), Microsoft Certified Educator e AWS Academy Educator.", "sameAs": ["https://www.udemy.com/user/raphael-barreto-de-oliveira-2/", "https://www.instagram.com/raphaelbarretopro/", "https://www.linkedin.com/in/raphaelbarretopro/", "https://www.youtube.com/@Raphaelbarretopro"]}, {"@type": "WebSite", "@id": "https://raphaelbarreto.com.br/#site", "name": "Raphael Barreto", "url": "https://raphaelbarreto.com.br/", "inLanguage": "pt-BR", "publisher": {"@id": "https://raphaelbarreto.com.br/#raphael"}}, {"@type": "CollectionPage", "@id": "https://raphaelbarreto.com.br/questoes/#pagina", "url": "https://raphaelbarreto.com.br/questoes/", "name": "Questões de concurso de TI e informática, com filtros", "description": "Questões de TI e de informática para concursos, com filtro por banca, concurso, ano e assunto. Provas reais e inéditas, com explicação. Grátis e sem cadastro.", "inLanguage": "pt-BR", "isPartOf": {"@id": "https://raphaelbarreto.com.br/#site"}}]}</script>
 </head>
@@ -1120,6 +1131,6 @@ fieldset.sq-parte legend{float:none;width:100%;display:contents}
   </footer>
   <div class="dock" id="dock"><a class="btn btn-primary btn-block" href="/#alerta">Receber o Radar de concursos</a></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script id="carrega">(function(l){var f=0;function vai(){if(f)return;f=1;var n=l.length;l.forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;s.onload=s.onerror=function(){--n||dispatchEvent(new Event("rb:pronto"))};document.body.appendChild(s)})}requestAnimationFrame(function(){setTimeout(vai,0)});setTimeout(vai,1500)})(["/assets/dados.js","/assets/comum.js","/assets/efeitos.js","/assets/conta.js","/assets/questoes.js"])</script>
+  <script id="carrega">(function(l){var f=0;function vai(){if(f)return;f=1;var n=l.length;l.forEach(function(u){var s=document.createElement("script");s.src=u;s.async=false;s.onload=s.onerror=function(){--n||dispatchEvent(new Event("rb:pronto"))};document.body.appendChild(s)})}requestAnimationFrame(function(){setTimeout(vai,0)});setTimeout(vai,1500)})(["/assets/dados.js","/assets/comum.js","/assets/efeitos.js","/assets/conta.js","/assets/avisos.js","/assets/questoes.js"])</script>
 </body>
 </html>

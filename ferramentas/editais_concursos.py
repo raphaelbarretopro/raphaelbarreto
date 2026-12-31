@@ -115,10 +115,10 @@ AUD_FASES = [("Prova objetiva", "8h às 13h", "90 questões de múltipla escolha
 AUD_DISC = dict(titulo="A discursiva vale 40 dos 140 pontos", texto="São duas questões sobre conhecimentos especializados, e é preciso tirar pelo menos 10 pontos <b>em cada uma</b>. Uma questão ruim elimina, mesmo com a outra perfeita (11.9).",
   passos=["A partir da quarta semana, escreva uma resposta de 30 linhas por semana, à mão e com caneta.", "Use uma estrutura fixa: conceito, aplicação ao caso, riscos e conclusão.", "Escolha temas das disciplinas com mais questões e peça que alguém leia.", "Fugir do assunto ou copiar o enunciado reduz a nota (11.7.2)."])
 AUD = dict(edital="Edital nº 01/2026", pdf=PDF + "edital-auditor_bcn-2026.pdf", escolaridade="Nível superior em qualquer área", salario="R$ 20.000,00", taxa="R$ 100,00", jornada="40 horas por semana",
-  corte=dict(g=15, e=30), peso=1, extra="Discursiva (40) e títulos (10)", total=140, fases=AUD_FASES, disc=AUD_DISC)
+  antes="Analista", corte=dict(g=15, e=30), peso=1, extra="Discursiva (40) e títulos (10)", total=140, fases=AUD_FASES, disc=AUD_DISC)
 
 BCB = dict(
- slug="banco-central", nome="Banco Central", curto="Bacen", banca="FGV", arquivo="banco_central.json", oficial=OFICIAL, publicado="28/12/2026", conferido="30/12/2026",
+ slug="banco-central", nome="Banco Central", curto="Bacen", banca="FGV", orgao="Banco Central", bancas_antes="Cebraspe e Cesgranrio", arquivo="banco_central.json", oficial=OFICIAL, publicado="28/12/2026", conferido="30/12/2026",
  abre="2027-01-04T16:00:00-03:00", fecha="2027-02-04T18:00:00-03:00", prova="2027-04-11", prova_txt="11/04/2027 (data provável)",
  # Datas: quando e texto (página); titulo, ini, fim e nota (Google Agenda). Prazo com hora vira evento que TERMINA na hora limite; só com dia vira dia inteiro.
  # Horas de Brasília. cargos=[ids] quando a data não vale para todos. Conferir no edital e atualizar a cada retificação.
@@ -147,7 +147,7 @@ BCB = dict(
             ("O edital cita produtos pelo nome", "Entra ID, OpenShift, Active Directory, Windows 11, Red Hat, SonarQube e CodeQL. Conheça a função e a proteção de cada um."),
             ("Temas novos ocupam bastante espaço", "Computação quântica, segurança de IA e governança com o PPSI somam 15 dos 82 itens específicos. Muito material antigo não cobre isso."),
             ("Passar do corte não basta", "O mínimo é acertar 15 gerais e 30 específicas (10.11). Serão corrigidas até 50 discursivas de ampla concorrência para 10 vagas (3.1 e 11.10).")] + AUD_COMUM),
-  dict(id="tecnico", slug="tecnico", nome="Técnico: Suporte Técnico Administrativo", curto="Técnico", tipo="info", grupos=[("tecnico", "", "")],
+  dict(id="tecnico", slug="tecnico", nome="Técnico: Suporte Técnico Administrativo", curto="Técnico", antes="Técnico", tipo="info", grupos=[("tecnico", "", "")],
    edital="Edital nº 02/2026", pdf=PDF + "edital-tecnico_bcn-2026.pdf", escolaridade="Nível médio", salario="R$ 8.300,00", taxa="R$ 70,00", jornada="40 horas por semana",
    corte=dict(g=15, e=25), peso=1.2, extra="Redação (60)", total=150, vagas=[("Lotação nacional", 50, 31, 155)],
    fases=[("Prova objetiva e redação", "8h às 13h30", "80 questões e 1 redação, no mesmo turno"), ("Peso das questões", "1 e 1,2", "gerais valem 1 ponto; específicas valem 1,2"), ("Redação", "até 60 pontos", "de 20 a 30 linhas"), ("Vida pregressa", "eliminatória", "análise de documentos e antecedentes")],
@@ -240,7 +240,7 @@ def corpo_cargo(c, cargo):
     ds = disciplinas(c, cargo); maior = max(d["q"] * _peso(cargo, d) for d in ds); ntop = sum(len(d["topicos"]) for d in ds)
     objetiva = sum(d["q"] * _peso(cargo, d) for d in ds); nq = sum(d["q"] for d in ds)
     todos = sorted({a for d in ds for t in d["topicos"] for a in t["a"]}); ias = {a: i for i, a in enumerate(todos)}
-    dados = dict(id=cargo["id"], url=f"{c['slug']}/{cargo['slug']}", banca=c["banca"], a=todos, prova=c["prova"], corte=cargo["corte"], peso=cargo["peso"], objetiva=objetiva,
+    dados = dict(id=cargo["id"], url=f"{c['slug']}/{cargo['slug']}", nome=f"{c['curto']}, {cargo['curto']}", banca=c["banca"], orgao=c["orgao"], antes=cargo["antes"], a=todos, prova=c["prova"], corte=cargo["corte"], peso=cargo["peso"], objetiva=objetiva,
                  d=[dict(n=d["nome"], q=d["q"], m=d["mod"]) for d in ds])
     ifo, ire = {}, {}   # fontes e resumos da página: cada tópico guarda só os números
     vagas = "".join(f"<tr><td>{e(v[0])}</td><td>{v[1]}</td><td>{v[2]}</td><td>{v[3]}</td></tr>" for v in cargo["vagas"])
@@ -259,11 +259,19 @@ def corpo_cargo(c, cargo):
       <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a><span>/</span><a href="/concursos/">Editais</a><span>/</span><a href="{url(c)}">{e(c['nome'])}</a><span>/</span><b>{e(cargo['curto'])}</b></nav>
       <h1>{e(c['nome'])}: <span class="grad">{e(cargo['curto'])}</span></h1>
       <p class="lead">{e(cargo['resumo'])}</p>
-      <div class="cta-row"><a class="btn btn-primary" href="#painel">Abrir meu painel</a><a class="btn btn-ghost" href="#analise">Ler a análise</a></div>
+      <div class="ed-cont" id="edCont"><p class="tt"><b data-n>…</b><span>questões para estudar<br>{e(cargo['nome'])}</span></p>
+        <span class="ed-barra" aria-hidden="true"><i></i></span><p data-fez>Contando as questões deste cargo…</p>
+        <ul><li><b data-nb>…</b><strong>Concursos anteriores da {c['banca']}</strong><span>Questões reais da banca desta prova, nos assuntos deste edital.</span><a href="/questoes/?edital={c['slug']}/{cargo['slug']}&amp;banca={c['banca']}&amp;origem=prova">Resolver →</a></li>
+          <li><b data-na>…</b><strong>Provas anteriores deste cargo</strong><span>Questões reais de {e(cargo['antes'])} do {e(c['nome'])}, feitas por outras bancas: {e(c['bancas_antes'])}.</span><a href="/questoes/?edital={c['slug']}/{cargo['slug']}&amp;orgao={c['orgao'].replace(' ', '+')}&amp;origem=prova">Resolver →</a></li>
+          <li><b data-ni>…</b><strong>Criadas por nós</strong><span>Inéditas, com base na estrutura e no estilo que a {c['banca']} usa para cobrar cada tópico.</span><a href="/questoes/?edital={c['slug']}/{cargo['slug']}&amp;banca={c['banca']}&amp;origem=inedita">Resolver →</a></li></ul></div>
+      <div class="cta-row"><a class="btn btn-primary" href="#cronograma">Criar meu cronograma</a><a class="btn btn-ghost" href="#painel">Abrir meu painel</a><a class="btn btn-ghost" href="#analise">Ler a análise</a></div>
     </section>
     <div class="ed-w">
       <section id="painel" class="ed-cx" aria-label="Meu painel"><div class="ed-tit"><h2>Meu painel</h2><p>Marque o que estudou e resolva as questões de cada tópico. Acertos e erros entram aqui sozinhos.</p></div>
         <div id="edPainel"><p>Carregando seu painel…</p></div></section>
+
+      <section id="cronograma" class="ed-cx" aria-label="Meu cronograma"><div class="ed-tit"><h2>Meu cronograma</h2><p>Um plano de estudos feito para as suas horas e os seus dias.</p></div>
+        <div id="edCrono"><p>Carregando…</p></div></section>
 
       <section id="analise" class="ed-sec"><h2>O edital em um minuto</h2>
         <dl class="ed-fatos">
@@ -311,13 +319,19 @@ def corpo_cargo(c, cargo):
     <script type="application/json" id="edDados">{json.dumps(dados, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")}</script>
   </main>"""
 
+def dados_cargo(c, cargo):
+    """Tópicos na ordem do edital, para a página de questões seguir de um para o outro. Vai para site/assets/editais/."""
+    ds = disciplinas(c, cargo); todos = sorted({a for d in ds for t in d["topicos"] for a in t["a"]}); ia = {a: i for i, a in enumerate(todos)}
+    return dict(id=cargo["id"], nome=f"{c['curto']}, {cargo['curto']}", orgao=c["orgao"], antes=cargo["antes"], a=todos, d=[d["nome"] for d in ds],
+                t=[[t["id"], i, t["t"], [ia[a] for a in t["a"]]] for i, d in enumerate(ds) for t in d["topicos"]])
+
 def corpo_concurso(c):
     cards = ""
     for k in c["cargos"]:
         n = sum(len(d["topicos"]) for d in disciplinas(c, k)); v = sum(x[1] for x in k["vagas"])
         info = "Área de TI" if k["tipo"] == "ti" else "Tem informática na prova"
         cards += f"""<article class="card"><div class="card-top"><span class="tag">{info}</span></div><h3>{e(k['nome'])}</h3><p class="desc">{e(k['resumo'])}</p>
-          <dl class="cc-dados"><div><dt>Vagas</dt><dd>{v}</dd></div><div><dt>Salário inicial</dt><dd>{k['salario']}</dd></div><div><dt>Exige</dt><dd>{e(k['escolaridade'])}</dd></div><div><dt>Tópicos no edital</dt><dd>{n}</dd></div></dl>
+          <dl class="cc-dados"><div><dt>Vagas</dt><dd>{v}</dd></div><div><dt>Salário inicial</dt><dd>{k['salario']}</dd></div><div><dt>Exige</dt><dd>{e(k['escolaridade'])}</dd></div><div><dt>Tópicos no edital</dt><dd>{n}</dd></div></dl><p class="ed-qtd" data-cargo="{c['slug']}--{k['slug']}" data-banca="{c['banca']}" hidden><b>0</b> questões para treinar</p>
           <a class="btn btn-primary" href="{url(c, k)}">Ver análise e estudar →</a></article>"""
     return f"""
   <main id="topo">

@@ -935,7 +935,7 @@ def pagina_sobre():
   </main>""" + rodape([])
 
 # ---------------------------------------------------------------- privacidade
-PRIVACIDADE_DATA = "2026-12-30"   # troque quando mudar o texto abaixo
+PRIVACIDADE_DATA = "2026-12-31"   # troque quando mudar o texto abaixo
 def pagina_privacidade():
     url = f"{DOMINIO}/privacidade/"
     tit, desc = "Política de privacidade · Raphael Barreto", "Veja quais dados este site guarda, para que servem, quem ajuda a guardá-los e como pedir para ver, corrigir ou apagar os seus."
@@ -951,9 +951,9 @@ def pagina_privacidade():
 <tr><th>Comenta</th><td>Nome, comentário, data e código do aparelho</td><td>Mostrar o comentário depois de aprovado e evitar abuso</td></tr>
 <tr><th>Curte, salva ou compartilha</th><td>A certificação, a ação, a rede escolhida, a data e o código do aparelho</td><td>Contar as ações e evitar abuso</td></tr>
 <tr><th>Aceita a medição</th><td>Páginas vistas, cliques e dados do navegador, no Google Analytics</td><td>Saber quais páginas ajudam mais</td></tr>
-</tbody></table></div><p>O código do aparelho é um número sorteado pelo site. Ele não mostra seu nome, mas pode ligar ações feitas no mesmo navegador. Se você entrar na lista ou comentar, ele fica junto do nome que você informou.</p><p>O simulado grátis não pede cadastro.</p><p>Nas questões de concurso, o site envia a alternativa escolhida para conferir a resposta, sem ligar a você. Para evitar cópia em massa, ele conta os acessos com um código embaralhado da sua conta ou do seu endereço de internet, apagado depois de alguns dias.</p><p><b>Conta com Google (opcional):</b> se você entrar, o Google envia ao site seu nome, e-mail, foto de perfil e um identificador. O site nunca recebe sua senha. Guardamos esses dados e as suas respostas, com data e resultado, para mostrar seu desempenho. Eles ficam no Supabase, e só você e Raphael Barreto têm acesso. Em <a href="/minha-conta/">Meu desempenho</a> você baixa seus dados, apaga o histórico ou exclui a conta na hora.</p>"""),
+</tbody></table></div><p>O código do aparelho é um número sorteado pelo site. Ele não mostra seu nome, mas pode ligar ações feitas no mesmo navegador. Se você entrar na lista ou comentar, ele fica junto do nome que você informou.</p><p>O simulado grátis não pede cadastro.</p><p>Nas questões de concurso, o site envia a alternativa escolhida para conferir a resposta, sem ligar a você. Para evitar cópia em massa, ele conta os acessos com um código embaralhado da sua conta ou do seu endereço de internet, apagado depois de alguns dias.</p><p><b>Conta com Google (opcional):</b> se você entrar, o Google envia ao site seu nome, e-mail, foto de perfil e um identificador. O site nunca recebe sua senha. Guardamos esses dados, as suas respostas, com data e resultado, seu painel e seu cronograma de estudos, para mostrar seu desempenho em qualquer aparelho. Eles ficam no Supabase, e só você e Raphael Barreto têm acesso. Em <a href="/minha-conta/">Meu desempenho</a> você baixa seus dados, apaga o histórico ou exclui a conta na hora.</p>"""),
         ("Por que o site pode usar esses dados", "<p><b>Listas e medição:</b> porque você autorizou. Você pode voltar atrás quando quiser.</p><p><b>Comentários, curtidas e proteção contra abuso:</b> para fazer funcionar o que você pediu e manter o site seguro.</p>"),
-        ("O que fica no seu navegador", "<p>O site guarda no seu navegador: sua escolha sobre a medição, o código do aparelho, curtidas, certificações salvas, seus acertos e erros nas questões de concurso, a sessão da sua conta, se você entrar, sua resposta ao convite do Instagram e o código do seu cadastro de avisos, seu nome e seus comentários, e os stories que você já viu.</p><p>Os cookies do Google Analytics só são criados se você aceitar. Para mudar sua escolha, use <b>Preferências de cookies</b>, no fim da página.</p><p>Você também pode apagar tudo isso nas configurações do seu navegador.</p>"),
+        ("O que fica no seu navegador", "<p>O site guarda no seu navegador: sua escolha sobre a medição, o código do aparelho, curtidas, certificações salvas, seus acertos e erros nas questões de concurso, seu painel e seu cronograma de estudos, a sessão da sua conta, se você entrar, sua resposta ao convite do Instagram e o código do seu cadastro de avisos, seu nome e seus comentários, e os stories que você já viu.</p><p>Os cookies do Google Analytics só são criados se você aceitar. Para mudar sua escolha, use <b>Preferências de cookies</b>, no fim da página.</p><p>Você também pode apagar tudo isso nas configurações do seu navegador.</p>"),
         ("Quem ajuda a manter o site", """<ul><li><b>GitHub:</b> hospeda as páginas.</li><li><b>Supabase:</b> guarda a lista, os comentários e as contagens.</li><li><b>Google Fonts:</b> envia as letras usadas no site.</li><li><b>Google Analytics:</b> mede as visitas, só com sua permissão.</li></ul><p>Esses serviços podem receber dados técnicos, como o endereço IP, e guardar dados fora do Brasil. Cada um segue a própria política de privacidade.</p><p>Os links da Udemy, da Microsoft e das redes sociais abrem outros sites, com regras próprias.</p>"""),
         ("Por quanto tempo", "<p><b>Listas:</b> até você pedir para sair e apagar seus dados.</p><p><b>Comentários, curtidas e outras ações:</b> enquanto forem úteis para o site ou até você pedir para apagar.</p>"),
         ("Seus direitos", f"<p>Pela Lei Geral de Proteção de Dados (LGPD), você pode pedir para:</p><ul><li>saber se seus dados estão aqui e ver quais são;</li><li>corrigir dados errados;</li><li>apagar seus dados;</li><li>receber seus dados para levar a outro serviço;</li><li>sair da lista e retirar sua autorização;</li><li>saber com quem os dados foram compartilhados.</li></ul><p>Mande uma mensagem pelo {canais}. Para achar seus dados, vou precisar do contato que você cadastrou. Você também pode reclamar na <a href=\"https://www.gov.br/anpd/pt-br\" target=\"_blank\" rel=\"noopener\">ANPD</a>, o órgão que cuida da proteção de dados no Brasil.</p>"),
@@ -1041,7 +1041,7 @@ def pagina_questoes():
     chip = lambda k, v, t: f'<button type="button" class="bq-chip" data-chip="{k}" data-v="{v}" aria-pressed="{"false" if v else "true"}">{t}</button>'
     sel = lambda k, rot, todos: f'<label>{rot}<select id="bq-{k}" data-todos="{todos}"><option value="">{todos}</option></select></label>'
     ld = {"@type": "CollectionPage", "@id": f"{DOMINIO}/questoes/#pagina", "url": f"{DOMINIO}/questoes/", "name": titulo, "description": desc, "inLanguage": "pt-BR", "isPartOf": {"@id": f"{DOMINIO}/#site"}}
-    css = '<link rel="stylesheet" href="/assets/simulado.css">\n  <style>' + open(os.path.join(SITE, "assets", "questoes.css"), encoding="utf-8").read() + '</style>\n  '
+    css = '<link rel="stylesheet" href="/assets/simulado.css">\n  <style>' + "".join(open(os.path.join(SITE, "assets", x), encoding="utf-8").read() for x in ("questoes.css", "avisos.css")) + '</style>\n  '
     return _moldura_concurso(head(titulo, desc, "/questoes/", css + ld_script(PESSOA, SITE_LD, ld), imagem="/assets/og/concursos.jpg")) + f"""
   <main id="topo">
     <section class="hero hero-guide">
@@ -1079,7 +1079,7 @@ def pagina_questoes():
         <p><b>Inédita:</b> escrita para este site a partir do edital, nos formatos que a banca usa. Não é da banca e não prevê o que vai cair.</p>
         <p>Sem login, seu histórico fica só neste navegador. Com login, fica na sua conta. As explicações são deste site. Achou um erro? <a href="https://www.instagram.com/raphaelbarretopro/" target="_blank" rel="noopener">Fale comigo no Instagram</a>.</p></section>
     </div>
-  </main>""" + _rodape_concurso(["conta.js", "questoes.js"])
+  </main>""" + _rodape_concurso(["conta.js", "avisos.js", "questoes.js"])
 
 def paginas_editais():
     """Lista de concursos, página de cada concurso e página de cada cargo. Textos e dados em editais_concursos.py."""
@@ -1088,16 +1088,17 @@ def paginas_editais():
     def pagina(caminho, titulo, desc, corpo, trilha, scripts=()):
         bc = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": DOMINIO + u} for i, (n, u) in enumerate([("Início", "/"), ("Editais", "/concursos/")] + trilha)]}
         ld = {"@type": "WebPage", "@id": f"{DOMINIO}{caminho}#pagina", "url": DOMINIO + caminho, "name": titulo, "description": desc, "inLanguage": "pt-BR", "isPartOf": {"@id": f"{DOMINIO}/#site"}}
-        h = _moldura_concurso(head(titulo, desc, caminho, est("edital.css") + "\n  " + ld_script(PESSOA, SITE_LD, ld, bc), imagem="/assets/og/concursos.jpg"))
+        h = _moldura_concurso(head(titulo, desc, caminho, est("edital.css") + (est("avisos.css") if scripts else "") + "\n  " + ld_script(PESSOA, SITE_LD, ld, bc), imagem="/assets/og/concursos.jpg"))
         grava(caminho.strip("/") + "/index.html", h + corpo + _rodape_concurso(list(scripts)))
         return caminho
     urls = [pagina("/concursos/", "Editais de concurso analisados: TI e informática", "Edital completo explicado por cargo, com checklist, painel de progresso, acertos, erros e nota estimada. Para TI e informática. Grátis.", X.corpo_lista(), [])]
     for c in X.CONCURSOS:
         t = [(c["nome"], X.url(c))]
-        urls.append(pagina(X.url(c), f"Concurso {c['nome']} 2027: edital analisado para TI", f"Edital do {c['nome']} ({c['curto']}) analisado para Inteligência de Dados, Segurança Cibernética e Técnico: vagas, datas, pontos e o que estudar.", X.corpo_concurso(c), t))
+        urls.append(pagina(X.url(c), f"Concurso {c['nome']} 2027: edital analisado para TI", f"Edital do {c['nome']} ({c['curto']}) analisado para Inteligência de Dados, Segurança Cibernética e Técnico: vagas, datas, pontos e o que estudar.", X.corpo_concurso(c), t, ["conta.js", "avisos.js", "contagem.js"]))
         for k in c["cargos"]:
+            grava(f"assets/editais/{c['slug']}--{k['slug']}.json", json.dumps(X.dados_cargo(c, k), ensure_ascii=False, separators=(",", ":")))
             urls.append(pagina(X.url(c, k), f"{c['curto']} 2027, {k['curto']}: edital e o que estudar", f"Edital do {c['nome']} para {k['curto']}: conteúdo completo analisado, peso de cada matéria, nota de corte e painel para acompanhar seus estudos.",
-                               X.corpo_cargo(c, k), t + [(k["curto"], X.url(c, k))], ["conta.js", "edital.js"]))
+                               X.corpo_cargo(c, k), t + [(k["curto"], X.url(c, k))], ["conta.js", "avisos.js", "cronograma.js", "edital.js"]))
     return urls
 
 def paginas_resumos():

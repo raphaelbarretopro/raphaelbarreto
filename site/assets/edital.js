@@ -1,5 +1,7 @@
-/* Painel de estudos da página de cada cargo. Tudo fica neste navegador, em rb_edital:
-   { t: { idTopico: { d: dia estudado, et: etapa da revisão, px: próxima revisão } }, log: { dia: [tópicos, questões, acertos, revisões] }, m: missão do dia por cargo }
+/* Painel de estudos da página de cada cargo. Fica neste navegador, em rb_edital:
+   { t: { idTopico: { d: dia estudado, et: etapa da revisão, px: próxima revisão } }, log: { dia: [tópicos, questões, acertos, revisões] }, m: missão do dia por cargo,
+     c: cronograma por cargo (ver cronograma.js), at: hora da última mudança, u: conta com que foi sincronizado }
+   Com login, a mesma cópia fica na conta (tabela paineis, em supabase/questoes.sql).
    Questões: cada tópico traz os assuntos que cobra (data-a, vindos de ferramentas/temas.py). Cruzamos com o índice do banco e com as respostas
    da pessoa (rb_questoes ou a conta). Questão nova com assunto do catálogo aparece aqui sem mexer nesta página.
    O id do tópico vem do texto do edital: a mesma matéria em dois cargos é marcada uma vez só. */
@@ -15,7 +17,24 @@
   const pl = (n, um, varios) => `${n.toLocaleString("pt-BR")} ${n === 1 ? um : varios}`;
   const ler = () => { try { const x = JSON.parse(localStorage.getItem(CHAVE)); if (x && x.t && x.log) return x; } catch (e) {} return { t: {}, log: {} }; };
   let E = ler(), filtro = "", origem = "", banco = null, feitas = {}, falhou = false;
-  const salvar = () => { try { localStorage.setItem(CHAVE, JSON.stringify(E)); } catch (e) { if (!falhou) { falhou = true; toast && toast("Este navegador não deixou guardar seu progresso."); } } };
+  const salvar = () => { E.at = Date.now(); gravarLocal(); subir(); };
+  const gravarLocal = () => { try { localStorage.setItem(CHAVE, JSON.stringify(E)); } catch (e) { if (!falhou) { falhou = true; toast && toast("Este navegador não deixou guardar seu progresso."); } } };
+  /* Conta: ao entrar, junta o que havia neste navegador com o que está na conta; depois disso vale a cópia mais recente */
+  let espera, naConta = false;
+  const subir = () => { if (!naConta) return; clearTimeout(espera); espera = setTimeout(() => window.CONTA.rpc("painel_salvar", { p_dados: E }).catch(() => {}), 1200); };
+  async function sincronizar() {
+    const u = window.CONTA.usuario(); if (!u) { naConta = false; return; }
+    if (naConta) return;
+    try {
+      const r = await window.CONTA.rpc("painel_abrir"), vazio = { t: {}, log: {} }, dela = r && r.t && r.log ? r : null;
+      if (E.u && E.u !== u.email) E = dela || vazio;                                     // outra pessoa usou este navegador
+      else if (dela && !E.u) {
+        const log = { ...dela.log }; Object.entries(E.log).forEach(([d, l]) => log[d] = log[d] ? log[d].map((x, i) => Math.max(x, l[i])) : l);
+        E = { t: { ...dela.t, ...E.t }, log, c: { ...dela.c, ...E.c }, m: E.m || dela.m };
+      } else if (dela && (dela.at || 0) > (E.at || 0)) E = dela;
+      E.u = u.email; naConta = true; E.at = Date.now(); gravarLocal(); subir();
+    } catch (e) {}
+  }
   const registrar = (i, n) => { const l = E.log[hoje()] = E.log[hoje()] || [0, 0, 0, 0]; l[i] = Math.max(0, l[i] + n); };
 
   const nums = (s) => s ? s.split(",").map(Number) : [];
@@ -32,6 +51,7 @@
     T.forEach(t => t.q = [...new Set(t.a.flatMap(x => por[x] || []))]);
   };
   async function doBanco() {
+    await sincronizar();
     try {
       let f = {};
       try { f = JSON.parse(localStorage.getItem("rb_questoes")) || {}; } catch (e) {}
@@ -76,14 +96,43 @@
   }
   const porId = new Map(T.map(t => [t.id, t]));
   function missao(k) {
-    const h = hoje(), todas = E.m = E.m && typeof E.m === "object" ? E.m : {}; let m = todas[C.id];
-    if (!m || m.d !== h || !Array.isArray(m.l)) {
+    const h = hoje(), todas = E.m = E.m && typeof E.m === "object" ? E.m : {}, c = (E.c || {})[C.id]; let m = todas[C.id];
+    // Com cronograma, a missão é o que ele marcou para hoje, mais as revisões do dia
+    if (c && (!m || m.d !== h || m.g !== c.g || !Array.isArray(m.l))) {
+      const antes = m && m.d === h ? m.l.filter(x => x[1] === "r" || V(x[0]).d === h) : k.rev.slice(0, 5).map(t => [t.id, "r"]), ja = new Set(antes.map(x => x[0]));
+      m = todas[C.id] = { d: h, g: c.g, l: [...antes, ...c.l.filter(x => x[1] === h && !ja.has(x[0])).map(x => [x[0], "e"])] }; gravarLocal();
+    } else if (!c && (!m || m.d !== h || m.g || !Array.isArray(m.l))) {
       const antes = m && Array.isArray(m.l) ? m.l.filter(x => porId.has(x[0])) : [], n = metaDia(k);
       const sobra = antes.filter(([id, tp]) => tp === "e" && !V(id).d).map(x => x[0]).slice(0, n), fora = new Set(sobra), ontem = new Set(antes.map(([id]) => porId.get(id).d));
       m = todas[C.id] = { d: h, n, l: [...k.rev.slice(0, 5).map(t => [t.id, "r"]), ...sobra.map(id => [id, "e", 1]), ...novos(n - sobra.length, fora, ontem).map(id => [id, "e"])] };
       salvar();
     }
     return m.l.filter(x => porId.has(x[0])).map(([id, tp, s]) => { const t = porId.get(id), v = V(id); return { t, tipo: tp === "r" ? "Revisar" : s ? "Ficou da última vez" : "Estudar", ok: tp === "r" ? !v.d || !paraRevisar(v) : !!v.d }; });
+  }
+
+  /* Cada item da missão traz os mesmos acessos do tópico: questões, infográfico e fonte */
+  function blocoMissao(k, m) {
+    const c = (E.c || {})[C.id], tempo = new Map(c ? c.l.map(x => [x[0], x[2]]) : []), h = c ? c.h[new Date(hoje() + "T12:00:00Z").getUTCDay()] : 0, atr = c ? c.l.filter(x => x[1] < hoje() && !V(x[0]).d).length : 0;
+    const antes = c && hoje() < c.i, min = (id) => tempo.has(id) ? ` · ${crono.dur(tempo.get(id))}` : "";
+    return `<div class="ed-b ed-m ed-larga"><h3>Missão de hoje${m.length ? ` <small>${m.filter(x => x.ok).length} de ${m.length}</small>` : ""}${c ? '<small class="ed-selo">do seu cronograma</small>' : ""}</h3>
+      ${m.length ? `<ol>${m.map(x => `<li class="${x.ok ? "ok" : ""}"><button type="button" data-ir="${x.t.id}"><small>${x.ok ? "✓ Feito" : x.tipo}${x.tipo === "Revisar" ? "" : min(x.t.id)} · ${esc(D[x.t.d].n)}</small>${esc(nome(x.t))}</button><div class="ed-ac">${acoes(x.t, true)}</div></li>`).join("")}</ol>` : ""}
+      ${m.every(x => x.ok) ? `<p class="fim">${m.length ? "Missão cumprida. Amanhã tem outra." : antes ? `Seu cronograma começa em ${curta(c.i)}.` : c && !h ? "Hoje é folga no seu cronograma." : "Tudo em dia. Aproveite para resolver questões."}</p>${k.falta ? '<button type="button" class="btn btn-ghost mais" data-mais>Quero adiantar mais</button>' : ""}` : ""}
+      ${c ? `${atr ? `<p class="meta">${atr} ${atr === 1 ? "tópico ficou" : "tópicos ficaram"} para trás. <button type="button" class="ed-lk" data-refazer>Reorganizar a partir de hoje</button></p>` : ""}<p class="meta">${h && !antes ? `Hoje você reservou ${crono.dur(h)}. ` : ""}<a href="#cronograma">Ver meu cronograma</a></p>`
+        : `<div class="ed-chama"><p><b>Quer uma missão feita para o seu tempo?</b> Diga quantas horas e quais dias você estuda.</p><button type="button" class="btn btn-primary" data-criar>Criar meu cronograma</button></div>${k.falta ? `<p class="meta">Sem cronograma, a meta é de ${metaDia(k)} tópicos novos por dia, 6 dias por semana, para ver tudo até 14 dias antes da prova.</p>` : ""}`}</div>`;
+  }
+  /* Quantidade em destaque no topo: três origens, sem repetir questão. Conta de zero até o total uma vez por visita */
+  let contou = false;
+  function contador() {
+    const cx = $("#edCont"); if (!cx || !banco) return;
+    const da = new Set(T.flatMap(t => t.a)), v = banco.filter(q => (q.situacao || "valida") === "valida" && (q.assuntos || [q.assunto]).some(a => da.has(a)));
+    const ant = v.filter(q => q.origem === "prova" && q.orgao === C.orgao && (q.cargos || []).some(c => c.startsWith(C.antes))), ba = v.filter(q => q.origem === "prova" && q.banca === C.banca && !ant.includes(q)), ine = v.filter(q => q.origem === "inedita" && q.banca === C.banca);
+    const n = ant.length + ba.length + ine.length, p = placar([...ant, ...ba, ...ine].map(q => q.id)), alvo = $("[data-n]", cx), x = { nb: ba.length, na: ant.length, ni: ine.length };
+    for (const k in x) $(`[data-${k}]`, cx).textContent = x[k].toLocaleString("pt-BR");
+    $("[data-fez]", cx).textContent = p.r ? `Você já resolveu ${pl(p.r, "questão", "questões")} (${pct(p.r, n)}%) e acertou ${pct(p.a, p.r)}%.` : "Resolva a primeira e acompanhe aqui o seu avanço."; $(".ed-barra i", cx).style.width = pct(p.r, n) + "%";
+    cx.classList.add("pronto");
+    if (contou || matchMedia("(prefers-reduced-motion: reduce)").matches) { contou = true; alvo.textContent = n.toLocaleString("pt-BR"); return; }
+    contou = true; const t0 = performance.now(), passo = (t) => { const f = Math.min(1, (t - t0) / 1600); alvo.textContent = Math.round(n * (1 - Math.pow(1 - f, 3))).toLocaleString("pt-BR"); if (f < 1) requestAnimationFrame(passo); }; requestAnimationFrame(passo);
+    setTimeout(() => alvo.textContent = n.toLocaleString("pt-BR"), 2200);   // aba em segundo plano não anima: garante o número final
   }
 
   function pintar() {
@@ -101,21 +150,28 @@
       ${kpi(k.dq + "/14", "dias com estudo", "Constância nas últimas duas semanas", k.maduro ? cor(k.dq, 10, 5) : "")}
       ${kpi(k.comDados ? Math.round(k.pontos) : "–", `nota estimada, de ${C.objetiva}`, k.comDados ? `Com questões em ${k.comDados} de ${D.length} disciplinas` : "Aparece quando você resolver questões")}
     </div><div class="ed-2">
-      <div class="ed-b ed-m"><h3>Missão de hoje${m.length ? ` <small>${m.filter(x => x.ok).length} de ${m.length}</small>` : ""}</h3>${m.length ? `<ol>${m.map(x => `<li class="${x.ok ? "ok" : ""}"><button type="button" data-ir="${x.t.id}"><small>${x.ok ? "✓ Feito" : x.tipo} · ${esc(D[x.t.d].n)}</small>${esc(nome(x.t))}</button></li>`).join("")}</ol>` : ""}
-        ${m.every(x => x.ok) ? `<p class="fim">${m.length ? "Missão cumprida. Amanhã tem outra." : "Tudo em dia. Aproveite para resolver questões."}</p>${k.falta ? '<button type="button" class="btn btn-ghost mais" data-mais>Quero adiantar mais</button>' : ""}` : ""}
-        ${k.falta ? `<p class="meta">Meta de ${metaDia(k)} tópicos novos por dia, 6 dias por semana, para ver tudo até 14 dias antes da prova.${k.precisa > 36 ? " O ritmo ideal passa de 6 por dia: priorize as disciplinas com mais pontos." : ""}</p>` : ""}</div>
+      ${blocoMissao(k, m)}
       <div class="ed-b"><h3>Você passaria no corte?</h3>${k.comDados ? corte("Gerais", k.est.g, C.corte.g, qt("g")) + corte("Específicas", k.est.e, C.corte.e, qt("e")) + `<p>É uma estimativa, não uma previsão. Disciplina sem questões entra como chute: 1 acerto em 5.</p>` : "<p>Resolva as questões dos tópicos e veja aqui se você já alcança o mínimo em cada parte.</p>"}</div>
       <div class="ed-b"><h3>Onde você ganha mais pontos</h3><ol>${ganhar.map((d, i) => `<li>${i + 1}. <a href="#d${d.i + 1}" data-abre="${d.i}">${esc(d.n)}</a></li>`).join("")}</ol></div>
       <div class="ed-b"><h3>O que pede atenção</h3><p>${pior && pior.a / pior.r < .7 ? `<b>${esc(pior.n)}</b> está com ${pct(pior.a, pior.r)}% de acerto. Volte à teoria e refaça questões.` : pior ? "Nenhuma disciplina com 5 questões ou mais está abaixo de 70%. Siga assim." : "Resolva pelo menos 5 questões de uma disciplina para ver seu ponto fraco."}</p></div>
-    </div><div class="ed-dados"><span>${banco === false ? "Não consegui carregar as questões agora. Atualize a página para tentar de novo. " : ""}Guardado só neste navegador.</span><button type="button" data-baixar>Baixar cópia</button><button type="button" data-trazer>Restaurar cópia</button><button type="button" data-zerar>Apagar tudo</button><input type="file" accept="application/json" hidden></div><div data-conf></div>`;
+    </div><div class="ed-dados"><span>${banco === false ? "Não consegui carregar as questões agora. Atualize a página para tentar de novo. " : ""}${naConta ? "Guardado na sua conta." : window.CONTA.ligado ? 'Guardado só neste navegador. <button type="button" data-entrar>Entrar para guardar na conta</button>' : "Guardado só neste navegador."}</span><button type="button" data-baixar>Baixar cópia</button><button type="button" data-trazer>Restaurar cópia</button><button type="button" data-zerar>Apagar tudo</button><input type="file" accept="application/json" hidden></div><div data-conf></div>`;
     D.forEach(d => { const p = Math.round(d.pr * 100); $("[data-dp]", d.el).textContent = (d.tq ? `${d.a}/${d.tq} certas · ` : "") + p + "% concluído"; $(".ed-barra i", d.el).style.width = p + "%"; });
-    T.forEach(linha); filtrar();
+    T.forEach(linha); filtrar(); contador(); crono.pintar();
   }
 
+  const linkQ = (t, hj) => `/questoes/?${new URLSearchParams({ banca: C.banca, ...(origem ? { origem } : {}), temas: t.a.join("|"), painel: C.url, topico: t.id, ...(hj ? { seq: "hoje" } : {}) })}`;
+  /* Acessos em uma linha, para a missão e o cronograma */
+  function acoes(t, hj) {
+    const p = placar(t.q), falta = p.n - p.r, varios = (rot, l) => `<details class="ed-mais"><summary>${rot} (${l.length})</summary><ul>${l.join("")}</ul></details>`;
+    const fl = t.f.map(x => x.u ? `<a href="${x.u}" target="_blank" rel="noopener" data-ap="fonte">${esc(x.n)} ↗</a>` : esc(x.n)), rl = t.r.map(x => `<a href="${urlResumo(t, x)}" data-ap="infografico">${esc(x.n)}</a>`);
+    return (t.q.length ? `<a class="res" href="${linkQ(t, hj)}">${falta ? `Resolver ${falta}` : p.a < p.n ? "Refazer erros" : "Rever questões"}</a>` : "")
+      + (t.r.length === 1 ? `<a class="ap rs" href="${urlResumo(t, t.r[0])}" data-ap="infografico">Infográfico</a>` : t.r.length ? varios("Infográfico", rl.map(x => `<li>${x}</li>`)) : "")
+      + (t.f.length === 1 && t.f[0].u ? `<a class="ap" href="${t.f[0].u}" target="_blank" rel="noopener" data-ap="fonte">Ler na fonte ↗</a>` : t.f.length ? varios("Ler na fonte", fl.map(x => `<li>${x}</li>`)) : "");
+  }
   function questoes(t) {
     const p = placar(t.q), falta = p.n - p.r;
     return `<div class="ed-q" title="${p.a} certas, ${p.r - p.a} erradas e ${falta} para fazer"><b>${p.a}/${p.n} certas</b><u aria-hidden="true"><i style="width:${p.a / p.n * 100}%"></i><i style="width:${(p.r - p.a) / p.n * 100}%"></i></u></div>
-      <a class="res" href="/questoes/?${new URLSearchParams({ banca: C.banca, ...(origem ? { origem } : {}), temas: t.a.join("|"), painel: C.url, topico: t.id })}">${falta ? `Resolver ${falta}` : p.a < p.n ? "Refazer erros" : "Rever"}</a>`;
+      <a class="res" href="${linkQ(t)}">${falta ? `Resolver ${falta}` : p.a < p.n ? "Refazer erros" : "Rever"}</a>`;
   }
   /* Fonte e infográfico: um item abre direto; dois ou mais, ou obra sem endereço, abrem uma lista embaixo do tópico */
   const urlResumo = (t, r) => `/resumos/${r.s}/?${new URLSearchParams({ painel: C.url, topico: t.id, banca: C.banca })}`;
@@ -137,6 +193,7 @@
     D.forEach(d => { const n = d.ts.some(t => t.ve); d.el.hidden = !n; algum = algum || n; if (!filtro) $$(".ed-sub", d.el).forEach(s => s.hidden = false); else $$(".ed-sub", d.el).forEach(s => { let x = s.nextElementSibling, ve = false; while (x && !x.classList.contains("ed-sub")) { ve = ve || !x.hidden; x = x.nextElementSibling; } s.hidden = !ve; }); });
     $(".ed-vazio").hidden = algum;
   }
+  const crono = window.CRONO.montar({ C, D, E: () => E, V, porId, hoje, salvar, pintar: () => pintar(), acoes, nome, raiz: $("#edCrono"), criou: () => setTimeout(() => window.AVISOS.entrar(false) || window.AVISOS.convite(), 1800) });
   const irPara = (t) => {
     if (t.li.hidden) $('.ed-filtro [data-f=""]').click();
     D[t.d].el.open = true; t.li.scrollIntoView({ block: "center" }); t.li.classList.add("foco"); $("input", t.li).focus({ preventScroll: true }); setTimeout(() => t.li.classList.remove("foco"), 2500);
@@ -150,6 +207,7 @@
       if (ev.target.checked) { v.d = hoje(); v.et = 1; v.px = soma(hoje(), 1); registrar(0, 1); track && track("edital_topico", { cargo: C.id }); }
       else { const l = E.log[v.d]; if (l) l[0] = Math.max(0, l[0] - 1); delete v.d; delete v.et; delete v.px; delete E.t[id]; }
       mudou();
+      if (ev.target.checked) setTimeout(() => window.AVISOS.entrar(false), 600);
     }
     if (ev.target.matches(".ed-dados input")) {
       const f = ev.target.files[0]; if (!f) return;
@@ -158,8 +216,11 @@
         if (!x || typeof x.t !== "object" || typeof x.log !== "object") throw 0;
         for (const [id, v] of Object.entries(x.t)) { if (!/^[0-9a-f]{8}\d*$/.test(id)) continue; const o = {}; if (dia.test(v.d)) { o.d = v.d; if (dia.test(v.px)) { o.px = v.px; o.et = [1, 2, 3].includes(v.et) ? v.et : 1; } } if (Object.keys(o).length) n.t[id] = o; }
         for (const [d, l] of Object.entries(x.log)) if (dia.test(d) && Array.isArray(l) && l.length === 4 && l.every(int)) n.log[d] = l;
-        if (!Object.keys(n.t).length) throw 0;
-        E = n; mudou(); toast && toast("Progresso restaurado.");
+        const hora = /^\d\d:\d\d$/, cs = x.c && typeof x.c === "object" ? x.c : {}; n.c = {};
+        for (const [id, c] of Object.entries(cs)) if (/^[a-z]+$/.test(id) && c && Array.isArray(c.h) && c.h.length === 7 && c.h.every(z => int(z) && z <= 600) && dia.test(c.i) && dia.test(c.f) && dia.test(c.fim) && Array.isArray(c.l) && c.l.length && c.l.every(z => Array.isArray(z) && /^[0-9a-f]{8}\d*$/.test(z[0]) && dia.test(z[1]) && int(z[2])))
+          n.c[id] = { h: c.h, i: c.i, f: c.f, fim: c.fim, m: [1, 2, 3, 4].includes(c.m) ? c.m : 2, o: ["alterna", "pontos", "edital"].includes(c.o) ? c.o : "alterna", x: (c.x || []).filter(int), hr: hora.test(c.hr) ? c.hr : "", g: int(c.g) ? c.g : 1, md: int(c.md) ? c.md : 30, l: c.l.map(z => z.slice(0, 3)) };
+        if (!Object.keys(n.t).length && !Object.keys(n.c).length) throw 0;
+        n.u = E.u; E = n; mudou(); toast && toast("Progresso restaurado.");
       }).catch(() => toast && toast("Este arquivo não é uma cópia do seu painel."));
     }
   });
@@ -169,7 +230,10 @@
     const b = ev.target.closest("button, [data-abre]"); if (!b) return; const d = b.dataset, li = b.closest(".ed-t");
     if ("f" in d && b.closest(".ed-filtro")) { filtro = d.f; $$(".ed-filtro button").forEach(x => x.setAttribute("aria-pressed", String(x === b))); filtrar(); if (filtro) D.forEach(x => { if (!x.el.hidden) x.el.open = true; }); }
     else if ("o" in d && b.closest(".ed-origem")) { origem = d.o; $$(".ed-origem button").forEach(x => x.setAttribute("aria-pressed", String(x === b))); if (banco) { ligar(); pintar(); } }
-    else if ("mais" in d) { const k = conta(), m = E.m[C.id]; m.l.push(...novos(metaDia(k), new Set(m.l.map(x => x[0])), new Set()).map(id => [id, "e"])); mudou(); }
+    else if ("mais" in d) { const k = conta(), m = E.m[C.id]; c = (E.c || {})[C.id], ja = new Set(m.l.map(x => x[0]));
+      m.l.push(...(c ? c.l.filter(x => !V(x[0]).d && !ja.has(x[0])).slice(0, 2).map(x => x[0]) : novos(metaDia(k), ja, new Set())).map(id => [id, "e"])); mudou(); }
+    else if ("criar" in d) crono.abrir();
+    else if ("refazer" in d) crono.refazer();
     else if (d.lista) { const t = T.find(x => x.li === li); t.ab = t.ab === d.lista ? "" : d.lista; linha(t); $(`[data-lista="${d.lista}"]`, li).focus({ preventScroll: true }); }
     else if (d.ir) {
       irPara(T.find(x => x.id === d.ir));
@@ -178,13 +242,13 @@
     else if (li && "rev" in d) { const v = E.t[li.dataset.t]; if (v.et >= 3) { delete v.px; delete v.et; } else { v.px = soma(hoje(), v.et === 1 ? 7 : 30); v.et++; } registrar(3, 1); mudou(); }
     else if ("baixar" in d) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(E)], { type: "application/json" })); a.download = `meu-painel-${hoje()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); }
     else if ("trazer" in d) $(".ed-dados input").click();
-    else if ("zerar" in d) $("[data-conf]").innerHTML = '<p>Apagar seu progresso em todos os cargos deste navegador? Não dá para desfazer.</p><button type="button" class="btn btn-ghost" data-simzera>Sim, apagar</button> <button type="button" class="btn btn-ghost" data-naozera>Cancelar</button>';
+    else if ("zerar" in d) $("[data-conf]").innerHTML = '<p>Apagar seu progresso e seus cronogramas, em todos os cargos? Não dá para desfazer.</p><button type="button" class="btn btn-ghost" data-simzera>Sim, apagar</button> <button type="button" class="btn btn-ghost" data-naozera>Cancelar</button>';
     else if ("naozera" in d) $("[data-conf]").innerHTML = "";
-    else if ("simzera" in d) { E = { t: {}, log: {} }; mudou(); }
+    else if ("simzera" in d) { E = { t: {}, log: {}, u: E.u }; mudou(); }
   });
-  addEventListener("storage", (ev) => { if (ev.key === CHAVE) { E = ler(); pintar(); } else if (ev.key === "rb_questoes") doBanco(); });
-  addEventListener("pageshow", (ev) => { if (ev.persisted) { E = ler(); doBanco(); } });   // voltou da página de questões
-  addEventListener("rb:conta", doBanco);
+  addEventListener("storage", (ev) => { if (ev.key === CHAVE) { E = ler(); pintar(); subir(); } else if (ev.key === "rb_questoes") doBanco(); });
+  addEventListener("pageshow", (ev) => { if (ev.persisted) { E = ler(); doBanco().then(subir); } });   // voltou da página de questões
+  addEventListener("rb:conta", () => { naConta = false; doBanco(); });
   if (/^#d\d+$/.test(location.hash)) { const x = $(location.hash); if (x) x.open = true; }
   pintar();
   doBanco().then(() => { const t = T.find(x => x.id === new URLSearchParams(location.search).get("t")); if (t) irPara(t); });

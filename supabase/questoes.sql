@@ -191,7 +191,27 @@ begin
   if auth.uid() is null then raise exception 'entre na conta'; end if;
   delete from public.revisoes where usuario = auth.uid();
   delete from public.respostas where usuario = auth.uid();
+  delete from public.paineis where usuario = auth.uid();
 end $$;
+
+-- Painel e cronograma do aluno: uma cópia por conta, no mesmo formato que o navegador guarda (rb_edital)
+create table if not exists public.paineis (
+  usuario    uuid primary key references auth.users(id) on delete cascade,
+  dados      jsonb not null check (jsonb_typeof(dados) = 'object' and octet_length(dados::text) <= 400000),
+  atualizado timestamptz not null default now()
+);
+alter table public.paineis enable row level security;
+revoke all on public.paineis from public, anon, authenticated;
+create or replace function public.painel_abrir() returns jsonb
+language sql stable security definer set search_path = '' as $$ select dados from public.paineis where usuario = auth.uid() $$;
+create or replace function public.painel_salvar(p_dados jsonb) returns void
+language plpgsql security definer set search_path = '' as $$
+begin
+  if auth.uid() is null then raise exception 'entre na conta'; end if;
+  insert into public.paineis as p (usuario, dados) values (auth.uid(), p_dados) on conflict (usuario) do update set dados = excluded.dados, atualizado = now();
+end $$;
+revoke execute on function public.painel_abrir(), public.painel_salvar(jsonb) from public, anon, authenticated;
+grant execute on function public.painel_abrir(), public.painel_salvar(jsonb) to authenticated;
 
 create or replace function public.excluir_minha_conta() returns void
 language plpgsql security definer set search_path = '' as $$

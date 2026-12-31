@@ -26,7 +26,7 @@
   };
   const revisar = (id) => { const f = feitas[id]; return !!(f && f.et && f.px <= hoje()); };
   /* Dia de estudo do painel dos concursos (rb_edital, usado por edital.js) */
-  const anotarDia = (ok) => { try { const x = JSON.parse(localStorage.getItem("rb_edital")) || {}; x.t = x.t || {}; x.log = x.log || {}; const l = x.log[hoje()] = x.log[hoje()] || [0, 0, 0, 0]; l[1]++; if (ok) l[2]++; localStorage.setItem("rb_edital", JSON.stringify(x)); } catch (e) {} };
+  const anotarDia = (ok) => { try { const x = JSON.parse(localStorage.getItem("rb_edital")) || {}; x.t = x.t || {}; x.log = x.log || {}; const l = x.log[hoje()] = x.log[hoje()] || [0, 0, 0, 0]; l[1]++; if (ok) l[2]++; x.at = Date.now(); localStorage.setItem("rb_edital", JSON.stringify(x)); } catch (e) {} };
   const falha = (e) => /limite de questoes/.test(e.message) ? "Você abriu muitas questões em pouco tempo. Faça uma pausa e volte mais tarde." : "Não consegui falar com o banco de questões. Confira sua internet e tente de novo.";
 
   let todas, dia;
@@ -40,7 +40,15 @@
   });
   const ESTADO = { desatualizada: "Desatualizada", anulada: "Anulada" };
   const situacao = (q) => { const f = feitas[q.id]; return !f ? "nova" : f.ok ? "certa" : "errada"; };
+  /* Quem vem da página de um cargo traz painel=concurso/cargo. O arquivo do cargo tem os tópicos na ordem do edital: { nome, orgao, antes, d: [disciplinas], a: [assuntos], t: [[id, disciplina, nome, [assuntos]]] } */
+  const qs = new URLSearchParams(location.search), CARGO = /^[a-z0-9-]+\/[a-z0-9-]+$/, cargoUrl = [qs.get("painel"), qs.get("edital")].find(x => CARGO.test(x || "")) || "";
+  let ED = null;
+  if (cargoUrl) try { const r = await fetch(`/assets/editais/${cargoUrl.replace("/", "--")}.json`); if (r.ok) ED = await r.json(); } catch (e) {}
+  const doEdital = new Set(ED ? ED.a : []);
+  // Do próprio concurso, só as provas do mesmo cargo (Analista virou Auditor)
+  const cabe = (q) => q.assuntos.some(a => doEdital.has(a)) && (q.origem !== "prova" || q.orgao !== ED.orgao || q.cargos.some(c => c.startsWith(ED.antes)));
   const CAMPOS = {
+    edital: (q) => !ED || cabe(q),
     trilha: (q, v) => q.trilhas.includes(v), origem: (q, v) => q.origem === v, banca: (q, v) => q.banca === v, concurso: (q, v) => q.concurso === v,
     ano: (q, v) => String(q.ano) === v, disciplina: (q, v) => q.disciplina === v, assunto: (q, v) => q.assuntos.includes(v), orgao: (q, v) => q.orgao === v, cargo: (q, v) => q.cargos.includes(v), nivel: (q, v) => q.nivel === v,
     estado: (q, v) => v === "todas" || q.situacao === v, situacao: (q, v) => v === "revisar" ? q.situacao === "valida" && revisar(q.id) : situacao(q) === v, dia: (q) => !!dia && q.id === dia.id,
@@ -55,9 +63,37 @@
   if (innerWidth < 700) $("#bqDet").open = false;
   new URLSearchParams(location.search).forEach((v, k) => { if (CAMPOS[k] && v) F[k] = v.slice(0, k === "temas" ? 900 : 80); });
   // Quem veio do painel de um concurso ganha o caminho de volta
-  const qs = new URLSearchParams(location.search), painel = /^[a-z0-9-]+\/[a-z0-9-]+$/.test(qs.get("painel") || "") ? { painel: qs.get("painel"), ...(/^[0-9a-f]{8}\d*$/.test(qs.get("topico") || "") ? { topico: qs.get("topico") } : {}) } : null;
-  if (painel) raiz.insertAdjacentHTML("afterbegin", `<div class="ct-faixa"><p>Suas respostas entram no painel do concurso.</p><div class="ct-acoes"><a class="btn btn-ghost" href="/concursos/${painel.painel}/${painel.topico ? `?t=${painel.topico}` : ""}">← Voltar ao painel</a></div></div>`);
-  const nomeF = (k) => k === "temas" ? "Tópico: " + F.temas.split("|").slice(0, 2).join(", ") + (F.temas.split("|").length > 2 ? "…" : "") : (NOMES[k] || {})[F[k]] || F[k];
+  const painel = CARGO.test(qs.get("painel") || "") ? { painel: qs.get("painel"), ...(/^[0-9a-f]{8}\d*$/.test(qs.get("topico") || "") ? { topico: qs.get("topico") } : {}), ...(qs.get("seq") === "hoje" ? { seq: "hoje" } : {}) } : null;
+  /* Sequência de tópicos: a ordem do edital ou, vindo da Missão de hoje, a ordem da missão. Só entram tópicos com questão da banca */
+  const lerPainel = () => { try { const x = JSON.parse(localStorage.getItem("rb_edital")) || {}; x.t = x.t || {}; x.log = x.log || {}; return x; } catch (e) { return { t: {}, log: {} }; } };
+  const seq = (() => {
+    if (!painel || !painel.topico || !ED) return null;
+    const porId = new Map(ED.t.map(t => [t[0], t])), atual = porId.get(painel.topico); if (!atual) return null;
+    const tem = (t) => todas.some(q => q.situacao === "valida" && (!F.banca || q.banca === F.banca) && (!F.origem || q.origem === F.origem) && t[3].some(a => q.assuntos.includes(ED.a[a])));
+    const missao = painel.seq ? (((lerPainel().m || {})[ED.id] || {}).l || []).map(x => porId.get(x[0])).filter(Boolean) : [];
+    const feitos = lerPainel().t; let extra = null;
+    const daMissao = missao.includes(atual), l = daMissao ? missao : ED.t, i = l.indexOf(atual);
+    return { atual, n: i + 1, total: l.length, missao: daMissao, prox: l.slice(i + 1).find(tem) || (daMissao && (extra = ED.t.slice(ED.t.indexOf(atual) + 1).find(t => tem(t) && !missao.includes(t) && !(feitos[t[0]] || {}).d))) || null, extra: !!extra };
+  })();
+  const linkTopico = (t) => `/questoes/?${new URLSearchParams({ ...(F.banca ? { banca: F.banca } : {}), ...(F.origem ? { origem: F.origem } : {}), temas: t[3].map(i => ED.a[i]).join("|"), painel: painel.painel, topico: t[0], ...(seq.missao && !seq.extra ? { seq: "hoje" } : {}) })}`;
+  const voltar = painel ? `/concursos/${painel.painel}/${painel.topico ? `?t=${painel.topico}` : ""}` : "", curto = (s, n) => s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, "") + "…" : s;
+  if (painel) raiz.insertAdjacentHTML("afterbegin", `<div class="ct-faixa bq-seq"><p>${seq ? `<small>${seq.missao ? "Missão de hoje: tópico" : "Tópico"} ${seq.n} de ${seq.total} · ${esc(ED.d[seq.atual[1]])}</small><b>${esc(curto(seq.atual[2], 140))}</b>` : "Suas respostas entram no painel do concurso."}</p><div class="ct-acoes"><a class="btn btn-ghost" href="${voltar}">← Voltar ao cargo</a>${seq && seq.prox ? `<a class="btn btn-ghost" href="${esc(linkTopico(seq.prox))}">Próximo tópico →</a>` : ""}</div></div>`);
+  /* Fim do tópico: segue para o próximo sem passar pela página do cargo */
+  const proximo = (pulou) => {
+    if (!seq) return "";
+    const feito = !!(lerPainel().t[seq.atual[0]] || {}).d;
+    return `<div class="bq-prox"><small>#PróximoTópico</small>${seq.extra ? "<p><b>Missão de hoje cumprida!</b><span>Quer adiantar? Siga na ordem do edital:</span></p>" : ""}${seq.prox ? `<p><b>${esc(curto(seq.prox[2], 160))}</b><span>${esc(ED.d[seq.prox[1]])}</span></p>` : `<p><b>${seq.missao ? "Você chegou ao fim da missão de hoje." : "Este era o último tópico do edital."}</b></p>`}
+      ${feito ? "" : `<label><input type="checkbox" data-estudei${pulou ? "" : " checked"}><span>Marcar “${esc(curto(seq.atual[2], 70))}” como estudado</span></label>`}
+      <div class="cta-row">${seq.prox ? `<a class="btn btn-primary" data-sair-topico href="${esc(linkTopico(seq.prox))}">Ir para o próximo tópico →</a>` : ""}<a class="btn ${seq.prox ? "btn-ghost" : "btn-primary"}" data-sair-topico href="${voltar}">Voltar para a página do cargo</a></div></div>`;
+  };
+  raiz.addEventListener("click", (e) => {
+    if (!e.target.closest("[data-sair-topico]")) return;
+    const c = $("[data-estudei]", raiz); track("proximo_topico"); if (!c || !c.checked) return;
+    const x = lerPainel(), id = seq.atual[0]; if ((x.t[id] || {}).d) return;
+    x.t[id] = { d: hoje(), et: 1, px: mais(1) }; const l = x.log[hoje()] = x.log[hoje()] || [0, 0, 0, 0]; l[0]++; x.at = Date.now();
+    try { localStorage.setItem("rb_edital", JSON.stringify(x)); } catch (er) {}
+  });
+  const nomeF = (k) => k === "temas" ? "Tópico: " + F.temas.split("|").slice(0, 2).join(", ") + (F.temas.split("|").length > 2 ? "…" : "") : k === "edital" ? `Edital: ${ED ? ED.nome : F.edital}` : (NOMES[k] || {})[F[k]] || F[k];
   // Desatualizadas e anuladas ficam de fora até a pessoa pedir
   const passa = (q, menos) => (F.estado || q.situacao === "valida") && Object.keys(F).every(k => k === menos || CAMPOS[k](q, F[k]));
 
@@ -133,61 +169,6 @@
     b.disabled = false;
   }
 
-  /* Convite para seguir. É só um pedido: nunca bloqueia questão (a Meta proíbe exigir "seguir" para liberar conteúdo).
-     Aparece a cada 15 respostas e ao concluir um bloco. Para quando a pessoa diz que segue; volta se o @ informado não estiver na lista. */
-  const IG = "https://www.instagram.com/raphaelbarretopro/", CONV = "rb_convite", CADA = 15;
-  let conv = { n: 0, visto: 0 };
-  try { conv = Object.assign(conv, JSON.parse(localStorage.getItem(CONV))); } catch (e) {}
-  const guardaConv = () => { try { localStorage.setItem(CONV, JSON.stringify(conv)); } catch (e) {} };
-  const convite = () => {
-    conv.visto = conv.n; guardaConv(); track("convite_instagram", { acao: "viu" });
-    return `<aside class="bq-convite" aria-label="Convite para seguir no Instagram">
-    <p><b>Este banco é gratuito. E dá trabalho!</b></p>
-    <p>${conv.volta ? `Não encontrei <b>@${esc(conv.ig || "")}</b> entre os seguidores. Pode ser um erro de digitação ou da última conferência. ` : "Reunir, organizar e revisar as questões leva tempo. "}Se elas te ajudam, siga <b>@raphaelbarretopro</b> no Instagram: você acompanha os estudos e ajuda este projeto a crescer. Não é obrigatório, as questões continuam liberadas.</p>
-    <div class="ct-dados"><a class="btn btn-primary" href="${IG}" target="_blank" rel="noopener" data-convite="seguir">Seguir no Instagram ↗</a><button type="button" class="btn btn-ghost" data-convite="ja">Já sigo</button><button type="button" class="bq-limpar" data-convite="depois">Agora não</button></div></aside>`;
-  };
-  const ACEITE = "Aceito receber avisos de concursos e novidades de Raphael Barreto pelos contatos que preenchi. Posso sair quando quiser.";
-  const formulario = () => { const u = window.CONTA.usuario(); return `<form class="bq-contato" novalidate>
-    <p><b>Obrigado! Quer receber avisos de concursos de TI?</b></p>
-    <p>Preencha só o que quiser. O @ serve para eu saber quem acompanha o projeto; o WhatsApp e o e-mail, para enviar os avisos.</p>
-    <div class="bq-grade"><label>Seu @ no Instagram<input name="ig" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="@seuusuario" value="${esc(conv.ig || "")}"></label>
-    <label>WhatsApp com DDD<input name="zap" type="tel" autocomplete="tel-national" placeholder="(21) 99999-9999"></label>
-    <label>Melhor e-mail<input name="email" type="email" autocomplete="email" placeholder="voce@email.com" value="${esc(u ? u.email : "")}"></label></div>
-    <label class="bq-aceite"><input type="checkbox" name="aceite"><span>${ACEITE} Veja a <a href="/privacidade/" target="_blank">política de privacidade</a>.</span></label>
-    <p class="bq-erro" role="alert"></p>
-    <div class="ct-dados"><button type="submit" class="btn btn-primary">Quero receber</button><button type="button" class="bq-limpar" data-convite="pular">Pular</button></div></form>`; };
-  const fecharConvite = (a) => { const h = a.closest(".sq,.sq-res"); a.remove(); ($('[data-ir="1"]', h) || h).focus({ preventScroll: true }); };
-  raiz.addEventListener("click", (e) => {
-    const c = e.target.closest("[data-convite]"); if (!c) return;
-    const v = c.dataset.convite, a = c.closest(".bq-convite");
-    track("convite_instagram", { acao: v });
-    if (v === "depois" || v === "pular") return void setTimeout(() => fecharConvite(a));
-    conv.fim = 1; conv.volta = 0; guardaConv();
-    setTimeout(() => { a.innerHTML = formulario(); $("input", a).focus({ preventScroll: true }); });
-  });
-  raiz.addEventListener("submit", async (e) => {
-    const f = e.target.closest(".bq-contato"); if (!f) return;
-    e.preventDefault();
-    const erro = (m, campo) => { $(".bq-erro", f).textContent = m; if (campo) f.elements[campo].focus(); };
-    const ig = f.elements.ig.value.trim().replace(/^(https?:\/\/)?(www\.)?instagram\.com\/|^@/i, "").replace(/[/?].*$/, "").toLowerCase();
-    let zap = f.elements.zap.value.replace(/\D/g, ""); if (zap.length === 13 && zap.startsWith("55")) zap = zap.slice(2);
-    const email = f.elements.email.value.trim().toLowerCase();
-    if (!ig && !zap && !email) return erro("Preencha pelo menos um campo ou toque em Pular.", "ig");
-    if (ig && (!/^[a-z0-9_]([a-z0-9._]{0,28}[a-z0-9_])?$/.test(ig) || ig.includes(".."))) return erro("Confira o seu @ do Instagram.", "ig");
-    if (ig === "raphaelbarretopro") return erro("Esse é o meu perfil! Coloque o seu @.", "ig");
-    if (zap && !/^\d{2}9\d{8}$/.test(zap)) return erro("Confira o WhatsApp: DDD e 9 dígitos, como (21) 99999-9999.", "zap");
-    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@.]{2,}$/.test(email)) return erro("Confira o e-mail.", "email");
-    if (!f.elements.aceite.checked) return erro("Marque a autorização para eu poder guardar seus contatos.", "aceite");
-    const b = $("[type=submit]", f); b.disabled = true; erro("");
-    if (!conv.codigo) { conv.codigo = crypto.randomUUID(); guardaConv(); }
-    try {
-      await rpc("salvar_contato", { p_codigo: conv.codigo, p_instagram: ig, p_whatsapp: zap, p_email: email, p_aceite: true, p_texto: ACEITE });
-      conv.ig = ig; conv.cadastro = 1; guardaConv(); track("contato_concursos", { instagram: !!ig, whatsapp: !!zap, email: !!email });
-      const a = f.closest(".bq-convite"); a.innerHTML = '<p role="status"><b>Pronto, contatos guardados!</b></p><p>Para sair da lista e apagar esses dados, abra <a href="/minha-conta/">Meu desempenho</a> neste aparelho ou fale comigo no Instagram.</p>';
-    } catch (er) { b.disabled = false; erro(/whatsapp invalido/.test(er.message) ? "Confira o DDD do WhatsApp." : /limite/.test(er.message) ? "Muitas tentativas. Tente mais tarde." : "Não consegui guardar agora. Tente de novo."); }
-  });
-  if (conv.codigo && conv.ig) rpc("convite_situacao", { p_codigo: conv.codigo }).then(x => { if (x === "nao_encontrado") { conv.fim = 0; conv.volta = 1; } else if (x === "segue") { conv.fim = 1; conv.volta = 0; } guardaConv(); }).catch(() => {});
-
   let vez = 0;
   async function desenhar(foco) {
     const minha = ++vez;
@@ -217,7 +198,7 @@
       <p class="sq-aviso" role="status"></p>
       <div class="bq-expl" hidden><p></p></div><p class="bq-rev" hidden></p>${F.dia ? `<button type="button" class="btn btn-ghost bq-comp" data-imagem>Compartilhar a questão do dia</button>` : ""}
       <p class="bq-fonte">${real ? `${esc(q.banca)}, ${esc(q.concurso)}, ${esc(q.cargos.join("; "))}, questão ${q.numero} (${esc(q.caderno)}).` : `Questão criada para este site com base no edital ${esc(q.concurso)} (${esc(q.cargos.join("; "))}). Não é da ${esc(q.banca)}.`} <a href="${esc(q.pagina)}" target="_blank" rel="noopener">Página oficial ↗</a></p>
-      <div class="bq-nav"><button type="button" class="btn btn-ghost" data-ir="-1"${pos ? "" : " disabled"}>← Anterior</button><button type="button" class="btn btn-ghost" data-ir="1">${pos === lista.length - 1 ? "Ver resultado" : "Pular →"}</button></div>
+      <div class="bq-nav"><button type="button" class="btn btn-ghost" data-ir="-1"${pos ? "" : " disabled"}>← Anterior</button><button type="button" class="btn btn-ghost" data-ir="1">${pos === lista.length - 1 ? (seq ? "Concluir tópico" : "Ver resultado") : "Pular →"}</button></div>
     </article>`;
     if (sessao[q.id] != null) revelar(q, sessao[q.id]);
     if (foco) { scrollTo({ top: alvo.getBoundingClientRect().top + scrollY - 90, behavior: "instant" }); $("h2", alvo).focus({ preventScroll: true }); }
@@ -229,16 +210,16 @@
     $(".bq-expl p", a).innerHTML = `<b>Explicação.</b> ${esc(q.expl)}`; $(".bq-expl", a).hidden = false;
     const f = feitas[q.id], rv = $(".bq-rev", a);
     if (f && f.et) { rv.textContent = `Volta para a sua revisão em ${f.px.slice(8)}/${f.px.slice(5, 7)}.`; rv.hidden = false; }
-    const p = $('[data-ir="1"]', a); p.className = "btn btn-primary"; p.textContent = pos === lista.length - 1 ? "Ver resultado →" : "Próxima →";
+    const p = $('[data-ir="1"]', a); p.className = "btn btn-primary"; p.textContent = pos === lista.length - 1 ? (seq ? "Concluir tópico →" : "Ver resultado →") : "Próxima →";
   }
   function resultado() {
     const r = lista.filter(q => sessao[q.id] != null && q.situacao !== "anulada"), ok = r.filter(q => sessao[q.id] === q.certa).length, d = {};
     const pulou = lista.filter(q => sessao[q.id] == null).length;
     r.forEach(q => { const x = d[q.disciplina] = d[q.disciplina] || [0, 0]; x[1]++; if (sessao[q.id] === q.certa) x[0]++; });
-    $("#bqLista").innerHTML = `<section class="sq-res" tabindex="-1"><h2>Seu resultado</h2>
+    $("#bqLista").innerHTML = `<section class="sq-res" tabindex="-1"><h2>${seq ? "Tópico concluído" : "Seu resultado"}</h2>
       ${r.length ? `<p class="sq-nota"><b>${Math.round(ok / r.length * 100)}%</b><span>Você acertou ${ok} de ${r.length}${pulou ? ` e pulou ${pulou}` : ""}.</span></p>
       <ul class="sq-areas">${Object.keys(d).map(k => { const v = Math.round(d[k][0] / d[k][1] * 100); return `<li><p><span>${esc(k)}</span><b>${v}%</b></p><div class="sq-barra" aria-hidden="true"><i style="width:${v}%"></i></div><small>${d[k][0]} de ${d[k][1]} certas</small></li>`; }).join("")}</ul>` : `<p>${pulou === lista.length ? "Você pulou todas as questões deste filtro." : "Questão anulada não conta na nota."}</p>`}
-      <div class="cta-row">${ok < r.length ? '<button type="button" class="btn btn-primary" data-erradas>Revisar as que errei</button>' : ""}<button type="button" class="btn btn-ghost" data-denovo>Refazer estas</button><button type="button" class="btn btn-ghost" data-limpar>Limpar filtros</button></div>${!conv.fim && r.length >= 5 && conv.n - conv.visto >= 5 ? convite() : ""}</section>`;
+      ${proximo(pulou)}<div class="cta-row">${ok < r.length ? '<button type="button" class="btn ${seq ? "btn-ghost" : "btn-primary"}" data-erradas>Revisar as que errei</button>' : ""}<button type="button" class="btn btn-ghost" data-denovo>Refazer estas</button>${seq ? "" : '<button type="button" class="btn btn-ghost" data-limpar>Limpar filtros</button>'}</div></section>`;
     scrollTo({ top: $("#bqLista").getBoundingClientRect().top + scrollY - 90, behavior: "instant" });
     $(".sq-res", raiz).focus({ preventScroll: true });
     track("questoes_fim", { acertos: ok, total: r.length });
@@ -256,7 +237,7 @@
     else if ("tentar" in d) desenhar();
     else if ("denovo" in d) { pos = 0; sessao = {}; desenhar(true); }
     else if ("erradas" in d) por("situacao", "errada");
-    else if (d.ir) { pos = Math.max(0, pos + +d.ir); desenhar(true); }
+    else if (d.ir) { const n = Math.max(0, pos + +d.ir), vai = () => { pos = n; desenhar(true); }; if (d.ir === "1" && sessao[lista[pos].id] != null) window.AVISOS.pausa(vai, n >= lista.length); else vai(); }
     else if (b.classList.contains("sq-op")) {
       const q = lista[pos]; if (sessao[q.id] != null || b.closest("[aria-busy]")) return;
       const i = +d.i, alvo = $("#bqLista"), minha = vez;
@@ -273,8 +254,7 @@
       if (q.situacao === "valida") { feitas[q.id] = agendar({ ...feitas[q.id], ok: ok ? 1 : 0 }, ok); salvar(); anotarDia(ok); }
       else if (q.situacao === "desatualizada") { feitas[q.id] = { ok: ok ? 1 : 0 }; salvar(); }
       revelar(q, i);
-      conv.n = (conv.n || 0) + 1; guardaConv();
-      if (!conv.fim && conv.n - conv.visto >= CADA) $(".bq-nav", raiz).insertAdjacentHTML("beforebegin", convite());
+      window.AVISOS.respondeu();
     }
   });
   $$("select", raiz).forEach(s => s.addEventListener("change", () => por(s.id.slice(3), s.value)));

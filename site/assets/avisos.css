@@ -1,0 +1,14 @@
+/* Janelas do site: login e convite. Fundo escurecido, com o resto da página parado */
+.av{width:min(520px,100% - 28px);max-height:calc(100dvh - 28px);margin:auto;padding:28px;overflow:auto;color:var(--ink);background:#11142a;border:1px solid rgba(124,92,255,.6);border-radius:24px;box-shadow:0 30px 90px #000}
+.av::backdrop{background:rgba(0,0,0,.82);backdrop-filter:blur(3px)}
+.av h2{margin:0 40px 10px 0;font-size:25px;line-height:1.2}.av p{margin:0 0 12px;color:var(--ink2);line-height:1.55}.av p b{color:var(--ink)}
+.av .av-x{position:absolute;top:14px;right:14px;width:44px;height:44px;font-size:22px;line-height:1;color:var(--ink);background:rgba(255,255,255,.08);border:1px solid var(--line);border-radius:50%;cursor:pointer}
+.av ul{margin:0 0 18px;padding-left:20px;display:grid;gap:6px;color:var(--ink2)}
+.av .ct-google{min-height:44px;color-scheme:light;margin:0 0 10px}.av .btn-block{width:100%;justify-content:center}
+.av-passo{margin:0 0 14px;padding:16px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid var(--line)}.av-passo>b{display:block;margin:0 0 10px}
+.av form{display:grid;gap:12px}.av label:not(.av-aceite){display:grid;gap:5px;font-size:14.5px;color:var(--ink2)}
+.av input:not([type=checkbox]){width:100%;min-width:0;padding:12px;font:inherit;font-size:16px;color:var(--ink);background:#141830;border:1px solid rgba(255,255,255,.28);border-radius:10px}
+.av-aceite{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--ink2)}.av-aceite input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:#4f8cff}.av a:not(.btn){color:#a9c5ff;text-decoration:underline;text-underline-offset:3px}
+.av .av-erro{min-height:1.4em;margin:0;color:#ff9aa3;font-weight:600}.av-nao{display:block;margin:10px auto 0;padding:10px 14px;font:inherit;font-size:15px;color:var(--ink2);background:none;border:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.topbar .ct-entrar{white-space:nowrap}
+@media(max-width:480px){.av{padding:22px 18px}.av h2{font-size:22px}}
