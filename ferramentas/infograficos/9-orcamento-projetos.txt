@@ -1,0 +1,443 @@
+= orcamento-publico-ppa-ldo-loa | verde | doc | Orçamento público | PPA, LDO, LOA | e ciclo | Orçamento público: PPA, LDO, LOA, princípios e ciclo
+s O plano, a ponte e o dinheiro do ano
+a PPA, LDO e LOA; Princípios e ciclo orçamentário; Fundamentos do orçamento
+f Constituição Federal, art. 165, e Lei 4.320/1964, arts. 2º a 8º, no Planalto. Prazos federais: ADCT, art. 35.
+c alvo | PPA | O plano | 4 anos. Diretrizes, objetivos e metas. | <b>DOM</b>
+c aperto | LDO | A ponte | 1 ano. Metas e prioridades. Orienta a LOA. | <b>MP</b>
+c dinheiro | LOA | O dinheiro | 1 ano. Prevê a receita e fixa a despesa. | Fiscal, investimento, seguridade
+t Prazos na União | Lei | Vai ao Congresso até | Volta para sanção até
+- PPA | 31 de agosto do 1º ano | Fim da sessão legislativa
+- LDO | 15 de abril | 17 de julho
+- LOA | 31 de agosto | Fim da sessão legislativa
+> O ciclo orçamentário
+- Elaborar | Executivo propõe
+- Aprovar | Congresso vota
+- Executar | Empenha, liquida, paga
+- Avaliar | Controle interno e externo
+# Princípios que mais caem | 4
+- Unidade | Um só orçamento
+- Universalidade | Todas as receitas e despesas
+- Anualidade | Vale por um ano
+- Exclusividade | Só receita e despesa. Exceto crédito suplementar e ARO
+- Orçamento bruto | Sem descontar nada
+- Não afetação | Imposto sem destino preso, com exceções
+- Especificação | Detalhar o gasto
+- Publicidade | Todos podem ver
+t Tipos de orçamento | Tipo | Foco
+- Tradicional | O que se compra
+- De desempenho | O que se faz
+- Orçamento-programa | <b>Objetivo e resultado</b>, ligado ao planejamento
+- Base zero | Justificar tudo de novo a cada ano
+! predio | <b>Quem organiza na União</b> (Lei 10.180/2001): sistemas de planejamento e orçamento, de administração financeira, de contabilidade e de controle interno.
+p Iniciativa é do Executivo | PPA, LDO e LOA são sempre propostos por ele.
+p Primeiro ano do mandato | Ainda é regido pelo PPA do governo anterior.
+p Ano civil e ciclo | O exercício é de 1º/1 a 31/12. O ciclo passa de um ano.
+r PPA planeja, LDO orienta, // LOA paga.
+
+= orcamento-do-banco-central | verde | predio | Orçamento público | Orçamento do | Banco Central | Orçamento e autonomia do Banco Central
+s Uma casa, dois orçamentos: o administrativo e o da autoridade monetária
+a Orçamento do Banco Central
+f Lei Complementar 179/2021, arts. 1º, 4º e 6º, no Planalto, e edital do concurso do Banco Central.
+c dinheiro | OGU | Orçamento Geral da União | Pessoal, manutenção, investimento. | Vai na <b>LOA</b>, votada pelo Congresso
+c grafico | OAM | Autoridade Monetária | Receitas e encargos das operações de política monetária, câmbio e reservas. | Fora da LOA
+! escudo | <b>Por que separar?</b> A operação de política monetária depende do mercado e não cabe em teto fixado um ano antes. O gasto da casa, sim.
+# Autonomia do Banco Central (art. 6º) | 4
+- Técnica | Decide com critério próprio
+- Operacional | Escolhe como cumprir a meta
+- Administrativa | Organiza a própria casa
+- Financeira | Cuida dos seus recursos
+t Objetivos (art. 1º) | Tipo | Qual
+- Fundamental | Estabilidade de <b>preços</b>
+- Também | Estabilidade e eficiência do sistema financeiro
+- Também | Suavizar as oscilações da economia
+- Também | Fomentar o pleno emprego
+c pessoas | CMN | Define a meta | Conselho Monetário Nacional fixa a meta.
+c predio | Banco Central | Persegue a meta | Conduz a política monetária.
+t Diretoria (art. 4º) | Tema | Regra
+- Quem indica | Presidente da República
+- Quem aprova | Senado Federal
+- Mandato | 4 anos
+- Início do mandato do presidente do BC | 1º de janeiro do <b>3º ano</b> do mandato presidencial
+> Por que o mandato não coincide?
+- Governo muda | Eleição
+- BC continua | Mandato em curso
+- Resultado | Menos pressão política
+p Sem vínculo | O Banco Central não é vinculado a ministério. É autarquia de natureza especial.
+p Autonomia não é soberania | Ele persegue a meta, mas não a define.
+p Prestação de contas | O presidente do Banco Central explica as decisões ao Senado.
+r OGU paga a casa. // OAM move a moeda.
+
+= classificacao-da-despesa-e-creditos | verde | livro | Orçamento público | Despesa | e créditos adicionais | Classificação da despesa e créditos adicionais
+s Quem gasta, em quê, para quê, e como mudar a LOA no meio do ano
+a Classificação da despesa; Créditos adicionais
+f Lei 4.320/1964, arts. 12 e 40 a 46, e Constituição Federal, art. 167, no Planalto, e Manual Técnico de Orçamento.
+t Quatro perguntas sobre a despesa | Classificação | Pergunta | Exemplo
+- Institucional | <b>Quem</b> gasta? | Órgão e unidade
+- Funcional | Em que <b>área</b>? | Função Educação
+- Programática | <b>Para quê</b>? | Programa e ação
+- Natureza | <b>Em quê</b>? | Pessoal, diárias, equipamento
+> O código da natureza: 3.3.90.30
+- 3 | Categoria: corrente
+- 3 | Grupo: outras correntes
+- 90 | Modalidade: aplicação direta
+- 30 | Elemento: material de consumo
+c volta | Corrente (3) | Manter | Pessoal, juros, custeio. | Não aumenta o patrimônio
+c empresa | De capital (4) | Investir | Investimento, inversão, amortização. | Obra, equipamento
+c cadeado | Obrigatória | A lei manda | Salário, aposentadoria.
+c balanca | Discricionária | O governo escolhe | Obra nova, custeio. | É a que sofre corte
+t Créditos adicionais | | Suplementar | Especial | Extraordinário
+- Serve para | <b>Reforçar</b> o que existe | Criar o que <b>não</b> existe | Urgência e imprevisto
+- Autorização | Lei. Pode estar na própria LOA | Lei própria | Medida provisória, na União
+- Indica recurso? | Sim | Sim | Não é obrigatório
+- Passa para o ano seguinte? | Não | Se aberto nos últimos 4 meses | Se aberto nos últimos 4 meses
+! dinheiro | <b>De onde vem o dinheiro:</b> superávit financeiro do ano anterior, excesso de arrecadação, anulação de dotação e operação de crédito.
+p Amortizar ou pagar juros | Amortização é despesa de capital. Juros são despesa corrente.
+p Extraordinário | Guerra, comoção interna ou calamidade pública.
+p Remanejar | Mudar dotação entre categorias pede autorização legislativa.
+r Reforça: suplementar. // Cria: especial.
+
+= programacao-financeira-e-suprimento-de-fundos | verde | relogio | Orçamento público | Programação financeira | e suprimento | Programação financeira e suprimento de fundos
+s O orçamento autoriza. O financeiro precisa ter dinheiro
+a Programação financeira; Suprimento de fundos
+f Lei Complementar 101/2000, arts. 8º e 9º, Lei 4.320/1964, art. 68, e Decreto 93.872/1986, art. 45, no Planalto.
+t Dois mundos que andam juntos | Movimento | Crédito (autorização) | Recurso (dinheiro)
+- Do órgão central para o ministério | Dotação | Cota
+- Entre unidades do mesmo órgão | Provisão | Sub-repasse
+- Entre órgãos diferentes | Destaque | Repasse
+> Do orçamento ao caixa
+- LOA | Publicada
+- 30 dias | Sai a programação e o cronograma mensal
+- Cada 2 meses | Confere a receita
+- Faltou? | Limita o empenho
+! alerta | <b>Contingenciamento (LRF, art. 9º):</b> se a receita não garante a meta fiscal, cada Poder limita empenho nos 30 dias seguintes. Despesa obrigatória fica de fora.
+c dinheiro | Disponibilidade orçamentária | Tenho autorização? | Olha o crédito.
+c cofre | Disponibilidade financeira | Tenho dinheiro? | Olha o caixa.
+t Suprimento de fundos: adiantamento | Tema | Regra
+- O que é | Dinheiro entregue a <b>servidor</b> para gasto que não pode esperar o processo normal
+- Quando | Despesa eventual com pronto pagamento, sigilosa ou de pequeno vulto
+- Antes | Sempre com <b>empenho</b> na dotação própria
+- Depois | Prestação de contas
+- Como | Em regra, pelo cartão de pagamento do governo
+# Não pode receber suprimento | 3
+- Já tem dois | Responsável por dois suprimentos
+- Em atraso | Não prestou contas no prazo
+- Guarda o material | Responsável pela guarda do que será comprado, salvo se não houver outro
+p Destaque e provisão | Destaque sai para <b>outro</b> órgão. Provisão fica em casa.
+p Suprimento não dispensa empenho | Ele vem depois do empenho.
+p Conta única | O dinheiro da União fica na conta única do Tesouro, no Banco Central.
+r Dotação autoriza. // Cota paga.
+
+= contabilidade-publica | verde | balanca | Orçamento público | Contabilidade | pública | Contabilidade pública
+s Três lentes para o mesmo fato: orçamento, patrimônio e controle
+a Contabilidade pública
+f Lei 4.320/1964, arts. 35 e 83 a 106, no Planalto, e MCASP, do Tesouro Nacional.
+t As naturezas da informação | Natureza | Mostra | Classes do plano de contas
+- Patrimonial | O que tem e o que deve | 1 a 4
+- Orçamentária | O planejado e o executado | 5 e 6
+- De controle | Compromissos e riscos futuros | 7 e 8
+c doc | Regime orçamentário | Misto | Receita: quando <b>arrecada</b>.; Despesa: quando <b>empenha</b>. | Lei 4.320, art. 35
+c balanca | Regime patrimonial | Competência | Registra quando o fato acontece, com ou sem dinheiro. | MCASP
+d formula | Patrimônio líquido = Ativo − Passivo | Variação aumentativa (VPA) sobe o patrimônio. Diminutiva (VPD) desce
+t O mesmo fato em duas lentes | Fato | Orçamento | Patrimônio
+- Comprar carro à vista | Despesa | Não muda: troca dinheiro por bem
+- Salário do mês | Despesa | Diminui
+- Receber doação de um prédio | Nada | Aumenta
+- Depreciar computador | Nada | Diminui
+# Demonstrações contábeis | 3
+- Balanço orçamentário | Previsto x realizado
+- Balanço financeiro | Entrou e saiu
+- Balanço patrimonial | Ativo, passivo, PL
+- DVP | Variações do patrimônio
+- DFC | Fluxo de caixa
+- DMPL | Mudanças no PL
+c volta | Depreciação | Bem físico | Carro, móvel.
+c doc | Amortização | Intangível | Software, licença.
+c alerta | Exaustão | Recurso natural | Mina, floresta.
+! check | <b>Conciliar</b> é comparar dois registros, como contábil e banco. <b>Conformidade</b> é atestar que o registro tem documento e segue a norma.
+p Fato permutativo | Troca sem mudar o PL. Modificativo muda. Misto faz os dois.
+p Empenho não é passivo | A obrigação patrimonial nasce quando o fato ocorre, como a entrega.
+p Edição do MCASP | A 12ª foi aprovada em dezembro de 2026, com vigência por partes. Confira qual o seu edital cobra.
+r Orçamento: caixa e empenho. // Patrimônio: competência.
+
+= controle-transparencia-e-riscos | verde | olho | Orçamento público | Controle, | transparência e riscos | Controle, transparência, riscos e conformidade no orçamento
+s Quem fiscaliza o gasto e o que precisa estar aberto a todos
+a Controle interno e externo; Transparência; Riscos e conformidade no orçamento
+f Constituição Federal, arts. 70 a 75, LC 101/2000, art. 48, Lei 4.320/1964, arts. 75 a 82, no Planalto.
+c predio | Controle externo | Congresso + TCU | O Congresso controla, com o auxílio do TCU.
+c escudo | Controle interno | Cada Poder | No Executivo federal, a CGU.
+c pessoas | Controle social | O cidadão | Denúncia, conselhos, transparência.
+t O que faz o TCU | Contas de quem? | O TCU
+- Presidente da República | <b>Aprecia</b>, com parecer prévio. Quem julga é o Congresso
+- Administradores e responsáveis por dinheiro público | <b>Julga</b>
+- Admissões e aposentadorias | Aprecia a legalidade, para registro
+t Quando o controle age | Momento | Exemplo
+- Prévio | Parecer antes do contrato
+- Concomitante | Acompanhar a obra
+- Posterior | Prestação de contas
+# As três linhas | 3
+- 1ª linha | Quem executa e controla o dia a dia
+- 2ª linha | Riscos, conformidade
+- 3ª linha | Auditoria interna, independente
+c nao | Segregação de funções | Dividir | Quem empenha não paga. Quem compra não confere.
+c check | Conformidade | Seguir a regra | Documento, limite e autorização em ordem.
+c olho | Accountability | Responder | Prestar contas e arcar com as consequências.
+> Risco no orçamento
+- Identificar | Receita cair, contrato subir
+- Avaliar | Chance e impacto
+- Tratar | Reserva, limite, revisão
+- Monitorar | Todo mês
+! lampada | <b>Transparência ativa</b> é publicar sem ninguém pedir. <b>Passiva</b> é responder ao pedido. A LRF exige divulgação em tempo real.
+p Interno apoia externo | É uma das finalidades do art. 74 da Constituição.
+p Soube e calou | O responsável pelo controle interno que não avisa o TCU responde junto.
+p Cidadão pode denunciar | Também partido, associação e sindicato, ao TCU.
+r TCU aprecia o Presidente. // Julga os demais.
+
+= lei-de-responsabilidade-fiscal | verde | escudo | Orçamento público | Lei de | Responsabilidade Fiscal | Lei de Responsabilidade Fiscal
+s Planejar, ter limite e mostrar as contas
+a Lei de Responsabilidade Fiscal
+f Lei Complementar 101/2000, arts. 1º, 4º, 9º, 16, 17, 19, 20, 22, 42, 48, 52 e 54, texto do Planalto.
+# Os quatro pilares | 4
+- Planejamento | PPA, LDO, LOA
+- Transparência | Relatórios e audiência
+- Controle | Limites e alertas
+- Responsabilização | Sanção a quem descumpre
+& 
+d barras | União:50=50% | Estados:60=60% | Municípios:60=60%
+t Gasto com pessoal: % da receita corrente líquida | Na União | Limite
+- Executivo | 40,9%
+- Judiciário | 6%
+- Legislativo, com TCU | 2,5%
+- Ministério Público | 0,6%
+> O semáforo do gasto com pessoal
+- 90% do limite | Alerta do Tribunal de Contas
+- 95% | Prudencial: sem aumento, sem hora extra
+- Passou de 100% | Voltar em 2 quadrimestres
+t Anexos da LDO (art. 4º) | Anexo | Conteúdo
+- Metas Fiscais | Receita, despesa, resultado e dívida para 3 anos
+- Riscos Fiscais | O que pode dar errado e o que fazer
+t Relatórios | Sigla | O que mostra | Prazo
+- RREO | Execução do orçamento | A cada 2 meses
+- RGF | Limites: pessoal, dívida | A cada 4 meses
+c alerta | Criou despesa? | Arts. 16 e 17 | Mostre o impacto no ano e nos dois seguintes e de onde vem o dinheiro.
+c relogio | Fim de mandato | Art. 42 | Nos últimos 8 meses, só assuma despesa que dê para pagar ou que tenha caixa.
+c nao | Últimos 180 dias | Art. 21 | É nulo o ato que aumenta gasto com pessoal.
+! cadeado | <b>Regra de ouro:</b> a dívida nova não pode superar a despesa de capital. Vem do art. 167, III, da Constituição.
+p LRF é lei complementar | Vale para União, estados, DF e municípios.
+p Metas e riscos | Os dois anexos são da LDO, não da LOA.
+p RCL | É calculada somando 12 meses e tirando deduções.
+r 90 avisa, 95 trava, // 100 obriga a voltar.
+
+= custos-e-indicadores-do-orcamento | verde | grafico | Orçamento público | Custos | e indicadores | Análise de custos, indicadores e revisão do orçamento
+s Gastar bem é mais do que gastar dentro do limite
+a Análise de custos; Indicadores e revisão do orçamento
+f C
+# Os quatro E | 4
+- Economicidade | Comprei pelo menor custo, com qualidade?
+- Eficiência | Fiz mais com o mesmo recurso?
+- Eficácia | Bati a meta?
+- Efetividade | A vida do cidadão mudou?
+c cadeado | Custo fixo | Não muda com a produção | Aluguel, vigilância.
+c grafico | Custo variável | Acompanha a produção | Papel, combustível.
+c alvo | Custo direto | Ligado ao serviço | O professor da turma.
+c aperto | Custo indireto | Precisa de rateio | A luz do prédio.
+d formula | Exemplo: fixo de R$ 10.000 e variável de R$ 5 por atendimento | 1.000 atendimentos: 15.000 ÷ 1.000 = R$ 15 cada. Com 2.000: 20.000 ÷ 2.000 = R$ 10 cada
+t Orçado x realizado | Conta | Previsto | Gasto | Desvio
+- Energia | 100 | 120 | +20%: tarifa ou consumo?
+- Viagens | 80 | 60 | −25%: economia ou atraso?
+> Achou desvio?
+- Medir | Quanto e em quê
+- Explicar | Preço, volume ou erro
+- Agir | Corrigir ou remanejar
+- Projetar | Refazer a previsão do ano
+d formula | Projeção = gasto até agora ÷ meses passados × 12 | gastou 60 em 5 meses: 60 ÷ 5 × 12 = 144. Ajuste a sazonalidade
+t Comparar alternativas | Escolha | O que pesar
+- Comprar ou alugar | Uso, manutenção, troca, custo total
+- Fazer ou contratar | Custo, equipe, risco, controle
+- Custo-benefício | Os dois em dinheiro
+- Custo-efetividade | Dinheiro por resultado: R$ por vida salva
+p Barato pode ser caro | Olhe o custo total: compra, uso, manutenção e descarte.
+p Gastar menos não é meta | Sobrar porque o serviço não foi feito é problema.
+p Unitário cai com escala | O fixo se dilui. O total continua subindo.
+r Eficiente gasta bem. // Efetivo muda a vida.
+
+= problemas-cenarios-e-impacto | terra | alvo | Decisão | Problemas, cenários | e impacto | Definição de problemas, análise de cenários e avaliação de impacto
+s Da dor mal explicada à recomendação que alguém consegue aprovar
+a Definição de problemas e hipóteses; Análise de cenários e otimização; Avaliação de impacto
+f C
+> Da dor à decisão
+- Problema | Qual é a dor, e de quem?
+- Perguntas | O que preciso saber?
+- Hipóteses | O que acho que é?
+- Análise | O que o dado diz?
+- Decisão | O que recomendo?
+d arvore | Por que a fila aumentou? | Mais pedidos | Menos equipe | Processo lento
+! lampada | <b>MECE:</b> divida o problema em partes que não se repetem e que, juntas, cobrem tudo.
+t Palavras que se confundem | Termo | O que é | Exemplo
+- Hipótese | Dá para testar | A fila cresce às segundas
+- Premissa | Tomo como verdade | O orçamento não muda
+- Restrição | Limite real | Só há 5 servidores
+- Incerteza | Não sei e pode mudar | A demanda do ano que vem
+t Quatro tipos de análise para decidir | Tipo | Pergunta | Exemplo
+- Sensibilidade | E se eu mudar <b>uma</b> variável? | Juros sobem 1 ponto
+- Cenários | E se mudarem <b>várias juntas</b>? | Otimista, provável, pessimista
+- Simulação (Monte Carlo) | Qual a faixa de resultados? | 10 mil sorteios
+- Otimização | Qual a melhor opção com limites? | Menor custo com 5 pessoas
+t Multicritério: pontuar opções | | Custo (peso 5) | Prazo (peso 3) | Nota
+- Opção A | 8 | 6 | 8×5 + 6×3 = <b>58</b>
+- Opção B | 6 | 9 | 6×5 + 9×3 = <b>57</b>
+c alvo | Risco | Sei as chances | Dado: 1 em 6.
+c alerta | Incerteza | Não sei as chances | Efeito de uma lei nova.
+~
+c grafico | Priorizar | Impacto x esforço | Comece pelo que rende muito e custa pouco.
+p Correlação na decisão | Antes de recomendar, pergunte se há outra explicação.
+p Critério de sucesso antes | Defina como vai medir antes de começar.
+p Registre o porquê | Decisão documentada mostra dados, opções e motivo.
+r Problema bem definido // é meio resolvido.
+
+= governo-digital-e-valor-publico | terra | predio | Setor público | Governo digital | e valor público | Governo digital, transparência e valor público
+s Serviço simples, dado aberto e resultado para o cidadão
+a Administração pública e governo digital
+f Lei 14.129/2021 e Decreto 9.203/2017, no Planalto, e Constituição Federal, art. 37.
+# LIMPE, a base de tudo | 5
+- L | Legalidade
+- I | Impessoalidade
+- M | Moralidade
+- P | Publicidade
+- E | Eficiência
+c nuvem | Governo digital | Lei 14.129/2021 | Menos papel, menos fila, mais serviço pela internet.
+c pessoas | Valor público | O resultado percebido | O que melhora a vida das pessoas, não só o que foi entregue.
+t Ideias da Lei do Governo Digital | Ideia | Na prática
+- Plataforma única | Achar os serviços em um só lugar
+- Pedir uma vez só | O governo troca dados entre os órgãos
+- Autosserviço | Resolver sem ir ao balcão
+- Linguagem clara | Texto que qualquer pessoa entende
+- Dados abertos | Publicar para todos usarem
+- Acessibilidade | Serve a todos
+- Atendimento presencial | Continua para quem precisa
+> Gestão por resultados
+- Insumo | Dinheiro, pessoas
+- Atividade | O que se faz
+- Produto | O que se entrega
+- Resultado | O que muda
+- Impacto | O efeito duradouro
+c olho | Transparência | Mostrar | Ativa: publica antes do pedido. Passiva: responde ao pedido.
+c balanca | Prestação de contas | Explicar | O que fez, quanto gastou, o que mudou.
+c escudo | Gestão de riscos | Prevenir | Olhar o que pode atrapalhar o objetivo.
+p Digital não é digitalizar | Colocar formulário ruim na internet continua ruim. Primeiro simplifique.
+p Produto não é resultado | Curso dado é produto. Pessoa empregada é resultado.
+p Ninguém fica de fora | O canal digital não acaba com o direito ao atendimento presencial.
+r Entregou? É produto. // Mudou a vida? É valor.
+
+= politicas-publicas-e-dados | terra | pessoas | Setor público | Políticas públicas | e uso de dados | Políticas públicas e dados na supervisão
+s O ciclo da política e onde os dados e a IA entram
+a Políticas públicas; Dados na supervisão e regulação
+f C
+& 
+d ciclo | Agenda | Formular | Decidir | Implementar | Avaliar
+t O que acontece em cada etapa | Etapa | Pergunta
+- Agenda | Isso é problema público?
+- Formulação | Quais são as saídas?
+- Decisão | Qual escolher?
+- Implementação | Está saindo do papel?
+- Avaliação | Funcionou? Continua?
+t Quando avaliar | Avaliação | Momento | Serve para
+- Ex ante | Antes | Saber se vale a pena
+- Durante (monitoramento) | Ao longo | Corrigir a rota
+- Ex post | Depois | Medir o efeito
+c predio | De cima para baixo | Top-down | O governo central desenha e manda executar.
+c pessoas | De baixo para cima | Bottom-up | Quem atende na ponta também molda a política.
+t Tipos (Lowi) | Tipo | Efeito | Exemplo
+- Distributiva | Benefício para poucos, custo diluído | Obra em uma cidade
+- Redistributiva | Tira de uns, dá a outros | Imposto progressivo
+- Regulatória | Cria regra | Código de trânsito
+- Constitutiva | Regra do jogo | Lei eleitoral
+t Dados e IA na supervisão e na regulação | Uso | Exemplo
+- Achar anomalia | Operação suspeita de lavagem
+- Prever risco | Banco com sinais de fragilidade
+- Priorizar fiscalização | Visitar primeiro o caso mais arriscado
+- Ler documento | Resumir milhares de relatórios
+- Simular | Efeito de uma nova regra
+! lampada | <b>Cultura orientada a dados</b> é decidir com evidência, compartilhar com regra e juntar quem conhece o negócio com quem conhece o dado.
+p Monitorar não é avaliar | Monitorar acompanha. Avaliar julga o valor e o efeito.
+p Não decidir também é política | Deixar um tema fora da agenda é uma escolha.
+p IA aponta, pessoa decide | O alerta indica onde olhar. Não prova a infração.
+r Sem evidência, // é só opinião.
+
+= gestao-de-projetos-e-agil | terra | relogio | Gestão | Projetos | tradicionais e ágeis | Gestão de projetos, métodos ágeis e valor agregado
+s Projeto tem começo, fim e resultado único
+a Gestão de projetos; Métodos ágeis; Kanban; Valor agregado
+f Guia do Scrum e conceitos de gestão de projetos.
+c alvo | Projeto | Único e temporário | Construir o sistema.
+c volta | Operação | Contínua | Manter o sistema no ar.
+t Tradicional x ágil | | Tradicional | Ágil
+- Escopo | Fechado no começo | Evolui
+- Entrega | No fim | Aos poucos
+- Mudança | Passa por controle formal | É bem-vinda
+- Bom para | Requisito estável | Incerteza
+> O Scrum
+- Product Backlog | Lista de tudo
+- Planejamento | Escolhe para o Sprint
+- Sprint | Até 1 mês
+- Revisão | Mostra o que fez
+- Retrospectiva | Melhora o time
+t Papéis do Scrum | Papel | Cuida de
+- Product Owner | O valor e a ordem do backlog
+- Scrum Master | O Scrum bem usado, sem impedimentos
+- Developers | Construir o incremento
+c grafico | Kanban | Limite o que está em andamento | Quadro + limite de trabalho em curso (WIP). Sem Sprint obrigatório.
+c doc | EAP | O escopo em partes | Quebra a entrega em pacotes. Não é cronograma.
+c alerta | Caminho crítico | O mais longo | Atrasou uma tarefa dele, atrasou o projeto. Folga zero.
+t Valor agregado: previsto 100, feito 80, gasto 90 | Medida | Conta | Leitura
+- Prazo (IDP) | VA ÷ VP = 80 ÷ 100 = 0,80 | Menor que 1: atrasado
+- Custo (IDC) | VA ÷ CR = 80 ÷ 90 = 0,89 | Menor que 1: caro
+- Variação de prazo | VA − VP = −20 | Negativo é ruim
+- Variação de custo | VA − CR = −10 | Negativo é ruim
+p Scrum Master não é chefe | Ele não distribui tarefa. O time se organiza.
+p Daily é do time | 15 minutos para ajustar o plano, não para prestar contas ao gerente.
+p Maior que 1 é bom | Nos índices de prazo e de custo.
+r IDP fala do prazo, // IDC fala do bolso.
+
+= gestao-de-processos-e-planejamento | terra | volta | Gestão | Processos | e planejamento | Gestão de processos, BPMN, PDCA e planejamento estratégico
+s Aonde quero chegar, por qual caminho e como melhoro
+a Conceitos de processos; BPM; BPMN; PDCA; Reengenharia e melhoria; Planejamento estratégico
+f Especificação BPMN 2.0.2, da OMG, e conceitos de administração.
+& 
+d ciclo | P: planejar | D: executar | C: checar | A: agir
+t PDCA na prática | Letra | O que faz
+- Plan | Meta e método
+- Do | Treina e executa
+- Check | Compara com a meta
+- Act | Padroniza ou corrige
+t Tipos de processo | Tipo | Exemplo
+- Finalístico | Entrega ao cidadão: emitir certidão
+- De apoio | Sustenta: RH, compras, TI
+- De gestão | Dirige: planejar, auditar
+t BPMN: os símbolos | Forma | Nome | Significa
+- Círculo | Evento | Começa, acontece ou termina
+- Retângulo | Atividade | Trabalho a fazer
+- Losango | Gateway | Divide ou junta caminhos
+- Seta cheia | Fluxo de sequência | Ordem, dentro da mesma piscina
+- Seta tracejada | Fluxo de mensagem | Conversa entre piscinas
+- Piscina e raia | Participante e papel | Quem faz
+c check | Melhoria contínua | Aos poucos | Kaizen: pequenos ganhos todo dia.
+c alerta | Reengenharia | Do zero | Mudança radical: apaga e redesenha.
+> Planejamento estratégico
+- Missão | Por que existo
+- Visão | Aonde quero chegar
+- SWOT | Como estou
+- Objetivos | O que vou alcançar
+- Indicadores | Como sei
+t Três níveis | Nível | Prazo | Quem
+- Estratégico | Longo | Direção, a organização toda
+- Tático | Médio | Gerência, por área
+- Operacional | Curto | Equipe, por tarefa
+~
+# Balanced Scorecard: quatro perspectivas | 4
+- Financeira | Resultado
+- Clientes | Quem recebe
+- Processos internos | O que fazer bem
+- Aprendizado | Pessoas e tecnologia
+p AS-IS e TO-BE | AS-IS é como está. TO-BE é como vai ficar.
+p Gateway | Losango com X: só um caminho. Com +: todos, em paralelo.
+p Missão e visão | Missão é hoje e sempre. Visão é o futuro desejado.
+r Missão é o porquê. // Visão é o aonde.

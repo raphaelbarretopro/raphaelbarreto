@@ -169,6 +169,7 @@ def disciplinas(c, cargo):
         for t in x["topicos"]:
             t["a"] = assuntos_do_topico(x["nome"], t["t"], t["p"])
             t["f"], t["r"] = refs_do_topico(t["t"], t["a"]), [(r["slug"], r["nome"]) for r in resumos_do_topico(t["t"], t["a"])]
+            assert t["r"], f"Tópico sem infográfico (crie em ferramentas/infograficos/): {x['nome']} | {t['t'][:120]} | assuntos: {t['a']}"
             assert t["a"], f"Tópico sem assunto em temas.py: {x['nome']} | {t['t'][:120]}"
     vistos = {}
     for x in r:
@@ -249,10 +250,10 @@ def corpo_cargo(c, cargo):
         <ul class="ed-pts">{pontos}</ul></section>
 
       <section class="ed-sec" id="edital"><h2>Edital completo, com análise</h2><p>São {ntop} tópicos com o texto oficial do conteúdo programático. Abra uma disciplina, leia a análise e marque cada tópico estudado. Conforme você responde às questões, a barra do tópico, a da disciplina e a do edital vão enchendo.</p>
-        <ul class="ed-leg"><li><b>Resolver</b> abre as questões do tópico.</li><li><b>Ler na fonte</b> abre a lei ou o documento oficial. Está em {nf} tópicos, onde existe fonte aberta ou obra de referência.</li><li><b>Resumo</b> abre um infográfico. Está em {nr} tópicos por enquanto.</li></ul>
+        <ul class="ed-leg"><li><b>Resolver</b> abre as questões do tópico.</li><li><b>Ler na fonte</b> abre a lei ou o documento oficial. Está em {nf} tópicos, onde existe fonte aberta ou obra de referência.</li><li><b>Infográfico</b> abre o resumo visual do assunto. Está em todos os {nr} tópicos.</li></ul>
         <div class="ed-banca"><p><b>Questões da banca: {c['banca']}</b><span>Só entram aqui provas reais da {c['banca']} e inéditas escritas no padrão dela.</span></p>
           <div class="ed-origem" role="group" aria-label="Tipo de questão"><button type="button" data-o="" aria-pressed="true">Todas</button><button type="button" data-o="prova" aria-pressed="false">Provas reais</button><button type="button" data-o="inedita" aria-pressed="false">Inéditas</button></div></div>
-        <div class="ed-filtro" role="group" aria-label="Mostrar tópicos"><button type="button" data-f="" aria-pressed="true">Todos</button><button type="button" data-f="falta" aria-pressed="false">Falta estudar</button><button type="button" data-f="revisar" aria-pressed="false">Revisar hoje</button><button type="button" data-f="fraco" aria-pressed="false">Errei mais</button><button type="button" data-f="resumo" aria-pressed="false">Com resumo</button></div>
+        <div class="ed-filtro" role="group" aria-label="Mostrar tópicos"><button type="button" data-f="" aria-pressed="true">Todos</button><button type="button" data-f="falta" aria-pressed="false">Falta estudar</button><button type="button" data-f="revisar" aria-pressed="false">Revisar hoje</button><button type="button" data-f="fraco" aria-pressed="false">Errei mais</button></div>
         <p class="ed-vazio" hidden>Nenhum tópico neste filtro.</p>
         {blocos}
         <p class="ed-nota">O banco cresce aos poucos. Questões novas da {c['banca']} aparecem sozinhas nos tópicos que cobram o assunto. A mesma questão pode valer para mais de um tópico, mas conta uma vez só no total.</p></section>
@@ -270,7 +271,7 @@ def corpo_cargo(c, cargo):
         <p class="ed-nota">Quando a mesma matéria aparece com o mesmo texto em outro cargo, o que você marcou aqui já aparece lá.</p></section>
 
       <section class="ed-sec ed-fonte"><h2>De onde vem</h2>
-        <p>Conteúdo programático: texto do <a href="{cargo['pdf']}" target="_blank" rel="noopener">{cargo['edital']}, do Banco Central, publicado pela FGV</a> em {c['publicado']}. Conferido em {c['conferido']}. A divisão em tópicos, a análise, o plano e os resumos são deste site. As fontes de “Ler na fonte” foram escolhidas por nós: o edital não traz bibliografia.</p>
+        <p>Conteúdo programático: texto do <a href="{cargo['pdf']}" target="_blank" rel="noopener">{cargo['edital']}, do Banco Central, publicado pela FGV</a> em {c['publicado']}. Conferido em {c['conferido']}. A divisão em tópicos, a análise, o plano e os infográficos são deste site. As fontes de “Ler na fonte” foram escolhidas por nós: o edital não traz bibliografia.</p>
         <p>Editais podem ser retificados. Confirme na <a href="{c['oficial']}" target="_blank" rel="noopener">página oficial do concurso</a> antes de se inscrever. Nenhuma análise garante aprovação. Achou um erro? <a href="https://www.instagram.com/raphaelbarretopro/" target="_blank" rel="noopener">Fale comigo no Instagram</a>.</p></section>
     </div>
     <script type="application/json" id="edDados">{json.dumps(dados, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")}</script>

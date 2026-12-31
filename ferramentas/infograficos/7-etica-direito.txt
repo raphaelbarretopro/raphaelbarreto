@@ -1,0 +1,362 @@
+= principios-da-administracao-publica | vinho | predio | Ética e legislação | Princípios da | Administração | Princípios da Administração Pública
+s O LIMPE da Constituição e o que cada letra proíbe
+a Princípios da Administração; Moralidade e interesse público
+f Constituição Federal, art. 37, e Decreto 1.171/1994, no Planalto. Princípios implícitos: doutrina.
+# LIMPE, art. 37 | 5
+- L | Legalidade
+- I | Impessoalidade
+- M | Moralidade
+- P | Publicidade
+- E | Eficiência
+t O que cada um quer dizer | Princípio | Na prática | Fere quando
+- Legalidade | Só faço o que a lei permite | Crio regra sem base legal
+- Impessoalidade | Trato todos igual, sem me promover | Ponho meu nome na obra pública
+- Moralidade | Ajo com honestidade e boa-fé | É legal, mas é desonesto
+- Publicidade | O ato é público, com sigilo só na exceção | Escondo o contrato
+- Eficiência | Entrego bem, sem desperdício | Atraso e gasto demais
+c pessoas | Particular | Pode o que a lei não proíbe | Vale a vontade.
+c predio | Administração | Só o que a lei permite | Vale a lei.
+# Princípios implícitos que caem | 4
+- Supremacia | O interesse público vem antes do particular
+- Indisponibilidade | O agente não é dono do interesse público
+- Autotutela | A Administração revê os próprios atos
+- Razoabilidade | Medida adequada, sem excesso
+! lampada | <b>Moralidade não é só cumprir a lei.</b> O ato pode seguir a letra da lei e ainda ser imoral. Pelo Código de Ética, o servidor escolhe entre o honesto e o desonesto.
+p Nepotismo | A Súmula Vinculante 13 do STF proíbe. Fere moralidade e impessoalidade.
+p Eficiência veio depois | Entrou com a Emenda 19, de 1998.
+p Publicidade não é propaganda | A divulgação deve informar ou educar, sem nome nem imagem que promova alguém.
+r Legal nem sempre // é moral.
+
+= conflito-de-interesses | vinho | balanca | Ética e legislação | Conflito | de interesses | Conflito de interesses
+s Quando o interesse particular pode pesar na decisão pública
+a Conflito de interesses
+f Lei 12.813/2013, arts. 3º, 5º e 6º, texto do Planalto.
+! alerta | <b>Não precisa haver prejuízo nem ganho.</b> Basta a situação que possa comprometer o interesse coletivo ou influenciar, de forma imprópria, a função pública.
+c relogio | Durante o cargo | Art. 5º | Usar informação privilegiada; Atuar para quem tem interesse na sua decisão; Prestar serviço a empresa que você fiscaliza; Receber presente fora das regras
+c seta | Depois do cargo | Art. 6º | <b>Para sempre:</b> não usar informação privilegiada; <b>Por 6 meses:</b> quarentena para certas atividades
+> Na dúvida
+- Perceba | Meu interesse encosta na decisão?
+- Consulte | Pergunte ao órgão competente
+- Declare | Avise a chefia
+- Afaste-se | Não decida o caso
+t Situações para treinar | Caso | Há conflito?
+- Fiscal faz consultoria para a empresa que fiscaliza | Sim
+- Servidor dá aula à noite em faculdade | Em geral, não: confira a compatibilidade
+- Diretor deixa o cargo e vai para empresa do setor no mês seguinte | Sim, salvo autorização
+- Servidor vota em licitação da empresa do irmão | Sim
+c predio | Quem orienta | CEP e CGU | A Comissão de Ética Pública cuida dos cargos mais altos. A CGU, dos demais.
+c livro | Informação privilegiada | Sigilosa ou relevante | A que não é de conhecimento público e pode dar vantagem.
+p Mesmo de licença | As regras do art. 5º valem também para quem está em licença ou afastado.
+p Seis meses | A quarentena tem prazo. O dever de não usar informação privilegiada, não.
+p Autorização | A CEP ou a CGU pode liberar a atividade, caso a caso.
+r Pode parecer influência? // Declare e se afaste.
+
+= etica-moral-e-codigo-de-etica | vinho | livro | Ética e legislação | Ética, moral | e Código de Ética | Ética, moral, cidadania e Código de Ética
+s A moral é o costume. A ética pensa sobre ele
+a Ética e moral; Ética e cidadania; Código de Ética do servidor
+f Decreto 1.171/1994, texto do Planalto, e conceitos da área.
+t Ética x moral | | Ética | Moral
+- O que é | Reflexão sobre o certo | Regras e costumes do grupo
+- Muda? | Busca o que vale para todos | Muda com o lugar e a época
+- Pergunta | Por que é certo? | O que o grupo aceita?
+c pessoas | Cidadania | Direitos e deveres | Participar, fiscalizar, votar, respeitar o outro.
+c predio | Democracia | O povo decide | Pelo voto e direto: plebiscito, referendo, iniciativa popular.
+# Código de Ética, Decreto 1.171/1994: deveres | 3
+- Tempo | Fazer rápido e acabar com filas
+- Verdade | Não omitir, mesmo contra o interesse
+- Cortesia | Atender bem, sem distinção
+- Zelo | Ser assíduo e cuidar do patrimônio
+- Resistir | Não ceder à pressão indevida
+- Atualização | Conhecer as normas do serviço
+c nao | É vedado | Lista que cai | Usar o cargo para favor pessoal; Prejudicar a reputação de colega; Aceitar gratificação para cumprir a missão; Ir embriagado ao serviço; Desviar servidor para interesse particular
+c balanca | Comissão de Ética | Só censura | Aplica a <b>pena de censura</b>, com parecer e ciência do faltoso.; Não demite nem suspende.
+! alvo | <b>Quem é servidor para o Código?</b> Todo aquele que presta serviço ao Estado, mesmo temporário, excepcional ou sem salário direto.
+p Censura não é advertência | Censura é ética. Advertência é da Lei 8.112.
+p Vida particular | Pelo Código, a conduta na vida privada pode aumentar ou diminuir o bom conceito do servidor.
+p Lei e ética | Nem tudo o que é legal é ético.
+r Moral diz como o grupo age. // Ética pergunta por quê.
+
+= lei-8112-visao-geral | vinho | doc | Lei 8.112/1990 | Lei 8.112 | visão geral | Lei 8.112/1990: visão geral
+s O mapa da lei: quem é o servidor, o que é cargo e onde achar cada tema
+a Lei 8.112
+f Lei 8.112/1990, texto do Planalto, e Constituição Federal, arts. 37, 39 e 41.
+c pessoa | Servidor | Art. 2º | Pessoa legalmente investida em cargo público.
+c doc | Cargo público | Art. 3º | Conjunto de atribuições e responsabilidades. Criado por lei, com nome próprio e pago pelos cofres públicos.
+c predio | Para quem vale | Art. 1º | União, autarquias, inclusive especiais, e fundações públicas federais.
+d linha | Cargo:arts. 5º a 39 | Direitos:arts. 40 a 115 | Disciplina:arts. 116 a 142 | Processo:arts. 143 a 182 | Seguridade:arts. 183 a 231 | Gerais:arts. 236 a 242
+t Quem entra e quem não entra | Pessoa | Regime
+- Servidor de ministério | Lei 8.112
+- Servidor do Banco Central | Lei 8.112 e lei da carreira
+- Empregado de empresa pública (Caixa, Dataprev) | CLT
+- Contratado por tempo determinado | Lei 8.745
+- Militar | Estatuto próprio
+# Requisitos para o cargo (art. 5º) | 3
+- Nacionalidade | Brasileira
+- Direitos políticos | Em gozo
+- Quitação | Militar e eleitoral
+- Escolaridade | A exigida pelo cargo
+- Idade | Mínima de 18 anos
+- Aptidão | Física e mental
+! relogio | <b>Prazos da lei contam em dias corridos</b> (art. 238): exclui o primeiro e inclui o último. Se o vencimento cai em dia sem expediente, passa para o próximo dia útil.
+p Serviço gratuito | É proibido, salvo nos casos previstos em lei (art. 4º).
+p Estrangeiro | Universidades e institutos de pesquisa federais podem contratar professor, técnico e cientista estrangeiro.
+p Dia do servidor | 28 de outubro (art. 236).
+r Cargo é o lugar. // Servidor é quem ocupa.
+
+= provimento-e-vacancia | vinho | seta | Lei 8.112/1990 | Provimento | e vacância | Provimento e vacância
+s Como o cargo é ocupado e como fica vago
+a Provimento e vacância
+f Lei 8.112/1990, arts. 5º a 35, texto do Planalto, e Constituição Federal, art. 41.
+> Do concurso à estabilidade
+- Nomeação | Publicada no Diário Oficial
+- Posse | Até 30 dias
+- Exercício | Até 15 dias
+- Avaliação | Estágio probatório
+- Estável | Após 3 anos
+t As formas de provimento | Forma | Quem volta ou entra | Dica
+- Nomeação | O novo | Única forma originária
+- Promoção | O que sobe na carreira | Também gera vacância
+- Readaptação | Quem teve limitação física ou mental | Cargo compatível
+- Reversão | O <b>aposentado</b> que retorna | Re-<b>ver</b> o velho
+- Aproveitamento | Quem estava em disponibilidade | Cargo compatível
+- Reintegração | O <b>demitido</b> injustamente | Com ressarcimento
+- Recondução | O estável que volta ao cargo anterior | Inabilitado em outro estágio, ou reintegração do antigo ocupante
+t Vacância (art. 33) | Como o cargo fica vago | Observação
+- Exoneração | Não é punição
+- Demissão | É punição
+- Promoção e readaptação | Vaga um cargo, ocupa outro
+- Aposentadoria e falecimento | Fim do vínculo ativo
+- Posse em outro cargo inacumulável | Permite recondução ao estável
+c alerta | Não tomou posse | Sem efeito | A nomeação perde o efeito.
+c nao | Não entrou em exercício | Exoneração | Já tinha posse, então é exonerado.
+c check | Posse por procuração | Pode | Com procuração específica. Só há posse na nomeação.
+p Estágio probatório | O art. 20 ainda traz 24 meses, mas o prazo aplicado é de 3 anos, como na estabilidade.
+p Demitir e exonerar | Só a demissão pune.
+p Ascensão e transferência | Não existem mais. Mudar de carreira pede novo concurso.
+r Reintegra o demitido, // reverte o aposentado.
+
+= direitos-e-vantagens-do-servidor | vinho | dinheiro | Lei 8.112/1990 | Direitos | e vantagens | Direitos e vantagens do servidor
+s Quanto recebe, quando descansa e quando pode faltar
+a Direitos e vantagens do servidor
+f Lei 8.112/1990, arts. 40 a 115, texto do Planalto.
+c dinheiro | Vencimento | Art. 40 | O valor básico do cargo.
+c cofre | Remuneração | Art. 41 | Vencimento + vantagens <b>permanentes</b>.
+t As vantagens (art. 49) | Tipo | Exemplos | Entra no salário para sempre?
+- Indenizações | Ajuda de custo, diárias, transporte, auxílio-moradia | Nunca
+- Gratificações | Natalina, por chefia, por curso ou concurso | Só nos casos da lei
+- Adicionais | Noturno, hora extra, férias, insalubridade | Só nos casos da lei
+c relogio | Hora extra | +50% | Limite de 2 horas por dia.
+c olho | Adicional noturno | +25% | Das 22h às 5h. A hora vale 52min30s.
+c check | Férias | 30 dias | Acumula até 2 períodos. Dá para dividir em até 3.
+t Licenças (art. 81) | Licença | Lembre
+- Doença em pessoa da família | Depende de perícia
+- Afastamento do cônjuge | Sem remuneração
+- Serviço militar | Conforme a lei própria
+- Atividade política | Para candidatos
+- Capacitação | Até 3 meses a cada 5 anos
+- Interesses particulares | Até 3 anos, sem remuneração
+- Mandato classista | Sindicato e associação
+# Faltas sem prejuízo (art. 97) | 4
+- 1 dia | Doar sangue
+- Até 2 dias | Alistamento ou recadastramento eleitoral
+- 8 dias | Casamento
+- 8 dias | Falecimento de familiar próximo
+p Diária ou ajuda de custo | Diária é para viagem a serviço. Ajuda de custo é para mudança de sede no interesse do serviço.
+p Capacitação não acumula | Os períodos não podem ser somados.
+p Insalubre e perigoso | Quem tem direito aos dois escolhe um.
+r Indenização // nunca vira salário.
+
+= seguridade-social-do-servidor | vinho | escudo | Lei 8.112/1990 | Seguridade | do servidor | Seguridade social do servidor
+s Benefícios do servidor e benefícios dos dependentes: a banca troca as listas
+a Seguridade social do servidor
+f Lei 8.112/1990, arts. 183 a 231, texto do Planalto.
+t Quem recebe o quê (art. 185) | Servidor | Dependente
+- Aposentadoria | Pensão vitalícia e temporária
+- Auxílio-natalidade | Auxílio-funeral
+- Salário-família | Auxílio-reclusão
+- Licença para tratamento de saúde | Assistência à saúde
+- Licença à gestante, à adotante e paternidade | 
+- Licença por acidente em serviço | 
+- Assistência à saúde | 
+c pessoa | Gestante | 120 dias | Pode ser prorrogada por 60 dias, pelo programa federal.
+c pessoas | Paternidade | 5 dias | Seguidos, por nascimento ou adoção. Também tem prorrogação por programa federal.
+c relogio | Amamentar | 1 hora por dia | Até os 6 meses do bebê. Dá para dividir em duas.
+t Licença para tratar da saúde | Situação | Regra
+- Pedido | Do servidor ou de ofício, com perícia oficial
+- Curta duração | A perícia pode ser dispensada, conforme regulamento
+- Acidente em serviço | Remuneração integral
+# Acidente em serviço também é | 2
+- No caminho | Entre a casa e o trabalho, e na volta
+- Agressão | Sofrida e não provocada, no exercício do cargo
+c dinheiro | Auxílio-natalidade | Nasceu um filho | Equivale ao menor vencimento do serviço público. Vale também no natimorto.
+c doc | Auxílio-funeral | Um mês | Um mês da remuneração ou do provento.
+c cadeado | Auxílio-reclusão | À família | Do servidor preso, nos casos da lei.
+! alerta | <b>Aposentadoria e pensão mudaram muito</b> com as Emendas 41 e 103. Leia a regra no edital e na Constituição, não só na Lei 8.112.
+p Reclusão não é do servidor | O auxílio-reclusão é pago à família.
+p Funeral é do dependente | Apesar de levar o nome do servidor, está na lista do dependente.
+p Fraude | Benefício recebido com má-fé deve ser devolvido por inteiro.
+r Natalidade é do servidor. // Funeral é do dependente.
+
+= principios-fundamentais-da-constituicao | vinho | livro | Direito constitucional | Princípios | fundamentais | Princípios fundamentais da Constituição
+s Artigos 1º a 4º: quatro listas que a banca mistura
+a Princípios fundamentais da Constituição
+f Constituição Federal, arts. 1º a 4º, texto do Planalto.
+# Fundamentos, art. 1º: SO-CI-DI-VA-PLU | 5
+- SO | Soberania
+- CI | Cidadania
+- DI | Dignidade da pessoa humana
+- VA | Valores sociais do trabalho e da livre iniciativa
+- PLU | Pluralismo político
+d arvore | Três Poderes, art. 2º | Legislativo:faz a lei | Executivo:administra | Judiciário:julga
+# Objetivos, art. 3º: começam com verbo | 4
+- Construir | Sociedade livre, justa e solidária
+- Garantir | O desenvolvimento nacional
+- Erradicar | A pobreza e reduzir desigualdades
+- Promover | O bem de todos, sem preconceito
+t Relações internacionais, art. 4º | Lembre em grupos | Princípios
+- Entre países | Independência nacional, igualdade entre os Estados, não intervenção, autodeterminação dos povos
+- Paz | Defesa da paz, solução pacífica dos conflitos
+- Pessoas | Prevalência dos direitos humanos, asilo político, cooperação para o progresso
+- Repúdio | Ao terrorismo e ao racismo
+c pessoas | Democracia semidireta | Todo o poder vem do povo | Por representantes eleitos ou diretamente.
+c predio | Federação | União indissolúvel | Estados, Municípios e Distrito Federal.
+t As quatro formas do Brasil | O quê | No Brasil
+- Forma de Estado | Federação
+- Forma de governo | República
+- Sistema de governo | Presidencialismo
+- Regime | Democracia
+p Fundamento ou objetivo | Objetivo começa com verbo. Fundamento é nome.
+p Erradicar x reduzir | Erradica a <b>pobreza</b>. Reduz as <b>desigualdades</b>.
+p Território | Não aparece na união indissolúvel do art. 1º.
+r Verbo? // É objetivo.
+
+= direitos-e-garantias-fundamentais | vinho | escudo | Direito constitucional | Direitos e garantias | fundamentais | Direitos e garantias fundamentais
+s Os incisos do art. 5º que mais caem, os remédios e os direitos sociais
+a Direitos e garantias fundamentais
+f Constituição Federal, arts. 5º, 6º e 7º, texto do Planalto.
+t Casa, conversa e reunião | Direito | Regra | Exceção
+- Casa | Ninguém entra sem consentimento | Flagrante, desastre, socorro; ou, <b>de dia</b>, ordem judicial
+- Comunicação telefônica | Sigilosa | Ordem judicial, em investigação criminal ou processo penal
+- Reunião | Livre, pacífica, sem armas | Só precisa de <b>aviso prévio</b>, não de autorização
+- Associação | Livre criação | Dissolver à força: só por decisão judicial <b>definitiva</b>
+- Opinião | Livre | É vedado o anonimato
+t Os remédios constitucionais | Remédio | Protege | Dica
+- Habeas corpus | Ir e vir | Gratuito, sem advogado
+- Habeas data | Informação <b>sobre mim</b> | Ver e corrigir. Gratuito
+- Mandado de segurança | Direito líquido e certo | Quando não cabe HC nem HD. Prazo de 120 dias
+- Mandado de injunção | Direito parado por falta de norma | Omissão do legislador
+- Ação popular | Patrimônio público, moralidade, ambiente | Só <b>cidadão</b> propõe
+c nao | Inafiançáveis e imprescritíveis | RAÇÃO | <b>Ra</b>cismo e <b>ação</b> de grupos armados contra o Estado democrático.
+c alerta | Inafiançáveis, sem graça ou anistia | 3TH | <b>T</b>ortura, <b>t</b>ráfico, <b>t</b>errorismo e crimes <b>h</b>ediondos.
+# Direitos sociais, art. 6º | 6
+- Educação | 
+- Saúde | 
+- Alimentação | 
+- Trabalho | 
+- Moradia | 
+- Transporte | 
+- Lazer | 
+- Segurança | 
+- Previdência | 
+- Maternidade e infância | 
+- Assistência | aos desamparados
+- Dados pessoais | Estão no art. 5º, LXXIX
+p Lista aberta | O art. 5º não esgota os direitos: valem também os dos tratados.
+p Aplicação imediata | As normas de direitos fundamentais valem desde já.
+p Extradição | Brasileiro nato nunca é extraditado. O naturalizado pode ser, em dois casos.
+r Dados sobre mim? // Habeas data.
+
+= administracao-publica-na-constituicao | vinho | predio | Direito constitucional | Administração Pública | na Constituição | Administração Pública na Constituição
+s Concurso, acumulação, estabilidade e responsabilidade: arts. 37 a 41
+a Administração Pública na Constituição
+f Constituição Federal, arts. 37 a 41, texto do Planalto.
+c doc | Concurso | Até 2 anos | Prorrogável uma vez, por igual período.
+c pessoas | Função de confiança | Só servidor efetivo | Direção, chefia e assessoramento.
+c pessoa | Cargo em comissão | Livre nomeação | Lei fixa um mínimo para servidores de carreira.
+t Pode acumular cargos? | Combinação | Pode?
+- Dois de professor | Sim
+- Professor + outro cargo de <b>qualquer natureza</b> | Sim, desde a Emenda 138, de 2025
+- Dois de profissional de saúde com profissão regulamentada | Sim
+- Qualquer outra combinação | Não
+! relogio | <b>Sempre com horários compatíveis</b> e respeitando o teto. A regra alcança autarquias, fundações, empresas públicas e sociedades de economia mista.
+> Estabilidade, art. 41
+- Concurso | Cargo efetivo
+- 3 anos | De efetivo exercício
+- Avaliação | Por comissão especial
+- Estável | Só perde o cargo nos casos previstos
+t Como o estável perde o cargo | Caminho | Exigência
+- Sentença judicial | Transitada em julgado
+- Processo administrativo | Com ampla defesa
+- Avaliação de desempenho | Lei complementar e ampla defesa
+- Excesso de gasto com pessoal | Art. 169, como última medida
+c balanca | Responsabilidade do Estado | Objetiva | O Estado paga pelo dano que o agente causar, sem discutir culpa.
+c volta | Ação de regresso | Subjetiva | O Estado cobra do agente só se houve <b>dolo ou culpa</b>.
+p Material antigo erra | Antes da Emenda 138, o professor só acumulava com cargo técnico ou científico.
+p Vincular salários | É vedado vincular ou equiparar remunerações no serviço público.
+p Mandato eletivo | Vereador pode acumular, com horário compatível. Prefeito escolhe a remuneração. Federal e estadual se afastam.
+r Estado: objetiva. // Agente: só com dolo ou culpa.
+
+= poderes-da-uniao | vinho | balanca | Direito constitucional | Poderes | da União | Poderes da União
+s Quem faz a lei, quem executa e quem julga
+a Poderes da União
+f Constituição Federal, arts. 2º e 44 a 126, texto do Planalto.
+c doc | Legislativo | Faz leis e fiscaliza | Congresso: Câmara + Senado.
+c predio | Executivo | Administra | Presidente, com auxílio dos ministros.
+c balanca | Judiciário | Julga | STF, STJ, tribunais e juízes.
+t Câmara x Senado | | Câmara | Senado
+- Representa | O povo | Os estados e o DF
+- Eleição | Proporcional | Majoritária
+- Mandato | 4 anos | 8 anos
+- Quantidade | 8 a 70 por estado | 3 por estado e DF
+- No impeachment | Autoriza | Processa e julga
+> Como nasce uma lei ordinária
+- Iniciativa | Quem propõe
+- Votação | Maioria simples nas duas casas
+- Sanção ou veto | 15 dias úteis
+- Promulgação | Atesta a lei
+- Publicação | Todos conhecem
+t Outras normas | Norma | Regra
+- Emenda à Constituição | 3/5, em 2 turnos, nas 2 casas. Sem sanção
+- Lei complementar | Maioria absoluta
+- Medida provisória | Relevância e urgência. 60 + 60 dias
+c predio | Funções atípicas | Todo Poder faz um pouco | O Senado julga; o Executivo edita MP; o Judiciário administra concurso
+c olho | Freios e contrapesos | Um limita o outro | Veto, controle de constitucionalidade, sabatina
+t Fora dos três Poderes | Instituição | Papel
+- Ministério Público | Defende a ordem jurídica e a sociedade
+- Defensoria Pública | Atende quem não pode pagar
+- Tribunal de Contas da União | Auxilia o Congresso no controle externo
+p TCU não é Judiciário | Ele auxilia o Legislativo e não se subordina a ele.
+p Veto derrubado | Por maioria absoluta de deputados e senadores, em sessão conjunta.
+p Cláusulas pétreas | Federação, voto, separação dos Poderes e direitos individuais não podem ser abolidos.
+r Câmara é o povo. // Senado são os estados.
+
+= atos-administrativos | vinho | doc | Direito administrativo | Atos | administrativos | Atos administrativos
+s Requisitos, atributos e as três formas de tirar o ato do mundo
+a Atos administrativos
+f Lei 9.784/1999, arts. 53 a 55, no Planalto, Lei 4.717/1965 e doutrina.
+# Requisitos: CO-FI-FO-MO-OB | 5
+- Competência | Quem pode fazer
+- Finalidade | Para quê: o interesse público
+- Forma | Como: em geral, por escrito
+- Motivo | Por quê: o fato e a lei
+- Objeto | O quê: o efeito
+# Atributos: PATI | 4
+- Presunção | De legitimidade: vale até prova contrária
+- Autoexecutoriedade | Executa sem ir ao juiz
+- Tipicidade | Corresponde a um tipo da lei
+- Imperatividade | Impõe, mesmo sem concordância
+t Anular, revogar, convalidar | | Anulação | Revogação | Convalidação
+- Motivo | Ilegalidade | Conveniência | Defeito sanável
+- Quem faz | Administração ou Judiciário | Só a Administração | A Administração
+- Efeito | Volta ao início (ex tunc) | Daqui para a frente (ex nunc) | Volta ao início
+! relogio | <b>Prazo para anular: 5 anos</b>, quando o ato favorece alguém, salvo má-fé comprovada (art. 54).
+c check | Vinculado | Sem escolha | Cumpriu os requisitos, a Administração tem de fazer. | Licença
+c balanca | Discricionário | Com margem | Escolhe por conveniência e oportunidade, dentro da lei. | Autorização
+t Classificação | Critério | Tipos
+- Destinatário | Geral ou individual
+- Vontades | Simples, complexo, composto
+- Espécies | Normativo, ordinatório, negocial, enunciativo, punitivo
+p Mérito | Está só no motivo e no objeto do ato discricionário. O juiz não o substitui.
+p Vícios sanáveis | Em geral, só competência e forma, quando não forem exclusivas ou essenciais.
+p Motivo e motivação | Motivo é a razão. Motivação é escrever a razão. Se o motivo declarado for falso, o ato é inválido.
+r Ilegal? Anula. // Inconveniente? Revoga.

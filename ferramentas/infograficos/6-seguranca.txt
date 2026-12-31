@@ -1,0 +1,513 @@
+= golpes-malware-e-protecao | azul | alerta | Segurança da informação | Golpes, malware | e proteção | Golpes, malware e medidas de proteção
+s Reconhecer o ataque pelo comportamento e saber qual defesa resolve
+a Golpes e malware; Medidas de proteção
+f Conceitos conferidos na Cartilha de Segurança para Internet, do CERT.br.
+t Quem é quem no malware | Nome | O que faz | Palavra-chave
+- Vírus | Infecta arquivo e precisa ser executado | Hospedeiro
+- Worm | Espalha-se sozinho pela rede | Autônomo
+- Trojan | Parece útil, mas esconde outra coisa | Disfarce
+- Ransomware | Bloqueia ou cifra e pede resgate | Sequestro
+- Spyware, keylogger | Espiona, grava o que você digita | Espião
+- Rootkit | Esconde o invasor | Invisível
+- Botnet | Rede de máquinas controladas | Zumbi
+t Engenharia social | Golpe | Como chega
+- Phishing | Mensagem em massa, com link falso
+- Spear phishing | Feito sob medida para uma pessoa
+- Smishing e vishing | Por SMS e por voz
+- Pretexting | Inventa uma história para pedir dados
+# A defesa certa para cada coisa | 3
+- Antivírus | Detecta programa malicioso
+- Firewall | Filtra o tráfego da rede
+- Backup | Recupera depois do estrago
+- Atualização | Fecha a brecha conhecida
+- Criptografia | Impede ler o que vazou
+- MFA | Segura mesmo com senha roubada
+> Recebeu mensagem estranha?
+- Pare | Pressa é sinal de golpe
+- Olhe | Remetente e endereço do link
+- Confirme | Por outro canal
+- Avise | A equipe de segurança
+p Vírus e worm | O vírus precisa de alguém abrir. O worm, não.
+p Firewall não é antivírus | Ele não limpa o computador infectado.
+p Cadeado no site | Diz que a conexão é cifrada. Não garante que o site é honesto.
+r Vírus pega carona. // Worm anda sozinho.
+
+= identidades-e-acessos | azul | chave | Segurança da informação | Identidades | e acessos (IAM e PAM) | Gestão de identidades, acessos e PAM
+s A pessoa certa, com o acesso certo, pelo tempo certo
+a Gestão de identidades e acessos; Acessos privilegiados (PAM)
+f Conceitos da área e NIST SP 800-53 e SP 800-63-4.
+> O ciclo da identidade
+- Entrada | Cria e dá o acesso do cargo
+- Mudança | Troca de função, troca de acesso
+- Revisão | Confere de tempos em tempos
+- Saída | Bloqueia no mesmo dia
+t Modelos de controle de acesso | Modelo | Quem decide | Exemplo
+- DAC | O dono do arquivo | Compartilhar uma pasta
+- MAC | Rótulo e regra do sistema | Secreto, reservado
+- RBAC | O papel da pessoa | Perfil “analista”
+- ABAC | Atributos e contexto | Só do escritório, no horário
+c cadeado | Menor privilégio | Só o necessário | Nem mais acesso, nem mais tempo.
+c balanca | Segregação de funções | Dividir o poder | Quem pede não aprova.
+c olho | Necessidade de saber | Tem motivo? | Cargo alto não dá acesso a tudo.
+t PAM: contas com superpoder | Recurso | Para que serve
+- Cofre de senhas | Guarda e troca a senha sozinho
+- Acesso na hora (JIT) | Libera por pouco tempo e retira
+- Sessão gravada | Registra o que o administrador fez
+- Sem senha à vista | Conecta sem mostrar a senha
+! aperto | <b>SSO</b> é um login para vários sistemas. <b>Federação</b> é confiar no login de outra organização, com SAML ou OpenID Connect.
+p IAM e PAM | IAM cuida de todos. PAM cuida dos poderosos: administrador, root, conta de serviço.
+p OAuth autoriza | OAuth 2.0 dá permissão. Quem autentica é o OpenID Connect, em cima dele.
+p Acúmulo de acesso | Mudou de setor e manteve o antigo? É falha de revisão.
+r RBAC olha o papel. // ABAC olha o contexto.
+
+= gestao-de-vulnerabilidades | azul | alvo | Segurança da informação | Gestão de | vulnerabilidades | Gestão de ameaças e vulnerabilidades
+s Achar a brecha antes do invasor e corrigir primeiro a que importa
+a Gestão de vulnerabilidades
+f Conceitos da área e NIST SP 800-40, sobre gestão de correções.
+& 
+d ciclo | Inventariar | Descobrir | Priorizar | Corrigir | Verificar
+t As siglas | Sigla | O que é
+- CVE | O número da vulnerabilidade
+- CWE | O tipo da fraqueza
+- CVSS | A nota de gravidade, de 0 a 10
+- EPSS | A chance de ser explorada
+- KEV | Lista das já exploradas, da CISA
+t Faixas do CVSS | Nota | Gravidade
+- 0,1 a 3,9 | Baixa
+- 4,0 a 6,9 | Média
+- 7,0 a 8,9 | Alta
+- 9,0 a 10,0 | Crítica
+! grafico | <b>Priorize pelo risco, não só pela nota:</b> gravidade + chance de exploração + importância do sistema + exposição à internet.
+c check | Corrigir | Aplica o patch | A melhor saída. Teste antes.
+c escudo | Mitigar | Reduz a chance | Bloqueia a porta, isola o servidor.
+c doc | Aceitar | Assume por escrito | Com prazo, motivo e responsável.
+t Varredura x pentest | | Varredura | Pentest
+- Como é | Automática e frequente | Com pessoas, de tempos em tempos
+- Resultado | Lista de falhas possíveis | Prova de até onde dá para ir
+p Zero-day | Falha explorada antes de haver correção. O patch ainda não existe.
+p CVSS não é risco | É gravidade técnica. Falta o contexto da organização.
+p Superfície de ataque | É tudo que pode ser atacado. Desligar o que não usa já reduz.
+r CVE dá nome, // CVSS dá nota.
+
+= times-de-seguranca-cti-e-mitre | azul | escudo | Defesa cibernética | Red, Blue, Purple, | CTI e MITRE | Red, Blue e Purple Team, CTI e MITRE ATT&CK
+s Quem ataca, quem defende e a língua comum entre eles
+a Red Team, Blue Team e Purple Team; Inteligência de ameaças; MITRE ATT&CK
+f Site oficial do MITRE ATT&amp;CK, consultado em dezembro de 2026, e NIST SP 800-150.
+c alerta | Red Team | Ataca | Imita um invasor real, com autorização. | Testa pessoas, processo e técnica
+c escudo | Blue Team | Defende | Monitora, detecta e responde. | O dia a dia do SOC
+c aperto | Purple Team | Une os dois | Ataque e defesa aprendem juntos. | É colaboração, não um time a mais
+t TTP: do porquê ao como | Letra | Pergunta | Exemplo
+- Tática | <b>Por que</b> fez? O objetivo | Roubar credenciais
+- Técnica | <b>Como</b> fez? O método | Phishing
+- Procedimento | <b>De que jeito</b> exato? | E-mail falso do RH com planilha
+! livro | <b>MITRE ATT&amp;CK</b> é uma base pública de táticas e técnicas vistas em ataques reais. A matriz Enterprise tem hoje 15 táticas, de Reconnaissance a Impact.
+& 
+d piramide | TTP:difícil | Ferramentas | Rede e host | Domínio e IP | Hash:fácil
+c lampada | Pirâmide da dor | O que dói no invasor | Trocar um <b>hash</b> ou IP é fácil.; Mudar o <b>jeito de atacar</b> é difícil.; Detecte comportamento, não só arquivo.
+t Tipos de inteligência (CTI) | Tipo | Para quem | Conteúdo
+- Estratégica | Direção | Tendências e risco
+- Tática | Defensores | TTP dos grupos
+- Operacional | Resposta | Campanha em andamento
+- Técnica | Ferramentas | IoC: hash, IP, domínio
+p IoC e IoA | IoC mostra que <b>já</b> aconteceu. IoA mostra que <b>está</b> acontecendo.
+p Red Team não é pentest | O pentest busca falhas. O Red Team busca um objetivo, sem ser visto.
+p ATT&amp;CK não é ferramenta | É referência. Não bloqueia nada sozinho.
+r Tática é o porquê. // Técnica é o como.
+
+= soc-siem-soar-e-edr | azul | olho | Defesa cibernética | SOC, SIEM, | SOAR e EDR | SOC, SIEM, SOAR, EDR, XDR e NDR
+s Cinco siglas parecidas, cinco trabalhos diferentes
+a SIEM, SOAR e EDR
+f Conceitos da área e NIST SP 800-137, sobre monitoramento contínuo.
+t O que cada uma faz | Sigla | Trabalho | Palavra-chave
+- SIEM | Junta e relaciona registros de tudo | <b>Correlaciona</b>
+- SOAR | Automatiza a resposta com roteiros (playbooks) | <b>Automatiza</b>
+- EDR | Vigia e reage nos computadores | <b>Endpoint</b>
+- NDR | Vigia o tráfego da rede | <b>Rede</b>
+- XDR | Junta endpoint, rede, e-mail e nuvem | <b>Integra</b>
+> Um alerta de verdade
+- EDR | Vê um programa estranho
+- SIEM | Liga com um login fora do país
+- SOAR | Isola a máquina
+- Analista | Investiga e decide
+d arvore | SOC: quem trabalha | Nível 1:triagem dos alertas | Nível 2:investigação | Nível 3:caça a ameaças | Gestor:processo e metas
+c olho | IDS | Avisa | Detecta e alerta. | Passivo
+c escudo | IPS | Bloqueia | Fica no caminho e impede. | Ativo
+c alvo | Threat hunting | Procura | Busca o invasor antes do alerta. | Parte de uma hipótese
+t O alerta acertou? | | Havia ataque | Não havia
+- Alertou | Verdadeiro positivo | <b>Falso positivo</b>: cansa a equipe
+- Não alertou | <b>Falso negativo</b>: o mais perigoso | Verdadeiro negativo
+~
+t Tempo é tudo | Medida | Significa
+- MTTD | Tempo médio para detectar
+- MTTR | Tempo médio para responder ou recuperar
+p SOC não é ferramenta | É gente, processo e tecnologia. SIEM é uma das ferramentas.
+p Antivírus e EDR | O antivírus clássico usa assinatura. O EDR olha comportamento e guarda histórico.
+p SIEM sem ajuste | Vira barulho. É preciso revisar as regras sempre.
+r SIEM enxerga. // SOAR reage.
+
+= resposta-a-incidentes | azul | volta | Defesa cibernética | Resposta a | incidentes | Resposta a incidentes
+s Conter primeiro, limpar depois, aprender sempre
+a Resposta a incidentes
+f NIST SP 800-61 Rev. 3 e o ciclo clássico da versão anterior. Lei 13.709/2018, art. 48.
+> O ciclo clássico
+- Preparar | Plano, equipe, contatos
+- Detectar e analisar | É incidente? Qual tamanho?
+- Conter | Parar de espalhar
+- Erradicar | Tirar a causa
+- Recuperar | Voltar com segurança
+- Aprender | Corrigir e registrar
+c relogio | Contenção imediata | Agora | Isolar da rede, bloquear a conta.
+c escudo | Contenção duradoura | Até resolver | Regra no firewall, servidor limpo no lugar.
+! livro | <b>O que mudou:</b> a revisão 3 do NIST liga a resposta às seis funções do CSF 2.0: Governar, Identificar, Proteger, Detectar, Responder e Recuperar.
+t Evento, incidente, crise | Termo | O que é | Exemplo
+- Evento | Algo aconteceu | Um login
+- Incidente | Ameaça a segurança | Login do invasor
+- Crise | Afeta a organização inteira | Serviço fora do ar e imprensa
+t Cuidar da prova | Cuidado | Por quê
+- Colete primeiro o que some | Memória antes do disco
+- Calcule o hash | Mostra que a cópia não mudou
+- Cadeia de custódia | Registra quem pegou e quando
+- Trabalhe na cópia | O original fica intacto
+c pessoas | ETIR | A equipe | Trata e responde a incidentes no órgão público.
+c doc | LGPD, art. 48 | Avisar | Risco ou dano relevante: comunique à ANPD e ao titular.
+p Desligar da tomada | Pode apagar a prova que está na memória. Isole da rede.
+p Erradicar não é conter | Conter segura. Erradicar tira a causa.
+p Voltar rápido demais | Sem tirar a causa, o invasor volta junto.
+r Conteve? Limpe. Limpou? Volte. // Voltou? Aprenda.
+
+= desenvolvimento-seguro-e-sast | azul | doc | Segurança de aplicações | Desenvolvimento | seguro e SAST | Desenvolvimento seguro, DevSecOps e SAST
+s Segurança desde a primeira linha de código
+a Desenvolvimento seguro; Análise de código e SAST
+f NIST SP 800-218 (SSDF) e conceitos do OWASP.
+> Segurança em cada etapa: shift left
+- Planejar | Modelar ameaças
+- Codificar | Padrões e revisão
+- Compilar | SAST e SCA
+- Testar | DAST e IAST
+- Operar | Monitorar e corrigir
+t Qual teste é qual? | Sigla | O que olha | App rodando? | Exemplo
+- SAST | O código-fonte | Não | CodeQL, SonarQube
+- DAST | A aplicação por fora | Sim | OWASP ZAP
+- IAST | Por dentro, durante o teste | Sim | Agente na aplicação
+- SCA | Bibliotecas de terceiros | Não | Dependabot
+t Falhas que mais caem | Falha | O que acontece | Defesa
+- Injeção de SQL | Texto vira comando no banco | Consulta parametrizada
+- XSS | Script roda no navegador da vítima | Tratar a saída
+- CSRF | Ação feita com a sessão da vítima | Token anti-CSRF
+- Acesso quebrado | Vê o dado do outro | Conferir permissão no servidor
+- Segredo no código | Senha no repositório | Cofre de segredos
+d codigo | # Errado: junta o texto do usuário | "SELECT * FROM usuario WHERE nome = '" + nome + "'" | # Certo: o valor vai separado | SELECT * FROM usuario WHERE nome = ?
+c alerta | STRIDE | Modelar ameaças | Falsificar, adulterar, negar, vazar, derrubar, elevar privilégio.
+c check | Quality gate | Porta de qualidade | Passou do limite de falhas? O SonarQube reprova.
+p SAST e DAST | SAST acha a linha do erro. DAST mostra o erro funcionando.
+p Falso positivo | SAST costuma ter muitos: não sabe como a aplicação roda.
+p Validar na tela não basta | O invasor pula o navegador. Valide no servidor.
+r SAST lê o código. // DAST ataca o site.
+
+= seguranca-de-ia | azul | lampada | Segurança de aplicações | Segurança | de IA | Segurança de sistemas de IA
+s O modelo também é alvo, e o dado do órgão pode escapar pelo prompt
+a Segurança de IA
+f OWASP Top 10 para LLM, edição 2025, e NIST AI 100-2.
+t Ataques ao modelo | Ataque | Quando | O que o invasor quer
+- Envenenamento | No treino | Ensinar errado
+- Evasão | No uso | Enganar com pequena mudança
+- Extração do modelo | No uso | Copiar o modelo
+- Inversão, inferência | No uso | Descobrir os dados do treino
+- Injeção de prompt | No uso | Trocar a ordem dada
+# Riscos do OWASP para LLM (2025) | 5
+- 01 | Injeção de prompt
+- 02 | Vazamento de dado sensível
+- 03 | Cadeia de suprimentos
+- 04 | Envenenamento de dados e modelo
+- 05 | Saída tratada sem cuidado
+- 06 | Autonomia excessiva
+- 07 | Vazamento do prompt de sistema
+- 08 | Falhas em vetores e embeddings
+- 09 | Desinformação
+- 10 | Consumo sem limite
+> Usar IA no órgão com segurança
+- Classifique | Que dado é esse?
+- Autorize | Só ferramenta aprovada
+- Limite | Permissão mínima
+- Filtre | Entrada e saída
+- Registre | Quem pediu o quê
+c cadeado | Dado sigiloso | Não vai para IA pública | Use ambiente contratado, sem treino com os seus dados.
+c pessoas | Ação sensível | Pessoa aprova | Pagar, apagar, enviar: sempre com confirmação.
+p Prompt de sistema não é cofre | Não guarde senha nem segredo nele.
+p Resposta é entrada | Trate o que a IA devolve como dado não confiável.
+p IA sombra | É o uso sem autorização da área de TI. Precisa de regra e alternativa.
+r Envenena no treino. // Engana no uso.
+
+= seguranca-em-nuvem | azul | nuvem | Segurança em nuvem | Segurança | em nuvem | Segurança em nuvem
+s O provedor protege a nuvem. Você protege o que coloca nela
+a Segurança em nuvem
+f NIST SP 800-144, documentação da Microsoft sobre responsabilidade compartilhada e guia de nuvem do PPSI 2.0.
+t Quem cuida de quê | | IaaS | PaaS | SaaS
+- Dados e acessos | Você | Você | Você
+- Aplicação | Você | Você ou os dois | Provedor
+- Sistema operacional | Você | Provedor | Provedor
+- Rede | Você | Os dois | Provedor
+- Servidor e prédio | Provedor | Provedor | Provedor
+! alerta | <b>Em qualquer modelo, dados, contas e acessos são sempre responsabilidade do cliente.</b>
+c nuvem | Pública | De muitos | Mais elástica, menos controle físico.
+c cadeado | Privada | De um só | Mais controle, mais custo.
+c aperto | Híbrida | Mistura | Pública e privada ligadas.
+c empresa | Multicloud | Vários provedores | Menos dependência, mais complexidade.
+t As siglas de proteção | Sigla | O que protege | Lembre
+- CSPM | A configuração | Acha o armazenamento aberto
+- CWPP | A carga de trabalho | Máquina, contêiner, função
+- CASB | O uso de SaaS | Fica entre usuário e nuvem
+- CIEM | As permissões | Acha acesso sobrando
+- CNAPP | Tudo junto | Reúne as de cima
+> Microsoft Entra ID: acesso condicional
+- Quem | Usuário e grupo
+- De onde | Local e aparelho
+- Risco | Login estranho?
+- Decisão | Libera, pede MFA ou bloqueia
+p Configuração errada | É a causa clássica de vazamento em nuvem, e é do cliente.
+p Backup não é automático | Usar SaaS não garante cópia dos seus dados pelo tempo que precisa.
+p Entra ID não é AD | É serviço de identidade na nuvem. Usa protocolos web, como OpenID Connect.
+r Da nuvem, o provedor. // Na nuvem, você.
+
+= seguranca-de-conteineres | azul | empresa | Segurança em nuvem | Segurança de | contêineres | Segurança de contêineres e Kubernetes
+s Imagem limpa, acesso mínimo e vigilância enquanto roda
+a Segurança de contêineres
+f NIST SP 800-190 e documentação de segurança do Kubernetes.
+& 
+d camadas | Código | Contêiner | Cluster | Nuvem ou datacenter
+c lampada | Os 4C | Proteja de fora para dentro | Cada camada depende da que está em volta.; Código seguro não salva cluster aberto.; Cluster seguro não salva nuvem exposta.
+> Segurança em toda a esteira
+- Construir | Imagem mínima, sem segredo
+- Verificar | Procurar falhas na imagem
+- Assinar | Provar a origem
+- Admitir | Só entra o que cumpre a regra
+- Vigiar | Detectar em execução
+t Controles do Kubernetes | Controle | Para que serve
+- RBAC | Quem pode fazer o quê no cluster
+- Namespace | Separa equipes e ambientes
+- NetworkPolicy | Diz quem conversa com quem
+- Secret | Guarda senha e chave. Ligue a cifra no etcd
+- Pod Security | Barra contêiner privilegiado
+- Admission controller | Aprova ou recusa antes de criar
+c nao | Evite | Configuração perigosa | Rodar como root; Modo privilegiado; Etiqueta “latest”; Montar o disco do host
+c check | Faça | Configuração segura | Usuário comum; Sistema de arquivos só leitura; Limite de CPU e memória; Atualize a imagem, não o contêiner
+~
+! empresa | <b>OpenShift</b> é o Kubernetes da Red Hat com mais regras de fábrica: as SCC (Security Context Constraints) limitam o que o pod pode fazer.
+p Contêiner divide o kernel | Uma falha no kernel do host pode afetar todos.
+p Base64 não é criptografia | O Secret só codifica. Sem cifra no etcd, dá para ler.
+p Rede aberta por padrão | Sem NetworkPolicy, os pods conversam entre si.
+r Não conserte o contêiner: // troque a imagem.
+
+= seguranca-de-redes-e-zero-trust | azul | aperto | Segurança de redes | Redes e | Zero Trust | Segurança de redes e Zero Trust
+s Dividir a rede, filtrar o tráfego e parar de confiar por estar “dentro”
+a Segurança de redes; Zero Trust
+f NIST SP 800-41, sobre firewalls, e NIST SP 800-207, sobre Zero Trust.
+t Tipos de firewall | Tipo | O que olha | Lembre
+- Filtro de pacotes | IP e porta | Rápido e simples
+- Com estado (stateful) | A conexão inteira | Lembra quem começou
+- Próxima geração (NGFW) | Aplicação, usuário e ameaça | Tem IPS junto
+- De aplicação (WAF) | Tráfego HTTP | Barra injeção de SQL e XSS
+c predio | DMZ | A sala de visitas | Rede separada para o que a internet acessa.
+c nao | Segmentação | Portas corta-fogo | Impede o invasor de andar pela rede. | Freia o movimento lateral
+c seta | Proxy | O intermediário | Direto: protege quem sai. Reverso: protege o servidor.
+c cadeado | NAC e 802.1X | Só entra quem pode | Verifica o aparelho antes de dar rede.
+> Zero Trust: nunca confie, sempre verifique
+- Quem? | Identidade forte, MFA
+- Com quê? | Aparelho saudável
+- Para quê? | Acesso só ao recurso
+- Agora? | Verificação contínua
+t Antes e depois | | Rede tradicional | Zero Trust
+- Confiança | Quem está dentro é confiável | Ninguém é, por padrão
+- Acesso | À rede inteira | A cada recurso, por sessão
+- Decisão | Uma vez, na entrada | O tempo todo, pelo contexto
+t As peças do NIST | Peça | Papel
+- PDP, ponto de decisão | Avalia e decide
+- PEP, ponto de aplicação | Libera ou bloqueia
+p Zero Trust não é produto | É uma estratégia. Nenhuma ferramenta entrega sozinha.
+p VPN não é Zero Trust | A VPN comum dá acesso à rede. O ZTNA dá acesso à aplicação.
+p Regra final | O firewall seguro termina com “negar tudo o que não foi permitido”.
+r Estar dentro // não é ser confiável.
+
+= hardening-e-active-directory | azul | cadeado | Sistemas operacionais | Hardening e | Active Directory | Hardening de sistemas e Active Directory
+s Tirar o que sobra, fechar o que fica e vigiar quem manda
+a Active Directory; Segurança de sistemas operacionais
+f NIST SP 800-123 e guia da Microsoft para proteger o Active Directory.
+> Hardening em cinco passos
+- Remover | Serviço e programa sem uso
+- Atualizar | Correções em dia
+- Configurar | Padrão seguro (baseline)
+- Restringir | Conta e permissão mínimas
+- Auditar | Registrar e revisar
+t Windows x Red Hat Linux | Objetivo | Windows | RHEL
+- Controle de acesso reforçado | Controle de integridade, AppLocker | SELinux
+- Firewall | Windows Defender Firewall | firewalld
+- Disco cifrado | BitLocker | LUKS
+- Virar administrador | UAC | sudo
+- Atualizar | Windows Update, WSUS | dnf
+- Regras em massa | GPO | Ansible
+c escudo | Windows 11 | Exige TPM 2.0 | Inicialização segura e isolamento por virtualização.
+c cadeado | SELinux | Enforcing | Bloqueia. Permissive só avisa.
+t Ataques ao Active Directory | Ataque | O que faz | Defesa
+- Kerberoasting | Quebra a senha de conta de serviço | Senha longa, gMSA
+- Pass-the-hash | Usa o hash no lugar da senha | Credential Guard, LAPS
+- Golden ticket | Forja bilhete com a chave do KRBTGT | Trocar a senha do KRBTGT duas vezes
+- DCSync | Finge ser controlador e copia senhas | Limitar quem replica
+# Proteger o controlador de domínio | 4
+- Isolar | Só administra de estação segura
+- Camadas (tiers) | Admin do domínio não loga em PC comum
+- Poucos | Domain Admins com quase ninguém
+- Vigiar | Mudança em grupo privilegiado gera alerta
+p Autenticação do AD | O padrão é Kerberos. O NTLM é antigo e deve ser reduzido.
+p Baseline | É a configuração mínima aprovada, como a do CIS Benchmark.
+p Desligar o SELinux | É a resposta errada. Ajuste a regra.
+r Menos serviços, // menos portas de entrada.
+
+= criptografia-hsm-e-pos-quantica | azul | chave | Criptografia | Criptografia, HSM | e pós-quântica | Criptografia, HSM e criptografia pós-quântica
+s Quem usa uma chave, quem usa duas e o que muda com o computador quântico
+a Criptografia; Criptografia pós-quântica; HSM e gestão de chaves
+f NIST FIPS 203, FIPS 140-3 e SP 800-57.
+t As três famílias | Família | Chaves | Exemplos | Serve para
+- Simétrica | A mesma nos dois lados | AES, ChaCha20 | Cifrar muito dado, rápido
+- Assimétrica | Um par: pública e privada | RSA, curvas elípticas | Trocar chave, assinar
+- Hash | Nenhuma | SHA-256, SHA-3 | Conferir integridade
+c cadeado | Sigilo | Pública do destino | Cifro com a <b>pública de quem recebe</b>. | Só ele abre
+c doc | Assinatura | Privada de quem assina | Assino com a <b>minha privada</b>. | Todos conferem
+> No HTTPS, as duas trabalham juntas
+- Certificado | Prova quem é o site
+- Assimétrica | Combina a chave
+- Simétrica | Cifra a conversa
+t O que o computador quântico ameaça | Algoritmo | Situação | Por quê
+- RSA, Diffie-Hellman, curvas | <b>Quebrados</b>, em teoria | Algoritmo de Shor
+- AES, SHA | Enfraquecidos: use tamanho maior | Algoritmo de Grover
+# Padrões pós-quânticos do NIST | 3
+- FIPS 203, ML-KEM | Combinar chaves
+- FIPS 204, ML-DSA | Assinar
+- FIPS 205, SLH-DSA | Assinar, com base em hash
+c cofre | HSM | O cofre das chaves | A chave nasce, trabalha e morre lá dentro.; Reage a violação. | Certificação FIPS 140-3
+c volta | Vida da chave | Do começo ao fim | Gerar, distribuir, usar, trocar, revogar e destruir. | Com dupla custódia
+p Colha agora, decifre depois | O invasor guarda o tráfego de hoje para abrir no futuro. Por isso a migração já começou.
+p Pós-quântica não é quântica | Roda em computador comum. Quântica é a distribuição de chaves por física.
+p Agilidade criptográfica | É poder trocar de algoritmo sem refazer o sistema. Comece pelo inventário.
+r Pública cifra, // privada assina.
+
+= controles-de-seguranca | azul | escudo | Governança de segurança | Controles | de segurança | Controles e arquitetura de segurança
+s Impedir, perceber e reagir, com o dinheiro no lugar certo
+a Controles de segurança
+f NIST SP 800-53 e SP 800-55, e conceitos da área.
+t Pelo momento em que agem | Controle | Quando age | Exemplo
+- Preventivo | Antes | Firewall, MFA
+- Detectivo | Durante | SIEM, câmera
+- Responsivo, corretivo | Depois | Isolar a máquina, restaurar backup
+- Dissuasivo | Desanima | Aviso de monitoramento
+- Compensatório | Substitui | Sem patch? Isole o sistema
+c doc | Administrativo | Papel e pessoas | Política, treinamento.
+c chave | Técnico | Tecnologia | Criptografia, antivírus.
+c predio | Físico | Mundo real | Catraca, cofre.
+& 
+d camadas | Pessoas e política | Perímetro e rede | Computador e servidor | Aplicação | Dados
+c escudo | Defesa em profundidade | Várias camadas | Se uma falha, a outra segura.; Nenhum controle é perfeito.; Os dados ficam no centro.
+> Como escolher onde investir
+- Risco | O que mais ameaça o órgão?
+- Lacuna | O que falta hoje?
+- Opções | Custo e efeito de cada uma
+- Prioridade | Maior redução de risco por real
+- Prova | Mediu? Funcionou?
+~
+t O controle funciona? | Pergunta | Medida
+- Existe? | % implantado
+- Funciona? | % de testes de phishing barrados
+- Mudou algo? | Queda de incidentes e do tempo de detecção
+p Existir não é funcionar | Controle instalado e nunca testado não prova nada.
+p Mesmo item, dois tipos | A câmera pode dissuadir e detectar. Leia o uso no enunciado.
+p Controle custa menos que a perda | Gastar mais para proteger do que vale o ativo não faz sentido.
+r Prevenir, detectar, // responder.
+
+= normas-federais-de-seguranca | azul | predio | Governança de segurança | Normas federais | de segurança | Normas federais de segurança da informação
+s A política, a estratégia e quem coordena
+a Normas federais de segurança
+f Decretos 12.572/2025 e 12.573/2025, texto do Planalto.
+c doc | Decreto 12.572/2025 | PNSI | Política Nacional de Segurança da Informação, na administração federal.
+c escudo | Decreto 12.573/2025 | E-Ciber | Estratégia Nacional de Cibersegurança, para o país.
+! cadeado | <b>Quatro propriedades na PNSI:</b> disponibilidade, integridade, confidencialidade e <b>autenticidade</b>.
+# Princípios da PNSI (art. 3º) | 3
+- Soberania | Prioridade ao interesse nacional
+- Poder público | Coordena esforços e políticas
+- Direitos | Expressão, dados pessoais, privacidade e acesso
+- Educação | Cria cultura de segurança
+- Colaboração | Entre os órgãos federais
+- Riscos | Foco na gestão de riscos
+d arvore | Quem faz o quê na PNSI | GSI:coordena | Comitê Gestor:acompanha | Órgãos:aplicam
+~
+t Instrumentos da PNSI (art. 7º) | Instrumento | Papel
+- Estratégia Nacional de Segurança da Informação | Aonde chegar
+- Plano Nacional de Segurança da Informação | Como chegar
+- Normas do GSI | As regras do dia a dia
+# Os quatro eixos da E-Ciber | 2
+- 1. Cidadão e sociedade | Proteção e conscientização
+- 2. Serviços essenciais | Segurança e resiliência
+- 3. Cooperação | Entre órgãos e entidades, públicas e privadas
+- 4. Soberania | Soberania nacional e governança
+p Norma antiga | A PNSI de 2018 era o Decreto 9.637. Material antigo ainda cita esse número.
+p Segurança é mais que cibernética | A PNSI inclui o ambiente físico e as pessoas.
+p GSI e MGI | O GSI coordena a segurança da informação. O PPSI é do MGI.
+r Política diz o quê. // Estratégia diz para onde.
+
+= prevencao-de-fraudes-internas | azul | olho | Segurança institucional | Prevenção de | fraudes internas | Prevenção de fraudes e delitos internos
+s Por que alguém de dentro frauda e como fechar a porta
+a Fraudes e delitos internos
+f C
+& 
+d ciclo | Pressão | Oportunidade | Raciona-/lização
+t O triângulo da fraude | Lado | O que a pessoa pensa | A organização age?
+- Pressão | “Preciso do dinheiro” | Pouco: apoio ao servidor
+- Oportunidade | “Ninguém vai ver” | <b>Muito: controles</b>
+- Racionalização | “Eu mereço” | Médio: cultura e exemplo
+! alvo | <b>A oportunidade é o lado que mais se controla.</b> Por isso, segregar funções e conferir são as respostas preferidas da banca.
+t Controles que caem | Controle | Exemplo
+- Segregação de funções | Quem compra não recebe nem paga
+- Rodízio e férias | Outra pessoa assume e percebe o erro
+- Dupla aprovação | Dois assinam o pagamento alto
+- Conciliação | Comparar sistema e extrato
+- Canal de denúncia | Com sigilo e sem represália
+c alerta | Sinais de alerta | Merecem atenção | Nunca tira férias; Recusa ajuda ou auditoria; Vida acima do salário; Muitos ajustes manuais
+c pessoas | Ameaça interna | Três perfis | <b>Mal-intencionado</b>: quer o dano; <b>Descuidado</b>: erra sem querer; <b>Comprometido</b>: teve a conta roubada
+~
+> Suspeita: o que fazer
+- Preserve | Guarde registros
+- Comunique | Ao canal certo
+- Apure | Com direito de defesa
+- Corrija | Feche a falha
+p Sinal não é prova | Indício pede apuração, não acusação.
+p Confiança não é controle | Funcionário antigo também passa por conferência.
+p Investigar sozinho | Pode estragar a prova e expor você. Leve ao canal oficial.
+r Sem oportunidade, // sem fraude.
+
+= inteligencia-competitiva | azul | lampada | Segurança institucional | Inteligência | competitiva | Inteligência competitiva
+s Transformar informação aberta em decisão, dentro da lei
+a Inteligência competitiva
+f C
+& 
+d ciclo | Planejar | Coletar | Analisar | Difundir | Avaliar
+t O ciclo na prática | Etapa | Pergunta
+- Planejar | O que o decisor precisa saber?
+- Coletar | Onde está a informação?
+- Analisar | O que isso significa?
+- Difundir | Quem precisa receber, e quando?
+- Avaliar | Ajudou a decidir?
+c check | Inteligência | Legal e ética | Fonte aberta, pesquisa, entrevista com identificação.
+c nao | Espionagem | Crime | Invadir, subornar, mentir a identidade.
+c cadeado | Contrainteligência | Proteger-se | Evitar que descubram o que é seu.
+t Fontes | Tipo | Exemplo
+- Primária | Conversa, evento, visita, observação
+- Secundária | Relatório, notícia, site, base pública (OSINT)
+t Ferramentas de análise | Ferramenta | O que olha
+- SWOT | Forças e fraquezas (dentro), oportunidades e ameaças (fora)
+- Cinco forças de Porter | Rivais, novos entrantes, substitutos, clientes, fornecedores
+- PESTEL | Política, economia, sociedade, tecnologia, ambiente, lei
+- Benchmarking | Compara com quem faz melhor
+- Cenários | Futuros possíveis
+! escudo | <b>Na segurança corporativa</b>, ela antecipa ameaças: golpe novo no setor, fornecedor em crise, vazamento em empresa parecida.
+p Dado não é inteligência | Sem análise e sem decisão, é só arquivo.
+p SWOT | Força e fraqueza são internas. Oportunidade e ameaça, externas.
+p Aberta não é livre de regra | Informação pública com dado pessoal continua sob a LGPD.
+r Coletar não basta: // é preciso analisar.

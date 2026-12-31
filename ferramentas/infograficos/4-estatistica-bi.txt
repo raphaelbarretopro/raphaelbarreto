@@ -1,0 +1,322 @@
+= estatistica-descritiva | verde | grafico | Estatística | Estatística | descritiva | Estatística descritiva
+s Centro, espalhamento e forma: três perguntas sobre qualquer conjunto de dados
+a Estatística descritiva
+f C
+c pessoas | População | Todos | Medida: <b>parâmetro</b> (μ, σ).
+c alvo | Amostra | Uma parte | Medida: <b>estatística</b> (x̄, s).
+t Tipos de variável | Tipo | O que é | Exemplo
+- Qualitativa nominal | Nome, sem ordem | Estado, cor
+- Qualitativa ordinal | Nome, com ordem | Escolaridade
+- Quantitativa discreta | Contagem | Número de filhos
+- Quantitativa contínua | Medida | Peso, tempo
+& 
+d caixa
+t As medidas | Pergunta | Medidas
+- Onde está o centro? | Média, mediana, moda
+- Quanto espalha? | Amplitude, variância, desvio
+- Onde estou? | Quartis, percentis
+- Que forma tem? | Assimetria, curtose
+d formula | CV = desvio padrão ÷ média | coeficiente de variação: compara o espalhamento de grupos com médias ou unidades diferentes
+c seta | Cauda à direita | Moda, mediana, média | Poucos valores muito altos, como renda. | Média é a maior
+c volta | Cauda à esquerda | Média, mediana, moda | Poucos valores muito baixos. | Média é a menor
+p Variância da amostra | Divide por n − 1. A da população divide por n.
+p Unidade da variância | Fica ao quadrado. O desvio volta à unidade original.
+p IQR | É Q3 − Q1. Fora de 1,5 × IQR além da caixa, o valor é suspeito.
+r Média sente o extremo, // mediana ignora.
+
+= probabilidade-e-distribuicoes | verde | alvo | Estatística | Probabilidade | e distribuições | Probabilidade e distribuições
+s Bayes, normal, binomial e Poisson: quando usar cada uma
+a Probabilidade; Distribuições de probabilidade; Valores extremos
+f C
+d formula | P(A|B) = P(B|A) × P(A) ÷ P(B) | teorema de Bayes: atualiza a chance quando chega informação nova
+! alerta | <b>Exemplo:</b> 1% das transações é fraude. O alerta pega 90% das fraudes e erra em 5% das normais. Tocou o alerta: a chance de fraude é 0,009 ÷ 0,0585 ≈ <b>15%</b>.
+& 
+d normal
+t Qual distribuição? | Situação | Use
+- Sim ou não, uma vez | Bernoulli
+- Quantos “sim” em n tentativas | Binomial
+- Quantos eventos por período | Poisson
+- Tempo até o próximo evento | Exponencial
+- Medida em torno da média | Normal
+- Média com amostra pequena | t de Student
+t Média e variância | Distribuição | Média | Variância
+- Binomial | n × p | n × p × (1 − p)
+- Poisson | λ | λ
+- Exponencial | 1 ÷ λ | 1 ÷ λ²
+c check | Independentes | Um não muda o outro | P(A e B) = P(A) × P(B)
+c nao | Excludentes | Não ocorrem juntos | P(A e B) = 0
+c grafico | Valores extremos | Olha só a cauda | Estuda o raro: perda máxima, enchente.
+p Excludente não é independente | Se um ocorre e o outro não pode, eles dependem um do outro.
+p P(A|B) não é P(B|A) | A chance de fraude dado o alerta não é a de alerta dada a fraude.
+p Padronizar | z = (x − média) ÷ desvio. Diz a quantos desvios você está.
+r Poisson conta, // exponencial cronometra.
+
+= amostragem-e-intervalo-de-confianca | verde | alvo | Estatística | Amostragem e | intervalo de confiança | Amostragem e intervalo de confiança
+s Como falar do todo olhando só uma parte
+a Amostragem; Estimação e intervalo de confiança
+f C
+t Amostragem com sorteio | Tipo | Como faz | Exemplo
+- Aleatória simples | Sorteia qualquer um | Bingo
+- Sistemática | De tantos em tantos | A cada 10 da lista
+- Estratificada | Divide em grupos <b>parecidos por dentro</b> e sorteia em todos | Por faixa de renda
+- Conglomerados | Sorteia <b>grupos inteiros</b> | Sorteia agências e ouve todos
+! alerta | <b>Sem sorteio</b> (conveniência, cotas, bola de neve): é mais barato, mas não permite calcular o erro com segurança.
+d formula | intervalo = estimativa ± z × (desvio ÷ √n) | z = 1,96 para 95% de confiança
+> Exemplo: média 50, desvio 10, amostra de 100
+- Erro padrão | 10 ÷ √100 = 1
+- Margem | 1,96 × 1 = 1,96
+- Intervalo | de 48,04 a 51,96
+t O que muda a largura do intervalo | Se você... | O intervalo
+- Aumenta a amostra | Estreita
+- Aumenta a confiança | Alarga
+- Tem dados mais espalhados | Alarga
+c alvo | Estimador sem viés | Acerta na média | Em muitas amostras, a média dele é o valor real.
+c check | Eficiente | Varia pouco | Entre dois sem viés, o de menor variância.
+p O que é 95%? | Em 100 amostras, cerca de 95 intervalos conteriam o valor real. Não é a chance deste intervalo.
+p Metade do erro | Para reduzir o erro à metade, a amostra precisa ser 4 vezes maior.
+p Viés não some com n | Amostra enorme e mal escolhida continua errada.
+r Mais gente, // menos erro.
+
+= teste-de-hipoteses | verde | balanca | Estatística | Teste de | hipóteses | Teste de hipóteses
+s Um julgamento: a hipótese nula é inocente até prova em contrário
+a Teste de hipóteses
+f C
+& 
+d rejeicao
+t As peças | Peça | O que é
+- H0, nula | Nada mudou
+- H1, alternativa | Algo mudou
+- α, significância | Risco aceito de condenar inocente
+- p-valor | Chance de ver algo tão extremo, se H0 for verdade
+> Os passos
+- 1. Hipóteses | Escreva H0 e H1
+- 2. Limite | Escolha α, em geral 5%
+- 3. Conta | Calcule a estatística e o p-valor
+- 4. Decisão | p ≤ α: rejeite H0
+t Os dois erros | | H0 é verdadeira | H0 é falsa
+- Rejeitou H0 | <b>Erro tipo I</b> (α) | Acerto: poder do teste
+- Não rejeitou | Acerto | <b>Erro tipo II</b> (β)
+t Qual teste? | Quero comparar | Teste
+- Uma ou duas médias | t de Student
+- Três médias ou mais | ANOVA
+- Duas categorias, há relação? | Qui-quadrado
+- Duas variâncias | F
+p “Aceitar H0” | O certo é “não rejeitar H0”. Faltou prova, não foi absolvida.
+p p-valor não é a chance de H0 | Ele parte de H0 verdadeira. Não mede se ela é verdadeira.
+p Significativo não é importante | Com amostra enorme, diferença minúscula vira “significativa”.
+r p baixo, // H0 cai.
+
+= regressao | verde | grafico | Estatística | Regressão | linear | Regressão linear
+s A reta que passa mais perto de todos os pontos
+a Regressão
+f C
+& 
+d dispersao
+c livro | Como ler a reta | y = a + b·x | <b>a</b>: valor de y quando x é zero; <b>b</b>: quanto y muda quando x sobe 1; <b>resíduo</b>: real menos previsto | Mínimos quadrados: menor soma dos resíduos ao quadrado
+! grafico | <b>Exemplo:</b> salário = 3.000 + 200 × anos. Cada ano a mais soma R$ 200, em média. Com 10 anos, a previsão é R$ 5.000.
+c alvo | R² | Quanto explica | De 0 a 1. Com 0,80, o modelo explica 80% da variação.
+c aperto | Correlação r | Força e direção | De −1 a 1. Perto de 0, sem relação linear.
+c check | p-valor de b | A variável importa? | Se for baixo, b é diferente de zero.
+t O que o modelo supõe | Suposição | Se falhar | O nome do problema
+- Variância constante dos erros | Erros padrão errados | Heterocedasticidade
+- Erros sem ligação entre si | Comum em séries no tempo | Autocorrelação
+- Variáveis explicativas não repetidas | Coeficientes instáveis | Multicolinearidade
+- Nada importante ficou de fora | Coeficiente com viés | Variável omitida
+p Correlação não é causa | Sorvete e afogamento sobem juntos por causa do verão.
+p R² sempre sobe | Mais variáveis aumentam o R². Compare pelo R² ajustado.
+p Logística não prevê número | Ela estima a chance de um “sim”.
+r b diz quanto muda, // R² diz quanto explica.
+
+= series-temporais | verde | relogio | Estatística | Séries | temporais | Séries temporais
+s Dados em ordem no tempo: separar o padrão do ruído
+a Séries temporais
+f Conceitos conferidos no livro aberto Forecasting: Principles and Practice.
+& 
+d serie
+t As partes | Parte | O que é
+- Tendência | Sobe ou desce no longo prazo
+- Sazonalidade | Repete em período fixo: Natal
+- Ciclo | Vai e volta sem data certa
+- Ruído | O que sobra, sem padrão
+c check | Estacionária | Comportamento estável | Média e variância não mudam no tempo. | Exigida pelo ARMA
+c volta | Não estacionária | Muda com o tempo | Tem tendência ou variação crescente. | Diferencie: valor de hoje − o de ontem
+t ARIMA(p, d, q) | Letra | Nome | Responde
+- p | AR, autorregressivo | Quantos valores passados uso?
+- d | I, integração | Quantas vezes diferenciei?
+- q | MA, média móvel | Quantos erros passados uso?
+> Como fazer a previsão
+- 1. Gráfico | Ache tendência e estação
+- 2. Estabilize | Diferencie se precisar
+- 3. Modele | Escolha p, d, q
+- 4. Teste | Compare com o final da série
+p Nada de embaralhar | Treine com o passado e teste com o futuro.
+p SARIMA | É o ARIMA com a parte sazonal.
+p Ciclo não é sazonal | O sazonal tem período fixo. O ciclo, não.
+r ARIMA: p passado, d diferença, // q erro.
+
+= analise-de-sobrevivencia | verde | relogio | Estatística | Análise de | sobrevivência | Análise de sobrevivência
+s Quanto tempo até acontecer? E o que fazer com quem ainda não passou por isso
+a Análise de sobrevivência
+f C
+& 
+d sobrevida
+c relogio | O que mede | Tempo até o evento | Até o cliente cancelar; Até a empresa falir; Até o equipamento quebrar; Até o devedor atrasar
+! alerta | <b>Censura</b> é informação incompleta: o estudo acabou e o evento não ocorreu, ou a pessoa saiu antes. O caso <b>não</b> é jogado fora: ele conta até onde foi observado.
+t As ferramentas | Ferramenta | Para que serve | Lembre
+- Kaplan-Meier | Desenhar a curva de sobrevivência | Não paramétrico
+- Log-rank | Comparar curvas de grupos | É um teste de hipóteses
+- Modelo de Cox | Ver o efeito de várias variáveis | Semiparamétrico
+d formula | S(t) = chance de passar do tempo t | começa em 1 e nunca sobe
+c grafico | Risco (hazard) | O perigo agora | Taxa do evento para quem chegou até ali.
+c balanca | Razão de riscos | Compara grupos | 2 = o dobro do risco; 1 = igual; 0,5 = metade
+c check | Suposição do Cox | Riscos proporcionais | A razão entre os grupos não muda com o tempo.
+p Tirar os censurados | Cria viés. Eles trazem informação.
+p Cox não pede a forma | Ele não exige definir o risco de base.
+p Sobrevivência não é só saúde | Serve para crédito, clientes e máquinas.
+r Censura não é erro: // é informação pela metade.
+
+= causalidade-e-teste-ab | verde | alvo | Estatística | Causalidade | e teste A/B | Inferência causal e testes A/B
+s Foi a minha ação que mudou o resultado ou mudaria de qualquer jeito?
+a Inferência causal; Experimentos e teste A/B
+f C
+> Teste A/B
+- 1. Hipótese | O que deve mudar, e quanto
+- 2. Tamanho | Calcule a amostra antes
+- 3. Sorteio | Divida em A e B
+- 4. Rode | Até o fim do prazo combinado
+- 5. Compare | Diferença, intervalo e p-valor
+! check | <b>O sorteio é o segredo.</b> Ele deixa os grupos parecidos em tudo, menos na mudança testada. Por isso permite falar em causa.
+t Quando não dá para sortear | Método | A ideia | Exemplo
+- Diferenças em diferenças | Compara a mudança de dois grupos, antes e depois | Lei que só valeu em um estado
+- Propensity score | Compara pessoas com chance parecida de receber | Quem fez o curso x quem não fez
+- Regressão descontínua | Compara quem ficou logo acima e logo abaixo do corte | Nota 59 x nota 60
+- Controle sintético | Monta um “gêmeo” com a mistura de outros | País montado com vários países
+- Variável instrumental | Usa algo que só afeta o resultado pelo tratamento | Sorteio de vagas
+c aperto | Confundidor | Mexe nos dois lados | A renda afeta quem faz curso e o salário.
+c volta | Bootstrap | Reamostra | Sorteia com reposição para medir a incerteza.
+c alvo | Contrafactual | O que teria sido | O resultado sem a ação. Nunca é visto.
+p Espiar e parar | Encerrar o teste quando dá certo aumenta o alarme falso.
+p Muitos testes | Testar 20 coisas a 5% costuma dar um “achado” por acaso.
+p Tendências paralelas | É a suposição das diferenças em diferenças.
+r Sem comparação, // sem causa.
+
+= analise-exploratoria | verde | olho | Análise de dados | Análise | exploratória | Análise exploratória de dados
+s Conhecer os dados antes de confiar neles
+a Análise exploratória
+f C
+> O roteiro
+- 1. Tamanho | Linhas, colunas, tipos
+- 2. Faltas | Onde há vazio?
+- 3. Repetição | Há duplicados?
+- 4. Distribuição | Centro, espalhamento, extremos
+- 5. Relações | Quem anda com quem?
+t Valor ausente: o que fazer | Situação | Saída possível
+- Poucos, ao acaso | Remover as linhas
+- Numérico, com extremos | Preencher com a mediana
+- Categoria | Preencher com a moda ou “não informado”
+- A falta tem motivo | Criar uma coluna que marca a falta
+& 
+d caixa
+c alerta | Valor extremo | Erro ou achado? | Idade 200: erro, corrija; Compra de R$ 1 milhão: pode ser fraude; Investigue antes de apagar
+~
+t Qual gráfico para qual pergunta | Pergunta | Gráfico
+- Como se distribui? | Histograma, boxplot
+- Duas medidas têm relação? | Dispersão
+- Como evolui? | Linha
+- Várias correlações? | Mapa de calor
+c grafico | Normalizar | De 0 a 1 | (x − mínimo) ÷ (máximo − mínimo) | Sente os extremos
+c balanca | Padronizar | Média 0, desvio 1 | (x − média) ÷ desvio | Também chamado de z-score
+p Média esconde | Grupos diferentes podem ter a mesma média. Olhe o gráfico.
+p Paradoxo de Simpson | A tendência do total pode se inverter dentro dos grupos.
+p Explorar não é provar | A análise exploratória levanta hipóteses. Quem testa é outra etapa.
+r Olhe antes // de modelar.
+
+= indicadores-e-kpis | verde | alvo | Análise de dados | Indicadores | e KPIs | Indicadores e KPIs
+s Medir o que importa, com a diferença entre eficácia, eficiência e efetividade
+a Indicadores e KPIs
+f C
+c alvo | Eficácia | Fez o que devia? | Meta de 100, entregou 100. | <b>Resultado</b>
+c dinheiro | Eficiência | Gastou bem? | Entregou 100 com menos recurso. | <b>Recurso</b>
+c pessoas | Efetividade | Mudou a realidade? | A fila do cidadão diminuiu. | <b>Impacto</b>
+! grafico | <b>Todo KPI é indicador, mas nem todo indicador é KPI.</b> KPI é o que mede o objetivo principal. O resto apoia.
+# Um bom indicador é SMART | 5
+- S | Específico
+- M | Mensurável
+- A | Atingível
+- R | Relevante
+- T | Com prazo
+t Tipos de indicador | Tipo | Mede | Exemplo
+- Resultado | O que saiu no fim | Processos concluídos
+- Processo | Como está andando | Tempo médio de análise
+- Risco | A chance de dar errado | % de sistemas sem correção
+- Antecedente (leading) | O que aponta o futuro | Treinamentos feitos
+- Consequente (lagging) | O que já aconteceu | Incidentes no ano
+> Ficha do indicador
+- Nome | O que mede
+- Fórmula | Como calcula
+- Fonte | De onde vem o dado
+- Meta | Aonde chegar
+- Dono | Quem responde
+p Hipótese antes | “Se fizermos X, Y melhora Z%.” Assim dá para testar.
+p Métrica de vaidade | Número bonito que não muda decisão nenhuma.
+p Lei de Goodhart | Quando a medida vira meta, as pessoas passam a mirar no número.
+r Eficiência é o meio, eficácia é a meta, // efetividade é a mudança.
+
+= visualizacao-e-storytelling | verde | olho | Análise de dados | Visualização | e storytelling | Visualização de dados e storytelling
+s Escolher o gráfico certo e contar uma história honesta
+a Visualização de dados; Storytelling com dados
+f C
+t O que você quer mostrar? | Objetivo | Use | Evite
+- Comparar itens | Barras, em ordem | Pizza com muitas fatias
+- Evolução | Linha | Barras para muitos períodos
+- Parte do todo | Barras empilhadas, ou pizza com poucas fatias | 3D
+- Relação | Dispersão | Dois eixos sem explicação
+- Distribuição | Histograma, boxplot | Só a média
+- Lugar | Mapa | Mapa quando a região não importa
+> A história em quatro partes
+- Contexto | Quem ouve e o que já sabe
+- Conflito | O que mudou ou preocupa
+- Evidência | O gráfico que mostra
+- Ação | O que você propõe
+c check | Faça | Clareza | Título com a conclusão: “Fraudes caíram 30%”; Destaque uma cor; Rótulo direto na linha; Mostre a incerteza
+c nao | Não faça | Distorção | Cortar o eixo das barras; Esconder o período ruim; Usar 3D; Encher de enfeite
+t Acessibilidade | Cuidado | Por quê
+- Não dependa só de cor | Há pessoas daltônicas: use forma ou rótulo também
+- Contraste alto | Leitura em qualquer tela
+- Texto alternativo | O leitor de tela descreve o gráfico
+! lampada | <b>Princípios da Gestalt:</b> o olho agrupa o que está perto, o que é parecido e o que está dentro da mesma área.
+p Eixo das barras | Deve começar no zero. Na linha, pode não começar, se avisado.
+p Correlação no gráfico | Duas linhas subindo juntas não provam causa.
+p Público executivo | Quer a conclusão primeiro. O detalhe técnico vem depois.
+r Um gráfico, // uma mensagem.
+
+= bi-e-power-bi | verde | grafico | Análise de dados | BI e | Power BI | Business Intelligence e Power BI
+s Do dado ao painel, com o DAX que cai na prova
+a Conceitos de BI; Power BI e DAX
+f Conferido na documentação da Microsoft sobre Power BI e DAX.
+> O caminho do BI
+- Fontes | Sistemas, planilhas
+- ETL | Power Query limpa
+- Modelo | Tabelas e relações
+- Medidas | DAX calcula
+- Painel | Decisão
+t Análise em quatro degraus | Tipo | Pergunta | Exemplo
+- Descritiva | O que houve? | Vendas do mês
+- Diagnóstica | Por quê? | Queda na região Sul
+- Preditiva | O que virá? | Previsão de demanda
+- Prescritiva | O que fazer? | Melhor preço
+c grafico | Medida | Calcula na hora | Reage aos filtros.; Não ocupa linha na tabela. | Total = SUM(Vendas[Valor])
+c banco | Coluna calculada | Calcula na carga | Um valor por linha.; Ocupa memória. | Boa para filtrar e agrupar
+d codigo | Total = SUM(Vendas[Valor]) | Total SP = CALCULATE([Total], Loja[UF] = "SP")   // muda o filtro | Part % = DIVIDE([Total], CALCULATE([Total], ALL(Loja)))   // ALL remove o filtro
+t Operações no cubo | Operação | O que faz | Exemplo
+- Drill down | Desce ao detalhe | Ano para mês
+- Roll up | Sobe ao resumo | Cidade para estado
+- Slice | Fixa uma dimensão | Só 2026
+- Dice | Fixa várias | 2026, SP e notebooks
+c alvo | Operacional | Agora | Acompanhar o dia.
+c pessoas | Tático | Mês | Gerente compara e ajusta.
+c predio | Estratégico | Ano | Direção vê o rumo.
+p SUM ou SUMX | SUM soma uma coluna. SUMX calcula linha a linha e depois soma.
+p DIVIDE | Trata a divisão por zero. A barra comum pode dar infinito.
+p Modelo em estrela | É o recomendado: dimensões filtram fatos.
+r Medida reage ao filtro, // coluna fica parada.

@@ -1,0 +1,371 @@
+= interpretacao-de-textos | terra | olho | Língua portuguesa | Interpretação | de textos | Interpretação de textos
+s Compreender é achar o que está escrito. Interpretar é concluir a partir do que está escrito
+a Interpretação de textos
+f P
+c olho | Compreender | Está no texto | O texto afirma...; Segundo o autor...; De acordo com o texto... | Resposta <b>explícita</b>
+c lampada | Interpretar | Dá para concluir | Infere-se que...; Depreende-se que...; O autor sugere... | Resposta <b>implícita</b>, com pista no texto
+> Como resolver
+- 1. Comando | Leia a pergunta antes do texto
+- 2. Tese | Ache a ideia que o autor defende
+- 3. Pista | Volte à linha que sustenta a resposta
+- 4. Corte | Elimine o que exagera ou inventa
+t Os três erros clássicos | Erro | O que a alternativa faz | Exemplo
+- Extrapolação | Vai além do texto | O texto fala de um bairro; a opção, do país
+- Redução | Pega só um detalhe | Um exemplo vira a ideia principal
+- Contradição | Diz o contrário | Troca “pode” por “deve”
+! alerta | <b>Palavras de risco:</b> sempre, nunca, todos, apenas, somente, exclusivamente. Só valem se o texto disser isso.
+p Opinião sua não conta | A resposta certa vem do texto, mesmo que você discorde.
+p Verdade fora do texto | A frase pode ser verdadeira no mundo e errada na questão.
+p Título ajuda | Ele costuma resumir o tema, mas nem sempre a tese.
+r Achou a linha, // achou a resposta.
+
+= tipos-e-generos-textuais | terra | doc | Língua portuguesa | Tipos e | gêneros textuais | Tipos e gêneros textuais
+s Tipo é o jeito de escrever. Gênero é o texto pronto, que circula na vida real
+a Tipos e gêneros textuais
+f P
+t Os cinco tipos | Tipo | Para que serve | Marca típica
+- Narrativo | Contar um fato | Verbos no passado, personagens, tempo
+- Descritivo | Mostrar como é | Adjetivos, verbos de estado
+- Expositivo | Explicar um assunto | Definições, dados, sem opinião
+- Argumentativo | Defender uma ideia | Tese, argumentos, conectivos
+- Injuntivo | Orientar uma ação | Imperativo: faça, clique, evite
+c livro | Tipo | Poucos e fixos | Narração, descrição, exposição, argumentação e injunção.
+c doc | Gênero | Muitos e mudam | Notícia, crônica, e-mail, edital, receita, editorial, bula.
+t Gêneros que caem | Gênero | Tipo que predomina | Repare em
+- Notícia | Narrativo e expositivo | O que, quem, quando, onde
+- Editorial | Argumentativo | Opinião do veículo, sem assinatura
+- Artigo de opinião | Argumentativo | Opinião de quem assina
+- Crônica | Narrativo | Cotidiano, tom leve
+- Edital, manual | Injuntivo | Regras e instruções
+p Um texto mistura tipos | A banca pergunta qual <b>predomina</b>.
+p Expor não é opinar | Se há tese a defender, é argumentativo.
+p Gênero não é tipo | “Carta” é gênero. “Narração” é tipo.
+r Tipo é a forma. // Gênero é o uso.
+
+= ortografia-e-acentuacao | terra | letra | Língua portuguesa | Ortografia | e acentuação | Ortografia e acentuação
+s As regras de acento que resolvem a questão e as palavras que mais confundem
+a Ortografia
+f P
+t Quando acentuar | Palavra | Regra | Exemplos
+- Proparoxítona | Todas têm acento | lógica, técnico, público
+- Oxítona | Terminada em a, e, o, em, ens | sofá, você, avó, também, parabéns
+- Paroxítona | Terminada em l, n, r, x, i, is, us, um, ão, ditongo | fácil, hífen, caráter, tórax, júri, órgão, história
+- Hiato | I e U sozinhos na sílaba ou com S | saída, saúde, país
+c nao | Perderam o acento | Acordo Ortográfico | ideia, heroico, assembleia; voo, leem, creem; feiura | Vale para <b>paroxítonas</b>. Herói e papéis continuam
+c check | Mantiveram | Diferenciam | pôr (verbo) e por; pôde (passado) e pode; têm e vêm no plural
+t Pares que derrubam | Use | Quando | Exemplo
+- mas / mais | Porém / soma | Estudei, mas quero mais
+- há / a | Passado / futuro | Há dois anos. Daqui a dois anos
+- porque / por que | Resposta / pergunta | Por que faltou? Porque choveu
+- onde / aonde | Lugar fixo / movimento | Onde mora? Aonde vai?
+- sessão / seção / cessão | Reunião / parte / ato de ceder | Sessão do júri, seção do site
+p Porquê com acento | É substantivo: “não sei o porquê”. Vem com artigo.
+p Item não tem acento | Paroxítona terminada em “em” não se acentua: item, itens, jovem.
+p Hífen com H | Use antes de H: anti-higiênico, super-homem.
+r Proparoxítona? // Sempre com acento.
+
+= coesao-e-coerencia | terra | aperto | Língua portuguesa | Coesão e | coerência | Coesão e coerência
+s Coesão liga as palavras. Coerência faz o texto ter sentido
+a Coesão e coerência
+f P
+c aperto | Coesão | Ligação na forma | Pronomes, sinônimos e conectivos costuram as frases. | O <b>como</b> se liga
+c lampada | Coerência | Lógica no sentido | As ideias não se contradizem e fazem sentido juntas. | O <b>que</b> se diz
+c volta | Anáfora | Retoma o que já passou | Comprei <b>um livro</b>. <b>Ele</b> é ótimo.
+c seta | Catáfora | Anuncia o que vem | Só quero <b>isto</b>: <b>descanso</b>.
+t Conectivos e o que indicam | Ideia | Conectivos | Troca que mantém o sentido
+- Oposição | mas, porém, contudo, entretanto | “mas” por “todavia”
+- Concessão | embora, ainda que, apesar de | “embora” por “ainda que”
+- Causa | porque, já que, visto que | “pois” por “uma vez que”
+- Conclusão | logo, portanto, por isso | “logo” por “portanto”
+- Condição | se, caso, desde que | “se” por “caso”
+- Finalidade | para que, a fim de que | “para” por “a fim de”
+p Mas e embora | Os dois mostram contraste, mas pedem verbos diferentes: “embora <b>estude</b>”.
+p Pois muda de lugar | Antes do verbo é explicação. Depois do verbo é conclusão.
+p Este e esse | “Este” anuncia ou retoma o último. “Esse” retoma o que já foi dito.
+r Coesão costura, // coerência faz sentido.
+
+= tempos-e-modos-verbais | terra | relogio | Língua portuguesa | Tempos e | modos verbais | Tempos e modos verbais
+s O modo mostra a atitude de quem fala. O tempo mostra quando acontece
+a Tempos e modos verbais
+f P
+c check | Indicativo | Certeza | Eu <b>estudo</b> todo dia.
+c lampada | Subjuntivo | Dúvida, desejo | Espero que ele <b>estude</b>.
+c alerta | Imperativo | Ordem, pedido | <b>Estude</b> hoje!
+d linha | Mais-que-perfeito:estudara | Perfeito:estudou | Imperfeito:estudava | Presente:estuda | Futuro do presente:estudará
+t Quando usar | Tempo | Ideia | Exemplo
+- Pretérito perfeito | Ação terminada | Ontem ele passou
+- Pretérito imperfeito | Hábito ou ação em curso no passado | Ele estudava à noite
+- Mais-que-perfeito | Passado antes de outro passado | Quando cheguei, ele já saíra
+- Futuro do pretérito | Hipótese ou cortesia | Eu faria, se pudesse
+t Correlação que mais cai | Se... | Então... | 
+- Se eu <b>estudasse</b> | eu <b>passaria</b> | hipótese
+- Se eu <b>estudar</b> | eu <b>passarei</b> | possibilidade
+- Se eu <b>tivesse estudado</b> | eu <b>teria passado</b> | não aconteceu
+p Vir e ver | “Quando eu <b>vir</b> o edital” é do verbo ver. Do verbo vir é “quando eu vier”.
+p Tinha chegado | “Tinha chego” não existe na norma-padrão.
+p Haver e fazer | No sentido de tempo, ficam no singular: “faz dois anos”.
+r -sse combina // com -ria.
+
+= classes-de-palavras | terra | livro | Língua portuguesa | Classes | de palavras | Classes de palavras
+s São dez. A mesma palavra muda de classe conforme a função na frase
+a Classes de palavras
+f P
+# As que variam | 3
+- Substantivo | Dá nome: edital, prova
+- Artigo | Acompanha: o, a, um, uma
+- Adjetivo | Qualifica: difícil, público
+- Numeral | Quantifica: dois, primeiro
+- Pronome | Substitui ou acompanha: ele, meu, isso
+- Verbo | Ação ou estado: estudar, ser
+# As que não variam | 4
+- Advérbio | Modifica verbo, adjetivo ou advérbio: muito, hoje
+- Preposição | Liga: de, para, com, em
+- Conjunção | Liga orações: mas, porque, se
+- Interjeição | Emoção: ufa!, nossa!
+t A palavra que muda de classe | Frase | Palavra | Classe
+- Estudei <b>muito</b> | muito | Advérbio, não varia
+- Tenho <b>muitos</b> livros | muitos | Pronome indefinido, varia
+- O <b>jantar</b> esfriou | jantar | Substantivo
+- Vou <b>jantar</b> | jantar | Verbo
+c volta | “Que” pronome | Troque por “o qual” | O livro <b>que</b> li é bom.
+c aperto | “Que” conjunção | Troque por “isso” | Quero <b>que</b> você passe.
+p Meio e meia | “Meio cansada” é advérbio: não vai para o feminino.
+p Bastante varia | “Bastantes livros”, se der para trocar por “muitos”.
+p Se tem várias funções | Condição (“se chover”) e pronome (“feriu-se”) são as que mais caem.
+r Mudou a função, // mudou a classe.
+
+= periodo-composto | terra | aperto | Língua portuguesa | Período | composto | Orações coordenadas e subordinadas
+s Coordenadas são independentes. Subordinadas dependem da oração principal
+a Orações coordenadas; Orações subordinadas
+f P
+d arvore | Período composto | Coordenação:uma ao lado da outra | Subordinação:uma dentro da outra
+t Coordenadas | Tipo | Conectivo | Exemplo
+- Aditiva | e, nem, não só... mas também | Leu e anotou
+- Adversativa | mas, porém, contudo | Estudou, mas não dormiu
+- Alternativa | ou, ora... ora | Ou estuda, ou trabalha
+- Conclusiva | logo, portanto | Estudou; logo, passou
+- Explicativa | pois, que, porque | Corra, que vai chover
+c livro | Substantiva | Vale “isso” | Quero <b>que você passe</b>. | Quero <b>isso</b>
+c doc | Adjetiva | Vale um adjetivo | O aluno <b>que estuda</b> passa. | O aluno <b>estudioso</b>
+c relogio | Adverbial | Mostra circunstância | Saiu <b>quando amanheceu</b>. | Tempo, causa, condição, concessão
+! alerta | <b>A vírgula muda tudo na adjetiva.</b> “Os alunos que estudaram passaram”: só alguns. “Os alunos, que estudaram, passaram”: todos.
+p Explicativa ou causal | “Deve ter chovido, pois o chão está molhado” explica. Não é a causa.
+p Embora é concessão | Mostra um obstáculo que não impediu. “Mas” é adversativa.
+p Restritiva sem vírgula | Explicativa vem com vírgula. É a pegadinha preferida.
+r Dá para trocar por “isso”? // Substantiva.
+
+= pontuacao | terra | doc | Língua portuguesa | Pontuação | na prova | Pontuação
+s A vírgula obedece à estrutura da frase, não à respiração
+a Pontuação
+f P
+d formula | sujeito + verbo + complemento | nesta ordem, sem vírgula entre eles
+c check | Use vírgula | | Em listas: leu, anotou e revisou; No vocativo: Ana, venha cá; No aposto: Brasília, capital do país, ...; Antes de mas, porém, contudo; Adjunto longo no início da frase
+c nao | Não use | | Entre sujeito e verbo; Entre verbo e complemento; Entre nome e complemento; Antes de “e” com mesmo sujeito, em geral
+t Os outros sinais | Sinal | Serve para | Exemplo
+- Ponto e vírgula | Separar itens longos ou orações já com vírgula | Um estuda; o outro, não
+- Dois-pontos | Anunciar lista, citação ou explicação | Preciso de duas coisas: foco e sono
+- Travessão | Destacar ou marcar fala | O edital, enfim, saiu
+- Aspas | Citar ou marcar sentido especial | Era um “favor”
+- Reticências | Indicar interrupção | Se eu soubesse...
+p Sujeito longo engana | “Os candidatos aprovados na prova chegaram.” Mesmo longo, sem vírgula antes do verbo.
+p Duas vírgulas ou nenhuma | Termo no meio da frase fica entre vírgulas: abre e fecha.
+p Vírgula no lugar do verbo | “Eu estudo TI; ela, Direito.” Marca o verbo que sumiu.
+r Entre sujeito e verbo, // vírgula nunca.
+
+= concordancia | terra | check | Língua portuguesa | Concordância | verbal e nominal | Concordância verbal e nominal
+s O verbo combina com o sujeito. O adjetivo combina com o nome
+a Concordância
+f P
+t Verbo: os casos que caem | Caso | Regra | Exemplo
+- Haver (existir) | Sempre singular | Havia muitos candidatos
+- Fazer (tempo) | Sempre singular | Faz dez anos
+- Existir | Concorda com o sujeito | Existem muitas vagas
+- Vende-se / vendem-se | Concorda com o que é vendido | Vendem-se casas
+- Precisa-se de | Singular, por causa da preposição | Precisa-se de técnicos
+- A maioria dos | Singular ou plural | A maioria dos alunos passou / passaram
+- Mais de um | Singular | Mais de um candidato faltou
+t Nome: os casos que caem | Palavra | Regra | Exemplo
+- Anexo, incluso, obrigado | Variam | Seguem anexas as notas. Obrigada, disse ela
+- É proibido, é necessário | Fixos sem artigo | É proibido entrada. É proibida a entrada
+- Menos, alerta | Não variam | Menos pessoas
+- Meio (um pouco) | Não varia | Ela está meio cansada
+! lampada | <b>Truque:</b> pergunte “quem?” ao verbo. A resposta é o sujeito, mesmo que ele venha depois: “Chegaram, ontem, os resultados”.
+p Sujeito depois do verbo | “Faltam dois dias”, e não “falta dois dias”.
+p Haver contagia | “Deve haver vagas”. O auxiliar também fica no singular.
+p Distância engana | “O preço dos livros <b>subiu</b>.” Concorda com preço.
+r Haver existe // no singular.
+
+= regencia | terra | seta | Língua portuguesa | Regência | verbal e nominal | Regência verbal e nominal
+s Que preposição a palavra pede? A resposta muda o sentido e a crase
+a Regência
+f P
+t Verbos campeões de prova | Verbo | Sentido | Construção
+- Assistir | Ver | Assisti <b>ao</b> jogo
+- Assistir | Ajudar | O médico assistiu <b>o</b> paciente
+- Aspirar | Desejar | Aspiro <b>ao</b> cargo
+- Aspirar | Respirar | Aspirou <b>o</b> pó
+- Visar | Ter como objetivo | Visa <b>ao</b> cargo
+- Visar | Dar visto ou mirar | Visou <b>o</b> documento
+- Obedecer | Cumprir | Obedeça <b>ao</b> edital
+- Preferir | Escolher | Prefiro café <b>a</b> chá
+- Implicar | Causar | Isso implica <b>custos</b>
+- Chegar, ir | Destino | Cheguei <b>ao</b> trabalho
+t Nomes que pedem preposição | Nome | Pede | Exemplo
+- Acesso, apto, favorável | a | Apto ao cargo
+- Necessidade, medo | de | Necessidade de estudo
+- Compatível | com | Compatível com o cargo
+! lampada | <b>Pronome relativo leva a preposição junto:</b> “o cargo <b>a que</b> aspiro”, “a prova <b>de que</b> preciso”.
+p Preferir não tem “do que” | “Prefiro ler <b>a</b> dormir.” Nem “mais”, nem “do que”.
+p Esquecer e lembrar | “Esqueci o livro” ou “esqueci-<b>me do</b> livro”. Com pronome, pede “de”.
+p Implicar em | No sentido de causar, a norma-padrão dispensa o “em”.
+r Mudou a preposição, // mudou o sentido.
+
+= colocacao-pronominal | terra | volta | Língua portuguesa | Colocação | pronominal | Colocação dos pronomes átonos
+s Onde fica o me, te, se, o, a, lhe, nos: antes, no meio ou depois do verbo
+a Colocação pronominal
+f P
+c seta | Próclise | Antes do verbo | Não <b>me</b> disse nada. | Quando há palavra que atrai
+c alvo | Mesóclise | No meio | Dir-<b>lhe</b>-ei a verdade. | Só no futuro, sem atração
+c volta | Ênclise | Depois | Disse-<b>me</b> tudo. | Início de frase
+# Palavras que atraem o pronome para antes | 3
+- Negação | não, nunca, ninguém: “Nunca <b>me</b> avisou”
+- Advérbio | já, sempre, hoje: “Já <b>te</b> contei”
+- Relativo | que, quem, onde: “O livro que <b>me</b> deu”
+- Indefinido | tudo, alguém: “Tudo <b>me</b> agrada”
+- Conjunção subordinativa | se, quando, porque: “Quando <b>me</b> viu”
+- Pergunta e exclamação | “Quem <b>te</b> disse?”
+t Ajustes na escrita | Verbo termina em | Pronome vira | Exemplo
+- r, s, z | lo, la, los, las | fazer + o = fazê-lo
+- m, ão, õe | no, na, nos, nas | fizeram + o = fizeram-no
+p Nunca comece com pronome | “Me disseram” é da fala. Na prova, “Disseram-me”.
+p Particípio não aceita | “Tinha dito-me” é errado. Use “tinha-me dito”.
+p Vírgula corta a atração | “Hoje, disse-me tudo.” Com a pausa, volta a ênclise.
+r Palavra negativa // puxa o pronome.
+
+= significacao-das-palavras | terra | lampada | Língua portuguesa | Significação | das palavras | Significação das palavras
+s Sinônimos, parônimos, homônimos e o sentido que depende do contexto
+a Significação das palavras
+f P
+t As relações entre palavras | Relação | O que é | Exemplo
+- Sinônimo | Sentido parecido | veloz e rápido
+- Antônimo | Sentido oposto | ativo e passivo
+- Homônimo | Som ou grafia igual, sentido diferente | sessão e cessão
+- Parônimo | Parecidas, sentido diferente | descrição e discrição
+- Hiperônimo | O geral | veículo
+- Hipônimo | O específico | carro
+c livro | Denotação | Sentido literal | O <b>coração</b> bombeia o sangue.
+c lampada | Conotação | Sentido figurado | Ela tem um <b>coração</b> de ouro.
+t Parônimos que caem | Par | Primeira | Segunda
+- eminente / iminente | Importante | Prestes a acontecer
+- ratificar / retificar | Confirmar | Corrigir
+- deferir / diferir | Aprovar | Adiar ou ser diferente
+- mandado / mandato | Ordem judicial | Tempo no cargo
+- infligir / infringir | Aplicar pena | Violar regra
+- descriminar / discriminar | Tirar o crime | Separar, distinguir
+p Sinônimo depende da frase | A troca precisa manter o sentido <b>naquele</b> trecho.
+p Troca pode mudar a regência | O sentido fica, mas a preposição pode mudar e gerar erro.
+p Polissemia | Uma palavra, vários sentidos ligados: “banco” de dados não é banco da praça.
+r Ratificar confirma, // retificar corrige.
+
+= reescrita-de-frases | terra | volta | Língua portuguesa | Reescrita | de frases | Reescrita de frases
+s A nova frase precisa passar em dois testes: sentido e gramática
+a Reescrita de frases
+f P
+> O teste em quatro passos
+- 1. Sentido | Continua dizendo a mesma coisa?
+- 2. Verbo | Tempo, modo e concordância batem?
+- 3. Ligação | Conectivo e preposição estão certos?
+- 4. Pontuação | A vírgula mudou o sentido?
+t Transformações que mais caem | De | Para | Cuidado
+- Ativa: A banca <b>anulou</b> a questão | Passiva: A questão <b>foi anulada</b> pela banca | Mantenha o tempo do verbo
+- Passiva: <b>Foi feita</b> a prova | Passiva com “se”: <b>Fez-se</b> a prova | O verbo concorda com “prova”
+- Discurso direto: “<b>Vou</b> sair” | Indireto: Disse que <b>ia</b> sair | O tempo recua
+- <b>Embora</b> chova, irei | <b>Apesar de</b> chover, irei | Muda a forma do verbo
+- É preciso <b>que se estude</b> | É preciso <b>estudar</b> | Oração desenvolvida vira reduzida
+- Ele <b>só</b> estuda à noite | <b>Só</b> ele estuda à noite | O “só” mudou de alvo
+c check | Troca segura | Mesma ideia | porém por contudo; já que por visto que; logo por portanto
+c nao | Troca perigosa | Ideia diferente | embora por porque; mas por portanto; se por embora
+p Posição muda o sentido | “Velho amigo” não é “amigo velho”.
+p Correto não é equivalente | A frase pode estar certa e dizer outra coisa.
+p Leia o comando | “Mantém o sentido <b>e</b> a correção” exige os dois.
+r Primeiro o sentido, // depois a gramática.
+
+= leitura-em-ingles | roxo | livro | Língua inglesa | Leitura | em inglês | Leitura e ideia principal em inglês
+s Você não precisa entender todas as palavras para achar a resposta
+a Leitura em inglês; Ideia principal em inglês; Comparação de textos em inglês
+f C
+> A ordem que economiza tempo
+- 1. Title | Título, fonte e imagem dão o tema
+- 2. Questions | Leia as perguntas antes
+- 3. Skimming | Passe o olho para ter a ideia geral
+- 4. Scanning | Procure o dado pedido
+c olho | Main idea | Ideia principal | Costuma estar no primeiro ou no último parágrafo.; Resume o texto inteiro.
+c doc | Supporting detail | Ideia secundária | Exemplo, número ou caso que sustenta a principal.; Sozinho, não é a resposta de “main idea”.
+t O que a pergunta quer | Comando em inglês | Em português | O que fazer
+- The text is mainly about | Ideia principal | Descarte detalhes
+- According to the text | Segundo o texto | Ache a linha
+- It can be inferred that | Infere-se que | Conclua com pista
+- The author's purpose is to | Objetivo do autor | Veja se informa, critica ou convence
+- The word “it” refers to | A que se refere | Volte ao termo anterior
+t Dois textos: como se relacionam | Relação | Pista | Em português
+- Agreement | similarly, likewise | Concordam
+- Disagreement | however, on the other hand | Discordam
+- Complement | in addition, moreover | Um completa o outro
+p Cognato ajuda | important, system, data. Mas confira os falsos cognatos.
+p Detalhe verdadeiro | Pode estar no texto e não ser a ideia principal.
+p Não traduza tudo | Traduza só a frase que decide a questão.
+r Skimming para o todo, // scanning para o dado.
+
+= vocabulario-e-gramatica-em-ingles | roxo | letra | Língua inglesa | Vocabulário | e gramática | Vocabulário e gramática em inglês
+s Os falsos amigos, os conectivos e os verbos que mudam o sentido do texto
+a Vocabulário e gramática em inglês
+f C
+t Falsos cognatos | Palavra | Parece | Significa
+- actually | atualmente | na verdade
+- currently | correntemente | atualmente
+- eventually | eventualmente | no fim, por fim
+- policy | polícia | política, norma
+- assume | assumir | supor
+- pretend | pretender | fingir
+- support | suportar | apoiar
+- data breach | — | vazamento de dados
+t Conectivos | Ideia | Em inglês | Em português
+- Contraste | however, although, despite | porém, embora, apesar de
+- Soma | moreover, furthermore, besides | além disso
+- Causa | because, since, due to | porque, já que, devido a
+- Resultado | therefore, thus, hence | portanto, assim
+- Condição | if, unless, provided that | se, a menos que, desde que
+t Verbos modais | Verbo | Ideia | Exemplo
+- must | Obrigação ou dedução forte | You must log in
+- should | Conselho | You should update it
+- may, might | Possibilidade | It might fail
+- can, could | Capacidade ou possibilidade | It can detect threats
+p Unless é negativo | “Unless you study” quer dizer “a menos que estude”.
+p Since tem dois sentidos | “Desde” ou “já que”. O contexto decide.
+p Voz passiva | “Data is stored” = os dados são armazenados. Foco no objeto.
+r Actually não é atualmente. // Currently é.
+
+= inferencia-em-ingles | roxo | lampada | Língua inglesa | Inferência | em inglês | Inferência em textos em inglês
+s Concluir o que o autor não disse, com base no que ele disse
+a Inferência em textos em inglês
+f C
+c olho | Explicit | Está escrito | “The attack started in May.”; Pergunta típica: When did it start?
+c lampada | Implicit | Dá para concluir | “Few companies were ready.”; Conclusão: most companies were <b>not</b> prepared.
+> Como inferir sem inventar
+- 1. Ache a pista | Uma palavra ou frase do texto
+- 2. Conclua | Dê só um passo além
+- 3. Teste | O texto permite negar isso?
+- 4. Compare | Escolha a opção mais cautelosa
+t Palavras que revelam a posição do autor | Palavra | Indica | Leitura
+- unfortunately | Crítica ou lamento | O autor não gostou
+- merely, only | Diminuição | Acha pouco
+- surprisingly | Surpresa | Esperava outra coisa
+- so-called | Desconfiança | “O chamado...”
+- claims | Distância | “Alega”, sem confirmar
+t Força da afirmação | Fraca | Média | Forte
+- may, might, could | likely, tends to | must, always, never
+- Combina com inferência | Exige apoio no texto | Quase sempre é exagero
+p Few e a few | “Few” é quase nenhum. “A few” é alguns.
+p Opção absoluta | Always, never, all e none costumam estar erradas.
+p Conhecimento próprio | O que você sabe de TI não vale se o texto não sustenta.
+r Um passo além, // nunca dois.

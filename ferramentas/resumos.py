@@ -153,7 +153,7 @@ RESUMOS = [
    tabela("Tipos de empenho", ("", "Quando usar", "Exemplo"), ("Ordinário", "Valor certo, pago de uma vez", "Compra de 10 cadeiras"), ("Estimativo", "Valor que não dá para saber antes", "Conta de luz"), ("Global", "Valor certo, pago em parcelas", "Contrato de aluguel")),
    _sec("Virou o ano e não pagou? Restos a pagar", duo(card("check", "Processados", "Empenhou e liquidou", "O serviço foi entregue e conferido. Falta só pagar."), card("relogio", "Não processados", "Só empenhou", "Falta a liquidação, isto é, comprovar a entrega.", cor="#1c7a57"))),
    faixa("volta", "<b>Despesa de exercícios anteriores</b> é diferente: é dívida de ano já encerrado, não processada na época certa ou reconhecida depois. É paga com dotação específica do orçamento atual (art. 37).")],
-  peg=[("Empenho prévio é obrigatório", "A lei pode dispensar a <b style='display:inline;font-size:inherit'>nota</b> de empenho. Nunca o empenho."), ("Liquidar não é pagar", "No orçamento, liquidar é conferir o direito do credor."), ("Data-chave: 31/12", "Empenhada e não paga até essa data, vira restos a pagar.")],
+  peg=[("Empenho prévio é obrigatório", "A lei pode dispensar a <b>nota</b> de empenho. Nunca o empenho."), ("Liquidar não é pagar", "No orçamento, liquidar é conferir o direito do credor."), ("Data-chave: 31/12", "Empenhada e não paga até essa data, vira restos a pagar.")],
   frase="Empenha, confere <em>e só então paga.</em>"),
 
  dict(slug="crase", assuntos=["Crase"], tema="terra", kicker="Língua portuguesa", t=("Crase", "em um minuto"), nome="Crase", ic="letra", sub="A soma de dois “as”. Se falta um deles, não tem crase", fonte="Norma-padrão, conforme o Manual de Redação da Presidência da República. Exemplos criados para este resumo.",
@@ -164,6 +164,73 @@ RESUMOS = [
   peg=[("O plural entrega", "“Refiro-me a questões”, sem crase. “Refiro-me às questões”, com artigo, tem."), ("Distância", "Sem medida, sem crase: a distância. Com medida: à distância de 10 metros."), ("Tirar a crase muda", "“Pagou a prestação” e “pagou à prestação” dizem coisas diferentes.")],
   frase="Trocou pelo masculino e deu “ao”? <em>Crase.</em>"),
 ]
+
+# ---------- infográficos escritos em texto (pasta infograficos/)
+"""Formato, uma informação por linha e campos separados por " | ":
+= slug | tema | ícone | matéria | título | título em dourado | nome completo
+s subtítulo        a assunto; assunto        f fonte ("C" = conceitos da área, "P" = norma-padrão)
+! ícone | destaque                      c ícone | título | frase | item; item | rodapé   (linhas "c" seguidas formam uma fileira)
+t título | coluna | coluna              > título (passo a passo)      # título | quantos por linha      as linhas "- a | b" abaixo são o conteúdo
+d tipo | item | item (diagramas.py)     & junta os dois blocos seguintes lado a lado; ~ antes do bloco: só na página, fora da imagem
+p título | texto (três pegadinhas)      r frase final, com a parte em dourado depois de " // " """
+import glob, os
+import diagramas as DG
+FONTES = {"C": "Conceitos consagrados da área. Exemplos criados para este infográfico.", "P": "Norma-padrão da língua portuguesa. Exemplos criados para este infográfico."}
+_COR = {"vinho": ("#a3243f", "#8a5a0b", "#3d4a63"), "azul": ("#1d5fbf", "#8a5a0b", "#3d4a63"), "verde": ("#1c7a57", "#8a5a0b", "#3d4a63"), "roxo": ("#6b3fb0", "#8a5a0b", "#3d4a63"), "petroleo": ("#12798a", "#8a5a0b", "#3d4a63"), "terra": ("#b3541e", "#8a5a0b", "#3d4a63")}
+def _ler(arq):
+    saida, r, blocos = [], None, []
+    def fecha():
+        if not r: return
+        b, i, pronto, so_pag = blocos, 0, [], None
+        while i < len(b):
+            k, h, its = b[i]
+            if k == "c":
+                n = i
+                while n < len(b) and b[n][0] == "c": n += 1
+                fila = [x[1] for x in b[i:n]]; cs = []
+                for j, x in enumerate(fila):
+                    x = (x + [""] * 5)[:5]; assert x[0] in I, (arq, r["slug"], "ícone", x[0])
+                    li = [q.strip() for q in x[3].split(";") if q.strip()]
+                    cs.append(card(x[0], x[1], x[2], li if len(li) > 1 else x[3], x[4], "", "" if j % 4 == 0 else _COR[r["tema"]][j % 4 - 1]))
+                pronto.append(cards(*cs, n=2 if len(cs) == 4 and not any(len(x) > 4 and len(x[3]) < 60 for x in fila) else None)); i = n
+                if so_pag == len(pronto) - 1: pronto[-1] = f'<div class="so-pagina">{pronto[-1]}</div>'; so_pag = None
+                continue
+            if k == "~": so_pag = len(pronto); i += 1; continue
+            if k == "&": pronto.append("&")
+            elif k == "!": pronto.append(faixa(h[0], h[1]))
+            elif k == "t": pronto.append(tabela(h[0], h[1:], *its)); assert all(len(x) == len(h) - 1 for x in its), (r["slug"], h, [len(x) for x in its])
+            elif k == ">": pronto.append(fluxo(h[0], *[(x + [""])[:2] for x in its]))
+            elif k == "#": pronto.append(numeros(h[0], h[1], *[(x + [""])[:2] for x in its]))
+            elif k == "d": pronto.append(DG.TIPOS[h[0]](*h[1:]))
+            i += 1
+            if so_pag == len(pronto) - 1: pronto[-1] = f'<div class="so-pagina">{pronto[-1]}</div>'; so_pag = None
+        fim = []
+        while pronto:
+            x = pronto.pop(0)
+            if x == "&": y, z = pronto.pop(0), pronto.pop(0); x = duo(y, z)
+            fim.append(x)
+        r["b"] = fim; assert len(r["peg"]) == 3 and fim and r["assuntos"] and r["frase"], (arq, r["slug"])
+        saida.append(r)
+    for n, l in enumerate(open(arq, encoding="utf-8"), 1):
+        l = l.rstrip("\n")
+        if not l.strip(): continue
+        k, v = l[0], l[2:]; h = [x.strip() for x in re.split(r"\s\|(?=\s|$)", " " + v)]
+        try:
+            if k == "=":
+                fecha(); blocos = []; r = dict(slug=h[0], tema=h[1], ic=h[2], kicker=h[3], t=(h[4], h[5]), nome=h[6], sub="", assuntos=[], fonte="", peg=[], frase="", novo=True); assert h[1] in _COR and h[2] in I
+            elif k == "s": r["sub"] = v
+            elif k == "a": r["assuntos"] = [x.strip() for x in v.split(";")]
+            elif k == "f": r["fonte"] = FONTES.get(v, v)
+            elif k == "p": r["peg"].append((h[0], h[1]))
+            elif k == "r": a, _, b = v.partition(" // "); r["frase"] = f"{a} <em>{b}</em>"
+            elif k == "-": blocos[-1][2].append(h)
+            else: assert k in "!ct>#d&~", k; blocos.append((k, v.split(" | ") if k == "d" and h[0] == "codigo" else h, []))
+        except Exception as x: raise SystemExit(f"{arq}, linha {n}: {l}\n{x!r}")
+    fecha(); return saida
+for _q in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "infograficos", "*.txt"))): RESUMOS += _ler(_q)
+assert len({r["slug"] for r in RESUMOS}) == len(RESUMOS), "slug repetido"
+from temas import TODOS as _TODOS
+_err = [(r["slug"], a) for r in RESUMOS for a in r["assuntos"] if a not in _TODOS]; assert not _err, _err
 _T = [(re.compile(r["topicos"]), r) for r in RESUMOS if r.get("topicos")]
 POR = {}
 for _r in RESUMOS:
@@ -178,21 +245,21 @@ def poster(r, img=False):
     return f"""<article class="pst t-{r['tema']}{' img' if img else ''}">
       <header class="p-cab"><div><span class="p-k">{r['kicker']}</span><h2 class="tt">{r['t'][0]} <em>{r['t'][1]}</em></h2><p>{r['sub']}</p></div><div class="p-selo">{I[r['ic']]}</div></header>
       <div class="p-cor">{''.join(r['b'])}<section class="p-peg"><h3 class="tt">{I['alerta']}Pegadinhas de prova</h3><ol>{peg}</ol></section></div>
-      <div class="p-pe">{I['lampada']}<p class="tt">{r['frase']}</p><small><b>@raphaelbarretopro</b>raphaelbarreto.com.br</small></div><p class="p-fonte">Fonte: {r['fonte']} Conferido em {CONFERIDO}.</p>
+      <div class="p-pe">{I['lampada']}<p class="tt">{r['frase']}</p><small><b>@raphaelbarretopro</b>raphaelbarreto.com.br</small></div><p class="p-fonte">Fonte: {r['fonte']} {"Escrito" if r["fonte"] in FONTES.values() else "Conferido"} em {CONFERIDO}.</p>
     </article>"""
 def corpo_resumo(r, refs, onde):
     fontes = "".join(f'<a class="btn btn-ghost" href="{u}" target="_blank" rel="noopener">{e(n)} ↗</a>' for n, u, _ in refs if u)
     return f"""
   <main id="topo">
     <section class="hero hero-guide">
-      <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a><span>/</span><a href="/resumos/">Resumos</a><span>/</span><b>{e(r['nome'])}</b></nav>
-      <h1>Resumo: <span class="grad">{e(r['nome'])}</span></h1>
+      <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a><span>/</span><a href="/resumos/">Infográficos</a><span>/</span><b>{e(r['nome'])}</b></nav>
+      <h1>Infográfico: <span class="grad">{e(r['nome'])}</span></h1>
     </section>
     <div class="rs-w">
-      <div class="rs-barra"><a class="btn btn-primary" id="rsVolta" href="/concursos/" hidden>← Voltar ao painel</a><a class="btn btn-ghost" id="rsQ" hidden href="/questoes/?temas={'%7C'.join(_u(a) for a in r['assuntos'])}">Resolver questões</a><a class="btn btn-ghost" href="/assets/resumos/{r['slug']}.jpg" download="resumo-{r['slug']}.jpg">Baixar imagem</a></div>
+      <div class="rs-barra"><a class="btn btn-primary" id="rsVolta" href="/concursos/" hidden>← Voltar ao painel</a><a class="btn btn-ghost" id="rsQ" hidden href="/questoes/?temas={'%7C'.join(_u(a) for a in r['assuntos'])}">Resolver questões</a><a class="btn btn-ghost" href="/assets/resumos/{r['slug']}.jpg" download="infografico-{r['slug']}.jpg">Baixar imagem</a></div>
       {poster(r)}
       <div class="rs-barra" style="margin:18px 0 0">{fontes}</div>
-      <p class="rs-nota">O resumo ajuda a revisar, mas não substitui a fonte. Achou um erro? <a href="https://www.instagram.com/raphaelbarretopro/" target="_blank" rel="noopener">Fale comigo no Instagram</a>.</p>
+      <p class="rs-nota">O infográfico ajuda a revisar, mas não substitui a fonte. Achou um erro? <a href="https://www.instagram.com/raphaelbarretopro/" target="_blank" rel="noopener">Fale comigo no Instagram</a>.</p>
     </div>
     <script>(()=>{{const q=new URLSearchParams(location.search),p=q.get("painel")||"",t=q.get("topico")||"";if(/^[a-z0-9-]+\\/[a-z0-9-]+$/.test(p)){{const ok=/^[0-9a-f]{{8}}\\d*$/.test(t),v=document.getElementById("rsVolta"),r=document.getElementById("rsQ");v.href="/concursos/"+p+"/"+(ok?"?t="+t:"");v.hidden=false;r.href+="&painel="+p+(ok?"&topico="+t:"")+(/^[A-Za-zÀ-ú ]+$/.test(q.get("banca")||"")?"&banca="+encodeURIComponent(q.get("banca")):"")}}
       // O botão de questões só aparece se já houver questão do assunto (e da banca, para quem veio do painel)
@@ -202,10 +269,13 @@ def _u(s):
     from urllib.parse import quote
     return quote(s)
 def corpo_lista():
-    c = "".join(f'<a class="olink" href="/resumos/{r["slug"]}/"><b>{e(r["nome"])}</b><span>{e(r["kicker"])} →</span></a>' for r in RESUMOS)
+    grupos = {}
+    for r in sorted(RESUMOS, key=lambda r: limpo(r["nome"])): grupos.setdefault(r["kicker"], []).append(r)
+    c = "".join(f'<section class="ed-sec"><h2>{e(g)} <small>({len(l)})</small></h2><div class="ed-links">' + "".join(f'<a class="olink" href="/resumos/{r["slug"]}/"><b>{e(r["nome"])}</b><span>Ver →</span></a>' for r in l) + "</div></section>" for g, l in sorted(grupos.items(), key=lambda x: limpo(x[0])))
     return f"""
   <main id="topo">
-    <section class="hero hero-guide"><nav class="crumbs" aria-label="Você está em"><a href="/">Início</a><span>/</span><b>Resumos</b></nav>
-      <h1>Resumos <span class="grad">visuais</span></h1><p class="lead">Um infográfico por assunto, com a fonte oficial e as pegadinhas de prova. Leia aqui ou baixe a imagem.</p></section>
-    <div class="ed-w"><section class="ed-sec"><h2>{len(RESUMOS)} assuntos prontos</h2><div class="ed-links">{c}</div><p class="ed-nota">Novos resumos aparecem sozinhos nos tópicos dos <a href="/concursos/">editais analisados</a>.</p></section></div>
+    <section class="hero hero-guide"><nav class="crumbs" aria-label="Você está em"><a href="/">Início</a><span>/</span><b>Infográficos</b></nav>
+      <h1>Infográficos <span class="grad">para concursos</span></h1><p class="lead">São {len(RESUMOS)} assuntos, cada um com exemplos e pegadinhas de prova. Leia aqui ou baixe a imagem. Eles também estão em cada tópico dos editais analisados.</p>
+      <div class="cta-row"><a class="btn btn-primary" href="/concursos/">Ver os editais</a></div></section>
+    <div class="ed-w">{c}</div>
   </main>"""

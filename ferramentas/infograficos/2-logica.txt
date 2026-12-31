@@ -1,0 +1,304 @@
+= proposicoes-e-conectivos | petroleo | lampada | Raciocínio lógico | Proposições | e conectivos | Proposições compostas
+s Proposição é frase que pode ser verdadeira ou falsa. Conectivo une duas
+a Proposições compostas
+f C
+t Quando a composta é verdadeira | Conectivo | Símbolo | Regra | Exemplo
+- E (conjunção) | p ∧ q | Só se as <b>duas</b> forem V | Estudo e trabalho
+- Ou (disjunção) | p ∨ q | Basta <b>uma</b> V | Estudo ou trabalho
+- Ou... ou (exclusiva) | p ⊻ q | Só se forem <b>diferentes</b> | Ou estudo, ou durmo
+- Se... então (condicional) | p → q | Só é F em <b>V → F</b> | Se estudo, passo
+- Se e somente se | p ↔ q | Só se forem <b>iguais</b> | Passo se e só se estudo
+t Tabela-verdade | p, q | p ∧ q | p ∨ q | p → q | p ↔ q
+- V, V | V | V | V | V
+- V, F | F | V | <b>F</b> | F
+- F, V | F | V | V | F
+- F, F | F | F | V | V
+c check | Tautologia | Sempre V | p ∨ ¬p
+c nao | Contradição | Sempre F | p ∧ ¬p
+c volta | Contingência | Depende | p → q
+! lampada | <b>Não são proposições:</b> perguntas, ordens, exclamações e frases abertas, como “x + 2 = 5”.
+p Vera Fischer | Condicional só é falsa em V → F: “Vera Fischer é falsa”.
+p Falso implica tudo | Se a primeira é falsa, a condicional é verdadeira.
+p Número de linhas | A tabela tem 2 elevado ao número de proposições: 3 proposições, 8 linhas.
+r V com F // na condicional dá F.
+
+= equivalencia-e-negacao | petroleo | volta | Raciocínio lógico | Equivalência | e negação | Equivalências lógicas e negação de proposições
+s Equivaler é dizer o mesmo de outro jeito. Negar é dizer o contrário lógico
+a Equivalências lógicas; Negação de proposições
+f C
+d formula | p → q   ≡   ¬q → ¬p   ≡   ¬p ∨ q | Se estudo, passo ≡ Se não passo, não estudo ≡ Não estudo ou passo
+t Como negar | Frase | Negação | Regra
+- p <b>e</b> q | não p <b>ou</b> não q | De Morgan: troca o conectivo
+- p <b>ou</b> q | não p <b>e</b> não q | De Morgan: troca o conectivo
+- <b>Se</b> p, <b>então</b> q | p <b>e</b> não q | Mantém a primeira, nega a segunda
+- p se e só se q | ou p, ou q | Vira “ou exclusivo”
+- <b>Todo</b> A é B | <b>Algum</b> A não é B | Basta um contraexemplo
+- <b>Nenhum</b> A é B | <b>Algum</b> A é B | Basta um caso
+- <b>Algum</b> A é B | <b>Nenhum</b> A é B | Zera
+c check | Contrapositiva | Inverte e nega | Se chove, molha.; Se não molha, não chove. | <b>Equivale</b>
+c nao | Recíproca | Só inverte | Se chove, molha.; Se molha, chove. | <b>Não equivale</b>
+c nao | Inversa | Só nega | Se chove, molha.; Se não chove, não molha. | <b>Não equivale</b>
+p Negar “todo” | Não é “nenhum”. É “algum não”.
+p Negar “se... então” | Não tem “se” na resposta. Vira “e”.
+p Maior e menor | A negação de “maior que 5” é “menor <b>ou igual</b> a 5”.
+r Negou o “se”? // Mantém e nega.
+
+= argumentacao-logica | petroleo | balanca | Raciocínio lógico | Lógica de | argumentação | Lógica de argumentação
+s Argumento válido é aquele em que a conclusão é obrigatória se as premissas forem verdadeiras
+a Argumentação
+f C
+& 
+d camadas | Premissa 1:Se estudo, passo | Premissa 2:Estudo | Conclusão:Logo, passo
+c lampada | Válido não é verdadeiro | Forma x conteúdo | <b>Validade</b> olha a estrutura.; <b>Verdade</b> olha o conteúdo.; Um argumento pode ser válido com frase falsa.
+t Formas para reconhecer | Forma | Estrutura | Vale?
+- Modus ponens | p → q; p; logo q | Válido
+- Modus tollens | p → q; ¬q; logo ¬p | Válido
+- Silogismo hipotético | p → q; q → r; logo p → r | Válido
+- Silogismo disjuntivo | p ∨ q; ¬p; logo q | Válido
+- Afirmar o depois | p → q; q; logo p | <b>Inválido</b>
+- Negar o antes | p → q; ¬p; logo ¬q | <b>Inválido</b>
+c alvo | Todo A é B | A dentro de B | Desenhe um círculo dentro do outro.
+c aperto | Algum A é B | Cruzam | Os círculos se tocam em parte.
+c nao | Nenhum A é B | Separados | Os círculos não se encostam.
+p Suponha tudo V | Para testar, trate as premissas como verdadeiras e veja se a conclusão é obrigatória.
+p Comece pelo certo | Procure a frase simples ou com “e”: ela dá valores garantidos.
+p Algum não garante todo | De “algum” não sai conclusão sobre todos.
+r A conclusão pode falhar? // Então não é válido.
+
+= conjuntos | petroleo | aperto | Raciocínio lógico | Conjuntos | e diagramas | Conjuntos e diagramas
+s Quem gosta de A, de B, dos dois ou de nenhum
+a Conjuntos
+f C
+& 
+d venn | só A | A e B | só B
+c lampada | Regra de ouro | Comece pelo meio | Preencha primeiro quem está nos dois.; Depois, subtraia para achar “só A” e “só B”.; Por último, some e compare com o total.
+d formula | n(A ∪ B) = n(A) + n(B) − n(A ∩ B) | subtraia o meio, porque ele foi contado duas vezes
+t As operações | Operação | Símbolo | Lê-se | Com A = {1,2,3} e B = {3,4}
+- União | A ∪ B | A <b>ou</b> B | {1,2,3,4}
+- Interseção | A ∩ B | A <b>e</b> B | {3}
+- Diferença | A − B | Está em A e não em B | {1,2}
+- Complementar | Aᶜ | O que falta para o total | Fora de A
+> Exemplo: 100 pessoas, 60 usam Windows, 50 usam Linux e 20 usam os dois
+- Os dois | 20
+- Só Windows | 60 − 20 = 40
+- Só Linux | 50 − 20 = 30
+- Nenhum | 100 − 90 = 10
+p “Usam Windows” | Inclui quem usa os dois. “Usam <b>só</b> Windows”, não.
+p Subconjuntos | Um conjunto com n elementos tem 2 elevado a n subconjuntos.
+p Três conjuntos | Some os três, tire os pares e devolva o meio.
+r Comece // pelo meio.
+
+= porcentagem-e-juros-simples | petroleo | dinheiro | Raciocínio lógico | Porcentagem | e juros | Porcentagem e juros
+s Troque a porcentagem por multiplicação e a conta fica curta
+a Porcentagem e juros
+f C
+t O fator que resolve | Situação | Multiplique por | Exemplo com R$ 200
+- Aumento de 15% | 1,15 | R$ 230
+- Desconto de 15% | 0,85 | R$ 170
+- Aumento de 10% e depois 10% | 1,10 × 1,10 = 1,21 | R$ 242
+- Aumento de 20% e desconto de 20% | 1,20 × 0,80 = 0,96 | R$ 192, perdeu 4%
+c lampada | Quanto é? | 30% de 200 | 0,30 × 200 = 60
+c grafico | Que parte é? | 60 de 200 | 60 ÷ 200 = 0,30 = 30%
+c volta | Quanto era? | 60 é 30% de... | 60 ÷ 0,30 = 200
+d formula | J = C × i × t | juros = capital × taxa × tempo, nos juros simples
+> Exemplo: R$ 1.000 a 2% ao mês, por 6 meses
+- Juros | 1.000 × 0,02 × 6 = 120
+- Montante | 1.000 + 120 = 1.120
+- Nos compostos | 1.000 × 1,02⁶ ≈ 1.126
+! relogio | <b>Taxa e tempo na mesma unidade.</b> Se a taxa é ao mês, o tempo é em meses.
+p Porcentagens não se somam | Dois aumentos de 10% dão 21%, não 20%.
+p Ponto percentual | De 10% para 12% são 2 pontos percentuais e 20% de aumento.
+p Volta ao preço | Subiu 25%? Para voltar, o desconto é de 20%.
+r Aumentou, soma ao 1. // Descontou, tira do 1.
+
+= proporcao-e-unidades | petroleo | balanca | Raciocínio lógico | Proporção | e unidades | Proporcionalidade e unidades de medida
+s Regra de três sem erro e as conversões que mais caem
+a Proporcionalidade; Unidades de medida
+f C
+c grafico | Direta | Sobe um, sobe o outro | Mais horas, mais páginas. | Divida: a/b fica igual
+c volta | Inversa | Sobe um, desce o outro | Mais pessoas, menos dias. | Multiplique: a × b fica igual
+> Regra de três composta
+- 1. Monte | Uma coluna por grandeza
+- 2. Compare | Cada coluna com a do x
+- 3. Inverta | As inversas viram de cabeça para baixo
+- 4. Calcule | Multiplique e isole o x
+d formula | 6 técnicos fazem em 10 dias. E 4 técnicos? | menos gente, mais dias: 6 × 10 = 4 × x, então x = 15 dias
+t Conversões | Grandeza | Passo | Lembre
+- Comprimento | × 10 a cada unidade | 1 m = 100 cm
+- Área | × 100 a cada unidade | 1 m² = 10.000 cm²
+- Volume | × 1.000 a cada unidade | 1 m³ = 1.000 litros
+- Capacidade | 1 litro = 1 dm³ | 1 ml = 1 cm³
+- Massa | × 10 a cada unidade | 1 tonelada = 1.000 kg
+- Tempo | × 60 | 1,5 h = 1 h 30 min
+p 1,5 hora | É 1 h 30 min, e não 1 h 50 min.
+p Área não anda de 10 | Metro quadrado para centímetro quadrado multiplica por 10.000.
+p Divisão proporcional | Some as partes, ache quanto vale uma e multiplique.
+r Direta divide, // inversa multiplica.
+
+= problemas-e-sequencias-logicas | petroleo | alvo | Raciocínio lógico | Problemas | e sequências | Problemas e sequências lógicas
+s Organizar a informação vale mais do que fazer conta
+a Problemas lógicos; Sequências lógicas
+f C
+> Problema de associação: quem faz o quê
+- 1. Tabela | Pessoas nas linhas, opções nas colunas
+- 2. Certezas | Marque SIM no que é direto
+- 3. Elimine | Um SIM vira NÃO no resto da linha e da coluna
+- 4. Releia | Pistas negativas fecham o quadro
+t Exemplo: Ana, Bia e Caio usam Java, Python e C | | Java | Python | C
+- Ana (não usa Java nem C) | Não | <b>Sim</b> | Não
+- Bia (não usa Java) | Não | Não | <b>Sim</b>
+- Caio | <b>Sim</b> | Não | Não
+t Verdade e mentira | Situação | O que fazer
+- Só um mente | Suponha que é cada um, e veja qual não dá contradição
+- Duas frases opostas | Uma é V e a outra é F, com certeza
+- “Eu minto” | Ninguém pode dizer: gera contradição
+t Sequências | Tipo | Exemplo | Próximo
+- Soma fixa | 3, 7, 11, 15 | 19
+- Multiplicação | 2, 6, 18, 54 | 162
+- Diferença crescente | 1, 2, 4, 7, 11 | 16
+- Fibonacci | 1, 1, 2, 3, 5, 8 | 13
+- Ciclo | segunda, terça... | Divida e use o resto
+p Ciclo se resolve com resto | Daqui a 100 dias: 100 ÷ 7 dá resto 2. Ande 2 dias.
+p Pior caso | “Para garantir” pede o pior cenário. Some 1 no fim.
+p Não suponha | Se a pista não disse, não marque.
+r Um SIM na tabela // vale vários NÃO.
+
+= graficos-e-estatistica-basica | petroleo | grafico | Raciocínio lógico | Gráficos e | estatística básica | Gráficos, tabelas e estatística básica
+s Média, mediana, moda e desvio padrão com um exemplo só
+a Gráficos e tabelas; Estatística básica
+f C
+d formula | Notas: 2, 4, 4, 5, 10 | cinco notas, já em ordem
+c balanca | Média | 5 | (2+4+4+5+10) ÷ 5 = 25 ÷ 5 | Sofre com valor extremo
+c alvo | Mediana | 4 | O valor do <b>meio</b>, com os dados em ordem. | Resiste ao extremo
+c check | Moda | 4 | O que <b>mais aparece</b>. | Pode ter mais de uma ou nenhuma
+! grafico | <b>Desvio padrão</b> mede o quanto os dados se afastam da média. Perto de zero, dados parecidos. Aqui, a variância é 36 ÷ 5 = 7,2, e o desvio, cerca de 2,7.
+t Que gráfico é esse? | Gráfico | Mostra bem | Cuidado
+- Colunas | Comparação entre grupos | O eixo começa no zero?
+- Linhas | Evolução no tempo | A escala exagera a subida?
+- Setores (pizza) | Partes de um todo | Some 100%?
+- Histograma | Distribuição de valores | Barras coladas, por faixa
+> Como ler sem errar
+- 1. Título | O que está sendo medido
+- 2. Unidade | Mil? Milhão? Porcentagem?
+- 3. Escala | Onde o eixo começa
+- 4. Conta | Só depois, calcule
+p Quantidade par | A mediana é a média dos dois do meio.
+p Somar a todos | Somar 3 a cada nota aumenta a média em 3 e não muda o desvio.
+p Multiplicar todos | Dobrar os dados dobra a média e o desvio padrão.
+r Extremo puxa a média, // não a mediana.
+
+= contagem-e-probabilidade | petroleo | alvo | Raciocínio lógico | Contagem e | probabilidade | Contagem e probabilidade
+s Uma pergunta decide tudo: a ordem importa?
+a Análise combinatória; Probabilidade básica
+f C
+d arvore | A ordem importa? | Sim, usa todos:Permutação | Sim, usa alguns:Arranjo | Não:Combinação
+t Fórmulas com exemplo | Tipo | Fórmula | Exemplo | Resultado
+- Princípio multiplicativo | multiplique as opções | 3 camisas e 2 calças | 6
+- Permutação | n! | 4 pessoas na fila | 24
+- Arranjo | n! / (n−p)! | 1º e 2º lugar entre 5 | 20
+- Combinação | n! / (p!(n−p)!) | Dupla entre 5 pessoas | 10
+- Permutação com repetição | n! / a! | Anagramas de ANA | 3
+d formula | P = casos favoráveis ÷ casos possíveis | sempre entre 0 e 1
+c aperto | E | Multiplica | Duas moedas, duas caras: ½ × ½ = ¼.
+c check | Ou | Soma | Dado: sair 1 ou 2 é 1/6 + 1/6 = 1/3. | Se podem ocorrer juntos, tire o meio
+c nao | Pelo menos um | 1 menos nenhum | Uma cara em 3 lançamentos: 1 − 1/8 = 7/8.
+p Comissão ou cargos | Comissão é combinação. Presidente e vice é arranjo.
+p Sem reposição | O total diminui na segunda retirada.
+p Zero não começa número | Número de 3 algarismos não começa com 0.
+r Trocou a ordem e mudou? // Arranjo.
+
+= geometria-e-matrizes | petroleo | grafico | Raciocínio lógico | Geometria | e matrizes | Geometria básica e matrizes
+s As fórmulas que cabem em uma folha
+a Geometria básica; Matrizes e aritmética
+f C
+t Áreas e volumes | Figura | Fórmula | Exemplo
+- Retângulo | base × altura | 5 × 3 = 15
+- Triângulo | base × altura ÷ 2 | 6 × 4 ÷ 2 = 12
+- Trapézio | (B + b) × h ÷ 2 | (8+4) × 3 ÷ 2 = 18
+- Círculo | π × r² | r = 2: 4π
+- Circunferência | 2 × π × r | r = 2: 4π
+- Paralelepípedo | a × b × c | 2 × 3 × 4 = 24
+- Cilindro | π × r² × h | r = 1, h = 5: 5π
+d formula | a² = b² + c² | Pitágoras, só no triângulo retângulo. Conhecidos: 3-4-5, 5-12-13, 6-8-10
+c grafico | Plano cartesiano | Distância | Entre (1,2) e (4,6): diferenças 3 e 4, distância 5.
+c alvo | Ponto médio | Média de cada eixo | Entre (0,0) e (4,6): (2,3).
+c banco | Matriz | Linha x coluna | Só multiplica se as colunas da 1ª = linhas da 2ª.
+t Aritmética | Conceito | Use quando | Exemplo
+- MMC | Eventos que voltam a coincidir | 12 e 18: 36
+- MDC | Dividir em partes iguais, as maiores | 12 e 18: 6
+- Determinante 2×2 | ad − bc | (3,1;2,4): 12 − 2 = 10
+p Dobrou o lado | A área fica 4 vezes maior. O volume, 8 vezes.
+p Diâmetro ou raio | O raio é a metade do diâmetro. Confira qual foi dado.
+p Ordem da matriz | A × B em geral é diferente de B × A.
+r Dobrou o lado, // quadruplicou a área.
+
+= juros-descontos-e-inflacao | petroleo | dinheiro | Matemática financeira | Juros, descontos | e inflação | Juros, descontos e inflação
+s Como o dinheiro muda de valor com o tempo
+a Juros e taxas; Descontos; Inflação e indexação
+f C
+c grafico | Juros simples | Cresce em linha reta | M = C × (1 + i × t) | Juros sempre sobre o <b>inicial</b>
+c volta | Juros compostos | Cresce em curva | M = C × (1 + i)ᵗ | Juros sobre <b>juros</b>
+t Os nomes das taxas | Taxa | O que é | Exemplo
+- Nominal | Período diferente da capitalização | 12% ao ano, com capitalização mensal
+- Efetiva | A que vale de verdade | 1% ao mês
+- Proporcional | Divide ou multiplica (simples) | 1% ao mês = 12% ao ano
+- Equivalente | Mesmo resultado (composto) | 1% ao mês ≈ 12,68% ao ano
+- Real | Tira a inflação | (1 + nominal) ÷ (1 + inflação) − 1
+t Descontos | Tipo | Incide sobre | Simples
+- Comercial (por fora) | Valor <b>nominal</b> | D = N × i × t
+- Racional (por dentro) | Valor <b>atual</b> | D = N − N ÷ (1 + i × t)
+! grafico | <b>Taxa real:</b> aplicação rendeu 10% e a inflação foi 4%. Ganho real = 1,10 ÷ 1,04 − 1 ≈ 5,8%, e não 6%.
+c dinheiro | Inflação | Preço sobe | O dinheiro compra menos: cai o poder de compra.
+c volta | Indexação | Corrige pelo índice | Contrato atualizado pelo IPCA, por exemplo.
+p Por fora é maior | O desconto comercial simples é maior que o racional.
+p 1 período | Com t = 1, simples e composto dão igual.
+p Real não é subtração | Divida os fatores. Subtrair só aproxima.
+r Nominal engana, // efetiva cobra.
+
+= series-e-amortizacao | petroleo | grafico | Matemática financeira | Séries e | amortização | Séries de pagamentos, SAC e Price
+s Em que parte da parcela você paga a dívida e em que parte paga juros
+a Séries de pagamentos; Amortização SAC e Price
+f C
+d sacprice
+d formula | parcela = amortização + juros | os juros incidem sempre sobre o saldo devedor
+t SAC x Price | | SAC | Price
+- Amortização | Constante | Crescente
+- Parcela | Decrescente | Constante
+- Juros | Decrescentes | Decrescentes
+- Primeira parcela | Maior | Menor
+- Total de juros | Menor | Maior
+c relogio | Postecipada | Paga no fim | Primeira parcela depois de um período. | Sem entrada
+c check | Antecipada | Paga no começo | Primeira parcela no ato. | Com entrada
+> SAC na mão: dívida de R$ 1.000, 5 parcelas, 10% ao mês
+- Amortização | 1.000 ÷ 5 = 200, sempre
+- 1ª parcela | 200 + 100 = 300
+- 2ª parcela | 200 + 80 = 280
+- 3ª parcela | 200 + 60 = 260
+p SAC cai por igual | A parcela diminui sempre o mesmo valor: amortização × taxa.
+p Price paga juros antes | No começo, quase tudo é juro. No fim, quase tudo é dívida.
+p SAM | É a média entre as parcelas do SAC e da Price.
+r SAC: amortiza igual. // Price: paga igual.
+
+= vpl-tir-e-payback | petroleo | alvo | Matemática financeira | VPL, TIR | e payback | VPL, TIR e payback
+s Três formas de decidir se o projeto vale a pena
+a VPL, TIR e payback
+f C
+c dinheiro | VPL | Quanto sobra | Traz tudo para hoje e desconta o investimento. | Aceite se for <b>maior que 0</b>
+c grafico | TIR | Quanto rende | A taxa que deixa o VPL igual a zero. | Aceite se for <b>maior que a TMA</b>
+c relogio | Payback | Quando volta | Tempo para recuperar o investimento. | Menor é melhor
+d formula | VPL = − investimento + Σ fluxo ÷ (1 + i)ᵗ | i é a TMA, a taxa mínima que o investidor aceita
+> Exemplo: investe R$ 1.000, recebe 600 no ano 1 e 600 no ano 2, TMA de 10%
+- Ano 1 hoje | 600 ÷ 1,10 = 545
+- Ano 2 hoje | 600 ÷ 1,21 = 496
+- VPL | 1.041 − 1.000 = 41
+- Decisão | Aceita: é maior que 0
+t Comparando | Critério | Ponto forte | Ponto fraco
+- VPL | Mostra o ganho em dinheiro | Depende da taxa escolhida
+- TIR | Fácil de comparar com a TMA | Pode ter mais de uma, se o sinal do fluxo muda várias vezes
+- Payback simples | Rápido de calcular | Ignora o valor do dinheiro no tempo
+- Payback descontado | Considera o tempo | Ignora o que vem depois do retorno
+! alerta | <b>TMA</b> é a taxa mínima de atratividade: quanto o dinheiro renderia em outra opção de mesmo risco.
+p Taxa sobe, VPL cai | Em um projeto comum, aumentar a taxa reduz o VPL.
+p VPL e TIR discordam | Entre projetos que se excluem, prefira o VPL.
+p Payback não mede lucro | Só diz quando o dinheiro volta.
+r VPL positivo, // projeto aceito.

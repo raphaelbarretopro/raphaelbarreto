@@ -1100,14 +1100,14 @@ def paginas_resumos():
     import resumos as Z, referencias
     ler = lambda n: open(os.path.join(SITE, "assets", n), encoding="utf-8").read()
     def pagina(caminho, titulo, desc, corpo, trilha, imagem, css, extra=()):
-        bc = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": DOMINIO + u} for i, (n, u) in enumerate([("Início", "/"), ("Resumos", "/resumos/")] + trilha)]}
+        bc = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": DOMINIO + u} for i, (n, u) in enumerate([("Início", "/"), ("Infográficos", "/resumos/")] + trilha)]}
         ld = {"@type": "WebPage", "@id": f"{DOMINIO}{caminho}#pagina", "url": DOMINIO + caminho, "name": titulo, "description": desc, "inLanguage": "pt-BR", "isPartOf": {"@id": f"{DOMINIO}/#site"}}
         h = _moldura_concurso(head(titulo, desc, caminho, "<style>" + css + "</style>\n  " + ld_script(PESSOA, SITE_LD, ld, bc), imagem=imagem))
         grava(caminho.strip("/") + "/index.html", h + corpo + _rodape_concurso(list(extra))); return caminho
-    urls = [pagina("/resumos/", "Resumos em infográfico para concursos de TI", "Infográficos grátis para concursos: LGPD, improbidade, Lei 8.112, riscos, backup, SQL, crase e mais, com fonte oficial e pegadinhas.", Z.corpo_lista(), [], "/assets/og/concursos.jpg", ler("edital.css"))]
+    urls = [pagina("/resumos/", "Infográficos para concursos de TI e informática", "Mais de 130 infográficos grátis para concursos: português, lógica, direito, segurança, dados, IA e orçamento, com pegadinhas de prova.", Z.corpo_lista(), [], "/assets/og/concursos.jpg", ler("edital.css"))]
     for r in Z.RESUMOS:
         u = f"/resumos/{r['slug']}/"
-        urls.append(pagina(u, f"{r['nome']}: resumo para concurso", f"{r['sub']}. Resumo em infográfico, com pegadinhas de prova e fonte oficial. Grátis.", Z.corpo_resumo(r, referencias.refs_do_topico("", r["assuntos"], 6), []), [(r["nome"], u)], f"/assets/resumos/{r['slug']}.jpg", ler("resumo.css"), ["conta.js"]))
+        urls.append(pagina(u, f"{r['nome']}: infográfico para concurso", f"{r['sub']}. Infográfico com pegadinhas de prova. Grátis.", Z.corpo_resumo(r, referencias.refs_do_topico("", r["assuntos"], 6), []), [(r["nome"], u)], f"/assets/resumos/{r['slug']}.jpg", ler("resumo.css"), ["conta.js"]))
     return urls
 
 def pagina_conta():

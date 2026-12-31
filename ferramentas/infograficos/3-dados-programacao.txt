@@ -1,0 +1,314 @@
+= dados-metadados-e-ciclo-de-vida | verde | banco | Fundamentos de dados | Dados, metadados | e ciclo de vida | Dados, metadados e ciclo de vida
+s Do dado bruto à decisão, e quem conta a história do dado
+a Dados estruturados; Ciclo de vida dos dados; Metadados e linhagem
+f C
+& 
+d piramide | Inteligência | Conhecimento | Informação | Dado
+t A mesma cena, em quatro degraus | Degrau | Exemplo
+- Dado | 38,5
+- Informação | Temperatura do servidor: 38,5 °C
+- Conhecimento | Acima de 35 °C, ele costuma falhar
+- Inteligência | Agir antes: trocar a refrigeração
+c banco | Estruturado | Tabela | Linhas e colunas fixas. | Banco relacional, planilha
+c doc | Semiestruturado | Etiquetas | Tem marcação, mas é flexível. | JSON, XML
+c olho | Não estruturado | Sem modelo | Conteúdo livre. | Foto, vídeo, texto, áudio
+d linha | Criar:ou adquirir | Armazenar:guardar | Usar:analisar | Compartilhar:com controle | Reter:pelo prazo | Descartar:com segurança
+t Metadados: dados sobre dados | Tipo | Diz | Exemplo
+- De negócio | O que significa | “Cliente ativo: comprou em 12 meses”
+- Técnico | Como está guardado | Tipo da coluna, tabela, tamanho
+- Operacional | O que aconteceu | Hora da carga, erros, volume
+p Catálogo, glossário, dicionário | Catálogo acha o dado. Glossário define o termo. Dicionário descreve as colunas.
+p Linhagem | Mostra de onde o dado veio e por onde passou.
+p Dado mestre | É o cadastro central: cliente, produto. Transacional é o evento: a venda.
+r Metadado é o rótulo // da caixa.
+
+= data-warehouse-data-lake-e-lakehouse | verde | banco | Fundamentos de dados | Data warehouse, | lake e lakehouse | Data warehouse, data lake e lakehouse
+s Onde guardar dados para analisar, sem misturar os nomes
+a Data warehouse e data lake
+f C
+c predio | Data warehouse | Tudo arrumado | Dados tratados, com modelo definido.; Bom para relatórios. | Esquema na <b>escrita</b>
+c nuvem | Data lake | Tudo guardado | Dados brutos, de qualquer tipo.; Bom para ciência de dados. | Esquema na <b>leitura</b>
+c aperto | Lakehouse | Os dois juntos | Custo do lake com tabelas confiáveis (ACID). | Uma cópia, vários usos
+c empresa | Data mart | Um pedaço | Recorte do warehouse para um setor. | Ex.: só vendas
+t OLTP x OLAP | | OLTP | OLAP
+- Para que serve | Rodar a operação | Analisar
+- Exemplo | Registrar um Pix | Pix por mês e região
+- Consultas | Curtas e muitas | Longas e poucas
+- Modelo | Normalizado | Dimensional
+> As camadas do lakehouse
+- Bronze | Dado bruto, como chegou
+- Prata | Limpo e padronizado
+- Ouro | Pronto para o negócio
+! pessoas | <b>Data mesh</b> não é produto nem ferramenta. É um jeito de organizar: cada área cuida dos seus dados como um produto, com regras comuns.
+p Lake sem governança | Vira “pântano de dados”: tem tudo e ninguém acha nada.
+p Warehouse não é backup | Ele guarda histórico para análise, não cópia de segurança.
+p Mart não é lake | Data mart é pequeno, tratado e de um assunto só.
+r Warehouse arruma antes. // Lake arruma depois.
+
+= modelagem-de-dados-e-chaves | verde | banco | Banco de dados | Modelagem | e chaves | Modelagem de dados, chaves e normalização
+s Do desenho no papel à tabela que não se contradiz
+a Modelagem de dados; Chave primária e estrangeira; Fundamentos de banco de dados
+f C
+> Os três níveis do modelo
+- Conceitual | O que existe: entidades e relações
+- Lógico | Tabelas, colunas e chaves
+- Físico | Tipos, índices e armazenamento
+t Os nomes em cada nível | No desenho | Na tabela | Exemplo
+- Entidade | Tabela | Aluno
+- Atributo | Coluna, campo | Nome, CPF
+- Ocorrência | Linha, registro, tupla | Ana, 123
+c chave | Chave primária | Identifica a linha | Única e nunca nula. | PK
+c aperto | Chave estrangeira | Aponta para outra tabela | O valor precisa existir lá. | FK: garante a integridade referencial
+t Cardinalidade | Relação | Exemplo | Onde fica a chave estrangeira
+- 1 para 1 | Servidor e crachá | Em uma das duas
+- 1 para N | Setor e servidores | No lado N
+- N para N | Alunos e cursos | Em uma tabela nova, no meio
+# Normalização: menos repetição, menos erro | 3
+- 1FN | Um valor por célula. Nada de lista
+- 2FN | Tudo depende da chave inteira
+- 3FN | Nada depende de coluna que não é chave
+! banco | <b>SGBD</b> é o programa que cuida do banco: guarda, controla acesso, concorrência e recuperação. Ex.: PostgreSQL, Oracle, SQL Server.
+p Banco não é SGBD | O banco são os dados. O SGBD é o software.
+p Estrangeira pode ser nula | E pode repetir. A primária, não.
+p 2FN só preocupa | quando a chave é composta por mais de uma coluna.
+r Primária identifica. // Estrangeira conecta.
+
+= modelagem-dimensional | verde | grafico | Banco de dados | Modelagem | dimensional | Modelagem dimensional
+s Fatos no centro, dimensões em volta: o desenho feito para analisar
+a Modelagem dimensional
+f Conceitos de modelagem dimensional, com apoio da documentação da Microsoft sobre esquema em estrela.
+d hub | FATO/Vendas | Tempo:dia, mês, ano | Produto:nome, categoria | Loja:cidade, estado | Cliente:idade, perfil
+c grafico | Fato | O que se mede | Números do evento: valor, quantidade.; Muitas linhas. | Pergunta: <b>quanto?</b>
+c livro | Dimensão | O que explica | Textos que dão contexto.; Poucas linhas. | Pergunta: <b>quem, onde, quando?</b>
+t Estrela x floco de neve | | Estrela | Floco de neve
+- Dimensões | Uma tabela cada | Quebradas em subtabelas
+- Consulta | Menos junções, mais simples | Mais junções
+- Repetição | Maior | Menor
+t Dimensão que muda com o tempo (SCD) | Tipo | O que faz | Guarda histórico?
+- Tipo 1 | Escreve por cima | Não
+- Tipo 2 | Cria uma nova linha, com datas | Sim, completo
+- Tipo 3 | Cria uma coluna “anterior” | Só o último
+! alvo | <b>Grão</b> é o nível de detalhe da linha do fato: uma venda? um item? um dia? Defina antes de tudo.
+p Média não se soma | Valor de venda é aditivo. Percentual e saldo exigem cuidado.
+p Estrela é a mais usada | O floco economiza espaço, mas complica a consulta.
+p Chave substituta | Número criado pelo warehouse. Permite o histórico do tipo 2.
+r Fato conta. // Dimensão explica.
+
+= nosql | verde | nuvem | Banco de dados | NoSQL | sem mistério | Bancos NoSQL
+s Quatro famílias, cada uma boa em uma coisa
+a NoSQL
+f C
+c chave | Chave-valor | Um cofre com etiqueta | Busca muito rápida por chave. | Redis. Cache, sessão
+c doc | Documento | Uma ficha flexível | Guarda JSON, cada um com seus campos. | MongoDB. Catálogo
+c grafico | Colunar | Família de colunas | Escrita em massa, muitos nós. | Cassandra. Telemetria
+c aperto | Grafo | Pontos e ligações | O valor está nas relações. | Neo4j. Fraude, redes
+t Relacional x NoSQL | | Relacional | NoSQL
+- Esquema | Definido antes | Flexível
+- Crescimento | Mais comum na vertical: máquina maior | Horizontal: mais máquinas
+- Garantia | ACID | Muitas vezes, consistência eventual
+- Ligações | JOIN | Dados juntos no mesmo registro
+- Boa escolha | Regras fortes, dinheiro | Volume, variedade, escala
+# Teorema CAP: na falha de rede, escolha entre os dois primeiros | 3
+- C, consistência | Todos veem o mesmo dado
+- A, disponibilidade | Sempre responde
+- P, tolerância à partição | Funciona com a rede dividida
+! grafico | <b>Séries temporais</b> são bancos para dados com hora marcada, como sensores e monitoramento.
+p NoSQL não é “sem SQL” | Costuma ser lido como “não só SQL”. Alguns aceitam consultas parecidas.
+p Flexível não é bagunça | Alguém ainda precisa cuidar do formato.
+p Eventual | Consistência eventual: as cópias ficam iguais depois de um tempo.
+r Relação importa? Grafo. // Chave resolve? Chave-valor.
+
+= transacoes-e-indices | verde | cadeado | Banco de dados | Transações | e índices | Transações, concorrência e índices
+s Como o banco evita bagunça e responde rápido
+a Transações e concorrência; Índices e desempenho
+f Conceitos de banco de dados, conferidos na documentação do PostgreSQL.
+# ACID, com um Pix de R$ 50 | 4
+- Atomicidade | Sai de um e entra no outro, ou nada acontece
+- Consistência | As regras continuam valendo
+- Isolamento | Um Pix não atrapalha o outro
+- Durabilidade | Confirmou, não se perde
+t Problemas de concorrência | Problema | O que acontece | Resolve a partir de
+- Leitura suja | Lê dado ainda não confirmado | Read committed
+- Leitura não repetível | Lê de novo e o valor mudou | Repeatable read
+- Leitura fantasma | Lê de novo e surgiram linhas | Serializable
+c cadeado | Bloqueio | Um de cada vez | Compartilhado para ler, exclusivo para gravar.
+c alerta | Deadlock | Um espera o outro | O banco cancela uma das transações.
+c check | COMMIT e ROLLBACK | Confirma ou desfaz | Fecham a transação.
+t Índice: o sumário do livro | Vantagem | Custo
+- Acelera busca, filtro e ordenação | Ocupa espaço
+- Ajuda em junções | Deixa INSERT, UPDATE e DELETE mais lentos
+! banco | <b>Particionar</b> é dividir uma tabela enorme em partes, por data, por exemplo. A consulta lê só a parte necessária.
+p Índice demais atrapalha | Crie nas colunas mais filtradas e que separam bem os dados.
+p Função na coluna | Filtrar por função da coluna costuma impedir o uso do índice comum.
+p Plano de execução | O EXPLAIN mostra como o banco vai executar a consulta.
+r Tudo ou nada: // atomicidade.
+
+= etl-pipelines-e-integracao | verde | seta | Engenharia de dados | ETL, pipelines | e integração | ETL, pipelines, mensageria e APIs
+s Como o dado sai da origem e chega pronto na análise
+a ETL e ELT; Pipelines e orquestração; Mensageria e APIs
+f C
+c seta | ETL | Trata antes de carregar | Extrai, transforma, carrega. | Clássico no data warehouse
+c nuvem | ELT | Carrega e trata depois | Extrai, carrega, transforma no destino. | Comum na nuvem
+> O caminho do dado
+- Extrair | Da API, do banco, do arquivo
+- Validar | Formato, faltantes, duplicados
+- Transformar | Limpar, juntar, calcular
+- Carregar | Completa ou incremental
+- Conferir | Reconciliar com a origem
+t Lote x fluxo | | Em lote (batch) | Em fluxo (streaming)
+- Quando roda | De tempos em tempos | O tempo todo
+- Exemplo | Fechamento da noite | Alerta de fraude
+- Ferramentas | Airflow orquestra | Kafka transporta
+c relogio | Orquestração | Quem roda e quando | No Airflow, o DAG define a ordem das tarefas, sem ciclos.
+c volta | CDC | Só o que mudou | Captura inserções, alterações e exclusões da origem.
+c olho | Observabilidade | Saber se está bem | Registros, métricas, alertas e qualidade do dado.
+t Integração | Peça | Papel | Lembre
+- API REST | Pede e recebe por HTTP | GET lê, POST cria, PUT substitui, DELETE apaga
+- Fila | Uma mensagem, um consumidor | Divide trabalho
+- Tópico | Uma mensagem, vários leitores | Publica e assina
+- Parquet | Arquivo por colunas | Compacto, bom para análise
+p Idempotência | Rodar duas vezes dá o mesmo resultado que rodar uma.
+p Airflow não processa | Ele organiza a execução. Quem processa é outra ferramenta.
+p CSV e Parquet | CSV é texto por linha. Parquet é binário por coluna.
+r ETL trata antes, // ELT trata depois.
+
+= big-data-e-nuvem | verde | nuvem | Engenharia de dados | Big Data, Spark | e nuvem | Big Data, Spark e computação em nuvem
+s Quando uma máquina só não dá conta
+a Big Data; Computação em nuvem
+f Conceitos da área, conferidos na documentação do Apache Spark e na definição de nuvem do NIST (SP 800-145).
+# Os V do Big Data | 5
+- Volume | Muito dado
+- Velocidade | Chega rápido
+- Variedade | Vários formatos
+- Veracidade | Dá para confiar?
+- Valor | Serve para quê?
+t Hadoop x Spark | | Hadoop MapReduce | Spark
+- Onde trabalha | Grava em disco entre as etapas | Usa a memória sempre que pode
+- Rapidez | Menor | Maior, em geral
+- Armazena? | Sim, no HDFS | Não: lê de outros lugares
+c banco | RDD | Baixo nível | Coleção distribuída, com mais controle.
+c grafico | DataFrame | Como tabela | Colunas com nome e otimização automática.
+c lampada | Preguiçoso | Só roda na ação | <b>Transformação</b>: filter, select. <b>Ação</b>: count, show.
+& 
+d camadas | SaaS:usa pronto: e-mail | PaaS:publica o código | IaaS:aluga a máquina
+t Tipos de nuvem | Tipo | De quem é
+- Pública | Provedor, para vários clientes
+- Privada | Só de uma organização
+- Híbrida | Junta pública e privada
+- Multicloud | Mais de um provedor
+p Spark não substitui o HDFS | Ele processa. Quem guarda é o HDFS ou a nuvem.
+p Shuffle custa caro | Juntar e agrupar move dados entre máquinas.
+p Elasticidade | É crescer e diminuir conforme o uso. Escalabilidade é poder crescer.
+r Hadoop vai ao disco. // Spark fica na memória.
+
+= algoritmos-e-estruturas-de-dados | roxo | grafico | Programação | Algoritmos | e estruturas | Algoritmos e estruturas de dados
+s Qual estrutura usar e quanto custa cada operação
+a Algoritmos e estruturas de dados
+f C
+c doc | Pilha | O último sai primeiro | Desfazer (Ctrl+Z), chamadas de função. | LIFO
+c pessoas | Fila | O primeiro sai primeiro | Impressora, atendimento. | FIFO
+c chave | Tabela hash | Vai direto na chave | Dicionário do Python. | Busca média O(1)
+c aperto | Árvore | Divide o caminho | Índices de banco, pastas. | Busca O(log n), se balanceada
+& 
+d barras | O(1):1=1 | O(log n):10=10 | O(n):100=1.000 | O(n²):235=1 milhão
+t Quanto custa com 1.000 itens | Notação | Exemplo
+- O(1) | Ler vetor[5]
+- O(log n) | Busca binária
+- O(n) | Busca sequencial
+- O(n log n) | Merge sort
+- O(n²) | Bubble sort
+t Ordenação | Algoritmo | Pior caso | Lembre
+- Bubble, insertion, selection | O(n²) | Simples, para poucos dados
+- Merge sort | O(n log n) | Usa memória extra
+- Quick sort | O(n²) | Na média é O(n log n)
+- Heap sort | O(n log n) | Ordena sem vetor extra
+p Busca binária exige ordem | Sem os dados ordenados, ela não funciona.
+p Vetor e lista ligada | Vetor acessa rápido. Lista ligada insere no começo sem mover o resto.
+p Recursão precisa parar | Sem caso base, ela não termina.
+r Pilha: último. // Fila: primeiro.
+
+= python-e-r-para-dados | roxo | doc | Programação | Python e R | para dados | Python e R para dados
+s As bibliotecas que o edital cita e o código que a banca mostra
+a Python; R para dados
+f Conferido na documentação oficial do Python e do R. Exemplos criados para este infográfico.
+t Quem faz o quê | Tarefa | Python | R
+- Tabelas | pandas | dplyr
+- Contas com vetores | NumPy | nativo
+- Estatística | SciPy, statsmodels | nativo
+- Gráficos | matplotlib, seaborn | ggplot2
+- Aprendizado de máquina | scikit-learn | tidymodels, caret
+- Organizar colunas | melt, pivot | tidyr
+d codigo | # Python: média por setor, só acima de 1.000 | df[df["valor"] > 1000].groupby("setor")["valor"].mean() | # R: o mesmo, com o pipe | df |> filter(valor > 1000) |> group_by(setor) |> summarise(m = mean(valor))
+c banco | Lista | [1, 2, 3] | Ordenada e pode mudar.
+c cadeado | Tupla | (1, 2, 3) | Ordenada e <b>não</b> muda.
+c chave | Dicionário | {"a": 1} | Chave e valor.
+c nao | Conjunto | {1, 2, 3} | Sem repetição.
+t Pegadinhas de código | Python | Resultado | Por quê
+- lista[0] | Primeiro item | Começa em 0. No R, começa em 1
+- lista[1:3] | Itens 1 e 2 | O fim não entra
+- 7 // 2 e 7 % 2 | 3 e 1 | Divisão inteira e resto
+- [1, 2] * 2 | [1, 2, 1, 2] | Repete a lista, não multiplica
+- df.loc x df.iloc | Rótulo x posição | loc inclui o fim; iloc, não
+p Índice inicial | Python começa em 0 e R, em 1. É a troca mais cobrada.
+p Copiar lista | b = a não copia: as duas apontam para a mesma lista.
+p Valor ausente | NaN no pandas, NA no R. Nenhum dos dois é zero.
+r Python começa no 0, // R começa no 1.
+
+= git | roxo | volta | Programação | Git | na prática | Git e controle de versão
+s A história do código, com volta segura
+a Git
+f Conferido no livro Pro Git, da documentação oficial.
+> O caminho de uma mudança
+- Diretório | Você edita o arquivo
+- Preparação | git add escolhe o que entra
+- Repositório local | git commit grava
+- Remoto | git push envia
+t Comandos que caem | Comando | O que faz
+- git clone | Copia um repositório remoto
+- git status | Mostra o que mudou
+- git pull | Busca e já integra (fetch + merge)
+- git fetch | Só busca, não integra
+- git branch / git switch | Cria e lista ramos / muda de ramo
+- git merge | Junta ramos
+- git log | Mostra o histórico
+c aperto | Merge | Junta e preserva | Mantém a história dos dois ramos. | Pode criar um commit de união
+c seta | Rebase | Reaplica em linha | Deixa a história reta. | <b>Reescreve</b> commits
+c volta | Revert | Desfaz com novo commit | Seguro em ramo compartilhado.
+c alerta | Reset | Volta o ponteiro | Pode apagar trabalho com --hard.
+> Pull request
+- Ramo | Trabalhe separado
+- Pedido | Abra o pull request
+- Revisão | Outra pessoa lê
+- Integração | Aprovado, entra no principal
+p Git não é GitHub | Git é a ferramenta. GitHub é um site que hospeda repositórios.
+p Conflito | Acontece quando dois ramos mudam a mesma parte. Quem resolve é a pessoa.
+p .gitignore | Evita incluir arquivos novos. Não remove o que já foi gravado.
+r Fetch olha. // Pull traz e junta.
+
+= testes-docker-e-entrega-continua | roxo | check | Programação | Testes, Docker | e CI/CD | Testes, contêineres e entrega contínua
+s Do código à produção sem susto
+a Testes de software; Docker e Kubernetes; Integração e entrega contínuas
+f C
+& 
+d piramide | Sistema:poucos | Integração:alguns | Unitários:muitos
+t O que cada teste faz | Teste | Verifica
+- Unitário | Uma função isolada
+- Integração | As partes conversando
+- Regressão | Se algo antigo quebrou
+- Aceitação | Se atende ao usuário
+- Qualidade de dados | Nulos, faixas, duplicados
+> A esteira
+- CI | Integra e testa a cada envio
+- Entrega contínua | Fica pronto, alguém aprova
+- Implantação contínua | Vai sozinho para produção
+c doc | Imagem | A receita | Modelo pronto, só leitura. Nasce do Dockerfile.
+c empresa | Contêiner | O prato servido | A imagem em execução. Divide o kernel com o host.
+c nuvem | Kubernetes | O gerente | Distribui, reinicia e aumenta contêineres.
+t Contêiner x máquina virtual | | Contêiner | Máquina virtual
+- Sistema operacional | Usa o kernel do host | Tem um completo
+- Início | Segundos | Minutos
+- Isolamento | Menor | Maior
+p Entrega ou implantação | Na entrega, alguém aprova. Na implantação, é automático.
+p Pod não é contêiner | É a menor unidade do Kubernetes e pode ter mais de um contêiner.
+p Dado some | Sem volume, o que foi gravado no contêiner se perde quando ele é removido.
+r Imagem é receita, // contêiner é o prato.

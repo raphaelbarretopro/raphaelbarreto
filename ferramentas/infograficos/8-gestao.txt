@@ -1,0 +1,381 @@
+= estado-governo-e-modelos-de-administracao | terra | predio | Gestão pública | Estado, governo | e modelos de gestão | Estado, governo e modelos de administração pública
+s Do rei que confundia o cofre com o bolso ao foco no cidadão
+a Estado e governo; Modelos de administração pública
+f C
+c predio | Estado | Permanente | Povo + território + governo soberano.
+c pessoas | Governo | Passageiro | Quem conduz as decisões políticas.
+c doc | Administração | A máquina | Quem executa e presta o serviço.
+t Formas e sistemas | Pergunta | Opções | Brasil
+- Forma de Estado | Unitário ou federação | Federação
+- Forma de governo | Monarquia ou república | República
+- Sistema de governo | Parlamentarismo ou presidencialismo | Presidencialismo
+d linha | Patrimonialista:até 1930 | Burocrático:1936, DASP | Decreto-Lei 200:1967 | Gerencial:1995 | Governança:hoje
+t Os três modelos | | Patrimonialista | Burocrático | Gerencial
+- Ideia | O público é do rei | Regra e mérito | Resultado
+- Controle | Nenhum | Dos <b>processos</b>, antes | Dos <b>resultados</b>, depois
+- Problema | Nepotismo, corrupção | Lentidão, excesso de papel | Risco de tratar cidadão só como cliente
+- Marca | Favor | Impessoalidade, hierarquia | Eficiência, descentralização
+c lampada | Estado liberal | Intervém pouco | Garante liberdade e ordem.
+c pessoas | Estado social | Intervém muito | Oferece saúde, educação, proteção.
+c balanca | Estado regulador | Fiscaliza | Deixa executar e cria agências.
+! livro | <b>Reforma de 1995:</b> o Plano Diretor (Bresser-Pereira) separou núcleo estratégico, atividades exclusivas, serviços não exclusivos e produção para o mercado.
+p Um não apagou o outro | Traços dos três modelos ainda convivem.
+p Burocracia não é defeito | Para Weber, é racionalidade. O excesso é a disfunção.
+p Gerencial mantém a burocracia | Guardou concurso, mérito e carreira. Mudou o controle.
+r Burocrático olha o processo. // Gerencial olha o resultado.
+
+= organizacao-do-estado-e-agentes-publicos | terra | empresa | Gestão pública | Organização | e agentes públicos | Organização do Estado e agentes públicos
+s Descentralizar cria outra pessoa. Desconcentrar divide a mesma
+a Organização do Estado; Descentralização e desconcentração; Agentes públicos
+f Decreto-Lei 200/1967 e Constituição Federal, art. 37, no Planalto, e doutrina.
+c aperto | Descentralização | Outra pessoa jurídica | Passa a tarefa para outra entidade. | <b>C</b>: cria entidade. Sem hierarquia
+c empresa | Desconcentração | A mesma pessoa | Divide em órgãos internos. | <b>O</b>: cria órgão. Com hierarquia
+t Administração indireta | Entidade | Direito | Criação | Exemplo
+- Autarquia | Público | Lei cria | Banco Central, INSS
+- Fundação pública | Público ou privado | Lei cria ou autoriza | IBGE
+- Empresa pública | Privado | Lei autoriza | Caixa, Dataprev
+- Sociedade de economia mista | Privado | Lei autoriza | Banco do Brasil, Petrobras
+t Empresa pública x economia mista | | Empresa pública | Economia mista
+- Capital | 100% público | Público e privado, com controle do Estado
+- Forma | Qualquer uma | Só sociedade anônima
+t Agentes públicos | Tipo | Exemplo
+- Políticos | Presidente, deputado, ministro
+- Servidores estatutários | Auditor do Banco Central
+- Empregados públicos | Empregado da Caixa (CLT)
+- Temporários | Recenseador
+- Particulares em colaboração | Mesário, jurado
+# Departamentalização: como dividir a organização | 5
+- Funcional | Finanças, RH, TI
+- Por produto | Crédito, câmbio
+- Geográfica | Sul, Norte
+- Por cliente | Pessoa física, empresa
+- Matricial | Função + projeto
+! predio | <b>Banco Central:</b> autarquia de natureza especial, sem vínculo com ministério, com autonomia técnica, operacional, administrativa e financeira (LC 179/2021).
+p Órgão não tem personalidade | Ministério é órgão da União. Quem responde é a União.
+p Vínculo não é hierarquia | O ministério supervisiona a autarquia, mas não manda nela.
+p Matricial tem dois chefes | É a vantagem da troca e o risco do conflito.
+r Descentraliza: entidade. // Desconcentra: órgão.
+
+= atendimento-comunicacao-e-conflitos | terra | pessoas | Gestão pública | Atendimento, | comunicação e conflitos | Atendimento, comunicação e gestão de conflitos
+s Ouvir, falar claro e resolver
+a Atendimento ao cidadão; Comunicação e trabalho em equipe; Gestão de conflitos
+f Lei 13.460/2017, no Planalto, e conceitos da área.
+c doc | Carta de Serviços | O que esperar | Diz o serviço, os requisitos, as etapas e o prazo.
+c pessoas | Ouvidoria | Voz do cidadão | Responde em até <b>30 dias</b>, prorrogáveis uma vez por mais 30.
+# Tipos de manifestação | 5
+- Reclamação | Não gostei
+- Denúncia | Há algo ilegal
+- Sugestão | Podia melhorar
+- Elogio | Gostei
+- Solicitação | Preciso de algo
+> A comunicação
+- Emissor | Quem fala
+- Mensagem | O que diz
+- Canal | Por onde
+- Receptor | Quem recebe
+- Retorno | Entendeu?
+t Barreiras | Tipo | Exemplo
+- Física | Barulho, ligação ruim
+- Semântica | Jargão, sigla
+- Pessoal | Preconceito, pressa, humor
+t Cinco jeitos de lidar com conflito | Estilo | Quem ganha | Use quando
+- Colaborar | Os dois | Há tempo e o assunto importa
+- Ceder em parte (compromisso) | Cada um um pouco | O tempo é curto
+- Competir | Eu | Emergência, segurança
+- Acomodar | O outro | Importa mais para ele
+- Evitar | Ninguém | Assunto pequeno ou de cabeça quente
+c pessoa | Grupo | Soma de pessoas | Cada um com sua tarefa.
+c aperto | Equipe | Objetivo comum | Um depende do outro, com talentos que se completam.
+d linha | Formação:quem é quem | Tormenta:disputa | Normas:combinados | Desempenho:rende | Encerramento:conclui
+p Conflito não é sempre ruim | Conflito de ideias pode melhorar a decisão. O pessoal desgasta.
+p Empatia não é concordar | É entender o lado do outro. A resposta ainda pode ser “não”.
+p Mediador e árbitro | O mediador ajuda a chegar ao acordo. O árbitro decide.
+r Fale claro, ouça mais, // resolva junto.
+
+= governanca-publica | terra | predio | Gestão pública | Governança | pública | Governança pública
+s Governança dirige. Gestão executa
+a Governança pública
+f Decreto 9.203/2017, arts. 2º a 5º, texto do Planalto, e conceitos do TCU.
+c olho | Governança | Avalia, dirige, monitora | Define o rumo e cobra. | <b>O que</b> fazer e por quê
+c volta | Gestão | Planeja, executa, controla, age | Faz acontecer. | <b>Como</b> fazer
+# Mecanismos da governança (art. 5º) | 3
+- Liderança | Integridade, competência, responsabilidade, motivação
+- Estratégia | Diretrizes, objetivos, planos, prioridades
+- Controle | Processos para reduzir riscos
+# Princípios (art. 3º) | 3
+- Resposta | Capacidade de resposta
+- Integridade | Agir com valores e regras
+- Confiabilidade | Cumprir o que promete
+- Regulação | Melhoria regulatória
+- Contas | Prestação de contas e responsabilidade
+- Transparência | Abrir a informação
+t Palavras vizinhas | Termo | O que é
+- Governabilidade | Apoio político para governar
+- Governança | Capacidade de dirigir e entregar
+- Accountability | Prestar contas e responder pelo que fez
+- Compliance | Cumprir leis e regras
+- Valor público | O resultado que a sociedade percebe
+d camadas | Sociedade:o principal | Alta administração:o agente | Gestores:executam
+c alerta | Conflito de agência | Dono x agente | O cidadão é o dono. O agente público pode decidir em causa própria. A governança reduz esse risco.
+p Principal e agente | O principal é a sociedade. O agente é quem administra.
+p Três linhas | 1ª: gestor do processo. 2ª: riscos e conformidade. 3ª: auditoria interna.
+p Decreto federal | O 9.203 vale para o Executivo federal: administração direta, autarquias e fundações.
+r Governabilidade é apoio. // Governança é capacidade.
+
+= recursos-humanos | terra | pessoas | Gestão de pessoas | RH, recrutamento | e sistemas | Papel do RH, recrutamento, seleção e sistemas de RH
+s Atrair, escolher, cuidar e registrar
+a Papel do RH; Recrutamento e seleção; Sistemas de informação de RH
+f C
+d hub | Gestão/de pessoas | Agregar:recrutar, selecionar | Aplicar:cargos, desempenho | Recompensar:salário, benefício | Desenvolver:treinar | Manter:saúde, relações | Monitorar:dados, sistemas
+c volta | RH de antes | Departamento pessoal | Folha, ponto, regra.
+c alvo | RH de hoje | Parceiro estratégico | Ajuda a organização a chegar ao objetivo.
+t Recrutamento | | Interno | Externo
+- Onde busca | Dentro de casa | No mercado
+- Ganha | Rapidez, motivação, custo menor | Ideias novas
+- Perde | Pouca renovação | Mais tempo e custo
+- Misto | Abre para os dois | 
+> Da vaga à pessoa
+- Perfil do posto | O que o cargo exige
+- Perfil do candidato | O que a pessoa tem
+- Recrutar | Atrair vários
+- Selecionar | Escolher o mais adequado
+t Técnicas de seleção | Técnica | Mede bem
+- Prova de conhecimento | O que sabe
+- Prova prática | O que faz
+- Entrevista por competências | Como agiu em casos reais
+- Teste psicológico | Traços e aptidões
+- Dinâmica de grupo | Como convive
+! banco | <b>Sistema de RH:</b> junta cadastro, folha, frequência, desempenho e treinamento em uma base só. No governo federal, há o SIAPE e o SOUGOV.
+p Recrutar não é selecionar | Recrutar atrai. Selecionar escolhe.
+p No serviço público | Cargo efetivo pede concurso. Recrutamento interno não substitui.
+p Gestão é de linha | Todo chefe cuida de pessoas. O RH apoia e orienta.
+r Recrutar atrai, // selecionar filtra.
+
+= desempenho-e-resultados | terra | alvo | Gestão de pessoas | Desempenho | e resultados | Gestão de desempenho e gestão por resultados
+s Combinar, acompanhar, conversar e reconhecer
+a Gestão de desempenho; Gestão por resultados
+f C
+& 
+d ciclo | Planejar | Acompanhar | Avaliar | Reconhecer | Desenvolver
+t Métodos de avaliação | Método | Como é
+- Escala gráfica | Notas em fatores
+- Escolha forçada | Escolher a frase que descreve
+- Incidentes críticos | Registrar o muito bom e o muito ruim
+- Por objetivos | Metas combinadas
+- 360 graus | Chefe, colegas, equipe e a própria pessoa
+t Erros do avaliador | Erro | O que acontece
+- Efeito halo | Uma qualidade contamina tudo
+- Efeito horn | Um defeito contamina tudo
+- Tendência central | Todo mundo recebe a nota do meio
+- Leniência | Todo mundo recebe nota alta
+- Recenticidade | Só lembra da última semana
+c check | Bom retorno | Fato, efeito, combinado | “O relatório atrasou dois dias. O setor parou. Como evitamos?”
+c nao | Mau retorno | Rótulo | “Você é desorganizado.”
+# Gestão por resultados: três medidas | 3
+- Eficácia | Bati a meta?
+- Eficiência | Usei bem o recurso?
+- Efetividade | Mudei a realidade?
+t O que move as pessoas | Teoria | Ideia central
+- Maslow | Pirâmide: necessidades básicas primeiro
+- Herzberg | Salário evita insatisfação. O trabalho em si motiva
+- Vroom | Esforço vale se eu creio no resultado e quero o prêmio
+- McGregor | Teoria X: precisa mandar. Teoria Y: gosta de contribuir
+p Avaliar não é gerir | Avaliação é uma parte. Gestão é o ciclo todo.
+p Salário em Herzberg | É fator higiênico: a falta incomoda, mas a presença não motiva por si.
+p Gestão por competências | CHA: conhecimento, habilidade e atitude.
+r Meta sem retorno // é só cobrança.
+
+= treinamento-e-qualidade-de-vida | terra | lampada | Gestão de pessoas | Treinamento e | qualidade de vida | Treinamento, desenvolvimento, educação e qualidade de vida
+s Ensinar para hoje, preparar para amanhã e cuidar sempre
+a Treinamento e desenvolvimento; Qualidade de vida no trabalho
+f Decreto 9.991/2019, no Planalto, e conceitos da área.
+c relogio | Treinamento | Para hoje | Melhora a tarefa do cargo atual.
+c seta | Desenvolvimento | Para amanhã | Prepara para novos desafios.
+c livro | Educação | Para a vida | Forma a pessoa, em prazo longo.
+> O ciclo do treinamento
+- 1. Diagnóstico | O que falta saber?
+- 2. Desenho | Objetivo, público, método
+- 3. Execução | A aula acontece
+- 4. Avaliação | Mudou algo?
+t Kirkpatrick: quatro níveis de avaliação | Nível | Pergunta
+- 1. Reação | Gostaram?
+- 2. Aprendizagem | Aprenderam?
+- 3. Comportamento | Usam no trabalho?
+- 4. Resultados | A organização ganhou?
+! predio | <b>No Executivo federal</b>, a Política Nacional de Desenvolvimento de Pessoas prevê o <b>PDP</b>, plano anual feito a partir das necessidades do órgão.
+t Higiene, segurança e qualidade de vida | Tema | Cuida de | Exemplo
+- Higiene | <b>Doença</b> do trabalho | Ruído, luz, poeira
+- Segurança | <b>Acidente</b> | EPI, sinalização
+- Ergonomia | Adaptar o trabalho à pessoa | Cadeira, pausa
+- Qualidade de vida | Bem-estar e sentido | Flexibilidade, respeito
+c dinheiro | Benefícios legais | A lei manda | Férias, 13º, licenças.
+c check | Benefícios espontâneos | A organização oferece | Plano extra, academia, creche.
+p Primeiro o diagnóstico | Curso sem necessidade levantada é gasto, não investimento.
+p Higiene não é limpeza | É prevenir doença causada pelo ambiente de trabalho.
+p Nem tudo é treinamento | Se falta ferramenta ou vontade, curso não resolve.
+r Treina para o cargo, // desenvolve para a carreira.
+
+= recursos-materiais-e-nivel-de-servico | terra | empresa | Logística | Recursos materiais | e nível de serviço | Recursos materiais, nível de serviço e ética
+s O material certo, na hora certa, sem favor
+a Recursos materiais e patrimoniais; Nível de serviço logístico; Ética na administração de materiais
+f C
+c volta | Material | É consumido | Papel, combustível, peça.
+c predio | Patrimônio | Dura e é controlado | Prédio, carro, computador.
+# O objetivo: os “certos” da logística | 6
+- Material | Certo
+- Quantidade | Certa
+- Qualidade | Certa
+- Momento | Certo
+- Lugar | Certo
+- Custo | Justo
+> O caminho do material
+- Comprar | Suprimento
+- Receber | Conferir
+- Guardar | Armazenar
+- Distribuir | Entregar
+- Baixar | Descartar ou alienar
+t Nível de serviço | Dimensão | Pergunta | Como medir
+- Atendimento | Tinha o que pedi? | Pedidos atendidos ÷ pedidos feitos
+- Pontualidade | Chegou no prazo? | Entregas no prazo ÷ entregas
+- Flexibilidade | Adaptou-se à mudança? | Urgências atendidas
+! balanca | <b>Nível de serviço custa.</b> Sair de 95% para 99% exige muito mais estoque. O ideal é equilibrar custo e atendimento.
+c nao | É antiético | Na prática | Aceitar presente de fornecedor; Dar informação a um só concorrente; Dirigir a especificação para uma marca; Usar o carro oficial para fim pessoal
+c check | É o certo | Na prática | Tratar todos os fornecedores igual; Registrar as conversas; Declarar conflito de interesses; Justificar a escolha
+p Material permanente | Na contabilidade pública, em regra, é o que dura mais de dois anos.
+p Atendimento de 100% | Em geral não compensa: o custo do estoque dispara.
+p Dirigir a licitação | Exigir detalhe que só uma marca tem, sem motivo técnico, é irregular.
+r Nem falta, // nem sobra.
+
+= estoques-e-curva-abc | terra | grafico | Logística | Estoques | e curva ABC | Gestão de estoques e classificação ABC
+s Quanto comprar, quando comprar e em que item prestar mais atenção
+a Gestão de estoques; Classificação ABC
+f C
+& 
+d estoque
+t Os termos | Termo | O que é
+- Demanda | Quanto uso por período
+- Tempo de reposição | Do pedido à entrega
+- Estoque de segurança | Reserva para imprevisto
+- Ponto de pedido | Nível que dispara a compra
+d formula | PP = consumo × tempo de reposição + segurança | uso 20 por dia, entrega em 5 dias, reserva de 40: PP = 20 × 5 + 40 = 140
+& 
+d abc
+t Como tratar cada classe | Classe | Cuidado
+- A | Controle rígido, pouco estoque
+- B | Controle médio
+- C | Controle simples, compra maior
+! grafico | <b>ABC olha valor</b> (preço × consumo). <b>XYZ olha importância</b>: Z é o item que, se faltar, para tudo.
+t Contas que caem | Medida | Fórmula | Exemplo
+- Giro | Saídas ÷ estoque médio | 1.200 ÷ 200 = 6 vezes
+- Cobertura | Estoque ÷ consumo por dia | 200 ÷ 20 = 10 dias
+- Estoque médio | Lote ÷ 2 + segurança | 100 ÷ 2 + 40 = 90
+c grafico | Previsão | Média móvel | Média dos últimos períodos. A ponderada dá mais peso aos recentes.
+c volta | PEPS | O mais antigo sai | Bom para o que vence.
+c dinheiro | Lote econômico | Menor custo total | Equilibra o custo de pedir e o de guardar.
+p Barato e essencial | Um parafuso pode ser C no ABC e Z no XYZ.
+p Entrega demorou mais | O ponto de pedido sobe.
+p Inventário rotativo | Conta um pouco por vez, sem fechar o almoxarifado.
+r Poucos itens, muito valor: // classe A.
+
+= armazenagem-e-patrimonio | terra | cofre | Logística | Armazenagem | e patrimônio | Armazenagem e administração patrimonial
+s Receber, guardar, etiquetar e dar baixa
+a Armazenagem; Gestão patrimonial
+f Conceitos da área e Lei 14.133/2021, art. 140, no Planalto.
+c relogio | Recebimento provisório | Chegou | Conferência das exigências técnicas. A empresa ainda responde.
+c check | Recebimento definitivo | Está certo | Comprova que atende ao contrato. Autoriza o pagamento.
+> Classificar materiais
+- Catalogar | Listar tudo
+- Simplificar | Cortar variedade repetida
+- Especificar | Descrever bem
+- Normalizar | Dizer como usar
+- Padronizar | Fixar medidas e tipos
+- Codificar | Dar um número
+t Armazenagem | Item | Lembre
+- Empilhar | Respeite o limite e use palete
+- Perecível | O que vence antes sai antes
+- Perigoso | Área separada e sinalizada
+- Mais usado | Perto da saída
+- Endereço | Rua, prédio, andar, apartamento
+> A vida do bem permanente
+- Tombamento | Ganha número e plaqueta
+- Carga | Alguém assina pela guarda
+- Inventário | Confere se está lá
+- Depreciação | Perde valor com o uso
+- Baixa | Sai do patrimônio
+d formula | depreciação ao ano = (valor − valor residual) ÷ vida útil | computador de R$ 5.000, residual de R$ 500, 5 anos: R$ 900 por ano
+t Bem sem uso: qual o nome? | Situação | Nome
+- Está bom, mas ninguém usa | Ocioso
+- Dá para consertar, valendo a pena | Recuperável
+- Conserto caro ou desempenho ruim | Antieconômico
+- Não serve mais | Irrecuperável
+p Tombar não é tombamento histórico | Aqui, é registrar o bem no patrimônio.
+p Terreno não deprecia | Em regra, a terra não perde valor pelo uso.
+p Sumiu um bem | Registre, apure a responsabilidade e só depois dê baixa.
+r Entrou, tombou. // Saiu, baixou.
+
+= gestao-de-documentos | terra | doc | Logística | Gestão | de documentos | Gestão de documentos e arquivo
+s Protocolo, três idades, temporalidade e sigilo
+a Gestão de documentos
+f Leis 8.159/1991 e 12.527/2011, texto do Planalto, e conceitos de arquivologia.
+> O protocolo
+- Receber | Chegou
+- Registrar | Data, número, assunto
+- Classificar | Pelo código do assunto
+- Distribuir | Vai para o setor
+- Tramitar | Controla por onde anda
+t As três idades | | Corrente | Intermediária | Permanente
+- Uso | Frequente | Raro | Histórico
+- Onde | Perto do setor | Arquivo central | Arquivo permanente
+- Valor | Primário | Primário | Secundário
+- Próximo passo | Transferência | Eliminar ou recolher | Nunca é eliminado
+c relogio | Tabela de temporalidade | Quanto tempo guardar | Diz o prazo em cada fase e o destino: eliminar ou guardar para sempre.
+c livro | Código de classificação | Sobre o que é | Agrupa por função e assunto.
+t Sigilo: prazo máximo (Lei 12.527, art. 24) | Grau | Prazo
+- Ultrassecreta | 25 anos
+- Secreta | 15 anos
+- Reservada | 5 anos
+! olho | <b>Regra: acesso. Exceção: sigilo.</b> O pedido de informação é respondido na hora ou em até 20 dias, prorrogáveis por mais 10, com justificativa.
+c pessoa | Informação pessoal | Até 100 anos | Restrita, independentemente de classificação.
+c seta | Transferência | Corrente para intermediário | Ainda pode ser eliminado.
+c predio | Recolhimento | Vai para o permanente | Fica para sempre.
+p Transferir e recolher | Transferência leva ao intermediário. Recolhimento, ao permanente.
+p Eliminar | Só com tabela aprovada e autorização da instituição arquivística pública competente.
+p Digitalizar não libera o descarte | O documento permanente continua guardado.
+r Transfere para esperar, // recolhe para ficar.
+
+= licitacoes-e-contratos | verde | aperto | Compras públicas | Licitações | e contratos | Licitações e contratos (Lei 14.133/2021)
+s Modalidades, critérios, contratação direta e mudanças no contrato
+a Licitações e contratos
+f Lei 14.133/2021, arts. 17, 28, 33, 72 a 75, 117, 124, 125 e 140, texto do Planalto.
+> As fases (art. 17)
+- Preparar | ETP, TR, preço
+- Edital | Divulgar
+- Propostas | E lances
+- Julgar | Melhor proposta
+- Habilitar | Conferir documentos
+- Recursos | Prazo para contestar
+- Homologar | Encerra
+t Modalidades (art. 28) | Modalidade | Para quê
+- Pregão | Bens e serviços <b>comuns</b>
+- Concorrência | Obras, serviços de engenharia e bens e serviços <b>especiais</b>
+- Concurso | Trabalho técnico, científico ou artístico
+- Leilão | <b>Vender</b> bens
+- Diálogo competitivo | Solução inovadora, construída em conversa
+c nao | Inexigível | Não há como competir | Fornecedor exclusivo; Artista consagrado; Serviço técnico especializado, com notória especialização | <b>Inviável</b> disputar
+c check | Dispensável | Dá, mas a lei libera | Valor baixo; Emergência; Licitação deserta ou fracassada | <b>Lista</b> do art. 75
+t Planejamento | Sigla | O que é
+- PCA | Tudo o que o órgão quer comprar no ano
+- ETP | Estuda o problema e a melhor solução
+- TR | Descreve o que será contratado
+- Matriz de riscos | Diz quem assume cada risco
+t Mudou o contrato? | Situação | Nome
+- Inflação, por índice combinado | Reajuste
+- Custo da mão de obra em serviço contínuo | Repactuação
+- Fato imprevisível | Reequilíbrio econômico-financeiro
+- Mais ou menos quantidade | Acréscimo ou supressão de até <b>25%</b>
+c olho | Fiscal | Acompanha | Anota, cobra, recebe.
+c pessoa | Agente de contratação | Conduz | No pregão, chama-se pregoeiro.
+p Convite e tomada de preços | Não existem mais na Lei 14.133.
+p Habilitação vem depois | A regra é julgar primeiro. Inverter exige motivo no edital.
+p Reforma vai a 50% | Em reforma de prédio ou equipamento, o acréscimo pode chegar a 50%.
+r Inviável competir? Inexigível. // A lei liberou? Dispensável.

@@ -117,12 +117,12 @@
     return `<div class="ed-q" title="${p.a} certas, ${p.r - p.a} erradas e ${falta} para fazer"><b>${p.a}/${p.n} certas</b><u aria-hidden="true"><i style="width:${p.a / p.n * 100}%"></i><i style="width:${(p.r - p.a) / p.n * 100}%"></i></u></div>
       <a class="res" href="/questoes/?${new URLSearchParams({ banca: C.banca, ...(origem ? { origem } : {}), temas: t.a.join("|"), painel: C.url, topico: t.id })}">${falta ? `Resolver ${falta}` : p.a < p.n ? "Refazer erros" : "Rever"}</a>`;
   }
-  /* Fonte e resumo: um item abre direto; dois ou mais, ou obra sem endereço, abrem uma lista embaixo do tópico */
+  /* Fonte e infográfico: um item abre direto; dois ou mais, ou obra sem endereço, abrem uma lista embaixo do tópico */
   const urlResumo = (t, r) => `/resumos/${r.s}/?${new URLSearchParams({ painel: C.url, topico: t.id, banca: C.banca })}`;
   function apoio(t) {
     const f = t.f.length === 1 && t.f[0].u ? `<a class="ap" href="${t.f[0].u}" target="_blank" rel="noopener" title="${esc(t.f[0].n)}" data-ap="fonte">Ler na fonte ↗</a>` : t.f.length ? `<button type="button" class="ap" data-lista="f" aria-expanded="${t.ab === "f"}">Ler na fonte (${t.f.length})</button>` : "";
-    const r = t.r.length === 1 ? `<a class="ap rs" href="${urlResumo(t, t.r[0])}" data-ap="resumo">Resumo</a>` : t.r.length ? `<button type="button" class="ap rs" data-lista="r" aria-expanded="${t.ab === "r"}">Resumo (${t.r.length})</button>` : "";
-    const l = t.ab === "f" ? t.f.map(x => `<li>${x.u ? `<a href="${x.u}" target="_blank" rel="noopener" data-ap="fonte">${esc(x.n)} ↗</a>` : esc(x.n)}</li>`) : t.ab === "r" ? t.r.map(x => `<li><a href="${urlResumo(t, x)}" data-ap="resumo">${esc(x.n)}</a></li>`) : [];
+    const r = t.r.length === 1 ? `<a class="ap rs" href="${urlResumo(t, t.r[0])}" data-ap="infografico">Infográfico</a>` : t.r.length ? `<button type="button" class="ap rs" data-lista="r" aria-expanded="${t.ab === "r"}">Infográfico (${t.r.length})</button>` : "";
+    const l = t.ab === "f" ? t.f.map(x => `<li>${x.u ? `<a href="${x.u}" target="_blank" rel="noopener" data-ap="fonte">${esc(x.n)} ↗</a>` : esc(x.n)}</li>`) : t.ab === "r" ? t.r.map(x => `<li><a href="${urlResumo(t, x)}" data-ap="infografico">${esc(x.n)}</a></li>`) : [];
     return f + r + (l.length ? `<ul class="ed-ap">${l.join("")}</ul>` : "");
   }
   function linha(t) {
@@ -133,7 +133,7 @@
   }
   function filtrar() {
     let algum = false;
-    T.forEach(t => { const v = V(t.id); t.ve = !filtro || (filtro === "falta" ? !v.d : filtro === "revisar" ? paraRevisar(v) : filtro === "resumo" ? t.r.length > 0 : (() => { const p = placar(t.q); return p.r && p.a / p.r < .7; })()); t.li.hidden = !t.ve; });
+    T.forEach(t => { const v = V(t.id); t.ve = !filtro || (filtro === "falta" ? !v.d : filtro === "revisar" ? paraRevisar(v) : (() => { const p = placar(t.q); return p.r && p.a / p.r < .7; })()); t.li.hidden = !t.ve; });
     D.forEach(d => { const n = d.ts.some(t => t.ve); d.el.hidden = !n; algum = algum || n; if (!filtro) $$(".ed-sub", d.el).forEach(s => s.hidden = false); else $$(".ed-sub", d.el).forEach(s => { let x = s.nextElementSibling, ve = false; while (x && !x.classList.contains("ed-sub")) { ve = ve || !x.hidden; x = x.nextElementSibling; } s.hidden = !ve; }); });
     $(".ed-vazio").hidden = algum;
   }
