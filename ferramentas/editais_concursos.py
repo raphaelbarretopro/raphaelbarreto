@@ -1,7 +1,7 @@
 """Páginas de concurso: /concursos/, /concursos/<concurso>/ e uma página por cargo, com a análise do edital e o painel de estudos.
 O conteúdo programático é o texto oficial, em ferramentas/editais/<arquivo>.json. A análise (textos abaixo) é nossa.
 Para um concurso novo: gere o JSON a partir do PDF oficial, preencha um dicionário como BCB e inclua em CONCURSOS."""
-import hashlib, json, os
+import hashlib, json, os, re
 from urllib.parse import urlencode
 from html import escape as e
 
@@ -9,6 +9,7 @@ from temas import BANCAS, assuntos_do_topico
 from referencias import refs_do_topico
 from resumos import resumos_do_topico
 from edital_anpd import ANPD
+from edital_dpu import DPU
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 
@@ -171,7 +172,7 @@ BCB = dict(
  ])
 # Concurso com pronto=False só aparece na prévia (RASCUNHO=1 python3 ferramentas/gerar.py, sempre em uma cópia da pasta)
 RASCUNHO = bool(os.environ.get("RASCUNHO"))
-CONCURSOS = [c for c in (BCB, ANPD) if c.get("pronto", True) or RASCUNHO]
+CONCURSOS = [c for c in (BCB, ANPD, DPU) if c.get("pronto", True) or RASCUNHO]
 EM_PREPARO = []  # dict(nome, texto, link): concurso com edital publicado e página ainda em construção
 
 # Totais de questões, gravados por gera_carga.py (pasta privada). A página corrige com o número do momento
@@ -192,13 +193,13 @@ def disciplinas(c, cargo):
         for t in x["topicos"]:
             t["a"] = assuntos_do_topico(x["nome"], t["t"], t["p"])
             t["f"], t["r"] = refs_do_topico(t["t"], t["a"]), [(r["slug"], r["nome"]) for r in resumos_do_topico(t["t"], t["a"])]
-            if RASCUNHO: continue
+            if RASCUNHO or x["mod"] in cargo.get("preparo", ()): continue   # grupo ainda em preparação: a página avisa, e a geração não para
             assert t["r"], f"Tópico sem infográfico (crie em ferramentas/infograficos/): {x['nome']} | {t['t'][:120]} | assuntos: {t['a']}"
             assert t["a"], f"Tópico sem assunto em temas.py: {x['nome']} | {t['t'][:120]}"
     # Edital que não divide as questões por disciplina: a divisão abaixo é estimativa nossa, só para o cronograma e o painel. Metade igual para todas, metade pela quantidade de tópicos
     for m, total in (cargo.get("itens") or {}).items():
-        g = [x for x in r if x["mod"] == m]; nt = sum(len(x["topicos"]) for x in g)
-        for x in g: x["q"] = round(total * (.5 / len(g) + .5 * len(x["topicos"]) / nt), 2)
+        g = [x for x in r if x["mod"] == m]; tam = (lambda x: sum(len(subitens(t["t"])) for t in x["topicos"])) if cargo.get("sub") else (lambda x: len(x["topicos"])); nt = sum(tam(x) for x in g)
+        for x in g: x["q"] = round(total * (.5 / len(g) + .5 * tam(x) / nt), 2)
     vistos = {}
     for x in r:
         for t in x["topicos"]:
@@ -209,12 +210,17 @@ def disciplinas(c, cargo):
 # ---------------------------------------------------------------- páginas
 def num(x): return f"{x:g}".replace(".", ",")
 def url(c, cargo=None): return f"/concursos/{c['slug']}/" + (f"{cargo['slug']}/" if cargo else "")
-def _peso(cargo, d): return cargo["peso"] if d["mod"] == "e" else 1
+def _peso(cargo, d): return cargo["valor"] if "valor" in cargo else cargo["peso"] if d["mod"] == "e" else 1   # valor: pontos por item, igual em toda a prova
+def subitens(t):
+    """Separa "2. Tema. 2.1 Parte. 2.2 Outra" em linhas, para o tópico longo ficar legível. O texto não muda."""
+    return [x.strip() for x in re.split(r"(?<![\d.º°])(?=\d{1,2}(?:\.\d{1,2}){1,2}\.? [A-ZÀ-Ú“])", t) if x.strip()]
 
-def _topico(t, ias, ifo, ire):
+def _topico(t, ias, ifo, ire, sub=False):
     txt, forte = e(t["t"]), ""
     cab, sep, resto = t["t"].partition(": ")
-    if sep and len(cab) < 90: forte, txt = f"<b>{e(cab)}:</b> ", e(resto)
+    if sub:
+        a, *b = subitens(t["t"]); forte, txt = f"<b>{e(a)}</b>", "".join(f' <span class="ed-si">{e(x)}</span>' for x in b)
+    elif sep and len(cab) < 90: forte, txt = f"<b>{e(cab)}:</b> ", e(resto)
     return f"""<li class="ed-t" data-t="{t['id']}" data-a="{','.join(str(ias[a]) for a in t['a'])}"{_ids("f", ifo, t["f"])}{_ids("r", ire, t["r"])}><label><input type="checkbox"><span>{f'<i>{t["n"]}</i> ' if t['n'] else ''}{forte}{txt}</span></label><div class="ed-ac"></div></li>"""
 
 def _ids(nome, indice, itens): return f' data-{nome}="{",".join(str(indice.setdefault(x, len(indice))) for x in itens)}"' if itens else ""
@@ -227,7 +233,7 @@ def _disciplina(c, cargo, d, i, ias, ifo, ire):
         if t["p"] != pai:
             pai = t["p"]
             if pai: itens += f'<li class="ed-sub">{e(pai)}</li>'
-        itens += _topico(t, ias, ifo, ire)
+        itens += _topico(t, ias, ifo, ire, cargo.get("sub"))
     return f"""<details class="ed-d" data-d="{i}" id="d{i + 1}"><summary><span class="ed-dn"><b>{e(d['nome'])}</b><small>{conta}</small></span><span class="ed-dp" data-dp>0%</span><span class="ed-barra" aria-hidden="true"><i></i></span></summary>
         <div class="ed-an"><p><b>O que a prova pede</b>{e(an['pede'])}</p><p><b>Por onde começar</b>{e(an['comece'])}</p><p><b>Cuidado</b>{e(an['cuidado'])}</p></div>
         <ul class="ed-l">{itens}</ul></details>"""
@@ -261,15 +267,17 @@ def corpo_cargo(c, cargo):
                  d=[dict(n=d["nome"], q=d["q"], m=d["mod"]) for d in ds])
     g = c.get("artigo", "a")   # a FGV, o Cebraspe
     if g == "o": dados["no"] = 1
-    if ce: dados.update(ce=1, rot=dict(g="Básicos", e="Específicos"))   # certo ou errado, com um erro anulando um acerto
+    if ce: dados.update(ce=1, rot=cargo.get("rot") or dict(g="Básicos", e="Específicos"))   # certo ou errado, com um erro anulando um acerto
+    if "valor" in cargo: dados.update(v=cargo["valor"], blocos=[b[0] for b in cargo["blocos"]])   # prova em grupos, com o mesmo valor por item
     ifo, ire = {}, {}   # fontes e resumos da página: cada tópico guarda só os números
     vagas = "".join(f"<tr><td>{e(v[0])}</td><td>{v[1]}</td><td>{v[2]}</td><td>{v[3]}</td></tr>" for v in cargo["vagas"])
     ordem = sorted(ds, key=lambda d: -d["q"] * _peso(cargo, d))
     pontos = "".join(f'<li><a href="#d{ds.index(d) + 1}">{e(d["nome"])}</a><span class="ed-barra" aria-hidden="true"><i style="width:{d["q"] * _peso(cargo, d) / maior * 100:.0f}%"></i></span><b>{num(d["q"] * _peso(cargo, d))} pts</b></li>' for d in ordem)
     blocos = ""
-    for mod, rot in (("g", "Conhecimentos básicos" if ce else "Conhecimentos gerais"), ("e", "Conhecimentos específicos")):
+    for mod, rot, *txt in cargo.get("blocos") or (("g", "Conhecimentos básicos" if ce else "Conhecimentos gerais"), ("e", "Conhecimentos específicos")):
         x = [(i, d) for i, d in enumerate(ds) if d["mod"] == mod]
         minimo = f'{itens[mod]} itens, mínimo de {cargo["corte"][mod]} pontos' if itens else f'{sum(d["q"] for _, d in x)} questões, mínimo de {cargo["corte"][mod]} acertos'
+        if txt: minimo = txt[0] + (". Questões e infográficos deste grupo estão em preparação" if mod in cargo.get("preparo", ()) else "")
         blocos += f'<h3 class="ed-mod">{rot} <small>{minimo}</small></h3>' + "".join(_disciplina(c, cargo, d, i, ias, ifo, ire) for i, d in x)
     dados["f"] = [dict(n=n, u=u) for n, u, _ in ifo]; dados["r"] = [dict(s=s, n=n) for s, n in ire]
     nf, nr = sum(bool(t["f"]) for d in ds for t in d["topicos"]), sum(bool(t["r"]) for d in ds for t in d["topicos"])
@@ -278,6 +286,7 @@ def corpo_cargo(c, cargo):
         pontos = "".join(f'<li><span>{e(n)}</span><span class="ed-barra" aria-hidden="true"><i style="width:{p / pmax * 100:.0f}%"></i></span><b>{num(p)} pts</b></li>' for n, p in cargo["partes"])
     onde = cargo["onde"] if itens else f"A nota final soma {cargo['total']} pontos: prova objetiva ({num(objetiva)}), {cargo['extra'][0].lower() + cargo['extra'][1:]}. Nas {nq} questões objetivas, os pontos se dividem assim:"
     ant = f"""<li><b data-na>…</b><strong>Provas anteriores deste cargo</strong><span>Questões reais de {e(cargo['antes'])} do {e(c['nome'])}, feitas por outras bancas: {e(c['bancas_antes'])}.</span><a href="/questoes/?edital={c['slug']}/{cargo['slug']}&amp;orgao={c['orgao'].replace(' ', '+')}&amp;origem=prova">Resolver →</a></li>""" if cargo["antes"] else f"""<li><b data-na>…</b><strong>Provas anteriores deste cargo</strong><span>{e(c['sem_antes'])}</span></li>"""
+    pendente = bool(cargo.get("preparo"))
     outros = "".join(f'<a class="olink" href="{url(c, k)}"><b>{e(k["nome"])}</b><span>Ver a análise →</span></a>' for k in c["cargos"] if k is not cargo)
     return f"""
   <main id="topo">
@@ -307,7 +316,7 @@ def corpo_cargo(c, cargo):
         </dl>
         <div class="ed-fases">{''.join(f'<div><b>{e(a)}</b><span>{e(b)}</span><small>{e(t)}</small></div>' for a, b, t in cargo['fases'])}</div>
         <div class="table-wrap"><table class="tbl"><thead><tr><th>Onde</th><th>Vagas</th><th>Ampla concorrência</th><th>{cargo.get('corrige', 'Discursivas')} corrigidas (ampla)</th></tr></thead><tbody>{vagas}</tbody></table></div>
-        <p class="ed-nota">As demais vagas são reservadas (pessoas com deficiência, pretas e pardas, indígenas e quilombolas), cada grupo com a sua lista de correção. O número corrigido pode aumentar por empate e pela regra de equilíbrio entre mulheres e homens ({c['nota_vagas']}).</p></section>
+        <p class="ed-nota">{e(cargo['nota_reserva']) if 'nota_reserva' in cargo else f"As demais vagas são reservadas (pessoas com deficiência, pretas e pardas, indígenas e quilombolas), cada grupo com a sua lista de correção. O número corrigido pode aumentar por empate e pela regra de equilíbrio entre mulheres e homens ({c['nota_vagas']})."}</p></section>
 
       {bloco_datas(c, cargo)}
 
@@ -318,7 +327,7 @@ def corpo_cargo(c, cargo):
         <ul class="ed-pts">{pontos}</ul>{f'<p class="ed-nota">{e(cargo["nota_pontos"])}</p>' if itens else ''}</section>
 
       <section class="ed-sec" id="edital"><h2>Edital completo, com análise</h2><p>São {ntop} tópicos com o texto oficial do conteúdo programático. Abra uma disciplina, leia a análise e marque cada tópico estudado. Conforme você responde às questões, a barra do tópico, a da disciplina e a do edital vão enchendo.</p>
-        <ul class="ed-leg"><li><b>Resolver</b> abre as questões do tópico.</li><li><b>Ler na fonte</b> abre a lei ou o documento oficial. Está em {nf} tópicos, onde existe fonte aberta ou obra de referência.</li><li><b>Infográfico</b> abre o resumo visual do assunto. Está em todos os {nr} tópicos.</li></ul>
+        <ul class="ed-leg"><li><b>Resolver</b> abre as questões do tópico.</li><li><b>Ler na fonte</b> abre a lei ou o documento oficial. Está em {nf} tópicos, onde existe fonte aberta ou obra de referência.</li><li><b>Infográfico</b> abre o resumo visual do assunto. {f"Está em {nr} tópicos por enquanto." if pendente else f"Está em todos os {nr} tópicos."}</li></ul>
         <div class="ed-banca"><p><b>Questões da banca: {c['banca']}</b><span>Só entram aqui provas reais d{g} {c['banca']} e inéditas escritas no padrão del{'e' if g == 'o' else 'a'}.</span></p>
           <div class="ed-origem" role="group" aria-label="Tipo de questão"><button type="button" data-o="" aria-pressed="true">Todas</button><button type="button" data-o="prova" aria-pressed="false">Provas reais</button><button type="button" data-o="inedita" aria-pressed="false">Inéditas</button></div></div>
         <div class="ed-filtro" role="group" aria-label="Mostrar tópicos"><button type="button" data-f="" aria-pressed="true">Todos</button><button type="button" data-f="falta" aria-pressed="false">Falta estudar</button><button type="button" data-f="revisar" aria-pressed="false">Revisar hoje</button><button type="button" data-f="fraco" aria-pressed="false">Errei mais</button></div>
@@ -335,8 +344,8 @@ def corpo_cargo(c, cargo):
           <li><b>3. Reta final, {c['plano'][2]}</b><p>Nada de matéria nova. Revise o que está em “Errei mais”, releia as leis e treine a escrita.</p></li>
         </ol><p class="ed-nota">É uma sugestão deste site, para quem começa agora. Ajuste ao seu tempo.</p></section>
 
-      <section class="ed-sec"><h2>Compare com os outros cargos</h2><div class="ed-links">{outros}</div>
-        <p class="ed-nota">Quando a mesma matéria aparece com o mesmo texto em outro cargo, o que você marcou aqui já aparece lá.</p></section>
+      {f'''<section class="ed-sec"><h2>Compare com os outros cargos</h2><div class="ed-links">{outros}</div>
+        <p class="ed-nota">Quando a mesma matéria aparece com o mesmo texto em outro cargo, o que você marcou aqui já aparece lá.</p></section>''' if outros else ""}
 
       <section class="ed-sec ed-fonte"><h2>De onde vem</h2>
         <p>Conteúdo programático: texto do <a href="{cargo['pdf']}" target="_blank" rel="noopener">{cargo['edital']}, {c['autor']}</a> em {c['publicado']}. Conferido em {c['conferido']}. A divisão em tópicos, a análise, o plano e os infográficos são deste site. As fontes de “Ler na fonte” foram escolhidas por nós: o edital não traz bibliografia.</p>
@@ -355,7 +364,7 @@ def corpo_concurso(c):
     cards = ""
     for k in c["cargos"]:
         n = sum(len(d["topicos"]) for d in disciplinas(c, k)); v = sum(x[1] for x in k["vagas"])
-        info = "Área de TI" if k["tipo"] == "ti" else "Tem informática na prova"
+        info = k["etiqueta"] if "etiqueta" in k else "Área de TI" if k["tipo"] == "ti" else "Tem informática na prova"
         cards += f"""<article class="card"><div class="card-top"><span class="tag">{info}</span></div><h3>{e(k['nome'])}</h3><p class="desc">{e(k['resumo'])}</p>
           <dl class="cc-dados"><div><dt>Vagas</dt><dd>{v}</dd></div><div><dt>Salário inicial</dt><dd>{k['salario']}</dd></div><div><dt>Exige</dt><dd>{e(k['escolaridade'])}</dd></div><div><dt>Tópicos no edital</dt><dd>{n}</dd></div></dl><p class="ed-qtd" data-cargo="{c['slug']}--{k['slug']}" data-banca="{c['banca']}"><b data-v>{CONTAGEM["cargos"].get(c["slug"] + "--" + k["slug"], 0)}</b> questões para treinar</p>
           <a class="btn btn-primary" href="{url(c, k)}">Ver análise e estudar →</a></article>"""
@@ -368,17 +377,17 @@ def corpo_concurso(c):
       <p class="lead">{e(c.get('lead', 'Análise do edital para quem é de TI e para quem vai encarar a informática da prova. Escolha o cargo, leia a análise e acompanhe seu progresso.'))}</p>
     </section>
     <div class="ed-w">
-      <section class="ed-sec"><h2>Escolha o seu cargo</h2><div class="ed-cards">{cards}</div><p class="ed-nota">{e(c['fora'])}</p></section>
+      <section class="ed-sec"><h2>{"Escolha o seu cargo" if len(c["cargos"]) > 1 else "O cargo"}</h2><div class="ed-cards">{cards}</div><p class="ed-nota">{e(c['fora'])}</p></section>
       {bloco_datas(c)}
-      <section class="ed-sec"><h2>Qual cargo combina com você?</h2><ul class="ed-pq">
+      {f'''<section class="ed-sec"><h2>Qual cargo combina com você?</h2><ul class="ed-pq">
         {chr(10).join(f'{"        " if i else ""}<li><b>{e(a)}</b><a href="{url(c, c["cargos"][k])}">{e(n)}</a></li>' for i, (a, k, n) in enumerate(c['combina']))}</ul>
-        <p class="ed-nota">{e(c['nota_combina'])}</p></section>
+        <p class="ed-nota">{e(c['nota_combina'])}</p></section>''' if c["combina"] else ""}
       <section class="ed-sec ed-fonte"><h2>De onde vem</h2><p>{fontes}, {'publicados' if len(c['editais']) > 1 else 'publicado'} em {c['publicado']} e {'conferidos' if len(c['editais']) > 1 else 'conferido'} em {c['conferido']}. Site independente, sem vínculo com {c['vinculo']}. Confirme tudo na <a href="{c['oficial']}" target="_blank" rel="noopener">página oficial</a>.</p></section>
     </div>
   </main>"""
 
 def corpo_lista():
-    prontos = "".join(f"""<article class="card"><div class="card-top"><span class="tag">Análise pronta</span></div><h3>{e(c['nome'])}</h3><p class="desc">{len(c['cargos'])} cargos analisados: {e(', '.join(k['curto'] for k in c['cargos']))}.</p><a class="btn btn-primary" href="{url(c)}">Abrir →</a></article>""" for c in CONCURSOS)
+    prontos = "".join(f"""<article class="card"><div class="card-top"><span class="tag">Análise pronta</span></div><h3>{e(c['nome'])}</h3><p class="desc">{len(c['cargos'])} {'cargos analisados' if len(c['cargos']) > 1 else 'cargo analisado'}: {e(', '.join(k['curto'] for k in c['cargos']))}.</p><a class="btn btn-primary" href="{url(c)}">Abrir →</a></article>""" for c in CONCURSOS)
     prontos += "".join(f"""<article class="card"><div class="card-top"><span class="tag soon">Em preparação</span></div><h3>{e(c['nome'])}</h3><p class="desc">{e(c['texto'])}</p><a class="btn btn-ghost" href="{c['link']}" target="_blank" rel="noopener">Página oficial ↗</a></article>""" for c in EM_PREPARO)
     return f"""
   <main id="topo">

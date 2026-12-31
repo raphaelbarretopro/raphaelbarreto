@@ -83,7 +83,7 @@ COMUM = dict(edital="Edital nº 1", pdf="https://cdn.cebraspe.org.br/concursos/A
   fases=[("Prova objetiva", "120 itens", "certo ou errado; um erro anula um acerto"), ("Prova discursiva", "mesmo dia", "1 redação e 1 questão, até 20 linhas cada"), ("Títulos", "até 10 pontos", "diplomas e experiência profissional"), ("Curso de formação", "120 horas", "eliminatório, em Brasília e a distância")])
 
 ANPD = dict(pronto=True,
- slug="anpd", nome="ANPD", curto="ANPD", banca="Cebraspe", artigo="o", orgao="ANPD", bancas_antes="", arquivo="anpd.json", oficial="https://www.cebraspe.org.br/concursos/ANPD_26", publicado="21/12/2026", conferido="31/12/2026", analise=ANALISE,
+ slug="anpd", nome="ANPD", curto="ANPD", de="da", banca="Cebraspe", artigo="o", orgao="ANPD", bancas_antes="", arquivo="anpd.json", oficial="https://www.cebraspe.org.br/concursos/ANPD_26", publicado="21/12/2026", conferido="31/12/2026", analise=ANALISE,
  lead="Análise do edital para quem é de TI ou gosta de dados. Escolha o cargo, leia a análise e acompanhe seu progresso.",
  sem_antes="Este é o primeiro concurso da ANPD. Por isso, ainda não existem provas anteriores do órgão.",
  abre="2026-12-28T10:00:00-03:00", fecha="2027-01-25T18:00:00-03:00", prova="2027-04-18", prova_txt="18/04/2027, à tarde (data prevista)", inscricoes="28/12/2026 a 25/01/2027",

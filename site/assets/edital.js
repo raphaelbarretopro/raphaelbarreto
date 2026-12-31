@@ -39,7 +39,7 @@
 
   const nums = (s) => s ? s.split(",").map(Number) : [];
   const T = $$(".ed-t").map(li => ({ li, id: li.dataset.t, d: +li.closest(".ed-d").dataset.d, a: li.dataset.a.split(",").map(i => C.a[i]), f: nums(li.dataset.f).map(i => C.f[i]), r: nums(li.dataset.r).map(i => C.r[i]), q: [] }));
-  const D = C.d.map((d, i) => ({ ...d, i, ts: T.filter(t => t.d === i), el: $(`.ed-d[data-d="${i}"]`), p: d.m === "e" ? C.peso : 1 }));
+  const D = C.d.map((d, i) => ({ ...d, i, ts: T.filter(t => t.d === i), el: $(`.ed-d[data-d="${i}"]`), p: C.v || (d.m === "e" ? C.peso : 1) }));
   const V = (id) => E.t[id] || {}, paraRevisar = (v) => !!(v.d && v.px && v.px <= hoje());
 
   /* Liga o banco aos tópicos: questão -> banca do concurso -> assunto -> tópicos que cobram o assunto.
@@ -64,7 +64,7 @@
   const placar = (ids) => { const r = ids.filter(i => feitas[i]), a = r.filter(i => feitas[i].ok); return { n: ids.length, r: r.length, a: a.length }; };
 
   function conta() {
-    const uso = new Set(), dias = Math.max(0, entre(hoje(), C.prova)), k = { dias, n: T.length, feitos: 0, rev: [], r: 0, a: 0, cob: 0, tot: 0, est: { g: 0, e: 0 }, comDados: 0 };
+    const uso = new Set(), dias = Math.max(0, entre(hoje(), C.prova)), k = { dias, n: T.length, feitos: 0, rev: [], r: 0, a: 0, cob: 0, tot: 0, est: Object.fromEntries((C.blocos || ["g", "e"]).map(x => [x, 0])), comDados: 0 };
     D.forEach(d => {
       // Tópico marcado vale 100%. Sem marcar, as questões feitas enchem a barra aos poucos: 10 respostas completam (ou todas, se houver mais)
       d.f = 0; d.pr = d.ts.reduce((x, t) => { const p = placar(t.q); return x + (V(t.id).d ? 1 : p.r / Math.max(10, p.n)); }, 0) / d.ts.length;
@@ -74,17 +74,17 @@
       // Certo ou errado com desconto (C.ce): vale certas menos erradas, e o chute dá zero, como o item em branco
       d.tx = C.ce ? (2 * d.a - d.r) / (d.r + 2) : (d.a + 1) / (d.r + 5);
       k.feitos += d.f; k.tot += d.q * d.p; k.cob += d.q * d.p * d.pr; k.est[d.m] += d.q * d.tx; if (d.r) k.comDados++;
-      d.ganho = d.q * d.p * (1 - (d.r ? d.tx : (C.ce ? 0 : .2) + .4 * d.f / d.ts.length));
+      d.ganho = d.q * d.p * (1 - (d.r ? d.tx : (C.ce ? 0 : .2) + .4 * d.f / d.ts.length)) / (C.v ? d.ts.length : 1);   // grupos com o mesmo valor: vale o ganho por tópico, e a matéria menor passa na frente
     });
     const geral = placar([...uso]); k.r = geral.r; k.a = geral.a; k.q = geral.n;
-    k.cobertura = Math.round(k.cob / k.tot * 100); k.pontos = k.est.g + k.est.e * C.peso;
+    k.cobertura = Math.round(k.cob / k.tot * 100); k.pontos = C.v ? Object.values(k.est).reduce((a, b) => a + b, 0) * C.v : k.est.g + k.est.e * C.peso;
     const util = Math.max(1, dias - 14); k.falta = k.n - k.feitos; k.precisa = dias ? Math.ceil(k.falta / util * 7) : 0;
     k.semana = 0; k.dq = 0; for (let i = 0; i < 14; i++) { const l = E.log[soma(hoje(), -i)]; if (!l) continue; if (i < 7) k.semana += l[0]; if (l[0] || l[1] || l[3]) k.dq++; }
     const ds = Object.keys(E.log).sort(); k.maduro = !!ds.length && entre(ds[0], hoje()) >= 6;   // sem cor de alerta na primeira semana
     return k;
   }
 
-  const nome = (t) => { const s = $("label span", t.li).textContent.trim(); return s.length > 110 ? s.slice(0, 107).replace(/\s+\S*$/, "") + "…" : s; };
+  const nome = (t) => { const s = $(C.v ? "label span b" : "label span", t.li).textContent.trim(); return s.length > 110 ? s.slice(0, 107).replace(/\s+\S*$/, "") + "…" : s; };
   /* Missão do dia: montada uma vez por dia e por cargo, e guardada em E.m[cargo] = { d: dia, n: meta, l: [[idTopico, "r" revisar ou "e" estudar]] }.
      Meta de tópicos novos: o que falta, dividido pelas semanas até 14 dias antes da prova, em 6 dias de estudo por semana (de 2 a 6 por dia).
      Escolha: primeiro o que sobrou da última missão; depois, um tópico de cada disciplina, começando por onde há mais pontos a ganhar.
@@ -139,7 +139,7 @@
   function pintar() {
     const k = conta(), kpi = (v, t, s, c = "") => `<div class="${c}"><b>${v}</b><span>${t}</span><small>${s}</small></div>`, cor = (n, b, m) => n >= b ? "ed-bom" : n >= m ? "ed-med" : "ed-ruim";
     const m = missao(k), pior = D.filter(d => d.r >= 5).sort((a, b) => a.a / a.r - b.a / b.r)[0], ganhar = [...D].sort((a, b) => b.ganho - a.ganho).slice(0, 3);
-    const corte = (r, est, min, tot) => `<div class="ed-corte"><p><span>${r}</span><b>${Math.round(est)} de ${tot} (mínimo ${min})</b></p><div class="ed-trilho" aria-hidden="true"><i style="width:${Math.max(0, Math.min(100, est / tot * 100))}%"></i><u style="left:${min / tot * 100}%"></u></div></div>`;
+    const corte = (r, est, min, tot) => `<div class="ed-corte"><p><span>${r}</span><b>${Math.round(est)} de ${tot} (${min ? `mínimo ${min}` : "acima de 0"})</b></p><div class="ed-trilho" aria-hidden="true"><i style="width:${Math.max(0, Math.min(100, est / tot * 100))}%"></i><u style="left:${min / tot * 100}%"></u></div></div>`;
     const qt = (x) => Math.round(D.filter(d => d.m === x).reduce((a, d) => a + d.q, 0)), rot = C.rot || { g: "Gerais", e: "Específicas" };
     painel.innerHTML = `<div class="ed-k">
       ${kpi(k.cobertura + "%", "do edital coberto", "Soma tópicos marcados e questões feitas")}
@@ -152,7 +152,7 @@
       ${kpi(k.comDados ? Math.round(k.pontos) : "–", `nota estimada, de ${C.objetiva}`, k.comDados ? `Com questões em ${k.comDados} de ${D.length} disciplinas` : "Aparece quando você resolver questões")}
     </div><div class="ed-2">
       ${blocoMissao(k, m)}
-      <div class="ed-b"><h3>Você passaria no corte?</h3>${k.comDados ? corte(rot.g, k.est.g, C.corte.g, qt("g")) + corte(rot.e, k.est.e, C.corte.e, qt("e")) + (C.corte.s ? corte("Soma das duas", k.pontos, C.corte.s, C.objetiva) : "") + `<p>É uma estimativa, não uma previsão. ${C.ce ? "Cada erro anula um acerto. Disciplina sem questões conta zero, como item em branco." : "Disciplina sem questões entra como chute: 1 acerto em 5."}</p>` : "<p>Resolva as questões dos tópicos e veja aqui se você já alcança o mínimo em cada parte.</p>"}</div>
+      <div class="ed-b"><h3>Você passaria no corte?</h3>${k.comDados ? (C.blocos ? C.blocos.map(x => corte(rot[x], k.est[x] * C.v, C.corte[x], qt(x) * C.v)).join("") : corte(rot.g, k.est.g, C.corte.g, qt("g")) + corte(rot.e, k.est.e, C.corte.e, qt("e"))) + (C.corte.s ? corte(C.blocos ? "Prova inteira" : "Soma das duas", k.pontos, C.corte.s, C.objetiva) : "") + `<p>É uma estimativa, não uma previsão. ${C.ce ? "Cada erro anula um acerto. Disciplina sem questões conta zero, como item em branco." : "Disciplina sem questões entra como chute: 1 acerto em 5."}</p>` : "<p>Resolva as questões dos tópicos e veja aqui se você já alcança o mínimo em cada parte.</p>"}</div>
       <div class="ed-b"><h3>Onde você ganha mais pontos</h3><ol>${ganhar.map((d, i) => `<li>${i + 1}. <a href="#d${d.i + 1}" data-abre="${d.i}">${esc(d.n)}</a></li>`).join("")}</ol></div>
       <div class="ed-b"><h3>O que pede atenção</h3><p>${pior && pior.a / pior.r < .7 ? `<b>${esc(pior.n)}</b> está com ${pct(pior.a, pior.r)}% de acerto. Volte à teoria e refaça questões.` : pior ? "Nenhuma disciplina com 5 questões ou mais está abaixo de 70%. Siga assim." : "Resolva pelo menos 5 questões de uma disciplina para ver seu ponto fraco."}</p></div>
     </div><div class="ed-dados"><span>${banco === false ? "Não consegui carregar as questões agora. Atualize a página para tentar de novo. " : ""}${naConta ? "Guardado na sua conta." : window.CONTA.ligado ? 'Guardado só neste navegador. <button type="button" data-entrar>Entrar para guardar na conta</button>' : "Guardado só neste navegador."}</span><button type="button" data-baixar>Baixar cópia</button><button type="button" data-trazer>Restaurar cópia</button><button type="button" data-zerar>Apagar tudo</button><input type="file" accept="application/json" hidden></div><div data-conf></div>`;

@@ -116,8 +116,9 @@ AREA_DA_DISCIPLINA = [
 ]
 # Assuntos novos e ligações sob medida, por disciplina (ligacoes.py). O assunto novo não entra nas regras gerais: "(?!)" não casa com nada
 from ligacoes import LIGACAO, NOVOS
+from mapa_assuntos import NOVOS_DPU, POR_TEXTO   # edital da DPU: ligação feita tópico a tópico
 _jeito = {a: x for t in LIGACAO.values() for a, x in t.items()}
-for _area, _l in NOVOS.items():
+for _area, _l in [*NOVOS.items(), *NOVOS_DPU.items()]:
     TEMAS.setdefault(_area, {}).update({a: r"(?!)" for a in _l})
 TEMAS["portugues"]["Redação oficial"] = r"redacao oficial|expedientes oficiais|linguagem ao tipo de documento|formato do texto ao genero"
 TODOS = {a: re.compile(_jeito.get(a, x) if x == r"(?!)" else x) for t in TEMAS.values() for a, x in t.items()}
@@ -131,6 +132,7 @@ def areas(disciplina):
 
 def assuntos_do_topico(disciplina, texto, pai=""):
     """Assuntos do catálogo cobrados por um tópico do edital: primeiro pelo texto do tópico; se não achar, com o título do grupo."""
+    if (disciplina, texto) in POR_TEXTO: return POR_TEXTO[disciplina, texto]
     if disciplina in LIGACAO:
         for t in (limpo(texto), limpo(pai + " " + texto)):
             r = [a for a, x in LIGACAO[disciplina].items() if re.search(x, t)]

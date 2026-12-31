@@ -248,7 +248,8 @@ RODAPE = """
 def partes(X, n_infograficos):
     """Números do topo, cargos e recursos, para os marcadores <!--numeros--> e <!--cargos-->."""
     n = X.CONTAGEM; topicos = ncargos = 0; cards = ""; dados = {}
-    for c in X.CONCURSOS:
+    casa = [c for c in X.CONCURSOS if c.get("destaque", True)]   # a página inicial é focada em TI
+    for c in casa:
         for k in c["cargos"]:
             nt = sum(len(d["topicos"]) for d in X.disciplinas(c, k)); topicos += nt; ncargos += 1; u = X.url(c, k); ch = f"{c['slug']}--{k['slug']}"
             dados[k["id"]] = dict(n=f"{c['nome']}: {k['curto']}", u=u)
@@ -258,7 +259,7 @@ def partes(X, n_infograficos):
           <dl class="cc-dados"><div><dt>Salário inicial</dt><dd>{k['salario']}</dd></div><div><dt>Vagas</dt><dd>{sum(v[1] for v in k['vagas'])}</dd></div><div><dt>Exige</dt><dd>{e(k['escolaridade'])}</dd></div><div><dt>Tópicos do edital</dt><dd>{nt}</dd></div><div><dt>Até a prova*</dt><dd data-prova="{c['prova']}">{_dia(c['prova'])}</dd></div></dl>
           <div class="hm-pe"><a class="btn btn-primary btn-block" href="{u}#cronograma">Criar meu cronograma</a><a class="btn btn-ghost btn-block" href="{u}">Ver edital e painel</a></div></article>"""
     numeros = "".join(f'<li {a}><b data-v>{v}</b><span>{r}</span></li>' for v, r, a in ((n["total"], "questões com explicação", "data-total"), (topicos, "tópicos de edital analisados", "data-conta"), (n_infograficos, "infográficos de estudo", "data-conta"), (ncargos, "cargos com painel próprio", "data-conta")))
-    provas = " e ".join(f"{c['nome']}, {_dia(c['prova'])}" for c in X.CONCURSOS)
+    provas = " e ".join(f"{c['nome']}, {_dia(c['prova'])}" for c in casa)
     recursos = [("Cronograma do seu tamanho", "Diga quantas horas e quais dias você tem. O site distribui os tópicos até a prova e avisa se não couber."),
                 ("Missão de hoje", "Você abre a página e já sabe o que estudar. Atrasou? Um toque reorganiza o resto."),
                 ("Questões em cada tópico do edital", "Resolva no estilo da banca, veja a explicação e siga direto para o próximo tópico."),

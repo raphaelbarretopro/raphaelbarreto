@@ -1,0 +1,481 @@
+# Assuntos de cada tópico, na ordem do edital da DPU. '## Matéria | prefixo | área'. Cada linha: assuntos separados por ';'. '=' reaproveita assunto que já existe no catálogo; sem '=' nasce com o prefixo.
+## Direito Civil | Civil | juridico
+LINDB e conflito de normas;=LINDB
+direito civil constitucional
+pessoa natural
+direitos da personalidade;=Responsabilidade das plataformas
+capacidade da pessoa com deficiência
+proteção da pessoa idosa
+pessoa jurídica
+bens
+fatos e negócio jurídico
+prescrição e decadência
+prova dos fatos jurídicos
+obrigações
+teoria geral dos contratos
+contratos em espécie
+contratos imobiliários e moradia
+responsabilidade civil
+posse
+propriedade e usucapião
+direitos reais sobre coisa alheia
+regularização fundiária e registros
+princípios do direito das famílias
+casamento
+união estável
+filiação e parentesco
+poder familiar e guarda
+alimentos
+curatela e tutela
+sucessão em geral
+sucessão legítima
+testamento e inventário
+## Direito Processual Civil | Processo Civil | juridico
+normas fundamentais
+jurisdição
+ação
+competência
+processo e negócios processuais
+sujeitos do processo
+Defensoria Pública no processo
+atos processuais e prazos
+tutela provisória
+procedimento comum
+provas
+sentença e coisa julgada
+cumprimento de sentença
+execução
+Fazenda Pública em juízo
+Juizados Especiais
+conciliação e mediação
+procedimentos especiais
+ações constitucionais individuais
+processos nos tribunais
+precedentes
+teoria dos recursos
+recursos em espécie
+processo individual e coletivo
+## Direito do Consumidor | Consumidor | juridico
+proteção constitucional
+Código de Defesa do Consumidor
+relação de consumo
+vulnerabilidade
+direitos básicos
+fato e vício do produto e do serviço
+decadência e prescrição
+danos ao consumidor
+práticas comerciais e publicidade
+proteção contratual
+comércio eletrônico;=Responsabilidade das plataformas
+dados pessoais;=Direitos dos titulares
+bancos e contratos de crédito
+fraudes bancárias e golpes digitais
+crédito consignado
+superendividamento: prevenção
+mínimo existencial
+repactuação de dívidas
+apostas de quota fixa
+serviços públicos e planos de saúde
+Sistema Nacional de Defesa do Consumidor
+crimes de consumo
+defesa em juízo
+Defensoria e consumidor
+## Direito do Trabalho | Trabalho | juridico
+princípios e fontes
+relação de emprego
+empregado e empregador
+contrato de trabalho
+alteração do contrato
+suspensão e interrupção
+jornada e repouso
+férias
+salário e remuneração
+igualdade salarial
+adicionais
+saúde e segurança
+assédio e danos extrapatrimoniais
+trabalho da mulher
+trabalho infantil e adolescente
+trabalho doméstico
+pessoa com deficiência no trabalho
+trabalho dos povos indígenas
+trabalho de migrantes e refugiados
+trabalho escravo contemporâneo
+terceirização e trabalho temporário
+extinção do contrato
+aviso prévio
+estabilidade e garantias
+força maior e fato do príncipe
+FGTS
+seguro-desemprego e abono
+direito coletivo e greve
+prescrição trabalhista
+## Direito Processual do Trabalho | Processo do Trabalho | juridico
+organização da Justiça do Trabalho
+competência
+princípios
+fontes e aplicação do CPC
+partes e representação
+justiça gratuita
+atos e prazos
+nulidades
+conciliação prévia
+acordo extrajudicial
+dissídio individual
+ritos sumário e sumaríssimo
+intervenção de terceiros
+desconsideração da personalidade e grupo econômico
+provas
+tutelas provisórias
+sentença e coisa julgada
+recursos
+precedentes
+liquidação
+execução
+defesa do executado
+ações especiais
+dissídio coletivo
+tutela coletiva trabalhista
+## Tutela Processual Coletiva | Tutela Coletiva | juridico
+fundamentos
+microssistema
+direitos transindividuais
+ação civil pública
+legitimidade ativa
+Defensoria Pública
+competência
+inquérito civil
+termo de ajustamento de conduta
+consensualidade e participação
+procedimento
+coisa julgada
+liquidação e execução
+ação popular
+mandado de segurança coletivo
+mandado de injunção coletivo
+improbidade e processo coletivo;=Improbidade administrativa
+consumidor e titular de dados
+crianças, idosos e pessoas com deficiência
+povos indígenas e quilombolas
+outros grupos vulneráveis
+Justiça do Trabalho
+processos estruturais
+desastres
+casos repetitivos
+sistema interamericano
+conflitos fundiários
+direito à saúde
+sujeito coletivo intercultural
+## Direito Penal | Penal | juridico
+fundamentos e poder punitivo
+evolução do pensamento penal
+fontes e interpretação
+princípios
+lei penal no tempo
+lei penal no espaço
+imunidades
+prazo penal e conflito de normas
+teoria geral do crime
+conduta
+erro de tipo
+resultado e nexo causal
+tipicidade
+ilicitude
+culpabilidade
+extinção da punibilidade
+prescrição
+tentativa e consumação
+concurso de pessoas
+teorias da pena
+espécies de pena
+dosimetria e concurso de crimes
+sursis e livramento condicional
+efeitos da condenação
+medidas de segurança
+crimes contra a vida
+lesões corporais e perigo
+crimes contra a honra
+crimes contra a liberdade individual
+furto, roubo e extorsão
+dano e apropriação indébita
+estelionato e fraudes
+receptação e escusas
+propriedade imaterial e organização do trabalho
+sentimento religioso e respeito aos mortos
+dignidade sexual
+crimes contra a família
+incolumidade pública
+paz pública
+fé pública
+crimes de funcionário público
+crimes de particular contra a Administração
+licitações e finanças públicas
+administração da justiça
+crimes contra o Estado Democrático
+Lei de Drogas
+armas de fogo
+organização criminosa e terrorismo
+lavagem e crimes financeiros
+crimes de consumo
+crimes ambientais
+crimes de trânsito
+crimes contra vulneráveis
+Lei Maria da Penha
+abuso de autoridade, tortura e hediondos
+racismo e discriminação
+povos indígenas e direito penal
+crimes cibernéticos federais;=Crimes cibernéticos
+migração e refúgio
+crimes de responsabilidade e contravenções
+direito internacional penal
+gênero e direito penal
+## Criminologia | Criminologia | juridico
+conceito, objeto e método
+formação histórica
+teorias do consenso
+teorias do conflito
+criminologias contemporâneas
+vitimologia
+sistema penal e controle social
+polícia e sistema penal
+política de drogas
+mídia e populismo penal
+prevenção e modelos de reação
+criminologia e Defensoria
+## Direito Processual Penal | Processo Penal | juridico
+fundamentos e sistemas
+princípios e garantias
+investigação preliminar
+juiz das garantias
+ação penal
+justiça consensual
+competência
+sujeitos processuais
+atos e comunicação
+processos incidentes
+teoria da prova;=Evidências digitais e cadeia de custódia
+meios de prova e reconhecimento
+buscas, interceptação e prova digital;=Evidências digitais e cadeia de custódia
+prisão e cautelares
+procedimentos e júri
+sentença
+nulidades
+recursos
+habeas corpus e revisão criminal
+extradição e cooperação
+grupos vulneráveis
+execução penal: órgãos
+execução penal: direitos e disciplina
+execução penal: progressão e incidentes
+## Direito Penal Militar | Penal Militar | juridico
+princípios e Constituição
+aplicação da lei penal militar
+crime militar
+teoria do crime militar
+penas militares
+sursis e livramento militar
+ação penal e punibilidade
+autoridade e disciplina
+deserção e insubmissão
+crimes contra a pessoa e o patrimônio
+drogas em área militar
+Administração Militar
+tempo de guerra
+## Direito Processual Penal Militar | Processo Penal Militar | juridico
+aplicação da lei processual
+Justiça Militar da União
+competência
+inquérito policial militar
+ação penal militar
+medidas cautelares
+processos incidentes
+citação e revelia
+provas
+processos em espécie
+justiça consensual
+sentença e nulidades
+recursos
+execução
+tempo de guerra
+## Direito Eleitoral | Eleitoral | juridico
+fundamentos e soberania popular
+direitos políticos
+alistamento e domicílio
+elegibilidade
+inelegibilidades
+partidos políticos
+sistemas eleitorais
+Justiça Eleitoral
+processo eleitoral e registro
+financiamento e contas
+propaganda eleitoral
+ilícitos eleitorais
+ações eleitorais
+teoria dos crimes eleitorais
+crimes eleitorais em espécie
+processo penal eleitoral
+## Direito Constitucional | Constitucional | juridico
+constitucionalismo
+história constitucional
+Constituição e bloco de constitucionalidade
+poder constituinte
+normas e interpretação
+princípios fundamentais;=Princípios fundamentais da Constituição
+direitos fundamentais;=Direitos e garantias fundamentais;=Proteção de dados como direito fundamental
+remédios constitucionais
+organização do Estado;=Administração Pública na Constituição
+organização dos Poderes;=Poderes da União
+funções essenciais à Justiça
+controle de constitucionalidade
+processos estruturais e políticas públicas
+ordem econômica
+finanças públicas
+ordem social
+defesa do Estado
+## Direito Administrativo | Administrativo | juridico
+=Regime jurídico e princípios administrativos
+=Regime jurídico e princípios administrativos;=LINDB
+=Administração direta e indireta;=Descentralização e desconcentração;=Agências reguladoras
+=Poderes administrativos
+=Atos administrativos;=Extinção e decadência dos atos
+=Processo administrativo federal;=Competência administrativa;=Impedimento e suspeição
+=Lei de Acesso à Informação;=LGPD no poder público;usuários de serviços públicos
+licitações e contratos
+serviços públicos e concessões
+agentes públicos;=Administração Pública na Constituição;=Lei 8.112;=Deveres e proibições do servidor
+responsabilidade civil do Estado
+=Improbidade administrativa;=Lei Anticorrupção
+=Controle da Administração
+intervenção na propriedade e desapropriação
+bens públicos
+terras públicas e indígenas
+prescrição e Fazenda Pública
+## Direito Ambiental | Ambiental | juridico
+Constituição e competências
+conceito de meio ambiente
+princípios
+Política Nacional do Meio Ambiente
+licenciamento
+recursos hídricos
+saneamento e resíduos
+Código Florestal e florestas
+unidades de conservação
+mudanças climáticas
+justiça ambiental e desastres
+política urbana
+responsabilidade ambiental
+tutela processual
+## Direito Tributário | Tributário | juridico
+justiça fiscal
+princípios e fontes
+espécies de tributos
+competência e imunidades
+reforma do consumo
+CTN e defesa do contribuinte
+obrigação tributária
+responsabilidade tributária
+crédito tributário
+fiscalização e dívida ativa
+tributos da União e imposto de renda
+processo administrativo fiscal
+transação e arbitragem
+execução fiscal e ações
+infrações e multas
+## Direito Previdenciário e da Assistência Social | Previdenciário | juridico
+seguridade social
+benefícios do Regime Geral
+custeio
+regimes próprios e especiais
+BPC, Bolsa Família e assistência
+processo administrativo no INSS
+processo judicial previdenciário
+## Princípios Institucionais da Defensoria Pública | Defensoria | juridico
+acesso à justiça e modelos
+Defensoria na Constituição
+princípios institucionais
+Lei Complementar 80 e a DPU
+garantias e prerrogativas
+atuação extrajudicial e coletiva
+## Direitos Humanos | Direitos Humanos | juridico
+teoria geral
+Declaração Universal e universalismo
+sistemas global e interamericano
+direitos civis e políticos
+democracia e justiça de transição
+desaparecimento forçado
+tortura e prevenção
+direitos econômicos, sociais e culturais
+igualdade racial
+defensores de direitos humanos
+literatura e direitos humanos
+inteligência artificial e era digital;=Explicabilidade e vieses
+neurodireitos
+## Direito das Relações Étnico-Raciais e Antidiscriminatório | Antidiscriminatório | juridico
+racismo: conceitos e história
+teoria da discriminação
+legislação nacional
+sistema internacional
+Estado pluriétnico e Convenção 169
+liberdade religiosa
+povos e comunidades tradicionais
+justiça criminal e raça
+## Direito das Populações Vulneráveis | Vulneráveis | juridico
+vulnerabilidade e Regras de Brasília
+criança e adolescente;=ECA Digital: princípios e direitos
+mulheres e gênero
+pessoa idosa
+pessoa com deficiência
+população LGBTQIA+
+situação de rua e moradia
+migrantes, refugiados e apátridas
+pessoas presas
+saúde mental e drogas
+trabalho escravo
+escalpelamento
+situação de rua e moradia
+catadores
+outros grupos
+## Direito Internacional | Internacional | juridico
+nacionalidade
+migração e apatridia;+Vulneráveis: migrantes, refugiados e apátridas
+circulação no Mercosul
+direitos humanos;+Direitos Humanos: sistemas global e interamericano
+cooperação jurídica civil
+alimentos no exterior
+LINDB e lei estrangeira;+Civil: LINDB e conflito de normas
+fontes e tratados
+governança global
+Estados e responsabilidade
+relações diplomáticas
+Tribunal Penal Internacional
+## Filosofia do Direito | Filosofia | juridico
+conceito e tarefa
+norma e ordenamento
+Kelsen, Hart e Dworkin
+Direito e Moral
+interpretação do Direito
+teorias da justiça
+Direito e marxismo
+## Fundamentos de Sociologia Jurídica | Sociologia | juridico
+Direito como ciência e ideologia
+ciência jurídica e social
+positivismo, marxismo e historicismo
+fundamentos da ordem jurídica
+grupos sociais
+direito não estatal
+conflito social
+função simbólica
+eficácia e legitimidade
+opinião pública
+## Fundamentos de Ciência Política | Ciência Política | juridico
+origem e conceito
+sociedade
+Estado
+povo
+nação
+poder e soberania
+regimes, formas e sistemas
+democracia
+políticas públicas
+grupos de pressão e movimentos sociais
+redemocratização
