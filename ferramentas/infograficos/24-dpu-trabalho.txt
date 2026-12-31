@@ -1,0 +1,889 @@
+= principios-e-fontes-do-trabalho | azul | livro | Trabalho | Princípios | e fontes | Princípios, fontes e normas internacionais do trabalho
+s De onde vem a regra trabalhista e qual delas aplicar
+a Trabalho: princípios e fontes
+f Constituição, arts. 5º a 11; CLT, arts. 8º, 9º, 444, 611-A, 611-B e 620; Decretos nº 10.088/2019 e nº 12.009/2024, no Planalto; Tema 1.046 do STF.
+@ 31/12/2026
+# Princípios que mais caem | 6
+- Proteção | Equilibra a parte mais fraca
+- Primazia da realidade | O fato vale mais que o papel
+- Continuidade | O contrato dura, em regra
+- Indisponível | Não se renuncia a direito mínimo
+- Intangibilidade | Salário protegido
+- Inalterabilidade | Mudança não pode prejudicar
+t De onde vem a regra | Fonte | Exemplo
+- Internacional | Convenções da OIT ratificadas
+- Do Estado | Constituição, CLT e leis
+- Das partes | Convenção coletiva, acordo coletivo e contrato
+- Dos tribunais | Súmulas e teses do STF e do TST
+c predio | Declaração da OIT | Cinco princípios | Liberdade sindical; Fim do trabalho forçado; Fim do trabalho infantil; Não discriminação; Ambiente seguro e saudável | Direitos fundamentais no trabalho
+c balanca | Convencionalidade | Lei contra tratado | O juiz compara a lei com o tratado de direitos humanos ratificado. | Supralegal, em regra
+c doc | Negociado e legislado | Depende do tema | O acordo coletivo pode limitar direito, sem tocar no absolutamente indisponível. | STF, Tema 1.046
+! aperto | <b>Acordo coletivo vence a convenção coletiva,</b> sempre (CLT, art. 620).
+p Hipersuficiente é exceção | Diploma superior e salário de duas vezes o teto do INSS permitem negociar direto (art. 444, parágrafo único).
+p Renúncia e transação não são iguais | Renunciar é abrir mão. Transacionar é ceder dos dois lados, sobre dúvida real.
+p Ser celetista não tira direito fundamental | Privacidade e igualdade valem dentro da empresa.
+r No trabalho, o que acontece // vale mais que o que se escreve.
+
+= relacao-de-emprego-requisitos | verde | pessoa | Trabalho | Relação | de emprego | Relação de emprego e outras formas de trabalho
+s Cinco requisitos juntos. Se faltar um, a relação é outra
+a Trabalho: relação de emprego
+f CLT, arts. 2º, 3º, 6º, 9º e 442-B; Leis nº 11.788/2008 e nº 9.608/1998, no Planalto.
+@ 31/12/2026
+# Os cinco requisitos | 5
+- Pessoa física | Empresa não é empregada
+- Pessoalidade | Não manda outro no lugar
+- Não eventual | Trabalho integrado à atividade
+- Onerosidade | Trabalha para receber
+- Subordinação | Segue o comando
+t Outras relações | Trabalhador | O que o separa do empregado
+- Autônomo | Organiza o próprio trabalho
+- Eventual | Serviço esporádico
+- Avulso | Vários tomadores, com intermediação e direitos iguais aos do empregado
+- Voluntário | Sem salário, por solidariedade
+- Cooperado | Sócio, e não subordinado
+- Estagiário | Ato educativo com termo e supervisão
+c olho | Três subordinações | A ideia cresceu | Jurídica: ordens; Estrutural: inserção na atividade; Algorítmica: controle pelo aplicativo | As duas últimas são construção da doutrina
+c livro | Estágio | Limites | Até 6 horas por dia e 30 por semana, em regra; Até 2 anos na mesma empresa; Recesso de 30 dias por ano | Lei nº 11.788/2008
+! alerta | <b>Fraude é nula:</b> quem usa contrato falso para esconder emprego responde pelo vínculo (CLT, art. 9º).
+p Exclusividade não é requisito | Dá para ter dois empregos.
+p Trabalhar longe não afasta o vínculo | Comando por meio eletrônico vale como comando direto (art. 6º).
+p Estágio irregular vira emprego | Falta de termo ou de supervisão pode gerar vínculo.
+r Procure os cinco requisitos // antes de olhar o contrato.
+
+= plataformas-digitais-e-pejotizacao | roxo | nuvem | Trabalho | Aplicativos | e pejotização | Trabalho por plataformas e contratação como pessoa jurídica
+s O STF ainda não decidiu os dois temas. Cuidado com item que diga o contrário
+a Trabalho: relação de emprego
+f CLT, arts. 3º, 6º, 9º e 442-B, no Planalto; Temas 725, 1.291 e 1.389 e ADPF 324 do STF; Convenção nº 193 da OIT.
+@ 31/12/2026
+t Dois temas, duas perguntas | Tema 1.291 | Tema 1.389
+- Motorista de aplicativo é empregado da plataforma? | Contratar pessoa jurídica ou autônomo é lícito? Quem julga? Quem prova a fraude?
+- Sem tese em 31/12/2026 | Sem tese em 31/12/2026
+> O que aconteceu em 2026
+- 12 de junho | OIT aprova a Convenção nº 193
+- 18 de junho | Processos de pejotização voltam a andar até o segundo grau
+- 24 de junho | STF tira os aplicativos da pauta
+- 27 de agosto | Julgamento volta, sem terminar
+c nuvem | Convenção nº 193 | Trabalho decente em plataformas | Não obriga a tratar todos como empregados; Cuida de pagamento, segurança, algoritmo e representação | O Brasil ainda não ratificou
+c check | Já decidido | Terceirizar é lícito | Vale para qualquer atividade, com responsabilidade subsidiária da contratante. | Tema 725 e ADPF 324
+c alerta | Sinais de fraude | Olhe os fatos | Horário e ordens; Pessoalidade; Punição; Empresa aberta só para receber | CLT, art. 9º
+! relogio | <b>Confira antes da prova:</b> se o STF fixar tese até 14/03/2027, ela muda a resposta.
+p Contrato entre empresas não é sempre fraude | O STF já aceitou formas diversas de trabalho.
+p Não é sempre lícito também | Se os requisitos do emprego aparecem, discute-se o vínculo.
+p Convenção aprovada não é ratificada | Adotada pela OIT, ela só obriga o país que ratificar.
+r Sem tese do STF, // a prova cobra a controvérsia.
+
+= empregado-e-empregador | petroleo | empresa | Trabalho | Empregado e | empregador | Sujeitos do contrato de trabalho
+s Quem trabalha, quem paga e quem mais pode responder pela dívida
+a Trabalho: empregado e empregador
+f CLT, arts. 2º, 3º, 10, 10-A, 62, 444 e 448-A; Leis nº 5.889/1973 e nº 13.709/2018, no Planalto; Temas 131 e 1.022 do STF.
+@ 31/12/2026
+t Quem responde pela dívida | Situação | Responsabilidade
+- Grupo econômico | Solidária, se houver interesse integrado e atuação conjunta
+- Sucessão de empresa | Do sucessor. Com fraude, a antiga responde junto
+- Sócio que saiu | Subsidiária, em ações até 2 anos após a averbação
+- Sócio que saiu com fraude | Solidária
+> Ordem de cobrança do sócio que saiu
+- Primeiro | A empresa
+- Depois | Os sócios atuais
+- Por último | O sócio retirante
+c olho | Poder tem limite | Vigiar sem invadir | Câmera em vestiário: não; Revista íntima: não; Dado pessoal: só o necessário | LGPD e Constituição
+c predio | Estatal que demite | Precisa explicar | Motivo razoável, em ato formal; Não exige processo nem justa causa | STF, Tema 1.022
+c pessoa | Alto escalão | Quem negocia direto | Diploma superior e salário de 2 vezes o teto do INSS ou mais. | CLT, art. 444, parágrafo único
+! alerta | <b>OJ 247 ficou superada em parte:</b> o STF agora exige motivação de toda estatal, e não só dos Correios.
+p Mesmos sócios não formam grupo | A lei pede interesse integrado, comunhão e atuação conjunta.
+p Risco é do empregador | Prejuízo do negócio não passa ao empregado.
+p Diretor eleito não é sempre empregado | O contrato fica suspenso, salvo se continuar a subordinação.
+r Primeiro a empresa. // Depois, quem está por trás dela.
+
+= contrato-de-trabalho-validade | azul | doc | Trabalho | Contrato: forma | e nulidade | Contrato de trabalho: forma, prova, nulidades e lei no espaço
+s Um contrato pode nascer sem papel. E pode ser nulo e ainda gerar direitos
+a Trabalho: contrato de trabalho
+f CLT, arts. 29, 442 e 443; Constituição, arts. 7º, XXXIII, e 37, § 2º; Lei nº 7.064/1982, no Planalto; Temas 191 e 308 do STF.
+@ 31/12/2026
+c doc | Forma | Livre | Pode ser verbal, escrito ou até tácito. | CLT, art. 443
+c check | Carteira digital | Anotar em 5 dias úteis | Vale o CPF; A anotação admite prova em contrário | CLT, art. 29
+c pessoa | Experiência anterior | Limite de 6 meses | A empresa não pode exigir mais que isso na mesma atividade. | CLT, art. 442-A
+t Proibido ou ilícito? | Trabalho proibido | Trabalho ilícito
+- A lei veda para proteger a pessoa | O objeto é crime ou contravenção
+- Exemplo: adolescente à noite | Exemplo: vender droga
+- Gera os direitos do período | Em regra, não gera
+t Contratado pelo Estado sem concurso | Direito | Recebe?
+- Salário do período | Sim
+- Depósitos do FGTS | Sim, Temas 191 e 308
+- Aviso, férias e multa de 40% | Não
+c nuvem | Trabalho no exterior | Lei mais favorável | Contratado ou transferido do Brasil: vale a lei daqui se for melhor em cada matéria. | Lei nº 7.064/1982
+! escudo | <b>Criança e adolescente:</b> o contrato proibido acaba na hora, mas todas as verbas são devidas.
+p Falta de anotação não gera dano moral sozinha | O TST exige prova do prejuízo (Tema 60).
+p Segurar a carteira gera | O TST presume o dano na retenção injustificada (Tema 192).
+p Nulo não é de graça | O trabalho já feito não volta. Alguma contraprestação é devida.
+r A nulidade protege a lei. // Não premia quem a violou.
+
+= contratos-especiais-prazo-intermitente-teletrabalho | roxo | relogio | Trabalho | Prazo, intermitente | e teletrabalho | Contratos a termo, intermitente, teletrabalho e primeiro emprego
+s A CLT ganhou um contrato novo em 29/12/2026: o de primeiro emprego
+a Trabalho: contrato de trabalho
+f CLT, arts. 75-A a 75-F, 441-A a 441-M, 443, 445, 451 e 452-A, com as Leis nº 14.442/2022 e nº 15.601/2026, no Planalto; ADI 5.826 do STF.
+@ 31/12/2026
+t Prazo determinado | Tipo | Duração
+- Regra geral | Até 2 anos, com uma prorrogação
+- Experiência | Até 90 dias, com uma prorrogação
+- Primeiro emprego | De 6 a 24 meses, com até 3 renovações
+c lampada | Primeiro emprego | Só vaga nova | De 18 a 29 anos, sem emprego formal antes; Até 10% dos empregados; FGTS de 2%, 4% ou 6%; Não vale para doméstico nem rural | Lei nº 15.601/2026
+c relogio | Intermitente | É constitucional | Por escrito, com valor da hora; Chamada com 3 dias; 1 dia útil para responder; Recusar não é falta | STF, ADI 5.826
+c nuvem | Teletrabalho | Contrato escrito | Ir à empresa não o descaracteriza; Despesas ficam no contrato; Por produção ou tarefa: sem controle de jornada | Art. 75-B
+# Mudou de lugar no teletrabalho | 4
+- Do escritório para casa | Acordo entre as partes
+- De casa para o escritório | O empregador pode decidir
+- Aviso | Pelo menos 15 dias
+- Registro | Aditivo ao contrato
+! alerta | <b>Conflito à vista:</b> a lei do primeiro emprego fala em 44 horas, mas a Constituição já limita a 42, e a 40 a partir de 16/12/2027. Vale a Constituição.
+p Teletrabalho não é sempre sem hora extra | Só quem recebe por produção ou tarefa fica fora do controle.
+p Intermitente no silêncio recusa | Não responder no prazo é recusa, e não aceite.
+p Direito à desconexão | Mensagem fora do horário pode virar tempo de trabalho, conforme o caso.
+r Prazo é exceção. // A regra é contrato sem data para acabar.
+
+= alteracao-do-contrato-de-trabalho | terra | seta | Trabalho | Mudança | no contrato | Alteração do contrato, transferência e reversão
+s A mudança precisa de acordo e não pode prejudicar o empregado
+a Trabalho: alteração do contrato
+f CLT, arts. 468 a 470 e 469-A, com a Lei nº 15.175/2025, no Planalto.
+@ 31/12/2026
+# Dois requisitos, juntos | 2
+- Consentimento | Os dois concordam
+- Sem prejuízo | Nem direto nem indireto
+t Pode mudar sozinho? | Mudança | Resposta
+- Pequeno ajuste no modo de trabalhar | Sim, é o jus variandi
+- Voltar do cargo de confiança ao efetivo | Sim. É reversão
+- Baixar de cargo como castigo | Não. É rebaixamento
+- Reduzir salário | Não, salvo negociação coletiva
+c dinheiro | Perdeu a função | Gratificação não fica | Não se incorpora, mesmo depois de muitos anos. | Art. 468, § 2º
+c seta | Transferência | Só com mudança de casa | Sem mudar o domicílio, não é transferência. | Art. 469
+c grafico | Adicional | 25% ou mais | Devido enquanto a transferência for provisória. | Art. 469, § 3º
+t Quando pode transferir sem o sim do empregado | Caso | Condição
+- Cargo de confiança | Real necessidade do serviço
+- Contrato prevê a transferência | Real necessidade do serviço
+- Estabelecimento fechou | Basta a extinção
+! pessoas | <b>Novo desde 2025:</b> empregado público pode acompanhar cônjuge ou companheiro servidor deslocado por interesse da administração, se houver filial no lugar.
+p Aceitar não salva a mudança ruim | Mesmo com acordo, a alteração prejudicial é nula.
+p As despesas são da empresa | Quem transfere paga a mudança (art. 470).
+p Confiança não tira o adicional | Se a transferência é provisória, o TST manda pagar.
+r Concordou e não perdeu? // Então a mudança vale.
+
+= suspensao-interrupcao-e-licencas | vinho | relogio | Trabalho | Suspensão, interrupção | e licenças | Suspensão, interrupção e a nova licença-paternidade
+s A licença do pai passa a 10 dias em 1º de janeiro de 2027
+a Trabalho: suspensão e interrupção
+f CLT, arts. 392 a 393, 471 a 476-A e 473; Leis nº 11.770/2008, nº 13.767/2018, nº 15.222/2025, nº 15.371/2026 e nº 15.377/2026, no Planalto.
+@ 31/12/2026
+t A diferença | Interrupção | Suspensão
+- Não trabalha, mas recebe da empresa | Não trabalha nem recebe da empresa
+- Conta tempo de serviço | Em regra, não conta
+- Férias, faltas legais, 15 primeiros dias de doença | Greve, em regra, e benefício do INSS após o 15º dia
+> Licença-paternidade
+- Até 31/12/2026 | 5 dias
+- 2027 | 10 dias
+- 2028 | 15 dias
+- 2029 | 20 dias, se cumprida a meta fiscal
+c dinheiro | Salário-paternidade | Previdência | Benefício novo, nos moldes do salário-maternidade. | Lei nº 15.371/2026
+c escudo | Emprego do pai | Até 1 mês depois | Vedada a dispensa sem justa causa do início da licença até um mês após o fim. | Art. 4º
+c alerta | Perde a licença | Violência ou abandono | Pode ser suspensa, cessada ou negada. Filho com deficiência: mais 1/3 do prazo. | Arts. 2º e 12
+t Licença-maternidade | Caso | Prazo
+- Regra | 120 dias, também na adoção
+- Empresa Cidadã | Mais 60 dias. O pai tem mais 15
+- Mãe ou bebê internado por mais de 2 semanas | Até 120 dias após a alta
+! check | <b>Faltas pagas do art. 473:</b> 2 dias por morte de familiar, 3 por casamento e até 3 por ano para exames preventivos de câncer. A empresa deve avisar desse direito.
+p Aviso com 30 dias | O pai comunica a data prevista da licença.
+p Acidente do trabalho é diferente | O contrato fica suspenso, mas o tempo e o FGTS contam.
+p A lei nova só vale em 2027 | Em 31/12/2026, ainda são 5 dias.
+r Recebe da empresa: interrompeu. // Não recebe: suspendeu.
+
+= nova-jornada-40-horas-emenda-141 | petroleo | relogio | Trabalho | Jornada de | 40 horas | Emenda Constitucional nº 141/2026: jornada e dois dias de repouso
+s A maior mudança da matéria. Desde 16/12/2026, o limite é de 42 horas
+a Trabalho: jornada e repouso
+f Emenda Constitucional nº 141/2026, na Presidência da República; Decreto nº 13.173/2026, no Planalto; Portaria MTE nº 2.041/2026; ADIs 8.041, 8.042, 8.051 e 8.052 do STF.
+@ 31/12/2026
+> A transição
+- Até 15/12/2026 | 44 horas e 1 repouso
+- De 16/12/2026 a 15/12/2027 | 42 horas e 2 repousos
+- Desde 16/12/2027 | 40 horas e 2 repousos
+t O que não muda e o que muda | Ponto | Regra
+- Jornada diária | Continua em 8 horas
+- Salário e piso | Não podem diminuir
+- Dois repousos | Um de preferência no domingo, sem precisar ser seguidos
+- Quem já fazia 40 horas ou menos | Não reduz mais, mas ganha os dois repousos
+- Divisor do salário-hora | 210 com 42 horas e 200 com 40 horas
+c doc | Norma coletiva antiga | Perdeu efeito | A cláusula incompatível deixou de valer em 16/12/2026. | Art. 3º da Emenda
+c volta | Compensar repouso | Só por negociação | Excepcional; Média de 2 repousos por semana no mês; Um deles em até 1 semana | Constituição, art. 7º, § 2º
+c pessoa | Fora do controle | Alto salário e diploma | 2,5 vezes o teto do INSS ou mais; Mantém os 2 repousos; Não vale para empregado público | Art. 8º da Emenda
+c relogio | 12 por 36 | Continua | O que passar da média do mês é compensado ou pago como extra. | Decreto, art. 3º
+! balanca | <b>STF, dezembro de 2026:</b> manteve o calendário. Sem norma coletiva, as 42 horas podem ser feitas em 5 dias de até 8h24, até 15/12/2027.
+p Não são 40 horas já | Até 15/12/2027, o limite é de 42.
+p Doméstico e rural também | O decreto os inclui.
+p Contrato com o poder público tem regra própria | A mudança depende de aditamento, com prazo.
+r 44, depois 42, // depois 40.
+
+= horas-extras-intervalos-e-noturno | azul | relogio | Trabalho | Hora extra, intervalo | e trabalho noturno | Tempo à disposição, compensação, intervalos e trabalho noturno
+s As regras do dia a dia, que a emenda não apagou
+a Trabalho: jornada e repouso
+f CLT, arts. 4º, 58 a 62, 66, 71 e 73; Leis nº 605/1949 e nº 5.889/1973, no Planalto.
+@ 31/12/2026
+t Compensar horas | Prazo para compensar | Forma
+- No mesmo mês | Acordo individual, até tácito
+- Até 6 meses | Acordo individual escrito
+- Até 1 ano | Convenção ou acordo coletivo
+t Intervalos | Trabalho | Descanso
+- Mais de 4 até 6 horas | 15 minutos
+- Mais de 6 horas | 1 a 2 horas
+- Entre dois dias | 11 horas seguidas
+- Em cada repouso semanal | 24 horas seguidas
+c aperto | Intervalo cortado | Paga só o que faltou | Com 50% e natureza de indenização. | Art. 71, § 4º
+c lampada | Noite na cidade | 22h às 5h | Adicional de 20%; Hora de 52 minutos e 30 segundos | Art. 73
+c lampada | Noite no campo | Adicional de 25% | Lavoura: 21h às 5h; Pecuária: 20h às 4h; Hora de 60 minutos | Lei nº 5.889/1973
+# Fora do controle de jornada | 3
+- Trabalho externo | Se não dá para fixar horário
+- Gerente | Com gestão e 40% a mais
+- Teletrabalho | Só por produção ou tarefa
+! relogio | <b>Até 5 minutos por marcação, com limite de 10 por dia,</b> não contam nem descontam (art. 58, § 1º).
+p Ida e volta de casa não contam | Nem com transporte da empresa (art. 58, § 2º).
+p Ficar na empresa por escolha própria não conta | Estudar, lanchar ou esperar a chuva passar.
+p Repouso trabalhado vale em dobro | Salvo folga compensatória.
+r Hora extra: no máximo duas por dia, // com pelo menos 50%.
+
+= ferias-trabalhistas | verde | check | Trabalho | Férias | anuais | Férias: aquisição, concessão, divisão e pagamento
+s São 12 meses para ganhar o direito e mais 12 para a empresa conceder
+a Trabalho: férias
+f CLT, arts. 129 a 146; Constituição, art. 7º, XVII; Lei nº 15.371/2026, no Planalto; ADPF 501 do STF.
+@ 31/12/2026
+> O caminho
+- 12 meses de trabalho | Período aquisitivo
+- 12 meses seguintes | A empresa concede
+- Aviso | 30 dias antes
+- Pagamento | Até 2 dias antes, com 1/3
+t Faltas sem justificativa | Faltas no período | Dias de férias
+- Até 5 | 30
+- De 6 a 14 | 24
+- De 15 a 23 | 18
+- De 24 a 32 | 12
+- Mais de 32 | Perde
+c grafico | Dividir | Até 3 períodos | O empregado precisa concordar; Um com 14 dias ou mais; Os outros com 5 dias ou mais | Art. 134, § 1º
+c dinheiro | Vender | Até 1/3 | O empregado pede até 15 dias antes do fim do período aquisitivo. | Art. 143
+c alerta | Atrasou a concessão | Paga em dobro | Só o atraso para conceder dobra. | Art. 137
+t No fim do contrato | Motivo | Férias proporcionais
+- Sem justa causa | Sim, com 1/3
+- Pedido de demissão | Sim, com 1/3
+- Justa causa | Não. As vencidas continuam devidas
+! pessoas | <b>Novo em 2027:</b> o pai pode emendar as férias na licença-paternidade, se avisar 30 dias antes da data prevista.
+p Pagar atrasado não dobra | O STF derrubou a Súmula 450 do TST (ADPF 501).
+p Quem escolhe a data é a empresa | Família junta e estudante menor de 18 têm proteção própria.
+p Não começa na véspera do descanso | Vedado iniciar nos 2 dias antes de feriado ou repouso.
+r Ganha em 12 meses, // goza nos 12 seguintes.
+
+= salario-e-remuneracao | terra | dinheiro | Trabalho | Salário e | remuneração | Salário, remuneração, descontos, décimo terceiro e benefícios
+s Remuneração é o salário mais a gorjeta. Nem tudo que se paga é salário
+a Trabalho: salário e remuneração
+f CLT, arts. 428, 457, 458 e 462; Constituição, art. 7º; Leis nº 4.090/1962, nº 10.820/2003, nº 14.442/2022 e nº 15.179/2025, no Planalto.
+@ 31/12/2026
+t É salário? | Parcela | Resposta
+- Salário fixo, comissão e gratificação legal | Sim
+- Gorjeta | Não. Entra na remuneração
+- Prêmio por desempenho acima do comum | Não
+- Diária, ajuda de custo e abono | Não
+- Auxílio-alimentação fora do dinheiro | Não
+- Moradia dada pelo trabalho, e não para o trabalho | Sim, é salário-utilidade
+c cadeado | Irredutível | Só negociando | Convenção ou acordo coletivo pode reduzir. | Constituição, art. 7º, VI
+c nao | Desconto | Poucos casos | Adiantamento; Lei ou norma coletiva; Dano com dolo, ou com culpa se combinado | CLT, art. 462
+c banco | Empréstimo em folha | Até 40% | 35% para empréstimo e 5% para cartão. Contratação por plataforma digital. | Lei nº 10.820/2003
+# Pisos e parcelas | 4
+- Salário mínimo | Nacional, em lei
+- Piso | Da categoria, por norma coletiva ou lei
+- Décimo terceiro | Até 30/11 e até 20/12
+- Aprendiz | Salário mínimo por hora
+t Três nomes parecidos | Benefício | O que é
+- Salário-família | Benefício do INSS por filho, para baixa renda
+- Salário-maternidade | Benefício do INSS na licença
+- Salário-educação | Contribuição paga pela empresa para a educação
+! alerta | <b>Superendividado:</b> o desconto em folha respeita o limite legal, e o mínimo existencial precisa ser preservado na renegociação.
+p Vale-alimentação em dinheiro muda tudo | Pago em dinheiro, ele perde a proteção da lei.
+p Uniforme e transporte não são salário | O que serve para trabalhar fica fora.
+p Penhora de salário é exceção | Alimentos e casos aceitos pelos tribunais.
+r Pagou pelo trabalho? // Em regra, é salário.
+
+= igualdade-salarial-e-equiparacao | vinho | balanca | Trabalho | Igualdade | salarial | Equiparação salarial e igualdade entre mulheres e homens
+s O STF validou a Lei da Igualdade Salarial por unanimidade em maio de 2026
+a Trabalho: igualdade salarial
+f CLT, art. 461; Lei nº 14.611/2023, no Planalto; ADC 92 e ADIs 7.612 e 7.631 do STF.
+@ 31/12/2026
+# Equiparação: todos os requisitos juntos | 5
+- Mesma função | O nome do cargo não importa
+- Mesmo empregador | E mesmo estabelecimento
+- Igual valor | Produtividade e perfeição técnica
+- Tempo na empresa | Diferença de até 4 anos
+- Tempo na função | Diferença de até 2 anos
+t Não confunda | Situação | O que é
+- Equiparação | Ganhar igual ao colega
+- Desvio de função | Fazer o trabalho de outro cargo
+- Acúmulo | Somar tarefas novas às antigas
+c grafico | Relatório | 100 empregados ou mais | Publicação a cada 6 meses; Dados sem identificar pessoas | Lei nº 14.611/2023, art. 5º
+c alerta | Não publicou | Multa | Até 3% da folha, com limite de 100 salários mínimos. | Art. 5º, § 3º
+c dinheiro | Discriminou no salário | 10 vezes | Paga as diferenças e multa de 10 vezes o novo salário; Em dobro se repetir | CLT, art. 461, § 7º
+! check | <b>Achou desigualdade?</b> A empresa faz plano de ação com metas e prazos, com participação dos trabalhadores. O STF considerou tudo válido.
+p Plano de cargos impede a equiparação | Não precisa de homologação em órgão público.
+p Colega de outra época não serve | A comparação é com quem trabalha ao mesmo tempo na função.
+p A multa não substitui o dano moral | O pagamento das diferenças não impede a ação por discriminação.
+r Trabalho de igual valor, // salário igual.
+
+= adicionais-trabalhistas | terra | grafico | Trabalho | Adicionais | legais | Horas extras, noturno, insalubridade, periculosidade e transferência
+s Cada adicional tem um percentual e uma base diferente
+a Trabalho: adicionais
+f CLT, arts. 59, 73, 192 a 195 e 469; Lei nº 5.889/1973; Constituição, art. 7º, no Planalto; Súmula Vinculante 4 do STF.
+@ 31/12/2026
+t A tabela que cai | Adicional | Quanto | Sobre o quê
+- Hora extra | 50% ou mais | Hora normal
+- Noturno urbano | 20% | Hora diurna
+- Noturno rural | 25% | Remuneração normal
+- Insalubridade | 10%, 20% ou 40% | Salário mínimo, por enquanto
+- Periculosidade | 30% | Salário-base
+- Transferência provisória | 25% ou mais | Salário
+c alerta | Insalubre | Faz mal aos poucos | Precisa estar na lista oficial e passar do limite. | CLT, art. 189
+c aperto | Perigoso | Risco de morte | Inflamável e explosivo; Energia elétrica; Segurança; Moto; Agente de trânsito | CLT, art. 193
+c olho | Perícia | Obrigatória | Médico ou engenheiro do trabalho. | CLT, art. 195
+t Pode somar? | Combinação | Resposta
+- Insalubridade com periculosidade | Não. O empregado escolhe um
+- Noturno com hora extra | Sim
+! balanca | <b>Salário mínimo como base:</b> o STF disse que não pode, mas também que o juiz não pode criar outra base. Vale até vir lei ou norma coletiva.
+p EPI eficaz elimina a insalubridade | Entregar o equipamento sem fiscalizar não basta.
+p Laudo sozinho não garante | A atividade precisa constar da lista do Ministério do Trabalho.
+p Adicional acaba com a causa | Sem o risco, a empresa pode parar de pagar.
+r Insalubre: salário mínimo. // Perigoso: salário-base.
+
+= saude-e-seguranca-no-trabalho | verde | escudo | Trabalho | Saúde e segurança | no trabalho | Saúde, segurança, riscos psicossociais e acidente do trabalho
+s Desde 26/05/2026, a empresa deve gerenciar também o risco para a saúde mental
+a Trabalho: saúde e segurança
+f CLT, arts. 157, 158, 163 e 169-A, com a Lei nº 15.377/2026; Lei nº 8.213/1991, arts. 19 a 21, no Planalto; Norma Regulamentadora nº 1, do Ministério do Trabalho; Tema 932 do STF.
+@ 31/12/2026
+c lampada | Riscos psicossociais | Agora é obrigação | Identificar, avaliar e controlar; Exemplos: sobrecarga, assédio e falta de apoio | NR-1
+c doc | Informar | Novo dever de 2026 | Campanhas de vacinação; HPV; Câncer de mama, colo do útero e próstata | CLT, art. 169-A
+c pessoas | CIPA | Acidentes e assédio | Representantes dos dois lados; Previne também o assédio | CLT, art. 163
+t O que é acidente do trabalho | Tipo | Exemplo
+- Típico | Queda na obra
+- Doença profissional | Própria da profissão, como silicose
+- Doença do trabalho | Causada pelas condições, como perda auditiva
+- Trajeto | De casa ao trabalho e a volta
+- Concausa | O trabalho contribuiu, mesmo sem ser causa única
+t A empresa indeniza? | Atividade | Regra
+- Comum | Precisa provar dolo ou culpa
+- De risco especial habitual | Sem precisar de culpa, Tema 932
+> Aconteceu o acidente
+- Comunicação | Até o 1º dia útil seguinte
+- Morte | De imediato
+- Afastou mais de 15 dias | Benefício do INSS
+- Voltou | 12 meses de emprego garantido
+! balanca | <b>Benefício do INSS não substitui indenização.</b> Os dois podem ser recebidos juntos.
+p Doença degenerativa não entra, em regra | Salvo se o trabalho agravou.
+p A empresa não comunicou? | O próprio trabalhador, a família, o sindicato ou o médico pode comunicar.
+p O empregado também tem dever | Recusar o equipamento sem motivo é falta.
+r Risco se previne. // Dano se repara.
+
+= assedio-discriminacao-e-dano-extrapatrimonial | vinho | nao | Trabalho | Assédio, discriminação | e dano moral | Assédio, dispensa discriminatória e dano extrapatrimonial
+s A tabela de valores da CLT virou só orientação
+a Trabalho: assédio e danos extrapatrimoniais
+f CLT, arts. 223-A a 223-G; Leis nº 9.029/1995, nº 12.288/2010, nº 14.457/2022 e nº 14.540/2023, no Planalto; ADIs 6.050, 6.069 e 6.082 do STF; Súmula 443 do TST.
+@ 31/12/2026
+t Moral ou sexual? | Assédio moral | Assédio sexual
+- Humilhar, isolar ou constranger, em regra repetidas vezes | Conduta de natureza sexual não desejada
+- Vem de chefe, colega ou grupo | Vem de qualquer pessoa no trabalho
+- Não tem crime próprio na CLT | O crime do art. 216-A exige superioridade
+c balanca | Tabela da CLT | O juiz pode passar | Os limites por salário servem de critério; Dano reflexo também pode ser pedido | STF, ADI 6.050
+c alerta | Dispensa discriminatória | Escolha da vítima | Voltar com tudo pago; Ou receber em dobro o período | Lei nº 9.029/1995, art. 4º
+c pessoa | Doença com estigma | Presume a discriminação | A empresa precisa provar outro motivo. | TST, Súmula 443
+# O que a empresa com CIPA deve fazer | 4
+- Regras de conduta | Divulgadas a todos
+- Canal de denúncia | Com anonimato
+- Apuração e punição | Sem proteger o agressor
+- Treinamento | Pelo menos a cada 12 meses
+c predio | Administração pública | Lei nº 14.540/2023 | Programa de prevenção ao assédio sexual em todos os níveis de governo. | Inclui escolas
+c livro | Convenção nº 190 | Ainda não ratificada | Um só ato já pode ser violência ou assédio. A Câmara aprovou em 2026. Falta o Senado. | OIT
+! pessoas | <b>Ação afirmativa não é discriminação:</b> reservar vaga para grupo excluído é permitido e estimulado.
+p Exigir teste de gravidez é proibido | Também não pode exigir prova de esterilização.
+p Cobrar meta não é assédio | O problema é o modo: ameaça, exposição e humilhação.
+p Assédio pode ser virtual | Mensagem e reunião on-line contam.
+r A tabela orienta. // Não limita.
+
+= trabalho-da-mulher-e-maternidade | roxo | pessoas | Trabalho | Trabalho da mulher | e maternidade | Proteção à maternidade e Programa Emprega + Mulheres
+s Em 2026, o TST passou a garantir o emprego também à gestante temporária
+a Trabalho: trabalho da mulher
+f CLT, arts. 372 a 400; ADCT, art. 10, II, "b"; Leis nº 14.457/2022 e nº 15.222/2025, no Planalto; ADI 5.938 e Temas 497 e 542 do STF; Temas 55 e 163 do TST.
+@ 31/12/2026
+> Garantia de emprego da gestante
+- Confirmação da gravidez | Começa
+- Parto | Continua
+- 5 meses depois | Termina
+- Dispensada antes? | Volta ou recebe
+t Também vale para | Contrato | Base
+- Prazo determinado e cargo em comissão | STF, Tema 542
+- Experiência | TST, Tema 163
+- Temporário da Lei nº 6.019/1974 | TST, decisão de 23/03/2026
+- Adotante com guarda provisória | CLT, art. 391-A
+c alerta | Trabalho insalubre | Afasta em qualquer grau | Vale na gestação e na amamentação; Mantém o adicional | ADI 5.938
+c pessoa | Consultas | 6, no mínimo | Dispensa do horário para consultas e exames. | CLT, art. 392, § 4º
+c relogio | Amamentar | Dois descansos de 30 minutos | Até o bebê completar 6 meses, ou mais se a saúde exigir. | CLT, art. 396
+# Programa Emprega + Mulheres | 4
+- Creche | Reembolso-creche
+- Horário | Flexível e teletrabalho com prioridade
+- Qualificação | Suspensão do contrato para curso
+- Volta ao trabalho | Apoio e divisão com o pai
+! escudo | <b>Pedido de demissão da gestante</b> só vale com assistência do sindicato ou da autoridade (TST, Tema 55).
+p A empresa não precisa saber | Basta a gravidez ser anterior à dispensa (STF, Tema 497).
+p Recusar a volta não é renúncia | O TST mantém o direito à indenização.
+p Norma que só afasta a mulher pode discriminar | Proteger a gestação é diferente de limitar o trabalho feminino.
+r Da gravidez // até cinco meses após o parto.
+
+= trabalho-infantil-e-aprendizagem | petroleo | livro | Trabalho | Trabalho infantil | e aprendizagem | Trabalho da criança e do adolescente
+s Antes dos 16, só como aprendiz. E aprendiz, só a partir dos 14
+a Trabalho: trabalho infantil e adolescente
+f Constituição, arts. 7º, XXXIII, e 227; CLT, arts. 402 a 441; ECA; Decretos nº 6.481/2008 e nº 10.088/2019, no Planalto.
+@ 31/12/2026
+t O que pode em cada idade | Idade | Regra
+- Menos de 14 | Nenhum trabalho
+- 14 e 15 | Só aprendiz
+- 16 e 17 | Emprego comum, sem noturno, perigoso ou insalubre
+- 18 ou mais | Todos, inclusive doméstico
+c livro | Aprendiz | Contrato especial | De 14 a 24 anos, sem limite para pessoa com deficiência; Até 2 anos, em regra; FGTS de 2% | CLT, art. 428
+c grafico | Cota | 5% a 15% | Das funções que pedem formação profissional. Pequena empresa é dispensada. | CLT, art. 429
+c relogio | Jornada do aprendiz | 6 horas | Até 8, se terminou o fundamental e a teoria estiver incluída. | CLT, art. 432
+# Piores formas, na lista do Decreto nº 6.481/2008 | 4
+- Doméstico | Vedado antes dos 18
+- Rua | Comércio ambulante
+- Agrotóxico | Lavoura
+- Exploração sexual | E tráfico de drogas
+c olho | Trabalho artístico | Caso a caso | Autorização individual, com limite de horas e condições. | Convenção nº 138 da OIT
+c doc | Contrato proibido | Direitos preservados | O trabalho para na hora, e tudo que foi trabalhado é pago. | Nulidade não prejudica a criança
+! relogio | <b>Contra menor de 18 anos não corre prescrição</b> trabalhista (CLT, art. 440).
+p Assina recibo, mas não quitação sozinho | Na rescisão, precisa do responsável.
+p Ajudar em casa não é trabalho infantil | O problema é a exploração e o prejuízo à escola e à saúde.
+p Autorização dos pais não libera | A idade mínima está na Constituição.
+r 14 aprende. 16 trabalha. // 18 faz tudo.
+
+= trabalho-domestico | azul | predio | Trabalho | Trabalho | doméstico | Trabalho doméstico e a nova lei de proteção aos resgatados
+s Mais de dois dias por semana na mesma casa já é emprego
+a Trabalho: trabalho doméstico
+f Lei Complementar nº 150/2015; Leis nº 15.455/2026 e nº 10.593/2002; Decretos nº 12.009/2024 e nº 13.173/2026, no Planalto.
+@ 31/12/2026
+# Quem é empregado doméstico | 5
+- Contínuo | Mais de 2 dias por semana
+- Para família | No âmbito da casa
+- Sem lucro | A família não vende o serviço
+- Pessoal | Não manda outra pessoa
+- Pago e subordinado | Como qualquer emprego
+t Direitos com regra própria | Direito | Como é
+- Idade mínima | 18 anos
+- Controle de horário | Obrigatório para todo empregador
+- Limite semanal | 42 horas e 2 repousos na transição
+- 12 por 36 | Pode por acordo escrito individual
+- FGTS | 8%, mais 3,2% por mês para a dispensa
+- Seguro-desemprego | Até 3 parcelas de 1 salário mínimo
+c alerta | Resgate | Lei nº 15.455/2026 | Acolhimento imediato; CadÚnico; Prioridade no Bolsa Família; Medidas da Lei Maria da Penha, se mulher | LC nº 150, art. 30-A
+c olho | Fiscal na casa | Com autorização | Do empregador ou do trabalhador que mora ali. | Lei nº 10.593/2002, art. 11-A
+c relogio | Polícia avisa | 48 horas | Ao Ministério do Trabalho e ao Ministério Público do Trabalho, havendo indício. | Lei Maria da Penha, art. 11
+! pessoas | <b>Gênero e raça:</b> a maioria é de mulheres negras. A Convenção nº 189 da OIT, já em vigor no Brasil, manda garantir igualdade com os demais trabalhadores.
+p Diarista até 2 dias não é empregada | A lei complementar fixou o critério.
+p Sem folha de ponto, presume-se a jornada alegada | O TST diz que a presunção admite prova em contrário (Tema 122).
+p Não pode descontar comida e moradia | Só há exceção para moradia em outro local, combinada.
+r Três dias por semana? // É emprego.
+
+= pessoa-com-deficiencia-no-trabalho | verde | pessoas | Trabalho | Pessoa com deficiência | no trabalho | Trabalho da pessoa com deficiência: cota e adaptação
+s A empresa precisa incluir, adaptar e repor a vaga antes de dispensar
+a Trabalho: pessoa com deficiência no trabalho
+f Lei nº 13.146/2015, arts. 34 a 38; Lei nº 8.213/1991, art. 93; Decreto nº 6.949/2009; CLT, art. 428, no Planalto.
+@ 31/12/2026
+t A cota | Empregados | Vagas reservadas
+- 100 a 200 | 2%
+- 201 a 500 | 3%
+- 501 a 1.000 | 4%
+- 1.001 ou mais | 5%
+> Dispensar quem está na cota
+- Contrato de mais de 90 dias ou sem prazo | A regra vale
+- Dispensa sem justa causa | Só depois de contratar
+- Substituto | Outra pessoa com deficiência ou reabilitada
+- Não repôs | A dispensa pode ser anulada
+c chave | Adaptação razoável | Ajuste do caso | Mudar horário, móvel, programa ou tarefa, sem custo desproporcional. | Recusar é discriminar
+c predio | Acessibilidade | Para todos | Rampa, comunicação e sistemas pensados desde o início. | Não depende de pedido
+c pessoa | Trabalho com apoio | Emprego de verdade | Suporte individual para quem tem mais dificuldade de entrar no mercado. | Lei nº 13.146/2015, art. 37
+# Não pode | 4
+- Exigir aptidão plena | Na seleção
+- Pagar menos | Pela deficiência
+- Excluir | De curso ou promoção
+- Isolar | Em setor separado
+! check | <b>Aprendiz com deficiência</b> não tem limite de idade nem o limite comum de 2 anos.
+p Reabilitado do INSS também conta | A cota junta pessoa com deficiência e reabilitada.
+p Não é estabilidade pessoal | A lei protege a vaga. Mesmo assim, sem reposição a dispensa é irregular.
+p Curatela não impede trabalhar | Ela atinge atos patrimoniais e negociais.
+r Cota abre a porta. // Adaptação permite ficar.
+
+= trabalho-de-indigenas-e-tradicionais | terra | pessoas | Trabalho | Trabalho dos povos | indígenas | Direitos trabalhistas de indígenas e comunidades tradicionais
+s Mesmos direitos de todo trabalhador, com respeito à cultura e ao território
+a Trabalho: trabalho dos povos indígenas
+f Constituição, arts. 7º, 231 e 232; Lei nº 6.001/1973, arts. 14 a 16; Decreto nº 10.088/2019 (Convenção nº 169 da OIT, art. 20), no Planalto.
+@ 31/12/2026
+t O que diz cada norma | Norma | Regra
+- Constituição | Reconhece costumes, línguas e modo de vida
+- Convenção nº 169, art. 20 | Igualdade de salário, acesso e condições, com proteção especial
+- Estatuto do Índio, art. 14 | Sem discriminação. Permite adaptar condições aos costumes
+- Estatuto do Índio, art. 15 | É nulo o contrato com indígena isolado
+# Convenção nº 169: o que o Estado deve impedir | 4
+- Discriminar | Na contratação e na promoção
+- Condições perigosas | Como agrotóxico sem proteção
+- Trabalho forçado | E servidão por dívida
+- Assédio sexual | E desigualdade entre homens e mulheres
+c doc | Documento | Carteira e CPF | A falta de registro civil não apaga o vínculo já existente. | Vale a realidade
+c olho | Língua | Informação que se entende | Contrato e direitos explicados de modo compreensível, com intérprete se preciso. | Convenção nº 169
+c predio | Quilombolas e tradicionais | Trabalho ligado à terra | Pesca, extrativismo e roça podem gerar proteção previdenciária própria. | Segurado especial, conforme o caso
+! balanca | <b>Leia o Estatuto de 1973 com a Constituição de 1988:</b> a ideia de tutela e de "integração" foi superada.
+p Ser indígena não reduz direito | Vale todo o art. 7º da Constituição.
+p Costume não justifica exploração | Adaptar é para proteger, nunca para pagar menos.
+p Justiça do Trabalho pode julgar | Ação de emprego comum não vira disputa sobre direitos indígenas.
+r Igualdade no direito, // respeito na diferença.
+
+= trabalho-de-migrantes-e-refugiados | petroleo | seta | Trabalho | Migrantes e | refugiados | Direitos trabalhistas de migrantes, refugiados e apátridas
+s A falta de documento não autoriza ninguém a trabalhar sem receber
+a Trabalho: trabalho de migrantes e refugiados
+f Lei nº 13.445/2017, arts. 3º, 4º, 14 e 30; Lei nº 9.474/1997, art. 21; Decreto nº 9.199/2017; Constituição, arts. 5º e 7º, no Planalto.
+@ 31/12/2026
+t Quem é quem | Situação | Trabalho no Brasil
+- Migrante com residência | Igual ao brasileiro
+- Solicitante de refúgio | Pode trabalhar com o protocolo
+- Refugiado reconhecido | Carteira de trabalho e documentos
+- Apátrida | Residência e direitos da Lei de Migração
+- Sem regularização | Direitos do trabalho feito são devidos
+# A Lei de Migração garante | 6
+- Igualdade | Com os nacionais
+- Direitos trabalhistas | Sem distinção pela condição migratória
+- Sindicato | Pode se associar
+- Justiça | Acesso e assistência gratuita
+- Não criminalizar | A migração em si
+- Regularizar | Política de documentos
+> Chegou para trabalhar
+- Residência ou protocolo | Polícia Federal
+- CPF | Receita Federal
+- Carteira digital | Mesmo sistema dos brasileiros
+- Contrato | Mesmos direitos da CLT
+c alerta | Sinais de exploração | Atenção | Passaporte retido; Dívida de viagem; Moradia no local; Ameaça de deportação | Pode ser tráfico ou trabalho escravo
+c escudo | Vítima de tráfico ou de trabalho escravo | Pode ter residência | Autorização própria para quem sofreu a violação. | Lei nº 13.445/2017, art. 30
+c predio | DPU | Papel central | Regularização, refúgio e ações na Justiça Federal. | Assistência gratuita
+! nao | <b>Denunciar não é motivo de punição:</b> o medo da deportação é usado para calar. A lei protege quem denuncia.
+p Refugiado não precisa esperar a decisão | O pedido já permite trabalhar.
+p Irregularidade migratória não anula salário | O empregador não pode lucrar com ela.
+p Alguns cargos públicos têm limite | A regra geral, porém, é a igualdade no emprego privado.
+r Documento se regulariza. // Trabalho se paga.
+
+= trafico-de-pessoas-e-cadeia-produtiva | roxo | cadeado | Trabalho | Resgate, tráfico | e cadeia produtiva | Tráfico de pessoas, resgate e responsabilidade da cadeia
+s Depois do resgate: quem paga, quem fica na lista e quem responde
+a Trabalho: trabalho escravo contemporâneo
+f Constituição, art. 243; Código Penal, arts. 149 e 149-A; Leis nº 13.344/2016, nº 7.998/1990, art. 2º-C, e nº 15.455/2026; Decreto nº 10.088/2019, no Planalto; ADPF 509 do STF; Corte Interamericana, caso Fazenda Brasil Verde.
+@ 31/12/2026
+t Escravidão ou tráfico? | Trabalho escravo | Tráfico de pessoas
+- Trata do modo de explorar | Trata de levar a pessoa para ser explorada
+- Art. 149 do Código Penal | Art. 149-A do Código Penal
+- Basta uma das situações da lei | Exige meio, como ameaça, fraude ou abuso
+c doc | Convenções nº 29 e nº 105 | OIT | A 29 proíbe o trabalho forçado; A 105 manda aboli-lo, até como punição política | Ratificadas pelo Brasil
+c alerta | Lista suja | É constitucional | O nome entra após decisão administrativa final, com defesa. | STF, ADPF 509
+c predio | Expropriação | Sem indenização | A terra vai para reforma agrária e habitação popular; Falta lei que detalhe a aplicação | Constituição, art. 243
+> Para a pessoa resgatada
+- Verbas | O empregador paga na hora
+- 6 parcelas | 1 salário mínimo cada
+- Bolsa Família | Prioridade, se cumprir os critérios
+- Acolhimento | Saúde, documento e curso
+c seta | Cadeia produtiva | Quem compra também cuida | A empresa que controla ou se beneficia da produção pode responder, conforme a prova. | Tema de decisões recentes
+c balanca | Fazenda Brasil Verde | Corte Interamericana, 2016 | O Brasil foi condenado por não prevenir nem punir. A Corte viu discriminação histórica ligada à pobreza. | Crime sem prescrição, para a Corte
+! relogio | <b>Eram 3 parcelas e agora são 6.</b> A Lei nº 15.455/2026 mudou o seguro-desemprego do resgatado.
+p A lei não cobre só o campo | Há resgates em obras, oficinas e casas de família.
+p Consentimento da vítima não vale | Nem no trabalho escravo nem no tráfico com fraude ou abuso.
+p Lista não é condenação penal | É cadastro administrativo de transparência.
+r Resgatar é o começo. // Reparar é o resto.
+
+= terceirizacao-e-trabalho-temporario | azul | empresa | Trabalho | Terceirização e | temporário | Terceirização, trabalho temporário e responsabilidade do Estado
+s Pode terceirizar qualquer atividade. A contratante responde depois
+a Trabalho: terceirização e trabalho temporário
+f Lei nº 6.019/1974, com as Leis nº 13.429/2017 e nº 13.467/2017; Lei nº 14.133/2021, art. 121, no Planalto; Temas 246, 383, 725 e 1.118 do STF.
+@ 31/12/2026
+t Dois contratos diferentes | Ponto | Terceirização | Temporário
+- Para quê | Executar um serviço | Substituir pessoal ou atender demanda extra
+- Prazo | Sem limite próprio | 180 dias, mais 90
+- Quem dá as ordens | A empresa prestadora | A empresa que usa o trabalho
+t O terceirizado tem direito a | Direito | Obrigatório?
+- Segurança, higiene e salubridade | Sim, por conta da contratante
+- Refeitório, transporte e atendimento médico do local | Os mesmos, no serviço prestado ali
+- Salário igual ao do empregado da contratante | Não obrigatório, Tema 383
+c empresa | Empresa privada | Subsidiária | Responde se a prestadora não pagar o período em que usou o serviço. | Tema 725
+c predio | Poder público | Só com culpa provada | Quem prova é o trabalhador; Negligência: ficar parado após notificação formal | Tema 1.118
+c doc | Notificar | Quem pode avisar | Trabalhador, sindicato, Ministério do Trabalho, Ministério Público ou Defensoria. | Tema 1.118
+# A quarentena de 18 meses | 2
+- Demitido | Não volta como empregado da terceirizada
+- Ex-empregado | Não volta como dono da terceirizada
+! alerta | <b>Obra ou serviço com dedicação exclusiva:</b> a administração responde de forma subsidiária se falhar na fiscalização (Lei nº 14.133/2021, art. 121, § 2º).
+p Não pagar não basta contra o Estado | A dívida não passa automaticamente (Tema 246).
+p Ordem direta pode virar vínculo | A contratante não comanda o terceirizado.
+p A Defensoria tem papel aqui | A notificação dela ajuda a provar a negligência.
+r Empresa responde depois. // Estado responde se falhou.
+
+= extincao-do-contrato-de-trabalho | terra | nao | Trabalho | Fim do | contrato | Extinção do contrato, justa causa e verbas rescisórias
+s O motivo da saída define o que o empregado recebe
+a Trabalho: extinção do contrato
+f CLT, arts. 477 a 484-A e 507-B; Lei nº 8.036/1990, no Planalto; Temas 152 e 638 do STF; Temas 52, 62, 70 e 168 do TST.
+@ 31/12/2026
+t Quem recebe o quê | Motivo | Aviso | Multa do FGTS | Saca o FGTS?
+- Sem justa causa | Sim | 40% | Sim
+- Rescisão indireta | Sim | 40% | Sim
+- Acordo | Metade, se indenizado | 20% | Até 80%
+- Culpa recíproca | Metade | 20% | Sim
+- Pedido de demissão | O empregado dá | Não | Não
+- Justa causa | Não | Não | Não
+# Requisitos da justa causa | 5
+- Previsão em lei | CLT, art. 482
+- Gravidade | Quebra a confiança
+- Rapidez | Punir logo
+- Uma punição só | Por falta
+- Proporção | E sem discriminar
+c alerta | Rescisão indireta | Falta do patrão | Não depositar o FGTS já basta, sem exigir reação imediata. | TST, Tema 70
+c pessoas | Dispensa em massa | Sindicato antes | É preciso ouvir o sindicato, mas não pedir autorização. | STF, Tema 638
+c doc | Demissão voluntária | Quitação ampla | Só se estiver no acordo coletivo e nos papéis assinados. | STF, Tema 152
+! relogio | <b>Pagar em até 10 dias,</b> em qualquer tipo de saída. Atrasou por culpa da empresa: multa de um salário (art. 477, §§ 6º e 8º).
+p Acordo não dá seguro-desemprego | Nem a justa causa, nem o pedido de demissão.
+p Acusação de furto sem prova | Reverter a justa causa por improbidade gera dano moral presumido (TST, Tema 62).
+p Quitação anual não é geral | Vale só para as parcelas escritas no termo, feito no sindicato.
+r Descubra o motivo. // Depois calcule as verbas.
+
+= aviso-previo | verde | relogio | Trabalho | Aviso | prévio | Aviso prévio proporcional, efeitos e projeção
+s São 30 dias, mais 3 por ano na empresa, até chegar a 90
+a Trabalho: aviso prévio
+f Constituição, art. 7º, XXI; CLT, arts. 487 a 491 e 484-A; Lei nº 12.506/2011, no Planalto; Tema 169 do TST.
+@ 31/12/2026
+t Quantos dias | Tempo na empresa | Aviso
+- Menos de 1 ano | 30 dias
+- 1 ano completo | 33 dias
+- 5 anos | 45 dias
+- 10 anos | 60 dias
+- 20 anos ou mais | 90 dias
+t Trabalhado ou indenizado? | Trabalhado | Indenizado
+- Cumpre o período | Sai na hora e recebe
+- Escolhe 2 horas a menos por dia ou 7 dias corridos a menos | Projeta o fim do contrato
+- Conta para tudo | Também conta como tempo de serviço
+# A projeção alcança | 4
+- Carteira | Data de saída
+- Férias e 13º | Mais um mês, se couber
+- FGTS | Depósito sobre o aviso
+- Prescrição | Os 2 anos começam no fim do aviso
+c pessoa | O empregado pede para sair | Deve 30 dias | O aumento proporcional é direito dele, e não dever. | Posição do TST
+c aperto | Desistir do aviso | Só com aceite | A reconsideração depende da outra parte. | CLT, art. 489
+c alerta | Falta grave no aviso | Muda o motivo | Perde o restante do aviso e as verbas indenizatórias. | CLT, arts. 490 e 491
+! check | <b>Rescisão indireta também dá aviso prévio.</b> No acordo, o aviso indenizado cai pela metade.
+p Contrato com prazo não tem aviso, em regra | Tem se houver cláusula de rescisão antecipada e ela for usada.
+p Não reduziu a jornada? | O aviso trabalhado perde a finalidade e pode ser pago de novo.
+p Conseguir outro emprego | O empregado pode ser dispensado do resto, com prova da nova vaga.
+r 30 dias, mais 3 por ano, // até 90.
+
+= estabilidade-e-garantia-de-emprego | vinho | escudo | Trabalho | Estabilidade e | garantia de emprego | Garantias provisórias de emprego
+s Quem não pode ser dispensado sem justa causa, e por quanto tempo
+a Trabalho: estabilidade e garantias
+f ADCT, art. 10; Constituição, art. 8º, VIII; CLT, arts. 165, 391-A, 510-D e 543; Leis nº 8.213/1991, art. 118, e nº 15.371/2026, no Planalto; Temas 497 e 542 do STF; Tema 125 e Súmulas 369 e 378 do TST.
+@ 31/12/2026
+t Quem e até quando | Pessoa | Proteção
+- Gestante | Da gravidez até 5 meses após o parto
+- Adotante | Mesma proteção, com a guarda provisória
+- Pai, desde 1º/01/2027 | Do início da licença até 1 mês após o fim
+- Acidentado | 12 meses após o fim do benefício
+- CIPA, eleito pelos empregados | Do registro até 1 ano após o mandato
+- Dirigente sindical | Do registro até 1 ano após o mandato
+- Comissão de empregados | Do registro até 1 ano após o mandato
+c pessoa | Dirigente sindical | Falta grave precisa de ação | Inquérito judicial; Até 7 titulares e 7 suplentes | TST, Súmula 369
+c alerta | Doença descoberta depois | Também protege | Basta reconhecer a ligação com o trabalho, mesmo sem 15 dias de afastamento. | TST, Tema 125
+c predio | CIPA | Pode sair por outro motivo | Técnico, econômico, financeiro ou disciplinar. | CLT, art. 165
+# Foi dispensado mesmo assim | 4
+- Dentro do prazo | Volta ao emprego
+- Prazo acabou | Recebe a indenização
+- Período | Salários e reflexos
+- Atenção | A prescrição corre
+! check | <b>Vale no contrato com prazo:</b> para a gestante, inclusive temporária, e para o acidentado (Súmula 378).
+p Indicado pela empresa não tem garantia | Na CIPA, ela é só de quem foi eleito pelos empregados.
+p Justa causa afasta a proteção | Garantia não é imunidade.
+p Garantia não é estabilidade definitiva | A decenal ficou para quem a adquiriu antes de 1988.
+r Eleito ou registrado: // até um ano depois do mandato.
+
+= forca-maior-e-fato-do-principe | petroleo | alerta | Trabalho | Força maior e | fato do príncipe | Força maior, fato do príncipe e paralisação
+s O risco do negócio é da empresa. Estas são exceções bem estreitas
+a Trabalho: força maior e fato do príncipe
+f CLT, arts. 2º, 486 e 501 a 504; Constituição, art. 7º, VI; Lei nº 8.036/1990, art. 18, § 2º, no Planalto.
+@ 31/12/2026
+t Qual é a diferença? | Ponto | Força maior | Fato do príncipe
+- Origem | Fato inevitável, como enchente | Ato do governo que impede a atividade
+- Artigo da CLT | 501 a 504 | 486
+- Quem paga a indenização | A empresa, reduzida | O governo responsável
+# Força maior exige tudo isto | 4
+- Inevitável | A empresa não podia impedir
+- Sem culpa | Nem direta nem indireta
+- Sem imprevidência | Descuido afasta a tese
+- Efeito grave | Abala a situação econômica
+c dinheiro | Fechou por força maior | Metade | A indenização cai, e a multa do FGTS vai a 20%. | CLT, art. 502, e Lei nº 8.036
+c nao | Alegou e era falso | Paga a diferença | O empregado recebe o que faltou; Estável volta ao emprego | CLT, art. 504
+c aperto | Reduzir salário | Só negociando | O art. 503 da CLT cede ao art. 7º, VI, da Constituição. | Convenção ou acordo coletivo
+> Fato do príncipe no processo
+- Empresa alega | Com prova do ato
+- Governo é chamado | Para se defender
+- Juiz analisa | O ato tornou a atividade impossível?
+- Se sim | O governo paga a indenização
+! alerta | <b>Pandemia:</b> os tribunais, em regra, não aceitaram fato do príncipe, porque as restrições foram gerais e sanitárias.
+p Crise econômica não é força maior | Faz parte do risco da empresa.
+p O governo não paga tudo | A discussão é sobre a indenização. Salário e férias continuam com a empresa.
+p Ato do governo por culpa da empresa | Interdição por falta de segurança não entra aqui.
+r Inevitável: força maior. // Ordem do governo: fato do príncipe.
+
+= fgts | azul | cofre | Trabalho | FGTS | na prova | Fundo de Garantia do Tempo de Serviço
+s É do trabalhador, a Caixa opera, e a Justiça muda conforme quem é cobrado
+a Trabalho: FGTS
+f Lei nº 8.036/1990, no Planalto; ADI 5.090 e Temas 191 e 608 do STF; Súmulas 82, 161 e 353 do STJ; Temas 68 e 70 do TST.
+@ 31/12/2026
+t Quanto se deposita | Contrato | Por mês
+- Comum | 8%
+- Aprendiz | 2%
+- Primeiro emprego | 2%, 4% ou 6%, conforme a empresa
+- Doméstico | 8%, mais 3,2% de reserva
+# Quando pode sacar | 6
+- Dispensa sem justa causa | Tudo
+- Acordo | Até 80%
+- Aposentadoria | Tudo
+- Casa própria | Com condições
+- Doença grave | Prevista em lei ou reconhecida
+- Desastre natural | Com limite
+c relogio | Saque-aniversário | Tem preço | Saca parte por ano; Na dispensa, só recebe a multa; Voltar ao outro modelo leva 24 meses | Lei nº 8.036, arts. 20-A a 20-D
+c grafico | Correção | No mínimo a inflação | O STF garantiu o IPCA como piso, só para a frente. | ADI 5.090
+c alerta | Prescrição | 5 anos | Mais o limite de 2 anos após o fim do contrato. Antes eram 30. | STF, Tema 608
+t Quem julga | Caso | Justiça
+- Empregado cobra depósito da empresa | Trabalho
+- Trabalhador contra a Caixa, para sacar | Federal, Súmula 82
+- Família de quem morreu, sem briga com a Caixa | Estadual, Súmula 161
+! banco | <b>Natureza:</b> é direito social do trabalhador, e não tributo. O Código Tributário não se aplica (Súmula 353 do STJ).
+p O dinheiro vai para a conta | Condenada, a empresa deposita. Não paga direto ao empregado (TST, Tema 68).
+p Não depositar é falta grave da empresa | Autoriza a rescisão indireta (TST, Tema 70).
+p Contrato nulo com o Estado também tem FGTS | Mas sem a multa de 40%.
+r Empresa: Justiça do Trabalho. // Caixa: Justiça Federal.
+
+= seguro-desemprego-e-abono | verde | dinheiro | Trabalho | Seguro-desemprego | e abono | Seguro-desemprego, abono salarial e PIS/Pasep
+s O abono não acompanha mais dois salários mínimos. O limite agora segue a inflação
+a Trabalho: seguro-desemprego e abono
+f Constituição, art. 239, com a Emenda Constitucional nº 135/2024; Leis nº 7.998/1990, nº 10.779/2003 e nº 15.455/2026; Leis Complementares nº 7/1970 e nº 150/2015, no Planalto.
+@ 31/12/2026
+t Quanto tempo trabalhou | Pedido | Precisa comprovar
+- Primeiro | 12 meses nos últimos 18
+- Segundo | 9 meses nos últimos 12
+- Terceiro em diante | Os 6 meses antes da dispensa
+t Cada um com sua regra | Modalidade | Parcelas
+- Trabalhador comum | 3 a 5
+- Doméstico | Até 3, de 1 salário mínimo
+- Resgatado de trabalho escravo | 6, de 1 salário mínimo
+- Pescador artesanal | Durante o defeso, de 1 salário mínimo
+- Bolsa de qualificação | Com o contrato suspenso para curso
+c nao | Não recebe | Quatro casos | Pediu demissão; Foi por justa causa; Saiu por acordo; Tem renda própria suficiente | Exige dispensa involuntária
+c dinheiro | Abono | Até 1 salário mínimo | 30 dias de trabalho no ano-base; 5 anos de cadastro; Renda média até o limite | Proporcional aos meses
+c grafico | Limite de renda | Corrigido pela inflação | Partiu de 2 salários mínimos de 2023 e cai aos poucos até chegar a 1,5. | Emenda nº 135/2024
+> Pedido negado
+- Recurso administrativo | Ao Ministério do Trabalho
+- Mandado de segurança ou ação | Contra a União
+- Justiça Federal | Quem julga
+- DPU | Atende quem precisa
+! banco | <b>De onde vem o dinheiro:</b> do Fundo de Amparo ao Trabalhador, mantido pelo PIS/Pasep (Constituição, art. 239).
+p A empresa não entregou a guia | Pode ser condenada a indenizar.
+p Abono não é décimo quarto | Só recebe quem cumpre todas as condições.
+p Recusar emprego adequado cancela | O seguro também para com novo emprego.
+r Perdeu sem querer? Seguro. // Trabalhou e ganhou pouco? Abono.
+
+= negociacao-coletiva-e-sindicatos | roxo | aperto | Trabalho | Sindicato e | negociação | Organização sindical, custeio e negociação coletiva
+s O acordo pode vencer a lei, mas não em tudo
+a Trabalho: direito coletivo e greve
+f Constituição, art. 8º; CLT, arts. 510-A a 510-D, 511, 545, 578, 611-A, 611-B, 614 e 620, no Planalto; Temas 935 e 1.046, ADI 5.794 e ADPF 323 do STF.
+@ 31/12/2026
+t Convenção ou acordo? | Convenção coletiva | Acordo coletivo
+- Sindicato com sindicato | Sindicato com empresa
+- Vale para a categoria na região | Vale na empresa
+- Perde para o acordo | Sempre prevalece
+t Pode negociar? | Pode, art. 611-A | Não pode, art. 611-B
+- Banco de horas anual | Salário mínimo
+- Intervalo, com mínimo de 30 minutos | FGTS e valor nominal do 13º
+- Plano de cargos | Número de dias de férias
+- Teletrabalho | Licença-maternidade e paternidade
+- Registro de ponto | Normas de saúde e segurança
+c dinheiro | Contribuição sindical | Só se quiser | Autorização prévia e expressa. | ADI 5.794
+c aperto | Assistencial | Vale para todos | Mesmo não sindicalizado, se puder se opor. | STF, Tema 935
+c relogio | Duração | Até 2 anos | Vencida, não continua valendo. A ultratividade é vedada. | ADPF 323
+# Regras da organização | 4
+- Unicidade | Um sindicato por categoria e base
+- Base mínima | Um município
+- Sem autorização | Só registro no órgão
+- Livre filiação | Entrar e sair
+! pessoas | <b>Comissão de empregados:</b> em empresa com mais de 200 empregados. Ela não substitui o sindicato na negociação.
+p Unicidade não é liberdade plena | O Brasil não ratificou a Convenção nº 87 da OIT, que admite pluralidade.
+p Não precisa dizer o que ganhou em troca | O STF dispensa a vantagem explícita, respeitado o direito indisponível.
+p Punir quem é filiado é ilegal | É conduta antissindical, como criar lista ou dar vantagem para sair.
+r Negociar pode muito. // Não pode tudo.
+
+= direito-de-greve | vinho | nao | Trabalho | Direito | de greve | Greve, serviços essenciais e dissídio coletivo
+s Direito fundamental, com aviso, serviço mínimo e limites
+a Trabalho: direito coletivo e greve
+f Constituição, arts. 9º, 37, VII, 114 e 142; Lei nº 7.783/1989, no Planalto; Temas 531 e 541 e Mandados de Injunção 670, 708 e 712 do STF.
+@ 31/12/2026
+> Greve legítima
+- Tentar negociar | Primeiro passo
+- Assembleia | Decide pauta e greve
+- Aviso | 48 horas, ou 72 em serviço essencial
+- Paralisar | De forma pacífica
+# Exemplos de serviço essencial | 6
+- Água, luz e gás | Produção e distribuição
+- Saúde | Hospital e remédio
+- Transporte | Coletivo
+- Telecomunicações | E internet
+- Lixo e esgoto | Coleta
+- Compensação bancária | Entre outros
+c check | Durante a greve | Contrato suspenso | Não pode dispensar nem contratar substituto, salvo exceções da lei. | Lei nº 7.783, art. 7º
+c nao | Abuso | Quando vira ilegal | Sem os requisitos; Sem serviço mínimo; Continuar após o acordo ou decisão | Art. 14
+c empresa | Lockout | Proibido | A empresa não pode parar para pressionar. Se parar, paga os salários. | Art. 17
+t Greve no serviço público | Quem | Regra
+- Servidor civil | Pode, com a lei da iniciativa privada
+- Policial e quem atua na segurança pública | Não pode, Tema 541
+- Militar | Não pode
+- Dias parados | Desconta, salvo se a culpa for do poder público, Tema 531
+t Como o conflito termina | Caminho | Quem decide
+- Mediação | As partes, com ajuda
+- Arbitragem | Árbitro escolhido
+- Dissídio coletivo | Tribunal do Trabalho, em regra de comum acordo
+! alerta | <b>Serviço essencial não pode parar todo:</b> sindicato, empresa e trabalhadores garantem o que é indispensável à população.
+p Quem decide a hora são os trabalhadores | E também os interesses a defender (Constituição, art. 9º).
+p Aderir não é falta grave | A simples participação pacífica não autoriza punição.
+p Piquete pacífico pode | Impedir a entrada com força ou ameaça, não.
+r Avisar, manter o mínimo // e não usar violência.
+
+= prescricao-trabalhista | petroleo | relogio | Trabalho | Prescrição | trabalhista | Prescrição, decadência e prescrição intercorrente
+s Dois anos para entrar com a ação. Cinco anos para trás
+a Trabalho: prescrição trabalhista
+f Constituição, art. 7º, XXIX; CLT, arts. 11, 11-A, 440, 625-G e 853, no Planalto; Tema 608 do STF; Temas 169, 170 e 183 do TST.
+@ 31/12/2026
+t Os dois prazos juntos | Prazo | Conta como
+- 2 anos | Do fim do contrato até entrar com a ação
+- 5 anos | Da data da ação para trás
+> Exemplo
+- Saiu em 10/03/2025 | Fim do aviso prévio
+- Pode entrar até | 10/03/2027
+- Entrou em 10/03/2026 | Dentro do prazo
+- Cobra desde | 10/03/2021
+t Situações próprias | Caso | Regra
+- Menor de 18 anos | Não corre
+- Anotar carteira para o INSS | Não prescreve
+- Depósitos do FGTS | 5 anos, Tema 608
+- Acidente ou doença | Da certeza da lesão consolidada, TST, Tema 183
+- Rural | Igual ao urbano
+c aperto | Interrompe | Volta a contar | A ação trabalhista, mesmo arquivada, para pedidos iguais; O TST aceita também o protesto judicial | Art. 11, § 3º, e Tema 170
+c doc | Suspende | Fica parado | Pedido na comissão de conciliação prévia; Pedido de homologação de acordo | Arts. 625-G e 855-E
+c relogio | Intercorrente | 2 anos | Na execução, quando o credor não cumpre ordem do juiz. Pode ser de ofício. | Art. 11-A
+t Total ou parcial? | O que mudou | Prescrição
+- Parcela garantida em lei | Parcial: renova mês a mês
+- Parcela só do contrato, alterada | Total: conta do ato
+! alerta | <b>Decadência é rara aqui:</b> o exemplo clássico são os 30 dias para o inquérito contra o dirigente sindical suspenso.
+p O aviso prévio empurra o prazo | Os 2 anos começam no fim dele, até no indenizado.
+p São dois prazos, e não um | Entrar em 2 anos não recupera o que passou dos 5.
+p Contrato em curso também prescreve | Só corre o prazo de 5 anos.
+r Dois para entrar, // cinco para cobrar.
